@@ -1,5 +1,9 @@
 # Production cutover: kmerhosting.com
 
+> **New server from zero:** follow `NEW-SERVER.md` in the private `KmerHosting/kmerhosting-supabase`
+> (what runs where, ports, DNS, values to copy, final checks). This file covers the switch on the
+> current server.
+
 Moves `kmerhosting.com` from the Next.js server to the Rust server with no downtime. The Rust
 server starts next to the running site, nginx switches to it only after the health checks pass,
 and the Next.js server keeps running so one nginx reload rolls back.
