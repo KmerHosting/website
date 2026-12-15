@@ -1,0 +1,16 @@
+# Rust
+server/target/
+
+# Website build
+web/node_modules/
+web/dist/
+web/.ssr/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env*.local
+
+# Common ignores
+.DS_Store
+*.bak-*

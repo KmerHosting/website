@@ -1,0 +1,15 @@
+{
+  "language": "Idioma",
+  "open": "Abrir",
+  "close": "Cerrar",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "loading": "Cargando",
+  "signIn": "Iniciar sesión",
+  "createAccount": "Crear cuenta",
+  "support": "Soporte",
+  "home": "Inicio",
+  "services": "Servicios",
+  "products": "Productos",
+  "contact": "Contactar"
+}

@@ -1,0 +1,15 @@
+{
+  "language": "언어",
+  "open": "열기",
+  "close": "닫기",
+  "save": "저장",
+  "cancel": "취소",
+  "loading": "로드 중",
+  "signIn": "로그인",
+  "createAccount": "계정 만들기",
+  "support": "지원",
+  "home": "홈",
+  "services": "서비스",
+  "products": "제품",
+  "contact": "문의하기"
+}
