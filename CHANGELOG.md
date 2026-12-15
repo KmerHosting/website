@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.60.0](https://github.com/KmerHosting/website-rust/compare/v1.59.0...v1.60.0) (2026-12-15)
+
+
+### Features
+
+* read live prices and availability in the Rust server every 10 minutes ([616420c](https://github.com/KmerHosting/website-rust/commit/616420c061ab4e6dbefcc9bbcfc553d04ecd68f8))
+
 ## [1.59.0](https://github.com/KmerHosting/website-rust/compare/v1.58.0...v1.59.0) (2026-12-15)
 
 
