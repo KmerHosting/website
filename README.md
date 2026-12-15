@@ -44,6 +44,7 @@ cd ../server && cargo run --release                         # http://0.0.0.0:555
 
 `deploy/` holds `kmerhosting.com.service` and the auto-deploy script.
 [DEPLOY-TEST.md](DEPLOY-TEST.md) runs a copy on `website-test.kmerhosting.com`.
+[DEPLOY-PROD.md](DEPLOY-PROD.md) is the step-by-step switch of production to this version, with rollback.
 
 ## License
 
