@@ -2,7 +2,7 @@ name: Release
 
 # Release Please, as in the Next.js site's CI: prepares the release pull request from Conventional
 # Commits, merges it and publishes the release once CI has passed on main. Publishing a release does
-# not deploy (see deploy.yml).
+# not deploy: artifacts.yml attaches the server build, and deploy/release-deploy.sh installs it.
 
 on:
   workflow_run:
@@ -73,3 +73,13 @@ jobs:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
 
+
+  artifacts:
+    name: Release artifacts
+    needs: release-please
+    if: needs.release-please.outputs.release_created == 'true'
+    permissions:
+      contents: write
+    uses: ./.github/workflows/artifacts.yml
+    with:
+      tag: ${{ needs.release-please.outputs.tag_name }}

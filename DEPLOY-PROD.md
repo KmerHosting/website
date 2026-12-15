@@ -12,8 +12,8 @@ Supabase is not changed. Run everything as root on the production server.
 | --- | --- | --- |
 | Unit | `kmerhosting.com.service` | `kmerhosting.com-rust.service` |
 | Port | `127.0.0.1:5555` | `127.0.0.1:25555` |
-| Code | `/opt/kmerhosting.com` | `/opt/kmerhosting.com-rust` |
-| Release | `.next` | `/var/lib/kmerhosting.com-rust/current` (binary and `web/dist`) |
+| Code | `/opt/kmerhosting.com` | none on the server (a GitHub release, or a build from host77) |
+| Release | `.next` | `/var/lib/kmerhosting.com-rust/current` → `releases/<tag>` (binary and `web/dist`) |
 | Health | | `GET /api/health` |
 
 ## Environment
@@ -32,39 +32,55 @@ Build time: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_TURNSTILE_SITE_KEY` keep
 default to the production values, so the production build sets neither. Every other variable of
 the Next.js unit is unused.
 
-## 1. Build next to production
+## 1. Get the build
 
-The commands use `kmerhosting`, the account of the Next.js unit. Check it first and replace it
-everywhere below (and in the unit) if it differs:
+Production has no compiler and needs none.
 
-```sh
-systemctl show kmerhosting.com.service -p User -p Group
-```
+**From a GitHub release** (static binary and the prerendered pages, built with the production
+defaults):
 
 ```sh
-git clone https://github.com/KmerHosting/website-rust /opt/kmerhosting.com-rust
-chown -R kmerhosting:kmerhosting /opt/kmerhosting.com-rust
-cd /opt/kmerhosting.com-rust
-sha=$(git rev-parse --short=12 HEAD)
-runuser -u kmerhosting -- bash -lc 'cd web && bun install --frozen-lockfile && bun run build'
-runuser -u kmerhosting -- bash -lc 'cd server && cargo build --release --locked'
-install -d /var/lib/kmerhosting.com-rust/releases/$sha/bin
-install -m 0755 server/target/release/kmerhosting-website /var/lib/kmerhosting.com-rust/releases/$sha/bin/
-install -d /var/lib/kmerhosting.com-rust/releases/$sha/web
-cp -a web/dist /var/lib/kmerhosting.com-rust/releases/$sha/web/dist
-ln -sfn /var/lib/kmerhosting.com-rust/releases/$sha /var/lib/kmerhosting.com-rust/current
+cd "$(mktemp -d)"
+base=https://github.com/KmerHosting/website-rust/releases/latest/download   # or .../releases/download/<tag>
+curl -fsSLO "$base/kmerhosting-website-x86_64-linux.tar.gz" && curl -fsSLO "$base/kmerhosting-website-x86_64-linux.tar.gz.sha256"
+sha256sum -c kmerhosting-website-x86_64-linux.tar.gz.sha256
+tag=$(tar -xzOf kmerhosting-website-x86_64-linux.tar.gz ./VERSION); rel=/var/lib/kmerhosting.com-rust/releases/$tag
+install -d "$rel" && tar -xzf kmerhosting-website-x86_64-linux.tar.gz -C "$rel" && chmod -R a+rX "$rel"
+ln -sfn "$rel" /var/lib/kmerhosting.com-rust/current
+echo "$tag" > /var/lib/kmerhosting.com-rust/releases/.deployed-tag
 ```
 
-The build needs Rust 1.85+ and Bun 1.4+ and reaches Supabase for the live catalog.
+**Or from the build host** (host77), if no release is published yet:
+
+```sh
+# On host77:
+git clone https://github.com/KmerHosting/website-rust && cd website-rust
+(cd web && bun install --frozen-lockfile && bun run build)       # reaches Supabase for the live catalog
+(cd server && cargo build --release --locked)
+sha=$(git rev-parse --short=12 HEAD); stage=$(mktemp -d)/$sha
+install -D -m 0755 server/target/release/kmerhosting-website "$stage/bin/kmerhosting-website"
+install -d "$stage/web" && cp -a web/dist "$stage/web/dist" && cp -a deploy "$stage/"
+scp -r "$stage" root@PRODUCTION:/var/lib/kmerhosting.com-rust/releases/
+# On production:
+ln -sfn /var/lib/kmerhosting.com-rust/releases/<sha> /var/lib/kmerhosting.com-rust/current
+```
+
+A glibc build from host77 runs on production when host77's Ubuntu is not newer
+(`ldd --version | head -n1` on both). The release build is static and runs anywhere.
 
 ## 2. Start it on port 25555
 
+The Rust service reuses the account of the Next.js unit (on production: `kh-website`).
+
 ```sh
+svc_user=$(systemctl show -p User --value kmerhosting.com.service); echo "${svc_user:?the old unit has no User=}"
+svc_group=$(systemctl show -p Group --value kmerhosting.com.service); svc_group=${svc_group:-$svc_user}
 sed -e 's#/var/lib/kmerhosting.com/current#/var/lib/kmerhosting.com-rust/current#g' \
     -e 's#Environment=PORT=5555#Environment=PORT=25555#' \
     -e 's#ReadOnlyPaths=/var/lib/kmerhosting.com#ReadOnlyPaths=/var/lib/kmerhosting.com-rust#' \
+    -e "s#^User=.*#User=$svc_user#" -e "s#^Group=.*#Group=$svc_group#" \
     -e 's#Description=.*#Description=kmerhosting.com website (Rust, cutover)#' \
-    deploy/systemd/kmerhosting.com.service > /etc/systemd/system/kmerhosting.com-rust.service
+    /var/lib/kmerhosting.com-rust/current/deploy/systemd/kmerhosting.com.service > /etc/systemd/system/kmerhosting.com-rust.service
 systemctl daemon-reload && systemctl enable --now kmerhosting.com-rust
 ```
 
@@ -82,7 +98,7 @@ journalctl -u kmerhosting.com-rust -n 50 --no-pager                 # no ERROR
 ## 4. Switch nginx
 
 ```sh
-site=$(grep -rl 'proxy_pass http://127.0.0.1:5555' /etc/nginx/sites-enabled/ | head -n1); echo "$site"
+site=$(grep -Rl 'proxy_pass http://127.0.0.1:5555' /etc/nginx/sites-enabled/ /etc/nginx/conf.d/ | head -n1); echo "$site"
 cp -a "$(readlink -f "$site")" /root/kmerhosting.com.nginx.before-rust
 sed -i 's#proxy_pass http://127.0.0.1:5555#proxy_pass http://127.0.0.1:25555#g' "$(readlink -f "$site")"
 nginx -t && systemctl reload nginx
@@ -103,20 +119,40 @@ The Next.js unit never stopped, so it answers at once.
 
 ## 5. Finish (after 48 hours without problems)
 
-Stop the old server and move the Rust server to the usual name, port and auto-deploy layout of
-[deploy/](deploy/) (a restart of a few seconds):
+Stop the Next.js server and give its unit name and port to the Rust server (a restart of a few
+seconds). The release folder stays where it is.
 
 ```sh
-systemctl disable --now kmerhosting.com.service           # Next.js
+systemctl disable --now kmerhosting.com.service           # Next.js, frees port 5555
 cp -a /etc/systemd/system/kmerhosting.com.service /root/kmerhosting.com.service.next   # to restart it later if needed
-mv /opt/kmerhosting.com /opt/kmerhosting.com-next && mv /opt/kmerhosting.com-rust /opt/kmerhosting.com
-install -m 0644 deploy/systemd/kmerhosting.com.service deploy/systemd/kmerhosting.com-auto-deploy.service /etc/systemd/system/
-install -m 0755 deploy/kmerhosting.com-deploy /usr/local/sbin/kmerhosting.com-deploy
-systemctl daemon-reload && systemctl start kmerhosting.com-auto-deploy.service   # builds into /var/lib/kmerhosting.com, starts on 5555
+sed -e 's#Environment=PORT=25555#Environment=PORT=5555#' -e 's# (Rust, cutover)##' \
+    /etc/systemd/system/kmerhosting.com-rust.service > /etc/systemd/system/kmerhosting.com.service
+systemctl daemon-reload && systemctl enable --now kmerhosting.com.service
 curl -fsS http://127.0.0.1:5555/api/health
+site=$(grep -Rl 'proxy_pass http://127.0.0.1:25555' /etc/nginx/sites-enabled/ /etc/nginx/conf.d/ | head -n1)
 sed -i 's#proxy_pass http://127.0.0.1:25555#proxy_pass http://127.0.0.1:5555#g' "$(readlink -f "$site")"
 nginx -t && systemctl reload nginx && systemctl disable --now kmerhosting.com-rust
+mv /opt/kmerhosting.com /opt/kmerhosting.com-next          # the Next.js checkout, kept aside
 ```
 
-Releases then deploy as before: the "Deploy website release" workflow (manual until you add the
-`release: published` trigger back, see the comment in `.github/workflows/deploy.yml`).
+## Updates from GitHub releases (after the finish)
+
+Each release that Release Please publishes gets a static build attached by GitHub Actions
+(`artifacts.yml`). The server only downloads it: no compiler, no checkout, no token (public
+repository). The timer checks every five minutes; a release whose health check fails is switched
+back at once and not retried.
+
+```sh
+cd /var/lib/kmerhosting.com-rust/current                         # the unpacked release (or a checkout) that holds deploy/
+install -d -m 0755 /etc/kmerhosting
+install -m 0755 deploy/release-deploy.sh /usr/local/sbin/kh-release-deploy
+install -m 0644 deploy/kmerhosting.com.release.env /etc/kmerhosting/
+install -m 0644 deploy/systemd/kmerhosting.com-release-deploy.service deploy/systemd/kmerhosting.com-release-deploy.timer /etc/systemd/system/
+systemctl daemon-reload && systemctl enable --now kmerhosting.com-release-deploy.timer
+systemctl start kmerhosting.com-release-deploy && journalctl -u kmerhosting.com-release-deploy -n 20 --no-pager
+```
+
+Check the paths in `/etc/kmerhosting/kmerhosting.com.release.env` against the server first. To install a
+given release by hand: `kh-release-deploy /etc/kmerhosting/kmerhosting.com.release.env v1.2.3`; to retry a
+release that failed here: add `KH_FORCE=1` in front. To pause updates:
+`systemctl disable --now kmerhosting.com-release-deploy.timer`.
