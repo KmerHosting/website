@@ -1,0 +1,631 @@
+{
+  "_note": "Dit is een vertaling. Bij eventuele verschillen heeft de Engelse versie voorrang.",
+  "privacy": {
+    "title": "Privacybeleid",
+    "description": "Hoe KmerHosting persoonsgegevens verzamelt, gebruikt, beschermt en bewaart.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "1. Voor wie dit beleid geldt",
+        "paragraphs": [
+          "Dit Privacybeleid legt uit hoe KmerHosting omgaat met persoonsgegevens wanneer u onze websites bezoekt, contact met ons opneemt, een account aanmaakt of gebruikt, ondersteuning aanvraagt, een domeinnaam registreert, hosting koopt, een product gebruikt of anderszins een KmerHosting-dienst gebruikt.",
+          "KmerHosting is actief vanuit Yaoundé, Kameroen, en is de dienstverlener die verantwoordelijk is voor de hier beschreven verwerking van website- en dienstgegevens. De juridische entiteit die verantwoordelijk is voor een bepaalde bestelling wordt vermeld op de betreffende bestelling, factuur, dienstpagina of overeenkomst. Indien die documenten dienstspecifieke privacybepalingen bevatten, vullen zij dit beleid aan."
+        ]
+      },
+      {
+        "id": "information",
+        "title": "2. Gegevens die wij verzamelen",
+        "paragraphs": [
+          "De gegevens die wij verzamelen hangen af van hoe u met KmerHosting omgaat. Wij streven ernaar gegevens te verzamelen die relevant en redelijkerwijs noodzakelijk zijn voor het vermelde doel."
+        ],
+        "bullets": [
+          "Identiteits- en contactgegevens, zoals uw naam, bedrijf, e-mailadres, telefoonnummer en contactgegevens voor ondersteuning.",
+          "Account- en authenticatiegegevens, zoals accountidentificatoren, inlogmetagegevens, herstelgegevens, API-identificatoren en beveiligingsregistraties. Wij vragen u niet om wachtwoorden of privésleutels per e-mail of chat te versturen.",
+          "Dienst- en configuratiegegevens, zoals domeinnamen, hostingpakketten, serverinstellingen, technische voorkeuren, gebruikslimieten, ondersteuningsdiagnostiek en provisioninggegevens.",
+          "Facturatie- en transactiegegevens, zoals facturen, betalingsstatus, valuta, belastinggegevens, terugbetalingen en referenties van betalingsproviders. Betaalkaartgegevens dienen door de betalingsprovider te worden verwerkt en worden niet gevraagd in ondersteuningsberichten.",
+          "Ondersteunings- en communicatiegegevens, waaronder berichten, bijlagen, tickets, chattranscripties en gegevens die u zelf verstrekt wanneer u om hulp vraagt.",
+          "Technische en gebruiksgegevens, waaronder IP-adres, browser, apparaat, besturingssysteem, bezochte pagina's, verwijzende pagina (referrer), tijdstempels, beveiligingsgebeurtenissen en dienstlogboeken.",
+          "Cookie- en browseropslaggegevens, waaronder taalvoorkeuren en technische identificatoren die worden gebruikt door websitefuncties en analyses."
+        ]
+      },
+      {
+        "id": "sources",
+        "title": "3. Hoe gegevens worden verzameld",
+        "paragraphs": [
+          "Wij ontvangen gegevens rechtstreeks van u wanneer u een formulier indient, een ondersteuningsgesprek opent, een bestelling plaatst, een dienst configureert of contact met ons opneemt. Wij ontvangen ook automatisch gegevens van de browser en de diensten die u gebruikt, zoals beveiligingslogboeken, dienst-telemetrie, analysegebeurtenissen en chatgebeurtenissen.",
+          "Wij kunnen beperkte gegevens ontvangen van dienstverleners die betalingsverwerking, domeinregistratie, hosting, e-mailbezorging, beveiliging, klantenondersteuning, analyse of identiteitsverificatie ondersteunen. Wij vragen derden niet om gegevens te verstrekken die niet nodig zijn voor de betreffende dienst."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "4. Waarom wij gegevens gebruiken",
+        "paragraphs": [
+          "Afhankelijk van de dienst en het toepasselijke recht verwerken wij persoonsgegevens voor de volgende doeleinden en op de volgende rechtsgronden:"
+        ],
+        "bullets": [
+          "Om de diensten die u aanvraagt te leveren, te activeren, te configureren, te onderhouden en te ondersteunen, in het algemeen omdat de verwerking noodzakelijk is voor een overeenkomst of om op uw verzoek stappen te zetten voorafgaand aan een overeenkomst.",
+          "Om betalingen, facturen, verlengingen, terugbetalingen, domeinregistraties en fiscale of boekhoudkundige gegevens te verwerken, in het algemeen vanwege contractuele en wettelijke verplichtingen.",
+          "Om de website en infrastructuur te beveiligen, misbruik te voorkomen, incidenten te onderzoeken, dienstregels te handhaven en gebruikers en eigendommen te beschermen, in het algemeen op grond van gerechtvaardigde belangen of wettelijke verplichtingen.",
+          "Om vragen te beantwoorden, ondersteuningsgesprekken te beheren, de kwaliteit van de dienst te meten en operationele mededelingen te doen, in het algemeen vanwege de dienstverlening of gerechtvaardigde belangen.",
+          "Om optionele nieuwsbrieven of promotionele communicatie alleen te versturen wanneer wij uw toestemming of een andere toepasselijke rechtsgrond hebben. Nieuwsbriefvoorkeuren staan los van essentiële communicatie over dienst, facturatie, beveiliging en account; u kunt zich op elk moment afmelden voor marketing.",
+          "Om het websitegebruik en de prestaties via analyses te begrijpen en om de Brevo-supportwidget te beheren als klantenondersteuningskanaal, zoals hieronder afzonderlijk beschreven.",
+          "Om te voldoen aan de wet, wettige verzoeken, geschillenbeslechting en audits, en om juridische vorderingen vast te stellen of te verdedigen."
+        ]
+      },
+      {
+        "id": "chat",
+        "title": "5. Livechat en Brevo Conversations",
+        "paragraphs": [
+          "KmerHosting laadt Brevo Conversations automatisch als ondersteuningskanaal. Afhankelijk van de configuratie van Brevo en uw browser kan het laden van de widget Brevo in staat stellen bezoekerscontext te verwerken, zoals de momenteel bekeken pagina, URL, land of geschatte locatie, apparaat, browser, referrer, tijd op de pagina en widgetactiviteit, voordat u een chat opent of verzendt.",
+          "Als u uw naam, e-mailadres, telefoonnummer of andere gegevens opgeeft in het chatcontactformulier, kunnen die gegevens en het gesprek worden gekoppeld aan een Brevo-contact zodat wij kunnen antwoorden en het verzoek kunnen afhandelen. Verstuur geen wachtwoorden, privésleutels, betaalkaartnummers, authenticatietokens of vertrouwelijke gegevens van derden via de chat.",
+          "Brevo is een afzonderlijke dienstverlener. De verwerking door Brevo wordt eveneens beheerst door de eigen voorwaarden en privacydocumentatie van Brevo. Wij gebruiken de widget om ondersteuning te bieden; het openen van de widget identificeert u op zichzelf niet als KmerHosting-klant. Als u een contactformulier of bericht verzendt, kunnen de door u verstrekte gegevens worden gebruikt om u te antwoorden en het verzoek af te handelen."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "6. Wanneer wij gegevens delen",
+        "paragraphs": [
+          "Wij kunnen persoonsgegevens delen met dienstverleners die deze verwerken op onze instructies of zoals nodig is om een gevraagde dienst te leveren. Deze providers kunnen onder meer infrastructuur- en hostingproviders, betalingsverwerkers, domeinregistries, e-mailproviders, beveiligings- en monitoringproviders, klantenondersteuningsplatforms en professionele adviseurs omvatten.",
+          "Wij kunnen gegevens ook openbaar maken wanneer de wet dat vereist, om te reageren op een geldig juridisch proces, om de rechten en veiligheid van gebruikers of KmerHosting te beschermen, of in verband met een fusie, overname, financiering, herstructurering of verkoop van relevante activa. Wij verkopen geen persoonsgegevens voor geld."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "7. Internationale verwerking",
+        "paragraphs": [
+          "KmerHosting en zijn providers kunnen gegevens verwerken in andere landen dan het land waar u woont. Wanneer het toepasselijke recht waarborgen vereist voor een internationale doorgifte, gebruiken wij een goedgekeurd doorgiftemechanisme of een andere wettige waarborg. De betrokken landen en providers kunnen per dienst verschillen; raadpleeg daarom waar relevant de dienstspecifieke informatie en mededelingen van providers."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "8. Bewaring",
+        "paragraphs": [
+          "Wij bewaren gegevens alleen zolang als redelijkerwijs nodig is voor de in dit beleid beschreven doeleinden, waaronder dienstverlening, beveiliging, ondersteuning, boekhouding, naleving van de wet, geschillenbeslechting, fraudepreventie en handhaving van overeenkomsten. Bewaartermijnen verschillen per categorie en dienst en kunnen ook worden beïnvloed door toepasselijke Kameroense wettelijke vereisten. Wanneer gegevens niet langer nodig zijn, verwijderen of anonimiseren wij ze, of beperken wij ze veilig wanneer verwijdering niet onmiddellijk mogelijk is."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "9. Beveiliging",
+        "paragraphs": [
+          "Wij gebruiken redelijke administratieve, technische en organisatorische waarborgen die passen bij de aard van de gegevens en het risico. Deze kunnen toegangscontroles, authenticatie, versleuteling tijdens transport waar ondersteund, logboekregistratie, back-ups, monitoring en incidentresponsprocedures omvatten. Geen enkel internettransmissie- of opslagsysteem is volledig veilig; verstuur daarom geen geheimen via openbare formulieren, e-mail of chat."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "10. Uw keuzes en rechten",
+        "paragraphs": [
+          "Afhankelijk van uw locatie en het toepasselijke recht kunt u het recht hebben om inzage in, rectificatie van, verwijdering van, beperking van of overdraagbaarheid van uw persoonsgegevens te verzoeken. U kunt ook bezwaar maken tegen bepaalde verwerkingen, uw toestemming intrekken wanneer de verwerking op toestemming berust, u afmelden voor niet-essentiële marketing en informatie vragen over de doeleinden, categorieën, ontvangers en bewaring van uw gegevens.",
+          "Stuur verzoeken naar hello@kmerhosting.com. Wij kunnen uw identiteit moeten verifiëren, de gegevens van een andere persoon moeten beschermen of beperkte gegevens moeten bewaren om aan de wet te voldoen of om juridische vorderingen vast te stellen, uit te oefenen of te verdedigen. Wij reageren binnen de termijn die het toepasselijke recht vereist."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "11. Kinderen",
+        "paragraphs": [
+          "KmerHosting-diensten zijn bedoeld voor bedrijven, ontwikkelaars, organisaties en andere gebruikers die rechtsgeldig de betreffende dienstverhouding kunnen aangaan. Wij verzamelen niet bewust persoonsgegevens van kinderen in strijd met het toepasselijke recht. Als u denkt dat een kind persoonsgegevens heeft verstrekt, neem dan contact met ons op zodat wij dit kunnen beoordelen en passende maatregelen kunnen nemen."
+        ]
+      },
+      {
+        "id": "incidents",
+        "title": "12. Incidenten en klachten",
+        "paragraphs": [
+          "Als u denkt dat uw persoonsgegevens zijn misbruikt of dat zich mogelijk een beveiligingsincident heeft voorgedaan, neem dan onmiddellijk contact op met hello@kmerhosting.com met voldoende details zodat wij onderzoek kunnen doen. KmerHosting is actief vanuit Yaoundé, Kameroen, en verwerkt persoonsgegevens in overeenstemming met het toepasselijke Kameroense recht, waaronder Wet nr. 2024/017 van 23 december 2024 inzake de bescherming van persoonsgegevens. U kunt ook een klacht indienen bij een bevoegde toezichthoudende autoriteit met rechtsmacht over uw situatie. Wanneer een Kameroense gegevensbeschermingsautoriteit wettelijk bevoegd maar nog niet operationeel is, hangt de beschikbaarheid van die klachtenroute af van de formele oprichting en de werkprocedures van die autoriteit."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "13. Wijzigingen en contact",
+        "paragraphs": [
+          "Wij kunnen dit beleid bijwerken wanneer onze diensten, providers, wettelijke verplichtingen of gegevenspraktijken veranderen. De ingangsdatum bovenaan deze pagina geeft de huidige versie aan. Als een wijziging materieel is, gebruiken wij redelijke middelen om deze onder uw aandacht te brengen. Vragen en privacyverzoeken kunnen worden gestuurd naar hello@kmerhosting.com."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Servicevoorwaarden",
+    "description": "De regels die gelden wanneer u KmerHosting-websites, -accounts en -diensten gebruikt.",
+    "sections": [
+      {
+        "id": "agreement",
+        "title": "1. Overeenkomst en rangorde van documenten",
+        "paragraphs": [
+          "Deze Servicevoorwaarden regelen uw toegang tot KmerHosting-websites, -accounts, -producten en -diensten. Door een dienst te gebruiken, een account aan te maken of een bestelling te aanvaarden, gaat u akkoord met deze Voorwaarden. Een dienstbestelling, pakketomschrijving, regel voor aanvaardbaar gebruik, verwerkersovereenkomst of andere dienstspecifieke voorwaarde kan een bepaling van deze Voorwaarden voor die dienst aanvullen of vervangen. Bij strijdigheid tussen documenten prevaleert voor die dienst de dienstspecifieke overeenkomst of bestelling, gevolgd door deze Voorwaarden."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "2. Geschiktheid en bevoegdheid",
+        "paragraphs": [
+          "U moet wettelijk in staat zijn een bindende overeenkomst aan te gaan. Als u KmerHosting gebruikt voor een bedrijf of organisatie, bevestigt u dat u bevoegd bent om dit te binden. U moet juiste, actuele gegevens verstrekken en deze bijwerken wanneer ze wijzigen."
+        ]
+      },
+      {
+        "id": "accounts",
+        "title": "3. Accounts en beveiliging",
+        "paragraphs": [
+          "U bent verantwoordelijk voor uw account, inloggegevens, API-sleutels, herstelmethoden, geautoriseerde gebruikers en activiteiten die via uw account worden uitgevoerd. Gebruik unieke inloggegevens, bescherm geheimen en breng ons onmiddellijk op de hoogte via support@kmerhosting.com als u ongeautoriseerde toegang vermoedt. Wij kunnen verificatie van identiteit of eigendom vereisen voordat wij accounttoegang of dienstconfiguratie wijzigen.",
+          "Het aanmaken van een account schrijft u niet automatisch in voor promotionele e-mails. Tijdens de registratie kunt u afzonderlijk kiezen om KmerHosting-nieuwsbrieven en productaankondigingen te ontvangen. Deze keuze is optioneel, is geen voorwaarde voor het aanmaken van een account of de aankoop van een dienst en kan op elk moment worden ingetrokken via de afmeldlink in een nieuwsbrief of uw accountvoorkeuren. Het weigeren of intrekken van toestemming voor nieuwsbrieven stopt essentiële berichten over verificatie, beveiliging, facturen, dienstactivering, verlopen, verlengingen, opschortingen, incidenten, ondersteuningsverzoeken of andere gebeurtenissen in de levenscyclus van de dienst niet."
+        ]
+      },
+      {
+        "id": "orders",
+        "title": "4. Diensten, bestellingen en beschikbaarheid",
+        "paragraphs": [
+          "Dienstomschrijvingen, pakketten, limieten, prijzen, factureringsfrequentie, beschikbaarheid en activeringsvereisten worden getoond op de betreffende pagina of bestelling. Een cataloguspagina is geen garantie dat elk pakket op elke locatie of op elk moment beschikbaar is. Wij kunnen activering weigeren of vertragen wanneer informatie onvolledig is, betaling niet is bevestigd, provisioning niet beschikbaar is of het gevraagde gebruik een beveiligings-, juridisch of operationeel risico vormt."
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "5. Aanvaardbaar gebruik",
+        "paragraphs": [
+          "U moet KmerHosting-diensten rechtmatig en verantwoord gebruiken en op een manier die het platform, andere klanten of derden niet schaadt. U mag niet:"
+        ],
+        "bullets": [
+          "Een dienst gebruiken om fraude, misbruik, intimidatie, imitatie, diefstal of een andere onrechtmatige handeling te plegen, te vergemakkelijken of te verbergen.",
+          "Malware, ransomware, spyware, phishingpagina's, hulpmiddelen voor het oogsten van inloggegevens, ongevraagde massaberichten of inhoud die is ontworpen om beveiligingscontroles te omzeilen verspreiden.",
+          "Proberen ongeautoriseerde toegang te verkrijgen, te scannen, te exploiteren, denial-of-service-activiteit uit te voeren, verkeer te onderscheppen of een ander systeem, account of netwerk te verstoren.",
+          "Inhoud hosten die inbreuk maakt op intellectuele eigendomsrechten, privacy-, publiciteits- of vertrouwelijkheidsrechten of andere rechten van derden.",
+          "Een dienst gebruiken op een manier die onredelijk grote hoeveelheden middelen verbruikt of beveiligingsrisico's, reputatieschade of verstoring veroorzaakt voor andere klanten of KmerHosting.",
+          "Een domein, e-maildienst, VPS, API of AI-functie gebruiken om KmerHosting, een overheidsinstantie, een bank, een klant of een andere persoon of organisatie verkeerd voor te stellen."
+        ]
+      },
+      {
+        "id": "content",
+        "title": "6. Uw inhoud en intellectueel eigendom",
+        "paragraphs": [
+          "U behoudt het eigendom van inhoud, gegevens, code, domeinen en ander materiaal dat u indient of host, onder voorbehoud van de rechten die nodig zijn om de dienst te laten functioneren. U verleent KmerHosting het beperkte recht om die inhoud te hosten, kopiëren, verzenden, verwerken en weer te geven, uitsluitend voor zover nodig om de betreffende dienst te leveren, beveiligen, ondersteunen en verbeteren.",
+          "KmerHosting-namen, -logo's, -software, -documentatie, -ontwerpen en -dienstmateriaal blijven eigendom van KmerHosting of zijn licentiegevers. U mag niet kopiëren, reverse-engineeren, doorverkopen of eigendomsvermeldingen verwijderen, behalve voor zover toepasselijk recht of een uitdrukkelijk verleende licentie dit toestaat."
+        ]
+      },
+      {
+        "id": "service-responsibilities-infrastructure",
+        "title": "7. Verantwoordelijkheden voor diensten en infrastructuur",
+        "paragraphs": [
+          "Procedures voor domeinregistratie, verlenging, overdracht, opschorting en geschillen kunnen door een registry of registrar worden beheerd en aan aanvullende regels onderhevig zijn. Een domeinbestelling is pas voltooid wanneer registratie of overdracht door de betreffende registry is aanvaard. U bent verantwoordelijk voor juiste registrantgegevens en voor het reageren op verificatie-, verlengings-, misbruik- en geschilmeldingen.",
+          "E-mail- en hostingdiensten vereisen dat u accounts beveiligt, rechtmatige mailpraktijken hanteert, back-ups beschermt en applicaties en inloggegevens actueel houdt. Servertoegang draagt de verantwoordelijkheid voor de gegevens of software die u installeert niet over.",
+          "Voor VPS en andere serverdiensten blijft u verantwoordelijk voor applicaties, scripts, containers, binaire bestanden, gegevens, licenties en workloads die u installeert of beheert. Beheerde ondersteuning, indien opgenomen in het toepasselijke pakket of de bestelling, betekent niet dat KmerHosting optreedt als externe operator op afroep of willekeurige door de klant verstrekte opdrachten, scripts, binaire bestanden, containers of software van derden moet uitvoeren. KmerHosting kan verzoeken tot installatie, uitvoering, configuratie of probleemoplossing weigeren wanneer de software of gevraagde activiteit niet wordt ondersteund, redelijkerwijs niet kan worden geverifieerd of beveiligings-, misbruik-, juridische, licentie- of operationele risico's met zich meebrengt. Hulp bij gangbare software van derden kan naar beste vermogen worden geboden, tenzij het toepasselijke pakket of een schriftelijke overeenkomst dit uitdrukkelijk omvat."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "8. Prijzen, betaling, verlenging en belastingen",
+        "paragraphs": [
+          "U stemt ermee in de getoonde of overeengekomen kosten, belastingen, registratiekosten, verlengingsbedragen en andere toepasselijke kosten te betalen. Prijzen kunnen veranderen voor toekomstige bestellingen of verlengingsperioden; de prijs die bij de betreffende verlenging of bestelling wordt getoond is van toepassing, tenzij een schriftelijke dienstovereenkomst anders bepaalt. U machtigt de gekozen betaalmethode om te worden belast voor goedgekeurde aankopen en verlengingen.",
+          "KmerHosting hanteert geen vaste commerciële omrekeningskoers. Wanneer een betaalmethode in een andere valuta afrekent, wordt het bedrag berekend met de actuele wisselkoers die beschikbaar is voor de toepasselijke betalings- of prijsstroom van KmerHosting op het moment van berekening. Het bedrag en de valuta die op de toepasselijke checkout, bestelling of factuur worden bevestigd zijn bepalend, en een bank of betalingsprovider kan afzonderlijke omrekeningskoersen of kosten toepassen.",
+          "Als een betaling achterstallig is, kunnen wij de betrokken dienst beperken, opschorten of beëindigen na elke door de wet of de toepasselijke bestelling vereiste kennisgeving. Opschorting annuleert reeds verschuldigde bedragen niet automatisch. U bent verantwoordelijk voor het actueel houden van uw factureringsgegevens."
+        ]
+      },
+      {
+        "id": "suspension",
+        "title": "9. Opschorting en beëindiging",
+        "paragraphs": [
+          "Wij kunnen een dienst opschorten of beperken om het platform te beschermen, te reageren op misbruik of beveiligingsincidenten, aan de wet te voldoen, niet-betaling aan te pakken of deze Voorwaarden te handhaven. Wij geven kennisgeving en de gelegenheid het probleem op te lossen wanneer dat praktisch haalbaar en wettelijk toegestaan is. Wij kunnen een dienst beëindigen wanneer het probleem redelijkerwijs niet kan worden opgelost, een provider of registry de dienst onbeschikbaar maakt, of de dienstverhouding eindigt.",
+          "U kunt een dienst niet langer gebruiken of annulering aanvragen via het voor die dienst getoonde proces. Annulering wist niet automatisch gegevens, beëindigt reeds ontstane betalingsverplichtingen niet en maakt een domein- of derdentransactie niet ongedaan."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "title": "10. Onderhoud, back-ups en gegevensverantwoordelijkheid",
+        "paragraphs": [
+          "Diensten kunnen niet beschikbaar of verminderd zijn vanwege onderhoud, upgrades, netwerkgebeurtenissen, storingen bij providers, misbruik, aanvallen of omstandigheden buiten redelijke controle. Wij doen redelijke inspanningen om getroffen diensten te herstellen, maar een cataloguspagina is geen uptimegarantie, tenzij een afzonderlijke service-levelverbintenis van toepassing is.",
+          "U bent verantwoordelijk voor het bijhouden van onafhankelijke, actuele back-ups van uw inhoud en configuraties, tenzij een schriftelijk dienstpakket uitdrukkelijk een back-upverplichting biedt. Een back-upfunctie is geen belofte dat elk bestand of elk herstelpunt altijd beschikbaar zal zijn."
+        ]
+      },
+      {
+        "id": "third-parties",
+        "title": "11. Diensten van derden",
+        "paragraphs": [
+          "Sommige diensten zijn afhankelijk van derden, waaronder domeinregistries, betalingsproviders, e-mailproviders, infrastructuurproviders, Brevo, externe portalen en gekoppelde websites. Hun voorwaarden, beschikbaarheid, prijzen, privacypraktijken en technische vereisten kunnen van toepassing zijn. Wij zijn niet verantwoordelijk voor een dienst van een derde die buiten onze redelijke controle valt, maar wij communiceren materiële dienstinformatie wanneer dat praktisch haalbaar is."
+        ]
+      },
+      {
+        "id": "disclaimers",
+        "title": "12. Disclaimers",
+        "paragraphs": [
+          "Voor zover wettelijk maximaal toegestaan worden diensten geleverd onder voorbehoud van beschikbaarheid en zonder garanties die verder gaan dan de schriftelijke verbintenissen die uitdrukkelijk voor de betreffende dienst zijn aangegaan. Wij garanderen niet dat een dienst ononderbroken, foutloos, beveiligd tegen elke dreiging, compatibel met elke applicatie of geschikt voor een doel dat u niet met ons hebt bevestigd zal zijn. U blijft verantwoordelijk voor de beoordeling of een dienst geschikt is voor uw workload en risicoprofiel."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "13. Beperking van aansprakelijkheid",
+        "paragraphs": [
+          "Voor zover het toepasselijke recht maximaal toestaat, is KmerHosting niet aansprakelijk voor indirecte, incidentele, bijzondere, exemplaire, punitieve of gevolgschade, noch voor verlies van winst, omzet, goodwill, kansen, verwachte besparingen of gegevens die voortvloeit uit het gebruik van of het onvermogen om een dienst te gebruiken. Niets in deze Voorwaarden sluit aansprakelijkheid uit die wettelijk niet kan worden uitgesloten of beperkt uw dwingende consumentenrechten. Een dienstspecifieke aansprakelijkheidsverbintenis prevaleert waar deze uitdrukkelijk van toepassing is."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "14. Wijzigingen en contact",
+        "paragraphs": [
+          "Wij kunnen deze Voorwaarden bijwerken wanneer diensten, providers of wettelijke vereisten veranderen. Wij werken de ingangsdatum bij en geven waar vereist redelijke kennisgeving van materiële wijzigingen. Voortgezet gebruik na de ingangsdatum betekent dat de herziene Voorwaarden van toepassing zijn op toekomstig gebruik, onder voorbehoud van dwingende rechten en elke dienstspecifieke overeenkomst. Vragen over deze Voorwaarden kunnen worden gestuurd naar hello@kmerhosting.com."
+        ]
+      },
+      {
+        "id": "law",
+        "title": "15. Toepasselijk recht en geschillen",
+        "paragraphs": [
+          "Op deze Voorwaarden is het recht van Kameroen van toepassing. De partijen dienen eerst te proberen een geschil op te lossen via de ondersteuning op support@kmerhosting.com. Als een informele oplossing niet mogelijk is, zijn de bevoegde rechtbanken van Kameroen bevoegd, onder voorbehoud van dwingende consumentenbescherming, privacyrechten of andere rechten die wettelijk niet kunnen worden uitgesloten of beperkt. Een dienstspecifieke bestelling of overeenkomst kan aanvullende geschilprocedures voor die dienst bevatten."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Cookiebeleid",
+    "description": "De essentiële cookies en browseropslag die worden gebruikt om KmerHosting-websites en -diensten te laten functioneren.",
+    "sections": [
+      {
+        "id": "what",
+        "title": "1. Wat cookies en vergelijkbare technologieën zijn",
+        "paragraphs": [
+          "Cookies zijn kleine bestanden die een website in uw browser opslaat. Vergelijkbare technologieën zijn onder meer lokale opslag, scripts, SDK's en identificatoren die instellingen onthouden of activiteit meten. Dit beleid legt uit hoe KmerHosting ze gebruikt op zijn openbare websites en dienstpagina's."
+        ]
+      },
+      {
+        "id": "uses",
+        "title": "2. Hoe KmerHosting ze gebruikt",
+        "paragraphs": [
+          "KmerHosting gebruikt cookies en vergelijkbare browsertechnologieën voor de werking van de website, taalvoorkeuren, beveiliging, analyses, ondersteuningsfuncties en integraties met externe diensten."
+        ],
+        "bullets": [
+          "Essentiële en voorkeurstechnologieën kunnen de site laten werken, een gekozen taal onthouden, beveiligingsgerelateerde status bijhouden of een dienst ondersteunen die u uitdrukkelijk aanvraagt.",
+          "Google Analytics wordt gebruikt om bezoeken, gebruik, prestaties en dienstkwaliteit te begrijpen.",
+          "Brevo Conversations kan cookies of vergelijkbare identificatoren gebruiken wanneer de livechat-supportwidget wordt geladen.",
+          "Externe portalen, betalingsproviders, domeinregistries, sociale netwerken en andere gekoppelde diensten kunnen hun eigen technologieën gebruiken onder hun eigen beleid."
+        ]
+      },
+      {
+        "id": "browser-controls",
+        "title": "3. Browserinstellingen",
+        "paragraphs": [
+          "U kunt cookies en sitegegevens bekijken, verwijderen of blokkeren via uw browserinstellingen. Het blokkeren van browseropslag kan ertoe leiden dat taalvoorkeuren, authenticatie, beveiligingscontroles, analyses, chat of gevraagde diensten niet naar verwachting werken."
+        ]
+      },
+      {
+        "id": "third-party",
+        "title": "4. Diensten van derden",
+        "paragraphs": [
+          "Diensten van derden kunnen hun eigen cookies plaatsen of informatie verzamelen onder hun eigen voorwaarden en privacyverklaringen. KmerHosting heeft geen controle over browseropslag die rechtstreeks door een externe website of provider wordt aangemaakt."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "5. Wijzigingen en contact",
+        "paragraphs": [
+          "Wij kunnen dit Cookiebeleid bijwerken wanneer de website, diensten of providers veranderen. De ingangsdatum geeft de huidige versie aan. Vragen over cookies of browseropslag kunnen worden gestuurd naar hello@kmerhosting.com."
+        ]
+      }
+    ]
+  },
+  "aiUsage": {
+    "title": "Beleid voor AI-gebruik",
+    "description": "Waarborgen en verantwoordelijkheden voor AI-ondersteunde functies van KmerHosting.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Reikwijdte",
+        "paragraphs": [
+          "Dit Beleid voor AI-gebruik is van toepassing op KmerHosting AI Agent en elke KmerHosting-functie die tekst, code, samenvattingen, aanbevelingen, classificaties, opdrachten of geautomatiseerde workflowhulp genereert. Het vult de Servicevoorwaarden, het Privacybeleid en de voorwaarden van het specifieke product dat de AI-functie bevat aan."
+        ]
+      },
+      {
+        "id": "capabilities",
+        "title": "2. Wat AI-functies kunnen doen",
+        "paragraphs": [
+          "AI-functies kunnen helpen bij het uitleggen van technische informatie, het opstellen van inhoud, het samenvatten van logboeken of documenten, het voorstellen van configuraties, het beantwoorden van vragen, het genereren van code of het voorbereiden van een operationele actie. De exacte mogelijkheden hangen af van het product, de accountrechten, het model, de beschikbare context en de status van de dienst."
+        ]
+      },
+      {
+        "id": "limitations",
+        "title": "3. Nauwkeurigheid en beperkingen",
+        "paragraphs": [
+          "AI-uitvoer kan onvolledig, verouderd, bevooroordeeld, onveilig of onjuist zijn. Het kan belangrijke context weglaten, een verzoek verkeerd begrijpen, code met kwetsbaarheden produceren of een wijziging aanbevelen die niet geschikt is voor uw omgeving. AI-uitvoer is geen professioneel juridisch, financieel, medisch, beveiligings- of operationeel advies en mag niet als definitieve beslissing worden beschouwd."
+        ]
+      },
+      {
+        "id": "human-review",
+        "title": "4. Menselijke controle en verantwoordelijkheid",
+        "paragraphs": [
+          "U bent verantwoordelijk voor het beoordelen van gegenereerde inhoud, opdrachten, configuratiewijzigingen, toegangsbereiken en aanbevelingen voordat u erop vertrouwt of ze toepast. Houd een menselijke goedkeuringsstap aan voor productie-, beveiligingsgevoelige, onomkeerbare, financiële, juridische of klantgerelateerde acties. Verifieer bronnen, test wijzigingen in een veilige omgeving en onderhoud onafhankelijke back-ups."
+        ]
+      },
+      {
+        "id": "inputs",
+        "title": "5. Gegevens die u niet mag indienen",
+        "paragraphs": [
+          "Verstrek alleen informatie die u mag gebruiken en die nodig is voor de gevraagde taak. Tenzij een specifieke KmerHosting-functie uitdrukkelijk passende waarborgen documenteert, mag u het volgende niet indienen:"
+        ],
+        "bullets": [
+          "Wachtwoorden, privésleutels, herstelcodes, API-geheimen, toegangstokens, betaalkaartgegevens of authenticatiecookies.",
+          "Vertrouwelijke informatie die toebehoort aan een andere persoon, bedrijf, klant, werkgever of provider zonder toestemming.",
+          "Gevoelige persoonsgegevens die niet nodig zijn om de functie te laten werken.",
+          "Gegevens die onder een wettelijke, contractuele, regelgevende, exportcontrole- of vertrouwelijkheidsbeperking vallen die de functie niet kan ondersteunen."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "6. AI-invoer, -uitvoer en -providers",
+        "paragraphs": [
+          "AI-verzoeken en -uitvoer kunnen worden verwerkt door KmerHosting en, wanneer een functie een extern model of een externe provider gebruikt, door die provider. Bewaring, beveiliging, locatie en gebruik van AI-gegevens hangen af van de specifieke functie en de providerconfiguratie. Ga er niet van uit dat een AI-verzoek privé, vluchtig of uitgesloten van bewaring door de provider is, tenzij de productdocumentatie dit uitdrukkelijk vermeldt."
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "7. Geautomatiseerde acties en acties op infrastructuur",
+        "paragraphs": [
+          "Wanneer een AI-functie een operationele actie kan voorbereiden of uitvoeren, gebruik dan de beschikbare controles voor rechten, bevestiging, bereik en audit. Beoordeel het doel, de opdracht, de getroffen middelen, de geschatte impact en het terugdraaiplan voordat u goedkeurt. U blijft verantwoordelijk voor het waarborgen dat een actie is geautoriseerd en veilig is voor uw omgeving."
+        ]
+      },
+      {
+        "id": "prohibited",
+        "title": "8. Verboden gebruik",
+        "paragraphs": [
+          "U mag KmerHosting AI-functies niet gebruiken om malware te genereren, ongeautoriseerde toegang te verkrijgen, beveiligingscontroles te omzeilen, fraude te vergemakkelijken, phishinginhoud te maken, beslissingen met grote impact te nemen zonder passende menselijke controle, de rechten van een persoon te schenden of informatie te verwerken in strijd met de wet of een overeenkomst met een derde."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "9. Beschikbaarheid en wijzigingen",
+        "paragraphs": [
+          "AI-functies kunnen onbeschikbaar zijn, aan beperkingen van het aantal verzoeken onderhevig zijn, worden gewijzigd of worden stopgezet. KmerHosting kan modellen, prompts, waarborgen, ondersteunde invoer en workflows bijwerken om betrouwbaarheid, beveiliging of naleving te verbeteren. Een eerdere uitvoer is geen belofte dat dezelfde uitvoer later opnieuw zal worden geproduceerd."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "10. Vragen en meldingen",
+        "paragraphs": [
+          "Meld onveilig, onnauwkeurig of misbruikend AI-gedrag, of gedrag dat gevoelig is voor de privacy, aan support@kmerhosting.com. Vermeld de naam van de functie, het ongeveer tijdstip en een beschrijving van het probleem, maar verstuur geen geheimen of onnodige persoonsgegevens."
+        ]
+      }
+    ]
+  },
+  "trademark": {
+    "title": "Richtlijnen voor handelsmerken",
+    "description": "Hoe derden naar KmerHosting kunnen verwijzen en de naam, het logo en de bijbehorende merkmiddelen van KmerHosting kunnen gebruiken.",
+    "sections": [
+      {
+        "id": "ownership",
+        "title": "1. Eigendom",
+        "paragraphs": [
+          "De naam KmerHosting, het KmerHosting-logo en gerelateerde merkmiddelen zijn handelsmerken of ander intellectueel eigendom van KmerHosting. Deze richtlijnen verlenen alleen de hieronder beschreven beperkte toestemming en dragen het eigendom van geen enkel KmerHosting-merkmiddel over.",
+          "Gebruik geen registratiesymbool zoals ® voor KmerHosting, tenzij KmerHosting uitdrukkelijk heeft bevestigd dat het betreffende merk in het toepasselijke rechtsgebied is geregistreerd."
+        ]
+      },
+      {
+        "id": "permitted-use",
+        "title": "2. Doorgaans toegestaan gebruik",
+        "paragraphs": [
+          "U mag de naam KmerHosting en het officiële logo gebruiken om accuraat te verwijzen naar KmerHosting, zijn producten, diensten, integraties of compatibiliteit, onder meer in artikelen, video's, tutorials, recensies, presentaties, directory's en links naar KmerHosting-diensten.",
+          "Uw gebruik moet feitelijk, proportioneel en duidelijk ondergeschikt zijn aan uw eigen merk of inhoud. Het KmerHosting-logo mag niet zodanig worden gepresenteerd dat mensen redelijkerwijs kunnen denken dat uw product, bedrijf, evenement, website of inhoud door KmerHosting wordt beheerd."
+        ]
+      },
+      {
+        "id": "logo-rules",
+        "title": "3. Logoregels",
+        "bullets": [
+          "Gebruik uitsluitend officiële KmerHosting-logobestanden die door KmerHosting zijn verstrekt.",
+          "Vervorm, rek, roteer, snijd, teken niet opnieuw, kleur niet opnieuw en wijzig het logo niet anderszins, behalve door een officiële lichte of donkere variant te kiezen die door KmerHosting is verstrekt.",
+          "Houd voldoende witruimte rond het logo vrij, zodat het visueel onderscheidend blijft ten opzichte van nabije tekst, logo's en interface-elementen.",
+          "Combineer het KmerHosting-logo niet met een ander logo, symbool of woordmerk om een nieuw logo te creëren.",
+          "Gebruik het KmerHosting-logo niet als de meest prominente branding op een pagina, product of marketingmateriaal, tenzij KmerHosting dat gebruik uitdrukkelijk heeft goedgekeurd.",
+          "Gebruik het logo niet in een misleidende, onrechtmatige, bedrieglijke, lasterlijke of beledigende context."
+        ]
+      },
+      {
+        "id": "no-endorsement",
+        "title": "4. Geen impliciete goedkeuring of samenwerking",
+        "paragraphs": [
+          "Het gebruik van de naam of het logo van KmerHosting geeft u niet het recht te stellen of te suggereren dat KmerHosting u sponsort, onderschrijft, certificeert, goedkeurt, in u investeert, u beheert of met u is gelieerd, tenzij KmerHosting die relatie uitdrukkelijk heeft goedgekeurd.",
+          "Termen als “partner”, “officieel”, “gecertificeerd”, “goedgekeurd door KmerHosting”, “powered by KmerHosting” of vergelijkbare claims mogen alleen worden gebruikt wanneer zij een goedgekeurde relatie accuraat beschrijven."
+        ]
+      },
+      {
+        "id": "names-domains",
+        "title": "5. Productnamen, bedrijfsnamen, gebruikersnamen en domeinen",
+        "bullets": [
+          "Gebruik KmerHosting of een verwarrend gelijkende naam niet zonder toestemming als naam van uw bedrijf, product, dienst, applicatie, pakket, plug-in, marktplaatsvermelding of project.",
+          "Registreer of gebruik geen domeinnaam, gebruikersnaam op sociale media of accountnaam die redelijkerwijs voor een officieel KmerHosting-bezit kan worden aangezien.",
+          "Beschrijvende verwijzingen zijn aanvaardbaar wanneer zij de relatie duidelijk maken, bijvoorbeeld “Integratie voor KmerHosting” in plaats van een naam die lijkt op een officieel KmerHosting-product."
+        ]
+      },
+      {
+        "id": "screenshots",
+        "title": "6. Screenshots en productverwijzingen",
+        "paragraphs": [
+          "U mag redelijke screenshots van openbare KmerHosting-pagina's, documentatie of interfaces gebruiken voor commentaar, onderwijs, recensies of een accurate productuitleg, mits u geen persoonsgegevens, inloggegevens, privéklantgegevens of vertrouwelijk materiaal blootgeeft.",
+          "Screenshots mogen niet zodanig worden bewerkt dat de functionaliteit, prijzen, beveiliging, beschikbaarheid of uitspraken van KmerHosting verkeerd worden voorgesteld."
+        ]
+      },
+      {
+        "id": "official-assets",
+        "title": "7. Officiële logobestanden",
+        "paragraphs": [
+          "Gebruik de officiële KmerHosting-logobestanden die door KmerHosting zijn gepubliceerd. Het standaardlogo is beschikbaar op https://kmerhosting.com/brand/logo-blue-transparent.png en de witte variant voor donkere achtergronden is beschikbaar op https://kmerhosting.com/brand/logo-white-transparent.png.",
+          "Als u een ander formaat, een andere resolutie, kleurbehandeling of een gebruik nodig hebt dat niet onder deze richtlijnen valt, vraag dan goedkeuring voordat u uw eigen versie maakt."
+        ]
+      },
+      {
+        "id": "permission",
+        "title": "8. Toestemmingsverzoeken",
+        "paragraphs": [
+          "Neem voor gebruik dat niet duidelijk onder deze richtlijnen valt contact op met hello@kmerhosting.com voordat u de naam of het logo van KmerHosting gebruikt. Vermeld waar het merk zal verschijnen, het beoogde publiek, de gebruikscontext en, indien beschikbaar, een ontwerp of screenshot."
+        ]
+      },
+      {
+        "id": "changes-enforcement",
+        "title": "9. Wijzigingen en misbruik",
+        "paragraphs": [
+          "KmerHosting kan deze richtlijnen bijwerken naarmate zijn merk en diensten evolueren. Als een gebruik verwarring veroorzaakt, KmerHosting verkeerd voorstelt of anderszins buiten deze richtlijnen valt, kan KmerHosting vragen het gebruik te corrigeren of te staken.",
+          "Deze richtlijnen beperken geen rechten of toestemmingen die onder het toepasselijke recht kunnen bestaan en scheppen geen partnerschap, agentschap, franchise of andere commerciële relatie."
+        ]
+      }
+    ]
+  },
+  "refund": {
+    "title": "Terugbetalingsbeleid",
+    "description": "Automatische terugbetalingen naar accounttegoed, geschiktheidsregels en ondersteunde externe terugbetalingsmethoden.",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "1. Wat dit beleid omvat",
+        "paragraphs": [
+          "Dit Terugbetalingsbeleid legt uit hoe KmerHosting omgaat met mislukte dienstbetalingen, herstel van accounttegoed, terugbetalingsverzoeken, annuleringen en externe uitbetalingen. Het geldt samen met de betreffende bestelling, dienstomschrijving, regels van registrar of provider, vereisten van betalingsproviders en eventuele dwingende consumentenrechten die op uw locatie van toepassing zijn.",
+          "KmerHosting biedt een 30 dagen geld-terug-garantie voor in aanmerking komende nieuwe Shared Hosting-abonnementen, waaronder standaard- of applicatiegerichte DirectAdmin- en cPanel-pakketten, onder voorbehoud van de onderstaande vereisten en uitsluitingen. Email Hosting, VPS, domeinen, resellerhosting, dedicated servers, licenties, add-ons en maatwerkdiensten vallen er niet onder, tenzij de toepasselijke bestelling uitdrukkelijk anders vermeldt."
+        ]
+      },
+      {
+        "id": "automatic-credit",
+        "title": "2. Automatische terugbetalingen na een mislukte dienstbetaling",
+        "paragraphs": [
+          "Wanneer een ondersteunde dienstbetaling van uw KmerHosting-accounttegoed wordt afgeschreven maar de aankoop, verlenging, provisioning of transactie aan de kant van de provider mislukt, wordt het bedrag dat voor die mislukte dienstbetaling in rekening is gebracht automatisch teruggestort op uw beschikbare KmerHosting-accountsaldo nadat het platform de mislukking heeft geregistreerd. Voor dit interne herstel van tegoed is geen afzonderlijk terugbetalingsverzoek nodig.",
+          "Het teruggestorte bedrag blijft beschikbaar in uw KmerHosting-account en kan worden gebruikt voor andere ondersteunde diensten. Een automatisch herstel van accounttegoed is niet hetzelfde als een externe uitbetaling naar een bankrekening, Mobile Money-account of betaalkaart."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "3. Wanneer een aanvullende terugbetaling kan gelden",
+        "paragraphs": [
+          "Voor een in aanmerking komend nieuw Shared Hosting-abonnement kunt u binnen 30 kalenderdagen na de eerste activering van de dienst een terugbetaling aanvragen onder de 30 dagen geld-terug-garantie. Het verzoek moet door de accounthouder worden ingediend bij billing@kmerhosting.com voordat de termijn van 30 dagen verloopt. Normale provisioning, configuratie en gewoon gebruik van een in aanmerking komend hostingaccount ter evaluatie annuleren deze 30-dagengarantie op zichzelf niet.",
+          "Wij kunnen ook een volledige of gedeeltelijke terugbetaling, accounttegoed, vervanging of een andere passende oplossing goedkeuren wanneer een kwalificerende dienst niet is geleverd zoals overeengekomen, een dubbele betaling is bevestigd, een andere geadverteerde dienstgarantie van toepassing is of een dwingend consumentenrecht een oplossing vereist. De geschiktheid wordt beoordeeld op basis van de dienst, de factureringsperiode, het gebruik, de oorzaak van het probleem en de toepasselijke voorwaarden."
+        ]
+      },
+      {
+        "id": "exclusions",
+        "title": "4. Diensten en kosten die kunnen worden uitgesloten",
+        "bullets": [
+          "Kosten voor domeinregistratie, verlenging, overdracht, privacy, registry en andere kosten van derden na indiening of activering, behalve wanneer een registryregel of dwingend recht anders bepaalt.",
+          "Domeindiensten, dedicated servers, licenties, add-ons, installatiekosten, migratiewerk, maatwerk en andere diensten die niet uitdrukkelijk als in aanmerking komend voor de 30 dagen geld-terug-garantie zijn aangemerkt.",
+          "Niet-hosting verbruiksdiensten, gebruiksafhankelijke kosten of reeds geleverd werk waarvoor de toepasselijke voorwaarden geen recht op terugbetaling bieden. Deze uitsluiting heft de 30-dagengarantie niet op louter omdat een in aanmerking komend nieuw hostingaccount is geprovisioned of normaal ter evaluatie is gebruikt.",
+          "Maatwerk, installatie, migratie, advies, spoedwerk of ander werk dat reeds is uitgevoerd.",
+          "Kosten die rechtstreeks aan een externe provider zijn betaald of kosten die onder het terugbetalingsbeleid van die provider vallen.",
+          "Verzoeken die voortvloeien uit een schending van de Voorwaarden, regels voor aanvaardbaar gebruik, fraude, ongeautoriseerd gebruik of het niet verstrekken van vereiste informatie.",
+          "Bank-, valutaomrekenings-, belasting-, chargeback- en verwerkingskosten van derden wanneer de toepasselijke provider ze niet terugbetaalt."
+        ]
+      },
+      {
+        "id": "cancellation",
+        "title": "5. Annulering verschilt van terugbetaling",
+        "paragraphs": [
+          "Het uitschakelen van automatische verlenging of het annuleren van een dienst stopt toekomstige dienstperioden wanneer het verzoek vóór de toepasselijke verlengingsdeadline is voltooid. Het betaalt de lopende betaalde periode niet automatisch terug, maakt een voltooide domeintransactie niet ongedaan en wist reeds verschuldigde bedragen niet. Voor sommige diensten kan annulering via hun eigen beheerinterface of providerproces vereist zijn."
+        ]
+      },
+      {
+        "id": "external-refunds",
+        "title": "6. Geld terugstorten buiten uw KmerHosting-account",
+        "paragraphs": [
+          "Als u wilt dat een in aanmerking komend terugbetaald saldo buiten uw KmerHosting-account wordt teruggestort, moet u een uitbetalingsverzoek indienen. Externe terugbetalingen worden afzonderlijk verwerkt van het hierboven beschreven onmiddellijke herstel van accounttegoed en zijn daarom niet instantaan. Verwerkings- en afwikkelingstijden verschillen naargelang uw land, de gekozen uitbetalingsmethode, de beschikbaarheid van bank of Mobile Money, de verwerking door de betalingsprovider, verificatievereisten en lokale werkdagen.",
+          "Waar een directe terugbetaling op de oorspronkelijke betaalmethode wordt ondersteund, kan KmerHosting die methode gebruiken. Wanneer deze niet beschikbaar of praktisch is, kan met uw goedkeuring een alternatieve ondersteunde uitbetalingsroute worden gebruikt."
+        ],
+        "bullets": [
+          "Mobile Money: betaling aan een geldig Mobile Money-nummer waar het betreffende netwerk en land worden ondersteund.",
+          "Bankoverschrijving: betaling aan bankgegevens die door de klant zijn verstrekt en geverifieerd.",
+          "Kaartuitbetaling: gebruik van een ondersteunde beveiligde directe kaartuitbetaling of betaallink die door de klant is verstrekt wanneer deze methode beschikbaar is."
+        ]
+      },
+      {
+        "id": "request",
+        "title": "7. Hoe u een externe terugbetaling aanvraagt",
+        "paragraphs": [
+          "Stuur een e-mail naar billing@kmerhosting.com vanaf het e-mailadres dat aan uw KmerHosting-account is gekoppeld. Vermeld de factuur- of transactiereferentie, de naam van de dienst, de datum van aankoop of verlenging, het gevraagde bedrag, de reden voor het verzoek en uw voorkeur voor een ondersteunde uitbetalingsmethode. Wij kunnen aanvullende informatie vragen om de accounthouder en de bestemming te verifiëren voordat wij gelden vrijgeven.",
+          "Verstrek voor Mobile Money of bankoverschrijving alleen de informatie die redelijkerwijs nodig is om de uitbetaling te voltooien. Verstuur voor kaartterugbetalingen geen volledig kaartnummer, CVV, pincode, wachtwoord, authenticatiecode, privésleutel of andere gevoelige inloggegevens per e-mail, chat of supportticket. Als een kaartuitbetalingslink wordt gebruikt, moet dit een ondersteunde beveiligde betaallink zijn."
+        ]
+      },
+      {
+        "id": "review",
+        "title": "8. Beoordeling, afwikkeling en betalingsgeschillen",
+        "paragraphs": [
+          "Wij kunnen accountgegevens, transactiegegevens, dienststatus, provisioninggegevens, ondersteuningscommunicatie, gebruik en betalingsgegevens van derden beoordelen voordat wij een externe terugbetaling goedkeuren. Wij delen het goedgekeurde bedrag en de beschikbare uitbetalingsmethode mee. Een terugbetalingsbeslissing voor één dienst of factuur schept geen garantie voor een andere dienst.",
+          "Zodra een externe uitbetaling is gestart, wordt de uiteindelijke afwikkelingstijd mede bepaald door de ontvangende bank, de Mobile Money-operator, het kaartnetwerk of de betalingsprovider. KmerHosting kan geen vaste afwikkelingstijd garanderen wanneer die externe systemen betrokken zijn.",
+          "Als u denkt dat een afschrijving onjuist is, neem dan waar mogelijk contact op met billing@kmerhosting.com voordat u een chargeback start. Een chargeback of betalingsgeschil kan ertoe leiden dat wij de betrokken transactie of dienst beperken terwijl de betalingsprovider de zaak beoordeelt, zonder enig recht te beperken dat wettelijk niet kan worden afgedaan."
+        ]
+      }
+    ]
+  },
+  "thirdParty": {
+    "title": "Handelsmerken en kennisgevingen van derden",
+    "description": "Eigendoms-, bronvermeldings- en niet-verbondenheidskennisgevingen voor merken van derden en auteursrechtelijk beschermd materiaal waarnaar KmerHosting verwijst.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Reikwijdte",
+        "paragraphs": [
+          "KmerHosting kan namen, handelsmerken, dienstmerken, logo's en productnamen van derden tonen of ernaar verwijzen om ondersteunde technologieën, controlepanelen, besturingssystemen, betaalmethoden, integraties, demo-omgevingen en sociale bestemmingen te identificeren. Deze merken blijven eigendom van hun respectieve eigenaren.",
+          "Een merk van een derde dat op KmerHosting verschijnt, betekent op zichzelf niet dat de merkhouder KmerHosting sponsort, onderschrijft, certificeert, beheert of ermee is gelieerd. Een feitelijke commerciële, reseller-, integratie- of providerrelatie wordt waar relevant afzonderlijk beschreven.",
+          "Rechten op handelsmerken en logo's staan los van softwareauteursrecht en open-sourcelicentierechten. Een open-sourcesoftwarelicentie verleent niet automatisch onbeperkte rechten om de projectnaam of het logo te gebruiken."
+        ]
+      },
+      {
+        "id": "control-panels",
+        "title": "2. Merken van hosting en controlepanelen",
+        "bullets": [
+          "cPanel® en WHM® zijn geregistreerde handelsmerken van cPanel, L.L.C. KmerHosting gebruikt de naam en het logo van cPanel uitsluitend om op cPanel gebaseerde hosting, gerelateerde functionaliteit en de officiële cPanel-demo-omgeving te identificeren.",
+          "DirectAdmin is software van JBMC Software. KmerHosting gebruikt de naam DirectAdmin en officiële grafische middelen uitsluitend om op DirectAdmin gebaseerde hosting, gerelateerde functionaliteit en de officiële DirectAdmin-demo-omgeving te identificeren."
+        ]
+      },
+      {
+        "id": "operating-systems",
+        "title": "3. Merken van besturingssystemen en open-sourceprojecten",
+        "paragraphs": [
+          "Namen en logo's van besturingssystemen kunnen worden getoond om een beschikbaar of compatibel besturingssysteem te identificeren. KmerHosting maakt geen aanspraak op eigendom van die projectmerken en suggereert geen goedkeuring door het project.",
+          "Logo's van programmeertalen, frameworks en databases op de homepage zijn afkomstig van Devicon (MIT-licentie, Copyright (c) 2015 konpa) en worden uitsluitend getoond om technologieën te identificeren die op KmerHosting-diensten kunnen draaien. De merken blijven eigendom van hun eigenaren."
+        ],
+        "bullets": [
+          "Linux® is het geregistreerde handelsmerk van Linus Torvalds in de VS en andere landen.",
+          "Debian is een geregistreerd handelsmerk van Software in the Public Interest, Inc. KmerHosting is niet gelieerd aan of goedgekeurd door het Debian Project.",
+          "CentOS-merken zijn handelsmerken van Red Hat, Inc. KmerHosting wordt niet onderschreven door het CentOS Project.",
+          "Ubuntu is een geregistreerd handelsmerk van Canonical Ltd. KmerHosting is niet gelieerd aan of goedgekeurd door Canonical uitsluitend omdat Ubuntu wordt aangeboden of genoemd.",
+          "AlmaLinux OS-merken zijn handelsmerken van de AlmaLinux OS Foundation. KmerHosting wordt niet onderschreven door de AlmaLinux OS Foundation.",
+          "Rocky Linux-merken zijn handelsmerken van The Rocky Enterprise Software Foundation. KmerHosting is niet gelieerd aan of goedgekeurd door de Foundation.",
+          "FreeBSD en de bijbehorende merken zijn eigendom van of worden beheerd door hun respectieve rechthebbenden, waaronder waar van toepassing The FreeBSD Foundation. Het gebruik ervan is uitsluitend beschrijvend voor ondersteunde of beschikbare software.",
+          "openSUSE en gerelateerde merken zijn eigendom van hun respectieve rechthebbenden. Het gebruik ervan is uitsluitend beschrijvend voor ondersteunde of beschikbare software."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "4. Merken van betalings- en financiële diensten",
+        "paragraphs": [
+          "Betalingsnamen en -merken worden uitsluitend getoond om betaalmethoden of netwerken te identificeren die beschikbaar kunnen zijn. De beschikbaarheid van betalingen kan per dienst, land, valuta, account, provider en checkout verschillen. Het tonen van een betalingsmerk impliceert niet dat het betalingsmerk KmerHosting onderschrijft."
+        ],
+        "bullets": [
+          "Visa en de Visa-merken zijn handelsmerken of ander intellectueel eigendom van Visa en haar gelieerde entiteiten.",
+          "Mastercard en de Mastercard-merken zijn handelsmerken of ander intellectueel eigendom van Mastercard en haar gelieerde entiteiten.",
+          "PayPal en de PayPal-merken zijn handelsmerken of ander intellectueel eigendom van PayPal en haar gelieerde entiteiten.",
+          "Apple en Apple Pay zijn handelsmerken van Apple Inc. Apple Pay-beeldmateriaal en -naamgeving zijn onderworpen aan de toepasselijke marketing- en handelsmerkrichtlijnen van Apple.",
+          "MTN-, MoMo- en MTN Mobile Money-merken zijn eigendom van de respectieve MTN-rechthebbenden.",
+          "Orange- en Orange Money-merken zijn eigendom van de respectieve Orange-rechthebbenden."
+        ]
+      },
+      {
+        "id": "social-platforms",
+        "title": "5. Merken van sociale en ontwikkelaarsplatforms",
+        "paragraphs": [
+          "KmerHosting kan namen of pictogrammen van GitHub, YouTube, LinkedIn, Slack en X gebruiken om KmerHosting-profielen, repositories, community-bestemmingen of links naar die diensten te identificeren. Die namen en merken zijn eigendom van hun respectieve eigenaren en impliceren geen onderschrijving van KmerHosting."
+        ]
+      },
+      {
+        "id": "images-media",
+        "title": "6. Afbeeldingen, beeldmateriaal en ander auteursrechtelijk beschermd materiaal",
+        "paragraphs": [
+          "Foto's, illustraties, screenshots, beeldmateriaal en ander auteursrechtelijk beschermd materiaal van derden moeten worden gebruikt op grond van een toepasselijke licentie, toestemming, contractueel recht of andere wettige grondslag. Wanneer een licentie een zichtbare bronvermelding of specifieke kennisgeving vereist, moet KmerHosting die naast het materiaal of in een toepasselijk gedeelte met vermeldingen of kennisgevingen opnemen.",
+          "Een algemene kennisgeving op deze pagina vervangt geen licentie, toestemming, bronvermelding, merkrichtlijn of andere voorwaarde die door een rechthebbende wordt vereist."
+        ]
+      },
+      {
+        "id": "brand-use",
+        "title": "7. Principes voor merkgebruik",
+        "bullets": [
+          "Logo's van derden moeten worden betrokken uit officiële merkbronnen wanneer de eigenaar officieel beeldmateriaal vereist.",
+          "Logo's van derden mogen niet opnieuw worden gekleurd, vervormd, gecombineerd met het KmerHosting-logo of gewijzigd wanneer de toepasselijke merkregels die wijzigingen verbieden.",
+          "De KmerHosting-branding moet duidelijk te onderscheiden blijven van de branding van derden.",
+          "Verklaringen over compatibiliteit, beschikbaarheid of ondersteuning moeten feitelijk zijn en mogen niet worden gepresenteerd als certificering, partnerschap of onderschrijving, tenzij die relatie daadwerkelijk bestaat.",
+          "Als een rechthebbende zijn merk- of handelsmerkregels wijzigt, prevaleren de actuele regels die door die rechthebbende zijn gepubliceerd boven deze samenvatting."
+        ]
+      },
+      {
+        "id": "corrections",
+        "title": "8. Verzoeken van rechthebbenden en correcties",
+        "paragraphs": [
+          "Als u eigenaar of vertegenwoordiger bent van een handelsmerk, logo, afbeelding of ander auteursrechtelijk beschermd werk dat door KmerHosting wordt getoond en u denkt dat een bronvermelding ontbreekt, een middel verouderd is of een gebruik moet worden gewijzigd, neem dan contact op met hello@kmerhosting.com met de betrokken pagina en de relevante rechteninformatie. KmerHosting beoordeelt het verzoek en voert waar vereist passende correcties door."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "es": {
+    "searchLabel": "Buscar preguntas",
+    "searchPlaceholder": "Buscar preguntas, p. ej. reembolso, cPanel, renovación",
+    "categories": "Temas",
+    "noResults": "Ninguna pregunta coincide con tu búsqueda.",
+    "clearSearch": "Borrar búsqueda",
+    "stillTitle": "¿Tienes otra pregunta?",
+    "stillText": "Nuestro equipo responde a preguntas sobre tu cuenta y tus servicios por correo y chat en vivo.",
+    "contactSupport": "Contactar con soporte"
+  },
+  "pt": {
+    "searchLabel": "Pesquisar perguntas",
+    "searchPlaceholder": "Pesquisar perguntas, p. ex. reembolso, cPanel, renovação",
+    "categories": "Temas",
+    "noResults": "Nenhuma pergunta corresponde à sua pesquisa.",
+    "clearSearch": "Limpar pesquisa",
+    "stillTitle": "Tem outra pergunta?",
+    "stillText": "A nossa equipa responde a perguntas sobre a conta e os serviços por email e chat ao vivo.",
+    "contactSupport": "Contactar o suporte"
+  },
+  "de": {
+    "searchLabel": "Fragen durchsuchen",
+    "searchPlaceholder": "Fragen durchsuchen, z. B. Erstattung, cPanel, Verlängerung",
+    "categories": "Themen",
+    "noResults": "Keine Frage passt zu Ihrer Suche.",
+    "clearSearch": "Suche löschen",
+    "stillTitle": "Noch eine Frage?",
+    "stillText": "Unser Team beantwortet Fragen zu Konto und Diensten per E-Mail und Live-Chat.",
+    "contactSupport": "Support kontaktieren"
+  },
+  "zh-Hans": {
+    "searchLabel": "搜索问题",
+    "searchPlaceholder": "搜索问题，例如退款、cPanel、续费",
+    "categories": "主题",
+    "noResults": "没有与搜索匹配的问题。",
+    "clearSearch": "清除搜索",
+    "stillTitle": "还有其他问题？",
+    "stillText": "我们的团队通过邮件和在线聊天解答账户和服务相关问题。",
+    "contactSupport": "联系支持"
+  },
+  "ar": {
+    "searchLabel": "البحث في الأسئلة",
+    "searchPlaceholder": "ابحث في الأسئلة، مثل الاسترداد أو cPanel أو التجديد",
+    "categories": "المواضيع",
+    "noResults": "لا يوجد سؤال يطابق بحثك.",
+    "clearSearch": "مسح البحث",
+    "stillTitle": "هل لديك سؤال آخر؟",
+    "stillText": "يجيب فريقنا عن أسئلة الحساب والخدمات عبر البريد الإلكتروني والدردشة المباشرة.",
+    "contactSupport": "التواصل مع الدعم"
+  },
+  "hi": {
+    "searchLabel": "प्रश्न खोजें",
+    "searchPlaceholder": "प्रश्न खोजें, जैसे रिफ़ंड, cPanel, रिन्यूअल",
+    "categories": "विषय",
+    "noResults": "आपकी खोज से कोई प्रश्न मेल नहीं खाता।",
+    "clearSearch": "खोज साफ़ करें",
+    "stillTitle": "कोई और प्रश्न है?",
+    "stillText": "हमारी टीम खाते और सेवाओं से जुड़े प्रश्नों का जवाब ईमेल और लाइव चैट से देती है।",
+    "contactSupport": "सहायता से संपर्क करें"
+  },
+  "bn": {
+    "searchLabel": "প্রশ্ন খুঁজুন",
+    "searchPlaceholder": "প্রশ্ন খুঁজুন, যেমন রিফান্ড, cPanel, নবায়ন",
+    "categories": "বিষয়",
+    "noResults": "আপনার খোঁজের সঙ্গে কোনো প্রশ্ন মেলেনি।",
+    "clearSearch": "খোঁজ মুছুন",
+    "stillTitle": "আরও প্রশ্ন আছে?",
+    "stillText": "আমাদের দল অ্যাকাউন্ট ও পরিষেবা নিয়ে প্রশ্নের উত্তর ইমেল ও লাইভ চ্যাটে দেয়।",
+    "contactSupport": "সহায়তায় যোগাযোগ করুন"
+  },
+  "id": {
+    "searchLabel": "Cari pertanyaan",
+    "searchPlaceholder": "Cari pertanyaan, misalnya refund, cPanel, perpanjangan",
+    "categories": "Topik",
+    "noResults": "Tidak ada pertanyaan yang cocok dengan pencarian Anda.",
+    "clearSearch": "Hapus pencarian",
+    "stillTitle": "Masih ada pertanyaan?",
+    "stillText": "Tim kami menjawab pertanyaan akun dan layanan lewat email dan live chat.",
+    "contactSupport": "Hubungi dukungan"
+  },
+  "ja": {
+    "searchLabel": "質問を検索",
+    "searchPlaceholder": "質問を検索（例：返金、cPanel、更新）",
+    "categories": "トピック",
+    "noResults": "検索に一致する質問はありません。",
+    "clearSearch": "検索をクリア",
+    "stillTitle": "ほかにご質問はありますか？",
+    "stillText": "アカウントやサービスに関するご質問には、チームがメールとライブチャットでお答えします。",
+    "contactSupport": "サポートに連絡"
+  },
+  "ru": {
+    "searchLabel": "Поиск по вопросам",
+    "searchPlaceholder": "Поиск, например возврат, cPanel, продление",
+    "categories": "Темы",
+    "noResults": "По вашему запросу ничего не найдено.",
+    "clearSearch": "Очистить поиск",
+    "stillTitle": "Остались вопросы?",
+    "stillText": "Наша команда отвечает на вопросы об аккаунте и услугах по почте и в онлайн-чате.",
+    "contactSupport": "Связаться с поддержкой"
+  },
+  "it": {
+    "searchLabel": "Cerca nelle domande",
+    "searchPlaceholder": "Cerca, ad es. rimborso, cPanel, rinnovo",
+    "categories": "Argomenti",
+    "noResults": "Nessuna domanda corrisponde alla tua ricerca.",
+    "clearSearch": "Cancella ricerca",
+    "stillTitle": "Hai ancora una domanda?",
+    "stillText": "Il nostro team risponde alle domande su account e servizi via email e live chat.",
+    "contactSupport": "Contatta l’assistenza"
+  },
+  "ko": {
+    "searchLabel": "질문 검색",
+    "searchPlaceholder": "질문 검색(예: 환불, cPanel, 갱신)",
+    "categories": "주제",
+    "noResults": "검색과 일치하는 질문이 없습니다.",
+    "clearSearch": "검색 지우기",
+    "stillTitle": "다른 질문이 있으신가요?",
+    "stillText": "계정과 서비스에 관한 질문은 팀이 이메일과 실시간 채팅으로 답변합니다.",
+    "contactSupport": "지원팀에 문의"
+  },
+  "tr": {
+    "searchLabel": "Sorularda ara",
+    "searchPlaceholder": "Sorularda arayın, ör. iade, cPanel, yenileme",
+    "categories": "Konular",
+    "noResults": "Aramanızla eşleşen soru yok.",
+    "clearSearch": "Aramayı temizle",
+    "stillTitle": "Başka bir sorunuz mu var?",
+    "stillText": "Ekibimiz hesap ve hizmet sorularını e-posta ve canlı sohbetle yanıtlar.",
+    "contactSupport": "Destekle iletişime geçin"
+  },
+  "vi": {
+    "searchLabel": "Tìm câu hỏi",
+    "searchPlaceholder": "Tìm câu hỏi, ví dụ hoàn tiền, cPanel, gia hạn",
+    "categories": "Chủ đề",
+    "noResults": "Không có câu hỏi nào khớp với tìm kiếm của bạn.",
+    "clearSearch": "Xóa tìm kiếm",
+    "stillTitle": "Vẫn còn câu hỏi?",
+    "stillText": "Đội ngũ của chúng tôi trả lời câu hỏi về tài khoản và dịch vụ qua email và chat trực tuyến.",
+    "contactSupport": "Liên hệ hỗ trợ"
+  },
+  "ur": {
+    "searchLabel": "سوالات تلاش کریں",
+    "searchPlaceholder": "سوالات تلاش کریں، مثلاً رقم کی واپسی، cPanel، تجدید",
+    "categories": "موضوعات",
+    "noResults": "آپ کی تلاش سے کوئی سوال نہیں ملا۔",
+    "clearSearch": "تلاش صاف کریں",
+    "stillTitle": "کوئی اور سوال ہے؟",
+    "stillText": "ہماری ٹیم اکاؤنٹ اور سروسز سے متعلق سوالات کا جواب ای میل اور لائیو چیٹ پر دیتی ہے۔",
+    "contactSupport": "سپورٹ سے رابطہ کریں"
+  },
+  "nl": {
+    "searchLabel": "Vragen doorzoeken",
+    "searchPlaceholder": "Zoek in vragen, bijv. terugbetaling, cPanel, verlenging",
+    "categories": "Onderwerpen",
+    "noResults": "Geen vraag komt overeen met uw zoekopdracht.",
+    "clearSearch": "Zoekopdracht wissen",
+    "stillTitle": "Nog een vraag?",
+    "stillText": "Ons team beantwoordt vragen over uw account en diensten per e-mail en livechat.",
+    "contactSupport": "Contact opnemen met support"
+  },
+  "pl": {
+    "searchLabel": "Szukaj pytań",
+    "searchPlaceholder": "Szukaj pytań, np. zwrot, cPanel, odnowienie",
+    "categories": "Tematy",
+    "noResults": "Żadne pytanie nie pasuje do wyszukiwania.",
+    "clearSearch": "Wyczyść wyszukiwanie",
+    "stillTitle": "Masz jeszcze pytanie?",
+    "stillText": "Nasz zespół odpowiada na pytania o konto i usługi e-mailem i na czacie.",
+    "contactSupport": "Skontaktuj się ze wsparciem"
+  },
+  "fa": {
+    "searchLabel": "جست‌وجوی پرسش‌ها",
+    "searchPlaceholder": "جست‌وجو، مثلاً بازپرداخت، cPanel، تمدید",
+    "categories": "موضوع‌ها",
+    "noResults": "هیچ پرسشی با جست‌وجوی شما مطابقت ندارد.",
+    "clearSearch": "پاک کردن جست‌وجو",
+    "stillTitle": "هنوز پرسشی دارید؟",
+    "stillText": "تیم ما به پرسش‌های مربوط به حساب و سرویس‌ها از طریق ایمیل و گفت‌وگوی زنده پاسخ می‌دهد.",
+    "contactSupport": "تماس با پشتیبانی"
+  },
+  "ta": {
+    "searchLabel": "கேள்விகளைத் தேடுங்கள்",
+    "searchPlaceholder": "கேள்விகளைத் தேடுங்கள், எடுத்துக்காட்டாக பணம் திரும்பப் பெறுதல், cPanel, புதுப்பித்தல்",
+    "categories": "தலைப்பு",
+    "noResults": "உங்கள் தேடலுக்குப் பொருந்தும் கேள்வி எதுவும் இல்லை.",
+    "clearSearch": "தேடலை அழிக்கவும்",
+    "stillTitle": "வேறு கேள்வி உள்ளதா?",
+    "stillText": "எங்கள் குழு கணக்கு மற்றும் சேவைகள் தொடர்பான கேள்விகளுக்கு மின்னஞ்சல் மற்றும் நேரலை அரட்டை மூலம் பதிலளிக்கிறது.",
+    "contactSupport": "ஆதரவைத் தொடர்பு கொள்ளுங்கள்"
+  },
+  "te": {
+    "searchLabel": "ప్రశ్నలను శోధించండి",
+    "searchPlaceholder": "ప్రశ్నలను శోధించండి, ఉదా. రిఫండ్, cPanel, రెన్యువల్",
+    "categories": "అంశం",
+    "noResults": "మీ శోధనకు ఏ ప్రశ్నా సరిపోలలేదు.",
+    "clearSearch": "శోధనను క్లియర్ చేయండి",
+    "stillTitle": "ఇంకా ఏదైనా ప్రశ్న ఉందా?",
+    "stillText": "మా బృందం ఖాతా, సేవలకు సంబంధించిన ప్రశ్నలకు ఈమెయిల్, లైవ్ చాట్ ద్వారా సమాధానం ఇస్తుంది.",
+    "contactSupport": "సహాయ బృందాన్ని సంప్రదించండి"
+  },
+  "mr": {
+    "searchLabel": "प्रश्न शोधा",
+    "searchPlaceholder": "प्रश्न शोधा, जसे रिफंड, cPanel, नूतनीकरण",
+    "categories": "विषय",
+    "noResults": "तुमच्या शोधाशी जुळणारा कोणताही प्रश्न नाही.",
+    "clearSearch": "शोध साफ करा",
+    "stillTitle": "आणखी काही प्रश्न आहे का?",
+    "stillText": "आमची टीम खाते आणि सेवांशी संबंधित प्रश्नांची उत्तरे ईमेल आणि लाइव्ह चॅटद्वारे देते.",
+    "contactSupport": "सपोर्टशी संपर्क साधा"
+  },
+  "gu": {
+    "searchLabel": "પ્રશ્નો શોધો",
+    "searchPlaceholder": "પ્રશ્નો શોધો, જેમ કે રિફંડ, cPanel, નવીકરણ",
+    "categories": "વિષય",
+    "noResults": "તમારી શોધ સાથે કોઈ પ્રશ્ન મેળ ખાતો નથી.",
+    "clearSearch": "શોધ સાફ કરો",
+    "stillTitle": "બીજો કોઈ પ્રશ્ન છે?",
+    "stillText": "અમારી ટીમ ખાતા અને સેવાઓ સંબંધિત પ્રશ્નોના જવાબ ઇમેઇલ અને લાઇવ ચેટથી આપે છે.",
+    "contactSupport": "સપોર્ટનો સંપર્ક કરો"
+  },
+  "pa": {
+    "searchLabel": "ਸਵਾਲ ਖੋਜੋ",
+    "searchPlaceholder": "ਸਵਾਲ ਖੋਜੋ, ਜਿਵੇਂ ਰਿਫ਼ੰਡ, cPanel, ਨਵੀਨੀਕਰਨ",
+    "categories": "ਵਿਸ਼ਾ",
+    "noResults": "ਤੁਹਾਡੀ ਖੋਜ ਨਾਲ ਕੋਈ ਸਵਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ.",
+    "clearSearch": "ਖੋਜ ਸਾਫ਼ ਕਰੋ",
+    "stillTitle": "ਕੋਈ ਹੋਰ ਸਵਾਲ ਹੈ?",
+    "stillText": "ਸਾਡੀ ਟੀਮ ਖਾਤੇ ਅਤੇ ਸੇਵਾਵਾਂ ਨਾਲ ਜੁੜੇ ਸਵਾਲਾਂ ਦਾ ਜਵਾਬ ਈਮੇਲ ਅਤੇ ਲਾਈਵ ਚੈਟ ਰਾਹੀਂ ਦਿੰਦੀ ਹੈ.",
+    "contactSupport": "ਸਹਾਇਤਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ"
+  }
+}

@@ -1,0 +1,986 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+@use '@carbon/styles/scss/colors' as colors;
+
+// Scroll scenes.
+//
+// An inline script in the root layout adds `kh-scenes` to <html> before the first paint when
+// motion is allowed, and components/scroll-effects.tsx writes
+// --p (0 to 1) on every [data-kh-scene]. Everything that moves here is derived from --p with
+// transforms, opacity and clip-path only. Without the class (no JavaScript, or the visitor
+// asked for reduced motion) each section is a plain, flat block.
+
+$ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+// Tilted and travelling elements may reach past the screen edge while they move. The page clips
+// them sideways so they can never create a horizontal scrollbar.
+.page-main { overflow-x: clip; }
+
+// ---- Headings that rise word by word ---------------------------------------------------
+.kh-word {
+  display: inline-block;
+  overflow: hidden;
+  // Room for descenders inside the mask without changing the line height.
+  margin-block-end: -0.14em;
+  padding-block-end: 0.14em;
+  vertical-align: bottom;
+}
+
+.kh-word__inner { display: inline-block; }
+
+.kh-lines .kh-word__inner {
+  transform: translateY(115%);
+  transition: transform 900ms $ease-out calc(var(--kh-line, 0) * 110ms);
+}
+
+.kh-lines.kh-revealed .kh-word__inner { transform: none; }
+
+// ---- Bands of very large outlined words --------------------------------------------------
+.giant-words {
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.giant-words__track {
+  display: flex;
+  inline-size: max-content;
+  animation: kh-giant-words 70s linear infinite;
+}
+
+.giant-words--reverse .giant-words__track { animation-direction: reverse; }
+
+.giant-words__group {
+  display: flex;
+  flex: none;
+
+  > span {
+    padding-inline: 0.22em;
+    color: transparent;
+    font-size: clamp(4.5rem, 13vw, 13rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+    -webkit-text-stroke: 1px var(--kh-giant-stroke, color-mix(in srgb, var(--cds-text-primary) 20%, transparent));
+  }
+}
+
+@keyframes kh-giant-words {
+  to { transform: translateX(-50%); }
+}
+
+@keyframes kh-giant-words-rtl {
+  to { transform: translateX(50%); }
+}
+
+[dir='rtl'] .giant-words__track { animation-name: kh-giant-words-rtl; }
+
+// ---- Framed product screens --------------------------------------------------------------------
+.product-shot {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--cds-border-subtle-01);
+  border-radius: 1.125rem;
+  background: var(--cds-layer-01);
+  box-shadow:
+    0 2.5rem 5rem -2rem color-mix(in srgb, var(--kh-shot-shadow, black) 38%, transparent),
+    0 0.5rem 1.5rem -0.75rem color-mix(in srgb, var(--kh-shot-shadow, black) 24%, transparent);
+}
+
+.product-shot__bar {
+  display: flex;
+  gap: 0.375rem;
+  padding: 0.625rem 0.875rem;
+  border-block-end: 1px solid var(--cds-border-subtle-01);
+
+  i {
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    border-radius: 50%;
+    background: var(--cds-border-strong-01);
+  }
+}
+
+.product-shot__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  user-select: none;
+}
+
+// Immersive variant used by the two hero screens: no window bar, no top border, square left corners.
+.product-shot--bare {
+  border-block-start: 0;
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+}
+
+// ---- Hero ----------------------------------------------------------------------------------
+// The home hero is one slim domain search bar (components/hero-domain-search.tsx). Nothing
+// moves: the results open under the bar and push the rest of the page down. On desktop the
+// hero fills the first screen under the header, so the logo rails start below the fold.
+.home-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-block-size: calc(100svh - #{spacing.$spacing-09});
+  // The bar sits in the middle of the first screen and keeps that place when results open.
+  padding-block: calc((100svh - #{spacing.$spacing-09} - 3.625rem) / 2) spacing.$spacing-10;
+  padding-inline: spacing.$spacing-05;
+  background: var(--cds-background);
+  border-block-end: 1px solid var(--cds-border-subtle-01);
+}
+
+.hero-search { inline-size: min(52rem, 100%); }
+
+.hero-search .domain-search--hero {
+  max-inline-size: none;
+  margin: 0;
+}
+
+.domain-search--hero .domain-search__form {
+  flex-direction: row;
+  align-items: center;
+  gap: spacing.$spacing-02;
+  padding: spacing.$spacing-02;
+  border: 1px solid var(--cds-border-subtle-01);
+  border-radius: 999px;
+  background: var(--cds-field-01);
+  transition: border-color 150ms, box-shadow 150ms;
+
+  &:focus-within {
+    border-color: var(--cds-focus);
+    box-shadow: 0 0 0 1px var(--cds-focus);
+  }
+}
+
+.domain-search--hero .cds--search { min-inline-size: 0; }
+
+.domain-search--hero .cds--search .cds--search-input {
+  block-size: 3rem;
+  border: 0;
+  border-radius: 999px;
+  outline: 0;
+  background: transparent;
+  @include type.type-style('body-02');
+}
+
+.domain-search--hero .cds--search-close {
+  border-radius: 50%;
+  block-size: 3rem;
+}
+
+.domain-search--hero .domain-search__form > .cds--btn {
+  flex: 0 0 auto;
+  min-block-size: 3rem;
+  border-radius: 999px;
+}
+
+.domain-search--hero .domain-search__results { margin-block-start: 0; }
+
+.domain-search--hero .domain-search__results--open {
+  margin-block-start: spacing.$spacing-04;
+  padding: spacing.$spacing-03;
+  border: 1px solid var(--cds-border-subtle-01);
+  border-radius: 1.25rem;
+  background: var(--cds-layer-01);
+}
+
+.domain-search--hero .domain-search__list { background: transparent; }
+
+.domain-search--hero .domain-search__row:last-child { border-block-end: 0; }
+
+.domain-search--hero .domain-search__row .cds--btn { border-radius: 999px; }
+
+// Hero backdrop (components/hero-backdrop.tsx), on every screen size: real screens gliding on a tilted plane over a
+// surface in the theme colour: white in the light theme, dark in the dark theme, like the top bar.
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--cds-background);
+}
+
+.hero-search {
+  position: relative;
+  z-index: 1;
+}
+
+// The bar is see-through on the surface: the box only, not the button. The outline stays.
+.domain-search--hero .domain-search__form {
+  border-color: color-mix(in srgb, var(--cds-text-primary) 38%, transparent);
+  background: color-mix(in srgb, var(--cds-background) 90%, transparent);
+  -webkit-backdrop-filter: blur(0.75rem);
+  backdrop-filter: blur(0.75rem);
+}
+
+.domain-search--hero .cds--search .cds--search-input {
+  color: var(--cds-text-primary);
+
+  &::placeholder { color: var(--cds-text-secondary); }
+}
+
+.domain-search--hero .cds--search-magnifier-icon,
+.domain-search--hero .cds--search-close svg { fill: var(--cds-text-secondary); }
+
+.hero-backdrop {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  pointer-events: none;
+
+  // The screens keep their own dark colours and fade into the surface at every edge.
+  &::after {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, var(--cds-background) 0%, transparent 18%, transparent 78%, var(--cds-background) 100%),
+      linear-gradient(90deg, var(--cds-background) 0%, transparent 10%, transparent 90%, var(--cds-background) 100%);
+    content: '';
+  }
+}
+
+// The tilted plane holds one long strip: the same screens twice in a row. The strip glides
+// sideways by exactly one set, so the loop has no visible cut.
+.hero-backdrop__plane {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline: -20% 0;
+  direction: ltr;
+  transform: translateY(-50%) rotate(-9deg) skewX(-6deg);
+}
+
+.hero-backdrop__track {
+  display: flex;
+  inline-size: max-content;
+  animation: kh-hero-glide 90s linear infinite;
+  will-change: transform;
+}
+
+.hero-backdrop__group {
+  display: flex;
+  flex: none;
+  gap: 3rem;
+  padding-inline-end: 3rem;
+}
+
+.hero-backdrop__screen {
+  display: block;
+  flex: none;
+  inline-size: max(52vw, 44rem);
+  block-size: auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 1.5rem 3rem color-mix(in srgb, #{colors.$black} 18%, transparent);
+  user-select: none;
+}
+
+// Dark theme: the bar is a light veil on the dark surface and the screens are dimmed into it,
+// more so behind the bar.
+:root[data-carbon-theme='g100'] .domain-search--hero .domain-search__form {
+  background: color-mix(in srgb, #{colors.$white} 10%, transparent);
+}
+
+:root[data-carbon-theme='g100'] .hero-backdrop::after {
+  background:
+    linear-gradient(180deg, colors.$gray-100 0%, transparent 18%, transparent 78%, colors.$gray-100 100%),
+    radial-gradient(50% 50% at 50% 50%, color-mix(in srgb, #{colors.$gray-100} 78%, transparent) 0%, color-mix(in srgb, #{colors.$gray-100} 35%, transparent) 100%),
+    linear-gradient(90deg, colors.$gray-100 0%, transparent 10%, transparent 90%, colors.$gray-100 100%);
+}
+
+:root[data-carbon-theme='g100'] .hero-backdrop__screen {
+  box-shadow: 0 1.5rem 3rem color-mix(in srgb, #{colors.$black} 45%, transparent);
+  filter: brightness(0.7) saturate(0.85);
+}
+
+@include breakpoint.breakpoint-up(md) {
+  .home-hero { padding-inline: spacing.$spacing-07; }
+}
+
+// Phones: smaller screens on the plane, so more than one shows at a time.
+@include breakpoint.breakpoint-down(md) {
+  .hero-backdrop__group {
+    gap: 1.5rem;
+    padding-inline-end: 1.5rem;
+  }
+
+  .hero-backdrop__screen {
+    inline-size: 26rem;
+    border-radius: 0.5rem;
+  }
+}
+
+@keyframes kh-hero-glide {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-backdrop__track { animation: none; }
+}
+
+// Bulk switch and its counter under the bar of the domain registration page.
+.domain-search__options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$spacing-02 spacing.$spacing-03;
+  margin-block-start: spacing.$spacing-03;
+}
+
+.domain-search__options .cds--btn { border-radius: 999px; }
+
+.domain-search__count {
+  color: var(--cds-text-secondary);
+  @include type.type-style('helper-text-01');
+}
+
+// Outline of the bar while the home page loads (app/loading.tsx).
+.page-loading__search.cds--skeleton__placeholder {
+  inline-size: 100%;
+  block-size: calc(3.5rem + 2px);
+  border-radius: 999px;
+}
+
+// Outline of the hero title and lead. The title box keeps the real font size and line height
+// (.home-hero__title), so each bar fills one line box of the loaded heading.
+.page-loading__hero-title {
+  display: grid;
+  justify-items: center;
+  inline-size: 100%;
+}
+
+.page-loading__hero-line.cds--skeleton__placeholder {
+  inline-size: min(42rem, 100%);
+  block-size: 0.8em;
+  margin-block: 0.175em;
+  border-radius: 0.5rem;
+}
+
+.page-loading__hero-line--short.cds--skeleton__placeholder { inline-size: min(18rem, 60%); }
+
+.page-main .page-loading__hero-lead.cds--skeleton__placeholder {
+  inline-size: min(30rem, 90%);
+  block-size: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.page-loading__rail-tile.cds--skeleton__placeholder {
+  inline-size: 4.5rem;
+  block-size: 4.5rem;
+}
+
+.stack-rails__rail:nth-child(2) .page-loading__rail-tile.cds--skeleton__placeholder { border-radius: 50%; }
+
+.page-loading__rail-name.cds--skeleton__placeholder {
+  inline-size: 3.5rem;
+  block-size: 1.125rem;
+  border-radius: 0.25rem;
+}
+
+@include breakpoint.breakpoint-down(md) {
+  // Phones: the bar sits in the middle of the first screen, with the empty surface under it.
+  .home-hero {
+    padding-block-start: calc((100svh - #{spacing.$spacing-09} - 3.125rem) / 2);
+  }
+
+  // Phones: the bar stays on one line and the button shrinks to a round icon.
+  .domain-search--hero .cds--search .cds--search-input,
+  .domain-search--hero .cds--search-close { block-size: 2.5rem; }
+
+  .domain-search--hero .domain-search__form > .cds--btn {
+    justify-content: center;
+    inline-size: 2.5rem;
+    min-block-size: 2.5rem;
+    padding: 0;
+    font-size: 0;
+
+    .cds--btn__icon {
+      position: static;
+      margin: 0;
+    }
+  }
+
+  .page-loading__search.cds--skeleton__placeholder { block-size: calc(3rem + 2px); }
+
+  .domain-search--hero .domain-search__name { @include type.type-style('heading-02'); }
+
+  .domain-search--hero .domain-search__row > .cds--tag { justify-self: end; }
+
+  // The language and framework rails are a desktop extra.
+  .stack-rails,
+  .page-loading .page-loading__strip { display: none; }
+}
+
+// ---- Services ---------------------------------------------------------------------------------
+// A compact board with no pinned scene and nothing that swipes sideways. Phones and tablets
+// stack the heading over a grid of small tiles (logo beside the name). Desktop sets the heading
+// beside one ruled panel: every service is a cell with its logo, name and a line of text.
+.services-scene {
+  border-block-end: 0;
+
+  &.section { padding-block: spacing.$spacing-08; }
+}
+
+.services-scene__stage {
+  position: relative;
+  overflow: clip;
+  max-inline-size: 99rem;
+  margin-inline: auto;
+  padding-inline: spacing.$spacing-05;
+}
+
+.services-scene__head,
+.services-scene__viewport {
+  position: relative;
+  z-index: 1;
+}
+
+.services-scene__word {
+  position: absolute;
+  z-index: 0;
+  inset-block-end: 0;
+  inset-inline: 0;
+}
+
+.services-scene .section__title { @include type.type-style('heading-04'); }
+
+.services-scene .section__subtitle {
+  @include type.type-style('body-01');
+  margin-block: spacing.$spacing-03 spacing.$spacing-05;
+}
+
+.services-scene .service-grid__more { margin-block: 0 spacing.$spacing-05; }
+
+.services-scene .service-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: spacing.$spacing-03;
+  padding-block-end: spacing.$spacing-07;
+}
+
+.services-scene .service-grid__item { min-inline-size: 0; }
+
+// Each tile rises a little as it comes into view.
+.services-scene .service-grid__item.kh-reveal {
+  opacity: 0;
+  transform: translateY(#{spacing.$spacing-04});
+  transition:
+    opacity 500ms ease-out var(--kh-reveal-delay, 0ms),
+    transform 700ms $ease-out var(--kh-reveal-delay, 0ms);
+}
+
+.services-scene .service-grid__item.kh-reveal.kh-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+.services-scene .service-tile {
+  position: relative;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: spacing.$spacing-04;
+  min-block-size: 4.5rem;
+  padding: spacing.$spacing-04;
+  border-radius: 0.75rem;
+}
+
+.services-scene .service-tile__visual {
+  flex: none;
+  min-block-size: 0;
+}
+
+.services-scene .service-tile__visual > svg {
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+}
+
+.services-scene .service-tile__logo {
+  inline-size: 1.75rem;
+  max-inline-size: none;
+  block-size: 1.75rem;
+  object-position: center;
+}
+
+.services-scene .service-tile__visual > .cds--tag {
+  position: absolute;
+  inset-block-start: spacing.$spacing-02;
+  inset-inline-end: spacing.$spacing-02;
+}
+
+// A status tag sits in the top corner, so its tile leaves a line free above the name.
+.services-scene .service-tile:has(.cds--tag) { padding-block-start: spacing.$spacing-07; }
+
+.services-scene .service-tile__content { min-inline-size: 0; }
+
+.services-scene .service-tile h3 {
+  @include type.type-style('heading-compact-01');
+  overflow-wrap: anywhere;
+}
+
+.services-scene .service-tile p { display: none; }
+
+@include breakpoint.breakpoint-up(md) {
+  .services-scene__stage { padding-inline: spacing.$spacing-07; }
+
+  .services-scene .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+// Desktop: heading on the left, the ruled panel on the right. The cells share hairlines instead
+// of standing apart as cards, and the one under the pointer lights up with an accent edge.
+@include breakpoint.breakpoint-up(lg) {
+  .services-scene.section { padding-block: spacing.$spacing-10; }
+
+  .services-scene__stage {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 11fr);
+    align-items: start;
+    gap: spacing.$spacing-09;
+  }
+
+  .services-scene__word { display: none; }
+
+  .services-scene__head {
+    position: sticky;
+    inset-block-start: spacing.$spacing-11;
+  }
+
+  .services-scene .section__title { @include type.type-style('heading-05'); }
+
+  .services-scene .section__subtitle {
+    @include type.type-style('body-02');
+    margin-block: spacing.$spacing-05 spacing.$spacing-06;
+  }
+
+  .services-scene .service-grid__more { margin-block: 0; }
+
+  .services-scene__viewport {
+    overflow: hidden;
+    border: 1px solid var(--cds-border-subtle-01);
+    border-radius: 1rem;
+    background: var(--cds-layer-01);
+  }
+
+  // The panel clips the outer hairlines, so only the inner rules show.
+  .services-scene .service-grid {
+    gap: 0;
+    margin: 0 -1px -1px 0;
+    padding: 0;
+  }
+
+  .services-scene .service-grid__item {
+    border-block-end: 1px solid var(--cds-border-subtle-01);
+    border-inline-end: 1px solid var(--cds-border-subtle-01);
+  }
+
+  .services-scene .service-tile,
+  .services-scene .service-card-link:hover .service-tile {
+    align-items: flex-start;
+    min-block-size: 5.5rem;
+    padding: spacing.$spacing-05;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: inset 0 0 0 0 var(--cds-border-interactive);
+    transform: none;
+    transition: background-color 150ms ease, box-shadow 200ms $ease-out;
+  }
+
+  .services-scene .service-card-link:hover .service-tile,
+  .services-scene .service-card-link:focus-visible .service-tile {
+    background: var(--cds-layer-hover-01);
+  }
+
+  .services-scene .service-card-link:focus-visible { outline-offset: -2px; }
+
+  .services-scene .service-tile:has(.cds--tag) { padding-block-start: spacing.$spacing-05; }
+
+  .services-scene .service-tile__visual > .cds--tag {
+    inset-block-start: spacing.$spacing-03;
+    inset-inline-end: spacing.$spacing-03;
+  }
+
+  .services-scene .service-tile p {
+    @include type.type-style('helper-text-01');
+    display: -webkit-box;
+    overflow: hidden;
+    margin-block-start: spacing.$spacing-02;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+}
+
+// ---- Final call: a section that opens like a curtain --------------------------------------------
+// It lives in a dark Carbon theme wrapper. The wrapper stays see-through so the page shows
+// around the section while it is still a rounded card.
+.cds--g100:has(> .cta-scene) {
+  background: transparent;
+}
+
+html.kh-scenes .cta-scene {
+  --open: clamp(0, calc(var(--p, 0) / 0.8), 1);
+
+  border-block-end: 0;
+  background: transparent;
+}
+
+// Only transforms move here, on layers of their own: the curtain used to be an animated
+// clip-path over a blurred glow, which repainted the whole section on every scrolled frame
+// and made the arrival on the footer stutter.
+html.kh-scenes .cta-scene__sheet {
+  border-start-start-radius: 2.5rem;
+  border-start-end-radius: 2.5rem;
+  transform: scale(calc(0.86 + var(--open) * 0.14));
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+html.kh-scenes .cta-scene > .cds--css-grid {
+  transform: scale(calc(1 - (1 - var(--open)) * 0.14));
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+.cta-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding-block: spacing.$spacing-13;
+
+  h2 { @include type.type-style('fluid-display-01', true); }
+}
+
+.cta-scene__sheet {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  background: var(--cds-background);
+}
+
+.cta-scene__glow {
+  position: absolute;
+  inset: -30% -10% auto;
+  block-size: 120%;
+  background: radial-gradient(45% 55% at 25% 40%, color-mix(in srgb, var(--cds-interactive) 42%, transparent), transparent 72%);
+  pointer-events: none;
+}
+
+.cta-scene__words {
+  position: absolute;
+  inset-block-end: -0.12em;
+  inset-inline: 0;
+  --kh-giant-stroke: color-mix(in srgb, var(--cds-text-primary) 12%, transparent);
+}
+
+// ---- Product screens placed in the home sections ----------------------------------------------
+// Product tour: flat, the three screens sit in a simple column.
+.tour-scene { background: var(--cds-layer-01); }
+
+.tour-scene__stage {
+  position: relative;
+  overflow: clip;
+  padding-block: spacing.$spacing-11;
+}
+
+.tour-scene__words {
+  position: absolute;
+  z-index: 0;
+  inset-block-start: 50%;
+  inset-inline: 0;
+  transform: translateY(-50%);
+}
+
+.tour-scene__deck {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: spacing.$spacing-07;
+  justify-items: center;
+}
+
+.tour-scene__shot { inline-size: min(52rem, 88vw); }
+
+// Scene: a stack that fans out, then the side screens turn inward around the middle one.
+html.kh-scenes .tour-scene { block-size: 300vh; }
+
+html.kh-scenes .tour-scene__stage {
+  --fan: clamp(0, calc(var(--p, 0) / 0.55), 1);
+  --turn: clamp(0, calc((var(--p, 0) - 0.5) / 0.5), 1);
+
+  position: sticky;
+  inset-block-start: 0;
+  display: grid;
+  place-items: center;
+  block-size: 100vh;
+  block-size: 100svh;
+  padding-block: 0;
+}
+
+html.kh-scenes .tour-scene__deck {
+  display: grid;
+  gap: 0;
+  inline-size: 100%;
+  perspective: 110rem;
+
+  > * { grid-area: 1 / 1; }
+}
+
+html.kh-scenes .tour-scene__shot { inline-size: min(56rem, 66vw, 128vh); }
+
+html.kh-scenes .tour-scene__shot--center {
+  transform: translateY(calc((1 - var(--fan)) * 1.5rem)) scale(calc(0.92 + var(--fan) * 0.08 + var(--turn) * 0.05));
+}
+
+html.kh-scenes .tour-scene__shot--left {
+  transform:
+    translateX(calc(var(--fan) * -46%))
+    translateY(calc((1 - var(--fan)) * -1.5rem))
+    rotateZ(calc((1 - var(--fan)) * -5deg))
+    rotateY(calc(var(--turn) * 32deg))
+    scale(calc(0.84 - var(--turn) * 0.04));
+}
+
+html.kh-scenes .tour-scene__shot--right {
+  transform:
+    translateX(calc(var(--fan) * 46%))
+    translateY(calc((1 - var(--fan)) * 0.5rem))
+    rotateZ(calc((1 - var(--fan)) * 5deg))
+    rotateY(calc(var(--turn) * -32deg))
+    scale(calc(0.84 - var(--turn) * 0.04));
+}
+
+@include breakpoint.breakpoint-down(md) {
+  html.kh-scenes .tour-scene { block-size: 280vh; }
+
+  html.kh-scenes .tour-scene__shot { inline-size: 84vw; }
+
+  // No room to fan sideways on a phone: the stack opens upwards and downwards instead.
+  html.kh-scenes .tour-scene__shot--left {
+    transform: translateY(calc(var(--fan) * -92%)) rotateZ(calc((1 - var(--fan)) * -5deg)) scale(0.92);
+  }
+
+  html.kh-scenes .tour-scene__shot--right {
+    transform: translateY(calc(var(--fan) * 92%)) rotateZ(calc((1 - var(--fan)) * 5deg)) scale(0.92);
+  }
+}
+
+// Hosting panel, from day to night. Flat: the light panel, then the two tools.
+.theme-scene {
+  // Carbon gray 100, the background of the dark pricing section that follows.
+  --kh-night-color: #161616;
+
+  background: var(--cds-background);
+}
+
+.product-shot--night {
+  border-color: #393939;
+  background: #262626;
+
+  .product-shot__bar { border-block-end-color: #393939; }
+  .product-shot__bar i { background: #525252; }
+}
+
+.theme-scene__stage {
+  position: relative;
+  overflow: clip;
+  padding-block: spacing.$spacing-11;
+}
+
+.theme-scene__deck {
+  display: grid;
+  gap: spacing.$spacing-07;
+  justify-items: center;
+}
+
+.theme-scene__panel,
+.theme-scene__side { inline-size: min(52rem, 88vw); }
+
+.theme-scene__panel {
+  position: relative;
+  order: -1;
+}
+
+.theme-scene__night { display: none; }
+
+html.kh-scenes .theme-scene { block-size: 340vh; }
+
+html.kh-scenes .theme-scene__stage {
+  --night: clamp(0, calc((var(--p, 0) - 0.06) / 0.42), 1);
+  --spread: clamp(0, calc((var(--p, 0) - 0.56) / 0.4), 1);
+
+  position: sticky;
+  inset-block-start: 0;
+  display: grid;
+  place-items: center;
+  block-size: 100vh;
+  block-size: 100svh;
+  padding-block: 0;
+  background: color-mix(in srgb, var(--kh-night-color) calc(var(--night) * 100%), var(--cds-background));
+}
+
+html.kh-scenes .theme-scene__deck {
+  gap: 0;
+  inline-size: 100%;
+  perspective: 110rem;
+
+  > * { grid-area: 1 / 1; }
+}
+
+html.kh-scenes .theme-scene__panel,
+html.kh-scenes .theme-scene__side { inline-size: min(58rem, 68vw, 132vh); }
+
+html.kh-scenes .theme-scene__panel {
+  z-index: 1;
+  transform: rotateY(calc((0.5 - var(--night)) * 12deg)) scale(calc(1 - var(--spread) * 0.1));
+}
+
+// The dark panel lies exactly over the light one and is uncovered along a slanted edge.
+html.kh-scenes .theme-scene__night {
+  position: absolute;
+  inset: 0;
+  display: block;
+  clip-path: polygon(
+    calc((1 - var(--night)) * 130%) 0,
+    100% 0,
+    100% 100%,
+    calc((1 - var(--night)) * 130% - 30%) 100%
+  );
+}
+
+html.kh-scenes .theme-scene__side {
+  --kh-shot-shadow: black;
+
+  opacity: var(--spread);
+}
+
+html.kh-scenes .theme-scene__side--left {
+  transform: translateX(calc(var(--spread) * -50%)) rotateY(calc(var(--spread) * 30deg)) scale(0.8);
+}
+
+html.kh-scenes .theme-scene__side--right {
+  transform: translateX(calc(var(--spread) * 50%)) rotateY(calc(var(--spread) * -30deg)) scale(0.8);
+}
+
+@include breakpoint.breakpoint-down(md) {
+  html.kh-scenes .theme-scene__panel,
+  html.kh-scenes .theme-scene__side { inline-size: 84vw; }
+
+  html.kh-scenes .theme-scene__side--left { transform: translateY(calc(var(--spread) * -96%)) scale(0.92); }
+  html.kh-scenes .theme-scene__side--right { transform: translateY(calc(var(--spread) * 96%)) scale(0.92); }
+}
+
+// Pricing and final call: a screen leaning in from the far edge, on large screens only.
+.pricing-scene__shot,
+.cta-scene__shot { display: none; }
+
+@include breakpoint.breakpoint-up(lg) {
+  .pricing-scene {
+    position: relative;
+    overflow: clip;
+  }
+
+  .pricing-scene__shot,
+  .cta-scene__shot {
+    --kh-shot-shadow: black;
+
+    position: absolute;
+    display: block;
+    transform-origin: left center;
+    will-change: transform;
+  }
+
+  .pricing-scene__shot {
+    inset-block-start: spacing.$spacing-10;
+    inset-inline-end: -9rem;
+    inline-size: 40rem;
+    transform: perspective(70rem) rotateY(-22deg) rotateX(6deg) translateY(calc((1 - var(--p, 1)) * 5rem));
+  }
+
+  .cta-scene__shot {
+    z-index: 0;
+    inset-block-start: 50%;
+    inset-inline-end: -4rem;
+    inline-size: 40rem;
+    transform: perspective(70rem) translateY(calc(-50% + (1 - var(--p, 1)) * 6rem)) rotateY(-20deg) rotateX(5deg);
+  }
+
+  [dir='rtl'] .pricing-scene__shot {
+    transform: perspective(70rem) rotateY(22deg) rotateX(6deg) translateY(calc((1 - var(--p, 1)) * 5rem));
+    transform-origin: right center;
+  }
+
+  [dir='rtl'] .cta-scene__shot {
+    transform: perspective(70rem) translateY(calc(-50% + (1 - var(--p, 1)) * 6rem)) rotateY(20deg) rotateX(5deg);
+    transform-origin: right center;
+  }
+}
+
+// ---- Inner page headers -----------------------------------------------------------------------
+// The header of an inner page gets the page title as outlined words and one product screen
+// leaning in from the far edge. Both move only with the scroll (scene "leave").
+.page-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+
+  > .cds--css-grid {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.page-hero__art {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+}
+
+.page-hero__words {
+  position: absolute;
+  inset-block-end: -0.1em;
+  inset-inline: 0;
+  --kh-giant-stroke: color-mix(in srgb, var(--cds-text-primary) 11%, transparent);
+  transform: translateX(calc(var(--p, 0) * -6vw));
+
+  .giant-words__group > span { font-size: clamp(3.5rem, 9vw, 9rem); }
+}
+
+.page-hero__shot { display: none; }
+
+@include breakpoint.breakpoint-up(lg) {
+  .page-hero__shot {
+    position: absolute;
+    inset-block-start: spacing.$spacing-08;
+    inset-inline-end: -5rem;
+    display: block;
+    inline-size: 42rem;
+    transform:
+      perspective(70rem)
+      translateY(calc(var(--p, 0) * -3rem))
+      rotateY(calc((1 - var(--p, 0)) * -24deg))
+      rotateX(calc((1 - var(--p, 0)) * 8deg));
+    transform-origin: left center;
+  }
+
+  [dir='rtl'] .page-hero__shot {
+    transform:
+      perspective(70rem)
+      translateY(calc(var(--p, 0) * -3rem))
+      rotateY(calc((1 - var(--p, 0)) * 24deg))
+      rotateX(calc((1 - var(--p, 0)) * 8deg));
+    transform-origin: right center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .giant-words__track { animation: none; }
+}
+
+// Breadcrumb line above the title of a service page outline.
+.page-loading__breadcrumb.cds--skeleton__text { margin-block-end: spacing.$spacing-05; }

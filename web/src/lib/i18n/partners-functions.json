@@ -1,0 +1,163 @@
+{
+  "es": {
+    "consent": [
+      "Al enviar este formulario, aceptas que KmerHosting se ponga en contacto contigo por correo electrónico, teléfono o WhatsApp sobre oportunidades de colaboración con KmerHosting. Para saber cómo KmerHosting trata y protege tus datos personales, consulta nuestra ",
+      "."
+    ],
+    "success": "Gracias. Tu referencia es {reference}. Te hemos enviado una confirmación por correo."
+  },
+  "pt": {
+    "consent": [
+      "Ao enviar este formulário, aceita que a KmerHosting o contacte por email, telefone ou WhatsApp sobre oportunidades de parceria com a KmerHosting. Para saber como a KmerHosting trata e protege os seus dados pessoais, consulte a nossa ",
+      "."
+    ],
+    "success": "Obrigado. A sua referência é {reference}. Enviámos uma confirmação para o seu email."
+  },
+  "de": {
+    "consent": [
+      "Mit dem Absenden dieses Formulars erklären Sie sich einverstanden, dass KmerHosting Sie per E-Mail, Telefon oder WhatsApp zu Partnerschaftsmöglichkeiten mit KmerHosting kontaktiert. Wie KmerHosting Ihre personenbezogenen Daten verarbeitet und schützt, erfahren Sie in unserer ",
+      "."
+    ],
+    "success": "Vielen Dank. Ihre Referenz lautet {reference}. Eine Bestätigung ist auf dem Weg in Ihr Postfach."
+  },
+  "zh-Hans": {
+    "consent": [
+      "提交此表单即表示您同意 KmerHosting 通过邮件、电话或 WhatsApp 就与 KmerHosting 的合作机会与您联系。如需了解 KmerHosting 如何处理和保护您的个人信息，请参阅我们的",
+      "。"
+    ],
+    "success": "谢谢。您的参考编号是 {reference}。确认邮件已发送到您的邮箱。"
+  },
+  "ar": {
+    "consent": [
+      "بإرسال هذا النموذج، توافق على أن تتواصل معك KmerHosting عبر البريد الإلكتروني أو الهاتف أو WhatsApp بشأن فرص الشراكة مع KmerHosting. لمعرفة كيف تعالج KmerHosting بياناتك الشخصية وتحميها، راجع ",
+      "."
+    ],
+    "success": "شكرًا لك. رقمك المرجعي هو {reference}. رسالة التأكيد في طريقها إلى بريدك."
+  },
+  "hi": {
+    "consent": [
+      "यह फ़ॉर्म भेजकर आप सहमति देते हैं कि KmerHosting पार्टनरशिप के अवसरों के बारे में आपसे ईमेल, फ़ोन या WhatsApp से संपर्क कर सकता है। KmerHosting आपकी व्यक्तिगत जानकारी को कैसे संसाधित और सुरक्षित करता है, यह जानने के लिए हमारी ",
+      " देखें।"
+    ],
+    "success": "धन्यवाद। आपका संदर्भ नंबर {reference} है। पुष्टि ईमेल आपके इनबॉक्स में आ रहा है।"
+  },
+  "bn": {
+    "consent": [
+      "এই ফর্ম পাঠিয়ে আপনি সম্মতি দিচ্ছেন যে পার্টনারশিপের সুযোগ নিয়ে KmerHosting আপনার সঙ্গে ইমেল, ফোন বা WhatsApp-এ যোগাযোগ করতে পারে। KmerHosting কীভাবে আপনার ব্যক্তিগত তথ্য প্রক্রিয়া ও সুরক্ষা করে তা জানতে আমাদের ",
+      " দেখুন।"
+    ],
+    "success": "ধন্যবাদ। আপনার রেফারেন্স {reference}। নিশ্চিতকরণ ইমেল আপনার ইনবক্সে আসছে।"
+  },
+  "id": {
+    "consent": [
+      "Dengan mengirim formulir ini, Anda setuju bahwa KmerHosting dapat menghubungi Anda melalui email, telepon, atau WhatsApp tentang peluang kemitraan dengan KmerHosting. Untuk mengetahui cara KmerHosting memproses dan melindungi data pribadi Anda, baca ",
+      " kami."
+    ],
+    "success": "Terima kasih. Nomor referensi Anda {reference}. Konfirmasi sedang dikirim ke kotak masuk Anda."
+  },
+  "ja": {
+    "consent": [
+      "このフォームを送信すると、KmerHosting がパートナーシップの機会についてメール、電話、WhatsApp でご連絡することに同意したものとみなされます。KmerHosting による個人情報の取り扱いと保護については、",
+      "をご覧ください。"
+    ],
+    "success": "ありがとうございます。受付番号は {reference} です。確認メールをお送りしました。"
+  },
+  "ru": {
+    "consent": [
+      "Отправляя эту форму, вы соглашаетесь, что KmerHosting может связаться с вами по электронной почте, телефону или WhatsApp по вопросам партнёрства с KmerHosting. О том, как KmerHosting обрабатывает и защищает ваши персональные данные, читайте в нашей ",
+      "."
+    ],
+    "success": "Спасибо. Номер вашей заявки — {reference}. Подтверждение уже отправлено вам на почту."
+  },
+  "it": {
+    "consent": [
+      "Inviando questo modulo accetti che KmerHosting ti contatti via email, telefono o WhatsApp in merito a opportunità di partnership con KmerHosting. Per sapere come KmerHosting tratta e protegge i tuoi dati personali, consulta la nostra ",
+      "."
+    ],
+    "success": "Grazie. Il tuo codice di riferimento è {reference}. Ti abbiamo inviato una conferma via email."
+  },
+  "ko": {
+    "consent": [
+      "이 양식을 제출하면 KmerHosting이 파트너십 기회와 관련해 이메일, 전화 또는 WhatsApp으로 연락하는 데 동의하게 됩니다. KmerHosting이 개인정보를 처리하고 보호하는 방법은 ",
+      "에서 확인하세요."
+    ],
+    "success": "감사합니다. 참조 번호는 {reference}입니다. 확인 메일이 발송되었습니다."
+  },
+  "tr": {
+    "consent": [
+      "Bu formu göndererek, KmerHosting'in KmerHosting ile iş ortaklığı fırsatları hakkında sizinle e-posta, telefon veya WhatsApp üzerinden iletişime geçmesini kabul edersiniz. KmerHosting'in kişisel verilerinizi nasıl işleyip koruduğunu öğrenmek için ",
+      " sayfamıza bakın."
+    ],
+    "success": "Teşekkürler. Referans numaranız {reference}. Onay e-postası gelen kutunuza gönderildi."
+  },
+  "vi": {
+    "consent": [
+      "Khi gửi biểu mẫu này, bạn đồng ý để KmerHosting liên hệ với bạn qua email, điện thoại hoặc WhatsApp về các cơ hội hợp tác với KmerHosting. Để biết KmerHosting xử lý và bảo vệ dữ liệu cá nhân của bạn thế nào, hãy xem ",
+      " của chúng tôi."
+    ],
+    "success": "Cảm ơn bạn. Mã tham chiếu của bạn là {reference}. Email xác nhận đang được gửi đến hộp thư của bạn."
+  },
+  "ur": {
+    "consent": [
+      "یہ فارم بھیج کر آپ اس بات سے اتفاق کرتے ہیں کہ KmerHosting پارٹنرشپ کے مواقع کے بارے میں آپ سے ای میل، فون یا WhatsApp پر رابطہ کر سکتا ہے۔ KmerHosting آپ کی ذاتی معلومات کو کیسے پراسیس اور محفوظ کرتا ہے، یہ جاننے کے لیے ہماری ",
+      " دیکھیں۔"
+    ],
+    "success": "شکریہ۔ آپ کا حوالہ نمبر {reference} ہے۔ تصدیقی ای میل آپ کے ان باکس میں آ رہی ہے۔"
+  },
+  "nl": {
+    "consent": [
+      "Door dit formulier te versturen, gaat u ermee akkoord dat KmerHosting contact met u opneemt per e-mail, telefoon of WhatsApp over partnermogelijkheden met KmerHosting. Lees in ons ",
+      " hoe KmerHosting uw persoonsgegevens verwerkt en beschermt."
+    ],
+    "success": "Bedankt. Uw referentie is {reference}. Er is een bevestiging onderweg naar uw inbox."
+  },
+  "pl": {
+    "consent": [
+      "Wysyłając ten formularz, zgadzasz się, że KmerHosting może kontaktować się z Tobą e-mailem, telefonicznie lub przez WhatsApp w sprawie możliwości współpracy partnerskiej z KmerHosting. Aby dowiedzieć się, jak KmerHosting przetwarza i chroni Twoje dane osobowe, zapoznaj się z naszą ",
+      "."
+    ],
+    "success": "Dziękujemy. Twój numer referencyjny to {reference}. Potwierdzenie jest już w drodze do Twojej skrzynki."
+  },
+  "fa": {
+    "consent": [
+      "با ارسال این فرم، موافقت می‌کنید که KmerHosting درباره فرصت‌های شراکت با KmerHosting از طریق ایمیل، تلفن یا WhatsApp با شما تماس بگیرد. برای آگاهی از نحوه پردازش و حفاظت KmerHosting از اطلاعات شخصی شما، ",
+      " ما را ببینید."
+    ],
+    "success": "سپاسگزاریم. شماره پیگیری شما {reference} است. تأییدیه در راه صندوق ایمیل شماست."
+  },
+  "ta": {
+    "consent": [
+      "இந்தப் படிவத்தை அனுப்புவதன் மூலம், பார்ட்னர்ஷிப் வாய்ப்புகள் குறித்து KmerHosting உங்களை மின்னஞ்சல், தொலைபேசி அல்லது WhatsApp மூலம் தொடர்பு கொள்ளலாம் என்பதற்கு ஒப்புதல் அளிக்கிறீர்கள். KmerHosting உங்கள் தனிப்பட்ட தகவலை எவ்வாறு செயலாக்கிப் பாதுகாக்கிறது என்பதை அறிய எங்கள் ",
+      " பக்கத்தைப் பாருங்கள்."
+    ],
+    "success": "நன்றி. உங்கள் குறிப்பு எண் {reference}. உறுதிப்படுத்தல் மின்னஞ்சல் உங்கள் இன்பாக்ஸுக்கு வருகிறது."
+  },
+  "te": {
+    "consent": [
+      "ఈ ఫారమ్‌ను పంపడం ద్వారా, భాగస్వామ్య అవకాశాల గురించి KmerHosting మిమ్మల్ని ఈమెయిల్, ఫోన్ లేదా WhatsApp ద్వారా సంప్రదించవచ్చని మీరు అంగీకరిస్తున్నారు. KmerHosting మీ వ్యక్తిగత సమాచారాన్ని ఎలా ప్రాసెస్ చేస్తుందో, రక్షిస్తుందో తెలుసుకోవడానికి మా ",
+      " చూడండి."
+    ],
+    "success": "ధన్యవాదాలు. మీ రిఫరెన్స్ నంబర్ {reference}. నిర్ధారణ ఈమెయిల్ మీ ఇన్‌బాక్స్‌కు వస్తోంది."
+  },
+  "mr": {
+    "consent": [
+      "हा फॉर्म पाठवून तुम्ही संमती देता की KmerHosting भागीदारीच्या संधींबद्दल तुमच्याशी ईमेल, फोन किंवा WhatsApp द्वारे संपर्क साधू शकते. KmerHosting तुमची वैयक्तिक माहिती कशी प्रक्रिया करते आणि सुरक्षित ठेवते हे जाणून घेण्यासाठी आमचे ",
+      " पहा."
+    ],
+    "success": "धन्यवाद. तुमचा संदर्भ क्रमांक {reference} आहे. पुष्टी करणारा ईमेल तुमच्या इनबॉक्समध्ये येत आहे."
+  },
+  "gu": {
+    "consent": [
+      "આ ફોર્મ મોકલીને તમે સંમતિ આપો છો કે KmerHosting ભાગીદારીની તકો વિશે તમારો ઇમેઇલ, ફોન અથવા WhatsApp દ્વારા સંપર્ક કરી શકે છે. KmerHosting તમારી વ્યક્તિગત માહિતીનું પ્રોસેસિંગ અને સુરક્ષા કેવી રીતે કરે છે તે જાણવા માટે અમારી ",
+      " જુઓ."
+    ],
+    "success": "આભાર. તમારો સંદર્ભ નંબર {reference} છે. પુષ્ટિ ઇમેઇલ તમારા ઇનબોક્સમાં આવી રહ્યો છે."
+  },
+  "pa": {
+    "consent": [
+      "ਇਹ ਫਾਰਮ ਭੇਜ ਕੇ ਤੁਸੀਂ ਸਹਿਮਤੀ ਦਿੰਦੇ ਹੋ ਕਿ KmerHosting ਭਾਈਵਾਲੀ ਦੇ ਮੌਕਿਆਂ ਬਾਰੇ ਤੁਹਾਡੇ ਨਾਲ ਈਮੇਲ, ਫ਼ੋਨ ਜਾਂ WhatsApp ਰਾਹੀਂ ਸੰਪਰਕ ਕਰ ਸਕਦਾ ਹੈ. KmerHosting ਤੁਹਾਡੀ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਨੂੰ ਕਿਵੇਂ ਪ੍ਰੋਸੈਸ ਅਤੇ ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਹੈ, ਇਹ ਜਾਣਨ ਲਈ ਸਾਡੀ ",
+      " ਵੇਖੋ."
+    ],
+    "success": "ਧੰਨਵਾਦ. ਤੁਹਾਡਾ ਹਵਾਲਾ ਨੰਬਰ {reference} ਹੈ. ਪੁਸ਼ਟੀ ਈਮੇਲ ਤੁਹਾਡੇ ਇਨਬਾਕਸ ਵਿੱਚ ਆ ਰਹੀ ਹੈ."
+  }
+}

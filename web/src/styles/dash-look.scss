@@ -1,0 +1,618 @@
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+@use '@carbon/styles/scss/type' as type;
+
+// ---- Dashboard look for kmerhosting.com ------------------------------------------------------
+// The website uses the same layout style as dash.kmerhosting.com and lxc.kmerhosting.com
+// (KmerHosting/dash docs/DESIGN_SYSTEM.md): Carbon React stays the component library, and this
+// layer only sets type, spacing and surfaces. One level of surface: flat panels in the Carbon
+// layer colour (Gray 10 in the light theme) sit on the page background with a single radius,
+// no outlines and no coloured lines. Small productive type, no display headings.
+// Loaded after every other stylesheet (app/layout.tsx), so removing the import restores the
+// previous look.
+
+:root {
+  --kh-page-gutter: #{spacing.$spacing-05};
+  --kh-page-max: 99rem;
+}
+
+@include breakpoint.breakpoint('md') {
+  :root { --kh-page-gutter: #{spacing.$spacing-07}; }
+}
+
+// ---- Type ------------------------------------------------------------------------------------
+// Page title 1.375rem (1.75rem on large screens), section titles 1.25rem, card titles 1rem,
+// body 0.875rem, all weight 600 for headings, as in the dashboard and the LXC panel.
+.page-main h1 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.page-main h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.page-main h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.page-main h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.page-main :is(.cds--tile, .cds--accordion__content, .cds--structured-list) :is(h2, h3) {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.page-main p,
+.page-main li {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+@include breakpoint.breakpoint('lg') {
+  .page-main h1 { font-size: 1.75rem; }
+}
+
+// ---- Page sections ---------------------------------------------------------------------------
+// No full-width rules or tinted bands between sections: the page is one surface and the panels
+// carry the structure.
+.page-main .section,
+.page-main .products-section,
+.page-main .faq-section {
+  padding-block: spacing.$spacing-08;
+  border-block-end: 0;
+  background: transparent;
+}
+
+.page-main .section__title {
+  max-inline-size: 46rem;
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.page-main .section__subtitle {
+  max-inline-size: 44rem;
+  margin-block: spacing.$spacing-03 spacing.$spacing-06;
+  color: var(--cds-text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.page-main :is(.section-label, .eyebrow) {
+  margin-block-end: spacing.$spacing-03;
+  font-size: 0.75rem;
+}
+
+// Heading on the left, its action on the right (wraps under it on phones).
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: spacing.$spacing-03 spacing.$spacing-05;
+  margin-block-end: spacing.$spacing-06;
+
+  .section__subtitle { margin-block-end: 0; }
+}
+
+// ---- Page header -----------------------------------------------------------------------------
+// Breadcrumb, title, one lead line and the actions on the page itself, like the dashboard's page
+// header: no tinted band, no large outlined words, no tilted screenshot.
+.page-main :is(.catalog-detail__hero, .help-center__intro) {
+  padding-block: spacing.$spacing-07 spacing.$spacing-05;
+  border-block-end: 0;
+  background: transparent;
+}
+
+.page-main .catalog-detail__breadcrumb { margin-block-end: spacing.$spacing-05; }
+
+.page-main :is(.catalog-detail__title, .help-center__intro h1) {
+  max-inline-size: 54rem;
+  margin-block-start: spacing.$spacing-03;
+}
+
+.page-main :is(.catalog-detail__subtitle, .help-center__intro h1 + p) {
+  max-inline-size: 46rem;
+  margin-block-start: spacing.$spacing-03;
+  color: var(--cds-text-secondary);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.page-main .hero__actions {
+  gap: spacing.$spacing-03;
+  margin-block-start: spacing.$spacing-06;
+}
+
+// ---- Home hero -------------------------------------------------------------------------------
+// As on lxc.kmerhosting.com: a bold title, one lead line and the domain search bar, centred over
+// the gliding product screens. Not a full screen: the services start right under it.
+.page-main .home-hero {
+  align-items: center;
+  min-block-size: 0;
+  padding-block: spacing.$spacing-12 spacing.$spacing-11;
+  border-block-end: 0;
+}
+
+.home-hero__inner {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  gap: spacing.$spacing-04;
+  inline-size: min(52rem, 100%);
+  text-align: center;
+}
+
+.page-main .home-hero__title {
+  max-inline-size: 44rem;
+  margin: 0;
+  color: var(--cds-text-on-color);
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.page-main .home-hero__lead {
+  max-inline-size: 36rem;
+  margin: 0 0 spacing.$spacing-04;
+  color: var(--cds-text-on-color);
+  font-size: 1rem;
+}
+
+.home-hero__inner .hero-search {
+  inline-size: 100%;
+  text-align: start;
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .page-main .home-hero { padding-block: spacing.$spacing-10 spacing.$spacing-09; }
+}
+
+// ---- Panels and cards -------------------------------------------------------------------------
+// Every Carbon Tile is a flat panel: layer colour, 1rem radius, no outline. Clickable cards only
+// change colour on hover.
+.page-main .cds--tile {
+  border: 0;
+  border-radius: var(--kh-radius-lg);
+  background: var(--cds-layer-01);
+  box-shadow: none;
+}
+
+.page-main a:hover > .cds--tile,
+.page-main .cds--tile--clickable:hover {
+  background: var(--cds-layer-hover-01);
+}
+
+// Cards inside a panel are one step lighter instead of outlined.
+.page-main .cds--tile .cds--tile {
+  border-radius: var(--kh-radius);
+  background: var(--cds-layer-02);
+}
+
+.page-main .cds--structured-list { margin-block-end: 0; }
+
+// ---- Services --------------------------------------------------------------------------------
+.page-main .service-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: spacing.$spacing-04;
+}
+
+.page-main .service-tile {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  align-items: start;
+  gap: spacing.$spacing-02 spacing.$spacing-04;
+  min-block-size: 0;
+  padding: spacing.$spacing-05;
+}
+
+.page-main .service-tile__visual {
+  // The logo or icon stands on its own: no box, ring or tint around it.
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  min-block-size: 0;
+  margin-block-start: 0.125rem;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.page-main .service-tile__logo {
+  inline-size: 1.5rem;
+  max-inline-size: 1.5rem;
+  block-size: 1.5rem;
+  object-position: center;
+}
+
+.page-main .service-tile h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.page-main .service-tile p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-block-start: spacing.$spacing-02;
+  color: var(--cds-text-secondary);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.page-main .service-tile > .cds--tag {
+  grid-column: 2;
+  justify-self: start;
+  margin: 0;
+}
+
+// ---- Product screens -------------------------------------------------------------------------
+.product-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: spacing.$spacing-05;
+  inline-size: 100%;
+  max-inline-size: var(--kh-page-max);
+  margin-inline: auto;
+  padding-inline: var(--kh-page-gutter);
+}
+
+.product-gallery .product-shot {
+  border: 0;
+  border-radius: var(--kh-radius-lg);
+  box-shadow: none;
+}
+
+.product-shot__bar i { flex: none; }
+
+@include breakpoint.breakpoint-down(lg) {
+  .product-gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .product-gallery__grid { grid-template-columns: minmax(0, 1fr); }
+  .product-gallery__grid > :nth-child(n + 4) { display: none; }
+}
+
+// ---- Pricing ---------------------------------------------------------------------------------
+.page-main .pricing-switcher { margin-block: spacing.$spacing-03 spacing.$spacing-05; }
+
+.page-main .price-group { margin-block-start: spacing.$spacing-08; }
+
+.page-main .price-group__intro {
+  align-items: center;
+  padding-block-end: 0;
+  border-block-end: 0;
+}
+
+.page-main .price-group__intro h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.page-main .pricing-note {
+  margin-block-start: spacing.$spacing-03;
+  font-size: 0.8125rem;
+}
+
+.page-main .pricing-grid {
+  gap: spacing.$spacing-04;
+  margin-block-start: spacing.$spacing-05;
+}
+
+.page-main .pricing-card {
+  min-block-size: 0;
+  padding: spacing.$spacing-05;
+}
+
+.page-main .pricing-card :is(h3, h4) {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.page-main .pricing-card strong {
+  margin-block-start: spacing.$spacing-04;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.page-main .pricing-card small {
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.page-main .pricing-card p {
+  margin-block: spacing.$spacing-03 spacing.$spacing-05;
+  font-size: 0.8125rem;
+}
+
+.page-main .pricing-card__features li {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+// ---- Accordions (FAQ, features) ----------------------------------------------------------------
+.page-main .cds--accordion__title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.page-main .cds--accordion__content p { font-size: 0.875rem; }
+
+// ---- Closing call to action --------------------------------------------------------------------
+// A flat rounded panel inside the page width instead of a dark full-width band.
+.page-main .cta-section {
+  max-inline-size: calc(var(--kh-page-max) - 2 * var(--kh-page-gutter));
+  margin: spacing.$spacing-05 var(--kh-page-gutter) spacing.$spacing-09;
+  padding-block: spacing.$spacing-08;
+  border-radius: var(--kh-radius-lg);
+  background: var(--cds-layer-01);
+  color: var(--cds-text-primary);
+}
+
+@include breakpoint.breakpoint('max') {
+  .page-main .cta-section { margin-inline: auto; }
+}
+
+.page-main .cta-section h2 {
+  max-inline-size: 40rem;
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.page-main .cta-section p {
+  max-inline-size: 40rem;
+  margin-block-start: spacing.$spacing-03;
+  color: var(--cds-text-secondary);
+  font-size: 0.875rem;
+}
+
+.page-main .cta-section .hero__actions { margin-block-start: spacing.$spacing-06; }
+
+// ---- Strips under the content ------------------------------------------------------------------
+.page-main :is(.payment-methods, .trust-standards) {
+  border-block-start: 0;
+  background: transparent;
+}
+
+.page-main .payment-methods__title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+// ---- Domain search -----------------------------------------------------------------------------
+// Skeleton rows while the registrar answers: fixed columns, so the bars have room to show.
+.domain-search__list--loading .domain-search__row {
+  grid-template-columns: minmax(0, 1fr) 6rem 7rem 7rem;
+}
+
+.domain-search__list--loading .cds--skeleton__text { margin: 0; }
+
+@include breakpoint.breakpoint-down(md) {
+  .domain-search__list--loading .domain-search__row { grid-template-columns: minmax(0, 1fr) 6rem; }
+  .domain-search__list--loading .domain-search__row > :nth-child(n + 3) { display: none; }
+}
+
+// ---- Header ------------------------------------------------------------------------------------
+// Navigation links read as the dashboard's: small, regular weight, with a rounded hover area.
+.site-header .cds--header__menu-item {
+  font-size: 0.875rem;
+}
+
+// ---- Footer ------------------------------------------------------------------------------------
+.site-footer :is(.site-footer__group-title, .site-footer__group-list li) { font-size: 0.875rem; }
+
+// ---- Fields ------------------------------------------------------------------------------------
+// Like the dashboard's sign-in fields: the page colour inside a thin full outline (smooth-ui.scss
+// draws the outline and the focus ring), instead of Carbon's grey filled field.
+:is(
+  .cds--text-input,
+  .cds--password-input,
+  .cds--text-area,
+  .cds--select-input,
+  .cds--search-input,
+  .cds--number input[type='number'],
+  .cds--list-box
+) {
+  background-color: var(--cds-background);
+}
+
+:is(.cds--text-input, .cds--password-input, .cds--text-area, .cds--select-input, .cds--search-input, .cds--list-box):hover {
+  background-color: var(--cds-background);
+}
+
+:is(.cds--search-close, .cds--list-box__field) { background-color: transparent; }
+
+// ---- Rounded hover areas -----------------------------------------------------------------------
+// Same as the dashboard: ghost and icon buttons, links and menu items highlight inside a rounded
+// shape, and header actions are round.
+:is(.cds--overflow-menu, .cds--overflow-menu__trigger, .cds--btn--icon-only, .cds--btn--ghost) {
+  border-radius: var(--kh-radius-sm);
+}
+
+.site-header :is(.cds--header__action, .cds--header__menu-trigger),
+.site-header :is(.cds--header__action, .cds--header__menu-trigger)::before,
+.site-header :is(.cds--header__action, .cds--header__menu-trigger)::after {
+  border-radius: 999px;
+}
+
+.cds--overflow-menu-options { padding: 0.25rem; }
+
+:is(.cds--overflow-menu-options__option, .cds--overflow-menu-options__btn) { border-radius: var(--kh-radius-sm); }
+
+// ---- Focus ring: keyboard only ---------------------------------------------------------------
+// Carbon paints its focus ring on :focus, so it stays after a mouse click. Remove it unless the
+// browser says the focus came from the keyboard (:focus-visible keeps the ring).
+a.cds--header__menu-item:focus:not(:focus-visible),
+.cds--header__menu-title[role='menuitem']:focus:not(:focus-visible) {
+  border-color: transparent;
+  outline: none;
+  box-shadow: none;
+}
+
+.cds--header__action:focus:not(:focus-visible),
+a.cds--header__name:focus:not(:focus-visible),
+.cds--header__menu-trigger:focus:not(:focus-visible),
+.cds--side-nav__link:focus:not(:focus-visible),
+.cds--side-nav__submenu:focus:not(:focus-visible),
+.cds--tile--clickable:focus:not(:focus-visible),
+.cds--overflow-menu:focus:not(:focus-visible),
+.cds--link:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
+}
+
+.cds--header__action:focus:not(:focus-visible),
+.cds--header__menu-trigger:focus:not(:focus-visible),
+a.cds--header__name:focus:not(:focus-visible) {
+  border-color: transparent;
+}
+
+.cds--btn:focus:not(:focus-visible) { outline: none; }
+
+.cds--btn--primary:focus:not(:focus-visible) {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.cds--btn--secondary:focus:not(:focus-visible) {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.cds--btn--danger:focus:not(:focus-visible),
+.cds--btn--danger--primary:focus:not(:focus-visible) {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.cds--btn--ghost:focus:not(:focus-visible),
+.cds--btn--danger--ghost:focus:not(:focus-visible),
+.cds--btn--icon-only:focus:not(:focus-visible) {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.cds--btn--tertiary:focus:not(:focus-visible) {
+  border-color: var(--cds-button-tertiary);
+  box-shadow: none;
+}
+
+.cds--btn--tertiary:focus:not(:focus-visible):not(:hover):not(:active) {
+  background-color: transparent;
+  color: var(--cds-button-tertiary);
+}
+
+// ---- Buttons: white label on hover and active (dark theme tertiary was black) ----------------
+.cds--btn--tertiary:is(:hover, :active),
+a.cds--btn--tertiary:is(:hover, :active) {
+  color: var(--cds-text-on-color);
+}
+
+.cds--btn--tertiary:is(:hover, :active) .cds--btn__icon path,
+.cds--btn--tertiary:is(:hover, :active) .cds--btn__icon,
+.cds--btn--tertiary:is(:hover, :active) svg {
+  fill: var(--cds-text-on-color);
+}
+
+// ---- Clickable cards: light background change only -------------------------------------------
+.compact-links__item {
+  border-radius: var(--kh-radius-sm);
+  transition: background-color 150ms ease;
+}
+
+.compact-links__item:hover { background: var(--cds-layer-hover-01); }
+
+// ---- Card links never underline, not even while clicking (Carbon's link :active rule adds one) ----
+:is(.services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile),
+:is(.services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile):is(:hover, :focus, :active, :visited) {
+  text-decoration: none !important;
+}
+:is(.services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile) * {
+  text-decoration: none !important;
+}
+
+// ---- Breadcrumb: Home first, plain muted links separated by chevrons (as in the dashboards) ----
+.page-breadcrumb .cds--breadcrumb-item { margin-inline-end: 0; font-size: 0.8125rem; }
+
+.page-breadcrumb .cds--breadcrumb-item::after {
+  display: inline-block;
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  margin-inline: 0.375rem;
+  background-color: var(--cds-text-helper);
+  content: '';
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6 3l5 5-5 5' fill='none' stroke='black' stroke-width='1.6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.page-breadcrumb .cds--breadcrumb-item:last-child::after { display: none; }
+[dir='rtl'] .page-breadcrumb .cds--breadcrumb-item::after { transform: scaleX(-1); }
+.page-breadcrumb .cds--breadcrumb-item .cds--link { color: var(--cds-text-secondary); text-decoration: none; }
+.page-breadcrumb .cds--breadcrumb-item .cds--link:hover { color: var(--cds-text-primary); text-decoration: none; }
+.page-breadcrumb .cds--breadcrumb-item--current .cds--link { color: var(--cds-text-primary); }
+
+// ---- Service pages: plain check lists under their heading, on the same left edge ----
+.catalog-checklist {
+  display: grid;
+  gap: spacing.$spacing-04 spacing.$spacing-07;
+  margin: spacing.$spacing-06 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.catalog-checklist--benefits {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  font-weight: 600;
+}
+
+.catalog-checklist__item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: spacing.$spacing-03;
+  color: var(--cds-text-primary);
+}
+
+.catalog-checklist__icon {
+  margin-block-start: 0.125rem;
+  color: var(--cds-support-success);
+  fill: currentColor;
+}
+
+.catalog-features__groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: spacing.$spacing-09 spacing.$spacing-08;
+  margin-block-start: spacing.$spacing-07;
+}
+
+.catalog-features__group .catalog-checklist { margin-block-start: spacing.$spacing-05; }
+
+.page-main .catalog-features__group-title {
+  margin: 0;
+  padding-block-end: spacing.$spacing-03;
+  border-block-end: 1px solid var(--cds-border-subtle-01);
+  @include type.type-style('heading-02');
+}

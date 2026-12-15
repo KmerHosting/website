@@ -1,0 +1,33 @@
+@use 'sass:math';
+
+// ---- Density: the website at 90 %, like the dashboard's public screens ----------------------
+// Same rule as KmerHosting/dash src/app/dash-density.scss: from 672 px wide the whole site is
+// drawn as if the browser zoom were 90 %. Carbon and our layers size almost everything in rem,
+// so lowering the root font size scales text, spacing, buttons, fields and panels together.
+// Phones stay at 100 % (readability, and iOS zooms into fields under 16 px).
+//
+// Active only with <html data-density="compact"> (app/layout.tsx).
+// Rollback: remove that attribute; this file then has no effect.
+
+$scale: 90%;
+
+@media (min-width: 42rem) {
+  :root[data-density='compact'] {
+    font-size: $scale;
+  }
+
+  // Icons and images get their size from width/height attributes in px (Carbon `size={20}`),
+  // which the root font size does not reach. Give them the same size in rem so they follow.
+  // :where() keeps specificity at 0, so any rule that sizes an icon still wins.
+  @each $px in (12, 14, 16, 18, 20, 24, 28, 32, 40, 48, 64, 72) {
+    :where(:root[data-density='compact'] :is(svg, img)[width='#{$px}'][height='#{$px}']) {
+      inline-size: #{math.div($px, 16)}rem;
+      block-size: #{math.div($px, 16)}rem;
+    }
+  }
+}
+
+// Carbon's letter spacing is in px (0.16 to 0.32 px): the dashboard drops it everywhere.
+:root[data-density='compact'] body *:not(.site-footer__mark) {
+  letter-spacing: 0 !important;
+}

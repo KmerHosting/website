@@ -1,0 +1,72 @@
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+
+// Language suggestion card (components/language-suggestion.tsx): bottom start corner, so it does
+// not cover the campaign banner at the top or the chat button at the bottom end.
+.language-suggestion {
+  position: fixed;
+  z-index: 8000;
+  inset-block-end: spacing.$spacing-05;
+  inset-inline-start: spacing.$spacing-05;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: spacing.$spacing-03 spacing.$spacing-04;
+  inline-size: min(24rem, calc(100vw - #{spacing.$spacing-09}));
+  padding: spacing.$spacing-04 spacing.$spacing-03 spacing.$spacing-04 spacing.$spacing-05;
+  border-radius: var(--kh-radius-lg, 1rem);
+  background: color-mix(in srgb, var(--cds-layer-01) 88%, transparent);
+  box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 18%);
+  -webkit-backdrop-filter: blur(1.25rem) saturate(1.5);
+  backdrop-filter: blur(1.25rem) saturate(1.5);
+}
+
+.language-suggestion__intro {
+  grid-column: 1;
+  align-self: center;
+  margin: 0;
+  color: var(--cds-text-secondary);
+  @include type.type-style('body-compact-01');
+}
+
+.language-suggestion__close {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.language-suggestion__list {
+  display: flex;
+  flex-wrap: wrap;
+  grid-column: 1 / -1;
+  gap: spacing.$spacing-03;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.language-suggestion__option {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing.$spacing-03;
+  padding: spacing.$spacing-02 spacing.$spacing-04 spacing.$spacing-02 spacing.$spacing-03;
+  border-radius: 999px;
+  background: var(--cds-layer-02);
+  color: var(--cds-text-primary);
+  text-decoration: none;
+  @include type.type-style('body-compact-01');
+
+  &:hover { background: var(--cds-layer-hover-02); }
+
+  &:focus-visible {
+    outline: 2px solid var(--cds-focus);
+    outline-offset: 1px;
+  }
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .language-suggestion {
+    inset-inline: spacing.$spacing-03;
+    inset-block-end: spacing.$spacing-03;
+    inline-size: auto;
+  }
+}

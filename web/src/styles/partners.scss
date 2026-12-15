@@ -1,0 +1,268 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+
+// kmerhosting.com/partners and /partners/apply
+
+.partners-card {
+  display: grid;
+  align-content: start;
+  gap: spacing.$spacing-04;
+  block-size: 100%;
+  min-block-size: 15rem;
+  margin-block-end: spacing.$spacing-05;
+  padding: spacing.$spacing-06;
+  border-radius: 0.75rem;
+
+  h3 { @include type.type-style('heading-03'); margin: 0; }
+  p { margin: 0; color: var(--cds-text-secondary); @include type.type-style('body-01'); }
+}
+
+.partners-card__icon { fill: var(--cds-link-primary); }
+.partners-card__fit { color: var(--cds-text-primary) !important; font-weight: 600; }
+
+.partners-tiers,
+.partners-vps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: spacing.$spacing-05;
+}
+
+.partners-tier {
+  display: grid;
+  align-content: start;
+  gap: spacing.$spacing-04;
+  padding: spacing.$spacing-06;
+  border: 1px solid var(--cds-border-subtle-01);
+  border-radius: 0.75rem;
+
+  h3 { @include type.type-style('heading-03'); margin: 0; }
+
+  ul { display: grid; gap: spacing.$spacing-03; margin: spacing.$spacing-03 0 0; padding: 0; list-style: none; }
+  li { display: flex; align-items: flex-start; gap: spacing.$spacing-03; @include type.type-style('body-01'); }
+  li svg { flex: none; margin-block-start: 0.2rem; fill: var(--cds-support-success); }
+}
+
+.partners-card h3 a {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing.$spacing-02;
+  color: inherit;
+  text-decoration: none;
+}
+
+.partners-card h3 a:hover { color: var(--cds-link-primary); }
+
+.partners-subtitle { margin: spacing.$spacing-07 0 0; @include type.type-style('heading-03'); }
+
+.partners-tier__value {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: spacing.$spacing-03;
+  margin: 0;
+
+  strong { @include type.type-style('fluid-heading-05', true); color: var(--cds-link-primary); }
+  span { color: var(--cds-text-secondary); }
+}
+
+.partners-tier__unlock { margin: 0; @include type.type-style('label-02'); color: var(--cds-text-secondary); }
+.partners-note { margin: spacing.$spacing-06 0 0; max-inline-size: 48rem; color: var(--cds-text-secondary); @include type.type-style('body-01'); }
+
+.partners-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: spacing.$spacing-05;
+  margin: spacing.$spacing-07 0 0;
+  padding: 0;
+  list-style: none;
+
+  li { display: grid; align-content: start; gap: spacing.$spacing-03; }
+  strong { @include type.type-style('heading-02'); }
+  span:last-child { color: var(--cds-text-secondary); @include type.type-style('body-01'); }
+}
+
+.partners-steps__number {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border-radius: 50%;
+  background: var(--cds-link-primary);
+  color: var(--cds-text-on-color);
+  font-weight: 600;
+}
+
+.partners-cta { background: var(--cds-layer-01); }
+
+// Application form
+.partners-apply__hero { padding-block: spacing.$spacing-10 spacing.$spacing-07; }
+.partners-apply__hero .eyebrow a { color: var(--cds-link-primary); text-decoration: none; }
+.partners-apply__section { padding-block-start: spacing.$spacing-07; }
+
+.partners-apply__form { display: grid; gap: spacing.$spacing-08; }
+
+.partners-apply__group {
+  display: grid;
+  gap: spacing.$spacing-06;
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  > legend { margin-block-end: spacing.$spacing-05; @include type.type-style('heading-03'); }
+}
+
+.partners-apply__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: spacing.$spacing-06 spacing.$spacing-05;
+}
+
+.partners-apply__services {
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  > legend { margin-block-end: spacing.$spacing-04; }
+}
+
+.partners-apply__checks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: spacing.$spacing-03 spacing.$spacing-05;
+}
+
+.partners-apply__error { margin: spacing.$spacing-03 0 0; color: var(--cds-text-error); @include type.type-style('helper-text-01'); }
+
+.partners-apply__submit {
+  display: grid;
+  justify-items: start;
+  gap: spacing.$spacing-05;
+  padding-block-start: spacing.$spacing-06;
+  border-block-start: 1px solid var(--cds-border-subtle-01);
+
+  .cds--inline-notification { max-inline-size: 100%; }
+}
+
+.partners-apply__consent { max-inline-size: 44rem; margin: 0; color: var(--cds-text-secondary); @include type.type-style('helper-text-02'); }
+
+.partners-apply__trap { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.partners-apply__aside {
+  position: sticky;
+  inset-block-start: spacing.$spacing-10;
+  display: grid;
+  gap: spacing.$spacing-06;
+  padding: spacing.$spacing-06;
+  border-radius: 0.75rem;
+  background: var(--cds-layer-01);
+
+  strong { @include type.type-style('heading-02'); }
+  p { margin: spacing.$spacing-02 0 0; color: var(--cds-text-secondary); @include type.type-style('body-01'); }
+}
+
+.partners-apply__done {
+  display: grid;
+  justify-items: start;
+  gap: spacing.$spacing-05;
+  padding: spacing.$spacing-07;
+  border-radius: 0.75rem;
+
+  h2 { margin: 0; @include type.type-style('heading-04'); }
+  p { margin: 0; }
+}
+
+.partners-apply__done-icon { fill: var(--cds-support-success); }
+
+@include breakpoint.breakpoint-down(lg) {
+  .partners-tiers,
+  .partners-vps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .partners-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  // Under the form on smaller screens: clearly separated from the consent text.
+  .partners-apply__aside { position: static; margin-block-start: spacing.$spacing-09; }
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .partners-apply__grid,
+  .partners-apply__checks { grid-template-columns: minmax(0, 1fr); }
+  .partners-tiers,
+  .partners-vps,
+  .partners-steps { grid-template-columns: minmax(0, 1fr); }
+}
+
+// Cards on the grey sections stand out on the page background.
+.products-section .partners-card { background: var(--cds-background); }
+
+// kmerhosting.com/referral and /affiliates
+.program-hint { margin: spacing.$spacing-04 0 0; max-inline-size: 36rem; color: var(--cds-text-secondary); @include type.type-style('helper-text-02'); }
+
+.program-numbers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: spacing.$spacing-05;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    gap: spacing.$spacing-03;
+    padding: spacing.$spacing-06;
+    border: 1px solid var(--cds-border-subtle-01);
+    border-radius: 0.75rem;
+    background: var(--cds-layer-01);
+  }
+
+  strong { @include type.type-style('fluid-heading-05', true); color: var(--cds-link-primary); }
+  span { color: var(--cds-text-secondary); @include type.type-style('body-01'); }
+}
+
+.program-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.program-rules {
+  display: grid;
+  gap: spacing.$spacing-04;
+  margin: spacing.$spacing-06 0 0;
+  padding: 0;
+  list-style: none;
+
+  li { display: flex; align-items: flex-start; gap: spacing.$spacing-03; @include type.type-style('body-02'); }
+  svg { flex: none; margin-block-start: 0.25rem; fill: var(--cds-support-success); }
+}
+
+.program-partners { margin-block-start: spacing.$spacing-07; min-block-size: auto; }
+.program-partners .cds--btn { justify-self: start; }
+
+@include breakpoint.breakpoint-down(lg) {
+  .program-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .program-numbers,
+  .program-steps { grid-template-columns: minmax(0, 1fr); }
+}
+
+// Referral vs Affiliate vs Partners comparison on /affiliates
+.program-compare {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: spacing.$spacing-05;
+  margin-block-start: spacing.$spacing-06;
+}
+
+.program-compare__card { display: grid; align-content: start; gap: spacing.$spacing-04; min-block-size: auto; }
+.program-compare__card .cds--btn { justify-self: start; }
+
+@include breakpoint.breakpoint-down(lg) {
+  .program-compare { grid-template-columns: minmax(0, 1fr); }
+}
+
+.product-waitlist {
+  display: grid;
+  gap: 1rem;
+  max-inline-size: 28rem;
+  margin-block: 1.5rem;
+}
+.product-waitlist__title { margin: 0; }
+.product-waitlist__intro { margin: 0; }

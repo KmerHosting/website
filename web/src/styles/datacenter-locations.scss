@@ -1,0 +1,157 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+@use '@carbon/styles/scss/motion' as motion;
+
+// Dotted world map card with a numbered marker per region and the regions listed beneath it.
+.datacenter-locations {
+  background: var(--cds-background);
+}
+
+// ---- World map card ----------------------------------------------------------------------
+.datacenter-map {
+  display: grid;
+  gap: spacing.$spacing-06;
+  padding: spacing.$spacing-06;
+}
+
+.datacenter-map__svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.datacenter-map__land {
+  fill: none;
+  stroke: var(--cds-border-strong-01);
+  stroke-width: 5;
+  stroke-linecap: round;
+  opacity: 0.55;
+}
+
+.datacenter-map__marker {
+  cursor: default;
+}
+
+.datacenter-map__dot {
+  fill: var(--cds-interactive);
+  stroke: var(--cds-layer-01);
+  stroke-width: 4;
+  transition: fill motion.$duration-fast-02 motion.motion(standard, productive);
+}
+
+.datacenter-map__pulse {
+  fill: var(--cds-interactive);
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: kh-map-pulse 3200ms ease-out infinite;
+}
+
+.datacenter-map__marker:nth-child(odd) .datacenter-map__pulse { animation-delay: 900ms; }
+.datacenter-map__marker:nth-child(3n) .datacenter-map__pulse { animation-delay: 1700ms; }
+
+.datacenter-map__marker[data-active='true'] .datacenter-map__dot { fill: var(--cds-support-success); }
+.datacenter-map__marker[data-active='true'] .datacenter-map__pulse { fill: var(--cds-support-success); }
+
+.datacenter-map__number {
+  font-size: 22px;
+  font-weight: 600;
+  fill: var(--cds-text-on-color);
+  pointer-events: none;
+}
+
+@keyframes kh-map-pulse {
+  0% { opacity: 0.45; transform: scale(1); }
+  70%, 100% { opacity: 0; transform: scale(2.8); }
+}
+
+// ---- Region list under the map ---------------------------------------------------------------
+.datacenter-locations__regions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: spacing.$spacing-06;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.datacenter-locations__region {
+  display: grid;
+  align-content: start;
+  gap: spacing.$spacing-04;
+  padding-block-start: spacing.$spacing-04;
+  border-block-start: 1px solid var(--cds-border-subtle-01);
+}
+
+.datacenter-locations__region-name {
+  @include type.type-style('label-02');
+  color: var(--cds-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.datacenter-locations__places {
+  display: grid;
+  gap: spacing.$spacing-03;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.datacenter-locations__place {
+  @include type.type-style('body-compact-02');
+  display: flex;
+  align-items: center;
+  gap: spacing.$spacing-03;
+}
+
+.datacenter-locations__place[data-active='true'] .datacenter-locations__number {
+  background: var(--cds-support-success);
+}
+
+.datacenter-locations__number {
+  @include type.type-style('label-01');
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  border-radius: 50%;
+  background: var(--cds-interactive);
+  color: var(--cds-text-on-color);
+  font-weight: 600;
+  transition: background-color motion.$duration-fast-02 motion.motion(standard, productive);
+}
+
+.datacenter-locations__flag {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.datacenter-locations__brands {
+  display: flex;
+  align-items: center;
+  margin-block-start: spacing.$spacing-07;
+  opacity: 0.85;
+}
+
+.datacenter-locations__brands img {
+  display: block;
+  inline-size: min(100%, 22rem);
+  aspect-ratio: 6 / 1;
+  block-size: auto;
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .datacenter-map { padding: spacing.$spacing-05; }
+  .datacenter-map__number { display: none; }
+  .datacenter-locations__regions { grid-template-columns: 1fr; gap: spacing.$spacing-05; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .datacenter-map__pulse { animation: none; }
+}
+
+

@@ -1,0 +1,140 @@
+{
+  "es": {
+    "availabilitySupport": "Disponibilidad y soporte",
+    "infrastructureBody": "Descubre qué responsabilidades corresponden a KmerHosting y cuáles dependen de registradores, plataformas o proveedores de infraestructura.",
+    "slaBody": "Consulta la posición predeterminada sobre disponibilidad, las reglas de mantenimiento y cuándo se aplica un SLA específico del servicio.",
+    "supportBody": "Consulta los canales de soporte disponibles y los compromisos de respuesta que KmerHosting publica realmente."
+  },
+  "pt": {
+    "availabilitySupport": "Disponibilidade e suporte",
+    "infrastructureBody": "Veja que responsabilidades pertencem à KmerHosting e quais dependem de registadores, plataformas ou fornecedores de infraestrutura.",
+    "slaBody": "Consulte a posição predefinida de disponibilidade, as regras de manutenção e quando se aplica um SLA específico do serviço.",
+    "supportBody": "Veja os canais de suporte disponíveis e os compromissos de resposta que a KmerHosting realmente publica."
+  },
+  "de": {
+    "availabilitySupport": "Verfügbarkeit und Support",
+    "infrastructureBody": "Sehen Sie, welche Verantwortlichkeiten bei KmerHosting liegen und welche von Registraren, Plattformen oder Infrastrukturanbietern abhängen.",
+    "slaBody": "Lesen Sie die Standardposition zur Verfügbarkeit, die Wartungsregeln und wann ein dienstspezifisches SLA gilt.",
+    "supportBody": "Sehen Sie die verfügbaren Supportkanäle und die Reaktionszusagen, die KmerHosting tatsächlich veröffentlicht."
+  },
+  "zh-Hans": {
+    "availabilitySupport": "可用性与支持",
+    "infrastructureBody": "了解哪些责任属于 KmerHosting，哪些取决于注册商、平台或基础设施供应商。",
+    "slaBody": "查看默认的可用性立场、维护规则，以及何时适用服务专属 SLA。",
+    "supportBody": "查看可用的支持渠道以及 KmerHosting 实际公布的响应承诺。"
+  },
+  "ar": {
+    "availabilitySupport": "التوفر والدعم",
+    "infrastructureBody": "اعرف المسؤوليات التي تقع على KmerHosting وتلك التي تعتمد على مسجلي النطاقات أو المنصات أو مزوّدي البنية التحتية.",
+    "slaBody": "راجع الموقف الافتراضي من التوفر وقواعد الصيانة ومتى تنطبق اتفاقية مستوى خدمة خاصة بالخدمة.",
+    "supportBody": "اطلع على قنوات الدعم المتاحة والتزامات الاستجابة التي تنشرها KmerHosting فعلًا."
+  },
+  "hi": {
+    "availabilitySupport": "उपलब्धता और सहायता",
+    "infrastructureBody": "देखें कौन-सी ज़िम्मेदारियाँ KmerHosting की हैं और कौन-सी रजिस्ट्रार, प्लेटफ़ॉर्म या इन्फ्रास्ट्रक्चर प्रदाताओं पर निर्भर हैं।",
+    "slaBody": "डिफ़ॉल्ट उपलब्धता स्थिति, रखरखाव के नियम और सेवा-विशिष्ट SLA कब लागू होता है, देखें।",
+    "supportBody": "उपलब्ध सहायता चैनल और KmerHosting द्वारा वास्तव में प्रकाशित प्रतिक्रिया प्रतिबद्धताएँ देखें।"
+  },
+  "bn": {
+    "availabilitySupport": "প্রাপ্যতা ও সহায়তা",
+    "infrastructureBody": "দেখুন কোন দায়িত্ব KmerHosting-এর এবং কোনগুলো রেজিস্ট্রার, প্ল্যাটফর্ম বা অবকাঠামো প্রদানকারীর ওপর নির্ভর করে।",
+    "slaBody": "ডিফল্ট প্রাপ্যতার অবস্থান, রক্ষণাবেক্ষণের নিয়ম এবং কখন পরিষেবা-নির্দিষ্ট SLA প্রযোজ্য তা দেখুন।",
+    "supportBody": "উপলভ্য সহায়তা চ্যানেল এবং KmerHosting প্রকৃতপক্ষে যে সাড়া দেওয়ার প্রতিশ্রুতি প্রকাশ করে তা দেখুন।"
+  },
+  "id": {
+    "availabilitySupport": "Ketersediaan dan dukungan",
+    "infrastructureBody": "Lihat tanggung jawab mana yang milik KmerHosting dan mana yang bergantung pada registrar, platform, atau penyedia infrastruktur.",
+    "slaBody": "Tinjau posisi default ketersediaan, aturan pemeliharaan, dan kapan SLA khusus layanan berlaku.",
+    "supportBody": "Lihat saluran dukungan yang tersedia dan komitmen respons yang benar-benar dipublikasikan KmerHosting."
+  },
+  "ja": {
+    "availabilitySupport": "稼働率とサポート",
+    "infrastructureBody": "どの責任が KmerHosting にあり、どれがレジストラ、プラットフォーム、インフラ事業者に依存するかをご確認ください。",
+    "slaBody": "稼働率に関する標準の考え方、メンテナンスのルール、サービス固有の SLA が適用される場合をご確認ください。",
+    "supportBody": "利用できるサポート窓口と、KmerHosting が実際に公表している対応の約束をご確認ください。"
+  },
+  "ru": {
+    "availabilitySupport": "Доступность и поддержка",
+    "infrastructureBody": "Узнайте, за что отвечает KmerHosting, а что зависит от регистраторов, платформ или поставщиков инфраструктуры.",
+    "slaBody": "Ознакомьтесь с позицией по доступности по умолчанию, правилами обслуживания и случаями, когда действует SLA конкретного сервиса.",
+    "supportBody": "Посмотрите доступные каналы поддержки и обязательства по времени ответа, которые KmerHosting действительно публикует."
+  },
+  "it": {
+    "availabilitySupport": "Disponibilità e assistenza",
+    "infrastructureBody": "Scopri quali responsabilità spettano a KmerHosting e quali dipendono da registrar, piattaforme o fornitori di infrastruttura.",
+    "slaBody": "Consulta la posizione predefinita sulla disponibilità, le regole di manutenzione e quando si applica uno SLA specifico del servizio.",
+    "supportBody": "Scopri i canali di assistenza disponibili e gli impegni di risposta che KmerHosting pubblica effettivamente."
+  },
+  "ko": {
+    "availabilitySupport": "가용성 및 지원",
+    "infrastructureBody": "어떤 책임이 KmerHosting에 있고 어떤 책임이 등록 대행자, 플랫폼 또는 인프라 공급업체에 달려 있는지 확인하세요.",
+    "slaBody": "기본 가용성 입장, 점검 규칙, 서비스별 SLA가 적용되는 경우를 확인하세요.",
+    "supportBody": "이용 가능한 지원 채널과 KmerHosting이 실제로 공개하는 응답 약속을 확인하세요."
+  },
+  "tr": {
+    "availabilitySupport": "Erişilebilirlik ve destek",
+    "infrastructureBody": "Hangi sorumlulukların KmerHosting'e ait olduğunu, hangilerinin kayıt kuruluşlarına, platformlara veya altyapı sağlayıcılarına bağlı olduğunu görün.",
+    "slaBody": "Varsayılan erişilebilirlik tutumunu, bakım kurallarını ve hizmete özel bir SLA'nın ne zaman geçerli olduğunu inceleyin.",
+    "supportBody": "Mevcut destek kanallarını ve KmerHosting'in gerçekten yayımladığı yanıt taahhütlerini görün."
+  },
+  "vi": {
+    "availabilitySupport": "Mức độ sẵn sàng và hỗ trợ",
+    "infrastructureBody": "Xem trách nhiệm nào thuộc về KmerHosting và trách nhiệm nào phụ thuộc vào nhà đăng ký, nền tảng hoặc nhà cung cấp hạ tầng.",
+    "slaBody": "Xem quan điểm mặc định về mức độ sẵn sàng, quy tắc bảo trì và khi nào áp dụng SLA riêng của dịch vụ.",
+    "supportBody": "Xem các kênh hỗ trợ hiện có và cam kết phản hồi mà KmerHosting thực sự công bố."
+  },
+  "ur": {
+    "availabilitySupport": "دستیابی اور سپورٹ",
+    "infrastructureBody": "دیکھیں کون سی ذمہ داریاں KmerHosting کی ہیں اور کون سی رجسٹرارز، پلیٹ فارمز یا انفراسٹرکچر فراہم کنندگان پر منحصر ہیں۔",
+    "slaBody": "دستیابی کا ڈیفالٹ مؤقف، مینٹیننس کے قواعد اور سروس سے متعلق SLA کب لاگو ہوتا ہے، دیکھیں۔",
+    "supportBody": "دستیاب سپورٹ چینلز اور وہ جوابی وعدے دیکھیں جو KmerHosting واقعی شائع کرتا ہے۔"
+  },
+  "nl": {
+    "availabilitySupport": "Beschikbaarheid en ondersteuning",
+    "infrastructureBody": "Zie welke verantwoordelijkheden bij KmerHosting liggen en welke afhangen van registrars, platforms of infrastructuurleveranciers.",
+    "slaBody": "Bekijk het standaardstandpunt over beschikbaarheid, de onderhoudsregels en wanneer een dienstspecifieke SLA geldt.",
+    "supportBody": "Bekijk de beschikbare ondersteuningskanalen en de reactietoezeggingen die KmerHosting daadwerkelijk publiceert."
+  },
+  "pl": {
+    "availabilitySupport": "Dostępność i wsparcie",
+    "infrastructureBody": "Zobacz, za co odpowiada KmerHosting, a co zależy od rejestratorów, platform lub dostawców infrastruktury.",
+    "slaBody": "Poznaj domyślne stanowisko w sprawie dostępności, zasady prac serwisowych i sytuacje, w których obowiązuje SLA danej usługi.",
+    "supportBody": "Zobacz dostępne kanały wsparcia i zobowiązania dotyczące odpowiedzi, które KmerHosting faktycznie publikuje."
+  },
+  "fa": {
+    "availabilitySupport": "دسترس‌پذیری و پشتیبانی",
+    "infrastructureBody": "ببینید کدام مسئولیت‌ها با KmerHosting است و کدام به ثبت‌کنندگان، پلتفرم‌ها یا ارائه‌دهندگان زیرساخت بستگی دارد.",
+    "slaBody": "موضع پیش‌فرض دسترس‌پذیری، قواعد نگهداری و زمانی که SLA ویژه سرویس اعمال می‌شود را ببینید.",
+    "supportBody": "کانال‌های پشتیبانی موجود و تعهدات پاسخ‌گویی که KmerHosting واقعاً منتشر می‌کند را ببینید."
+  },
+  "ta": {
+    "availabilitySupport": "கிடைக்கும் தன்மையும் ஆதரவும்",
+    "infrastructureBody": "எந்தப் பொறுப்புகள் KmerHosting-உடையவை, எவை பதிவாளர்கள், தளங்கள் அல்லது உள்கட்டமைப்பு வழங்குநர்களைச் சார்ந்தவை என்பதைப் பாருங்கள்.",
+    "slaBody": "இயல்புநிலை கிடைக்கும் தன்மை நிலை, பராமரிப்பு விதிகள் மற்றும் சேவை சார்ந்த SLA எப்போது பொருந்தும் என்பதைப் பாருங்கள்.",
+    "supportBody": "கிடைக்கும் ஆதரவு வழிகளையும் KmerHosting உண்மையில் வெளியிட்டுள்ள பதில் உறுதிமொழிகளையும் பாருங்கள்."
+  },
+  "te": {
+    "availabilitySupport": "అందుబాటు, సహాయం",
+    "infrastructureBody": "ఏ బాధ్యతలు KmerHostingవో, ఏవి రిజిస్ట్రార్‌లు, ప్లాట్‌ఫామ్ లేదా ఇన్‌ఫ్రాస్ట్రక్చర్ ప్రొవైడర్‌లపై ఆధారపడి ఉన్నాయో చూడండి.",
+    "slaBody": "డిఫాల్ట్ అందుబాటు స్థితి, నిర్వహణ నియమాలు, సేవా-నిర్దిష్ట SLA ఎప్పుడు వర్తిస్తుందో చూడండి.",
+    "supportBody": "అందుబాటులో ఉన్న సహాయ ఛానెల్‌లు, KmerHosting వాస్తవంగా ప్రచురించిన ప్రతిస్పందన కట్టుబాట్లు చూడండి."
+  },
+  "mr": {
+    "availabilitySupport": "उपलब्धता आणि सपोर्ट",
+    "infrastructureBody": "कोणत्या जबाबदाऱ्या KmerHosting च्या आहेत आणि कोणत्या रजिस्ट्रार, प्लॅटफॉर्म किंवा इन्फ्रास्ट्रक्चर प्रदात्यांवर अवलंबून आहेत ते पहा.",
+    "slaBody": "डिफॉल्ट उपलब्धतेची स्थिती, देखभालीचे नियम आणि सेवा-विशिष्ट SLA केव्हा लागू होतो ते पहा.",
+    "supportBody": "उपलब्ध सपोर्ट चॅनेल आणि KmerHosting ने प्रत्यक्षात प्रकाशित केलेली प्रतिसादाची वचनबद्धता पहा."
+  },
+  "gu": {
+    "availabilitySupport": "ઉપલબ્ધતા અને સપોર્ટ",
+    "infrastructureBody": "જુઓ કઈ જવાબદારીઓ KmerHosting ની છે અને કઈ રજિસ્ટ્રાર, પ્લેટફોર્મ અથવા ઇન્ફ્રાસ્ટ્રક્ચર પ્રદાતાઓ પર નિર્ભર છે.",
+    "slaBody": "ડિફોલ્ટ ઉપલબ્ધતા સ્થિતિ, જાળવણીના નિયમો અને સેવા-વિશિષ્ટ SLA ક્યારે લાગુ પડે છે તે જુઓ.",
+    "supportBody": "ઉપલબ્ધ સપોર્ટ ચેનલો અને KmerHosting દ્વારા ખરેખર પ્રકાશિત પ્રતિભાવ પ્રતિબદ્ધતાઓ જુઓ."
+  },
+  "pa": {
+    "availabilitySupport": "ਉਪਲਬਧਤਾ ਅਤੇ ਸਹਾਇਤਾ",
+    "infrastructureBody": "ਵੇਖੋ ਕਿਹੜੀਆਂ ਜ਼ਿੰਮੇਵਾਰੀਆਂ KmerHosting ਦੀਆਂ ਹਨ ਅਤੇ ਕਿਹੜੀਆਂ ਰਜਿਸਟਰਾਰ, ਪਲੇਟਫਾਰਮ ਜਾਂ ਇਨਫ੍ਰਾਸਟ੍ਰਕਚਰ ਪ੍ਰਦਾਤਾਵਾਂ ਉੱਤੇ ਨਿਰਭਰ ਹਨ.",
+    "slaBody": "ਮੂਲ ਉਪਲਬਧਤਾ ਸਥਿਤੀ, ਰੱਖ-ਰਖਾਅ ਦੇ ਨਿਯਮ ਅਤੇ ਸੇਵਾ-ਵਿਸ਼ੇਸ਼ SLA ਕਦੋਂ ਲਾਗੂ ਹੁੰਦਾ ਹੈ, ਵੇਖੋ.",
+    "supportBody": "ਉਪਲਬਧ ਸਹਾਇਤਾ ਚੈਨਲ ਅਤੇ KmerHosting ਵੱਲੋਂ ਅਸਲ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ ਜਵਾਬ ਦੀਆਂ ਵਚਨਬੱਧਤਾਵਾਂ ਵੇਖੋ."
+  }
+}

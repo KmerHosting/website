@@ -1,0 +1,79 @@
+// English FAQ content, shared by the FAQ page (with its FAQPage structured data) and /llms-full.txt.
+// Translations replace these strings by position through lib/i18n/faq.json.
+export const faqGroups = [
+  {
+    title: 'Getting started',
+    description: 'What KmerHosting offers and how to begin.',
+    items: [
+      ['What does KmerHosting offer?', 'Shared Hosting on DirectAdmin or cPanel (Standard, PHP, WordPress, Node.js, Python and Laravel plans), Free Hosting, DirectAdmin Reseller Hosting, VPS Hosting (LXC), Database Hosting (PostgreSQL, MariaDB, MongoDB, Redis or SQLite), domain registration and transfers, and professional Email Hosting. VPS Hosting (KVM) is out of stock and not open to new orders at the moment; bare-metal servers are coming soon and cannot be ordered yet. Free SSL certificates are included with every hosting plan and VPS.'],
+      ['Do I need a separate account for each service?', 'No. One KmerHosting account gives access to every service. You order, pay, renew and open each service from the KmerHosting Dashboard at dash.kmerhosting.com, and the same sign-in opens the LXC VPS portal.'],
+      ['Which service should I choose?', 'Shared Hosting suits most websites: pick WordPress, PHP, Node.js, Python or Laravel hosting to match your stack. Choose LXC VPS when you need root access and full control of a Linux server, Email Hosting for mailboxes on your own domain, and Reseller Hosting to host your own clients under your brand.'],
+      ['Is there a free plan?', 'Yes. Free Hosting is a small DirectAdmin plan (50 MB, one website, two email accounts and one database), one per account. It stays free while you’re active; the Free Hosting page in the docs explains the inactivity rules. Paid Shared Hosting plans start at $2.99 a month.'],
+      ['Can I try cPanel, DirectAdmin or webmail before ordering?', 'Yes. The cPanel and DirectAdmin service pages link to the vendors’ demo panels, with the DirectAdmin credentials shown next to the link, and the Email Hosting page links to a demo mailbox. You can also ask support for a guided demo.'],
+      ['Can you move my existing website to KmerHosting?', 'Yes. Free assisted migration is available for eligible Shared Hosting accounts. Contact support with the details of your current host so the team can check compatibility before moving your files, databases and email.'],
+    ],
+  },
+  {
+    title: 'Shared and Reseller Hosting',
+    description: 'Plans, control panels, domains and resources.',
+    items: [
+      ['Should I choose DirectAdmin or cPanel?', 'Both run on CloudLinux with LiteSpeed Enterprise. DirectAdmin plans cost less and offer Standard, PHP and WordPress hosting. cPanel is the more widely known panel and is the only one with dedicated Node.js, Python and Laravel plans.'],
+      ['Are WordPress and Laravel preinstalled?', 'Yes on their dedicated plans. WordPress plans include WordPress preinstallation on DirectAdmin and cPanel. Laravel Hosting is cPanel-only and includes Laravel preinstallation and Composer CLI access.'],
+      ['Can I use a domain I already own?', 'Yes. Choose “Domain I own” when ordering. The dashboard shows the nameservers, or the A record and server IP, to set at your current registrar, and a Check DNS button confirms when the domain points to KmerHosting. DNS changes can take up to 24–48 hours to propagate.'],
+      ['Is SSL included?', 'Yes. Shared Hosting includes free SSL certificates: AutoSSL on cPanel plans and SSL certificate management on DirectAdmin plans.'],
+      ['What if I need more storage?', 'Paid Shared Hosting plans can add extra storage from the dashboard, 30 GB at a time for $1.00 a month, up to 300 GB. The first charge is prorated to your renewal date, and automatic renewal must be on.'],
+      ['Can I change plan later?', 'Yes, you can upgrade within the same plan family from the dashboard. Moving between families (for example from WordPress to Node.js) or between DirectAdmin and cPanel requires a support review.'],
+      ['What is Reseller Hosting?', 'DirectAdmin Reseller Hosting lets you create 15, 30, 80, 100 or unlimited DirectAdmin accounts, depending on the plan, for your own clients, fully white-labeled, with Imunify360 protection, free SSL, Softaculous and JetBackup backups. Plans start at $4.99 a month.'],
+    ],
+  },
+  {
+    title: 'VPS',
+    description: 'Linux servers with root access.',
+    items: [
+      ['What is an LXC VPS?', 'A lightweight Linux server with full root and SSH access, AMD EPYC CPUs, NVMe-backed storage, snapshots and a browser terminal. Plans start at $1.00 a month and servers are hosted in the EU (Frankfurt). You deploy and manage them from lxc.kmerhosting.com with your KmerHosting account.'],
+      ['What is the difference between VPS Hosting (LXC) and VPS Hosting (KVM)?', 'LXC uses lightweight Linux containers that start fast and cost less, which suits most web apps, bots and APIs. KVM provides full virtual-machine isolation with your own kernel; it is currently out of stock and existing KVM services remain manageable from the dashboard.'],
+    ],
+  },
+  {
+    title: 'Domains and email',
+    description: 'Names, DNS and professional mailboxes.',
+    items: [
+      ['Where do I register or transfer a domain?', 'In the KmerHosting Dashboard under Domains: search for a name, register or transfer it, then manage renewals, nameservers and DNS records in the same place. You can check availability for up to 20 domains at once.'],
+      ['Is KmerHosting an ICANN-accredited registrar?', 'KmerHosting domain services use DomainNameAPI, which is owned by Atak Domain. Atak Domain is the ICANN-accredited registrar (IANA 1601); KmerHosting is not presented as the accredited registrar.'],
+      ['How do I get email on my own domain?', 'Order Email Hosting from the dashboard. Plans start at $1.99 a month and include mailboxes on your domain with Roundcube webmail, IMAP and SMTP, plus aliases, forwarding and auto-replies on larger plans. Shared Hosting plans also include email accounts.'],
+    ],
+  },
+  {
+    title: 'Billing and payments',
+    description: 'Prices, account credit, renewals and refunds.',
+    items: [
+      ['How do I pay for my services?', 'Prices are in USD. You add credit to your KmerHosting account by card (Visa, Mastercard), PayPal or Mobile Money (Orange Money, MTN MoMo), from $5. Orders and renewals are then paid from that credit, so one balance covers every service.'],
+      ['Are there discounts for longer billing periods?', 'No. Shared Hosting costs the same per month whether you pay for 1, 3, 6 or 12 months; there is no discount for longer billing periods. Yearly paid plans include one free first-year domain, which you can claim when ordering or later from Dashboard > Domains; using a domain you already own does not remove this benefit. Reseller Hosting does offer 5% off for 3 months, 10% for 6 months and 15% for 12 months.'],
+      ['Can I turn off automatic renewal?', 'Yes. The Renewals page of the dashboard shows every renewal date and lets you switch automatic renewal on or off per service. Without automatic renewal, the service is not charged for the next period and ends when the paid period expires unless you renew it.'],
+      ['Do prices increase at renewal?', 'Current Shared Hosting plans renew at the same price; there is no introductory price that jumps at renewal. Any special or legacy price shown on an existing service stays governed by that service record.'],
+      ['Where are my invoices and receipts?', 'In the dashboard under Invoices and receipts. Every top-up and service payment has a document you can download as a PDF.'],
+      ['Can I get a refund?', 'New Shared Hosting subscriptions come with a 30-day money-back guarantee; normal setup and evaluation use do not cancel it. If a service payment fails, the amount goes straight back to your account credit. The Refund Policy lists the eligible services, the exclusions and how external refunds are paid.'],
+    ],
+  },
+  {
+    title: 'Developers',
+    description: 'API, SDKs and AI assistants.',
+    items: [
+      ['Can I automate my account with an API?', 'Yes. The REST API at api.kmerhosting.com covers your account, services, domains and DNS, Email Hosting, Shared Hosting and LXC VPS. Create API keys with only the scopes you need in Dashboard > API keys, and keep them on your server. Official SDKs exist for TypeScript, Python, PHP and Java, plus a CLI.'],
+      ['Can I manage KmerHosting from an AI assistant?', 'Yes. The official MCP server at mcp.kmerhosting.com lets assistants such as Claude, ChatGPT, Gemini or Cursor inspect and manage your services after you sign in with OAuth. Destructive, credential and billing actions can require explicit confirmation.'],
+    ],
+  },
+  {
+    title: 'Support and trust',
+    description: 'Getting help, status and commitments.',
+    items: [
+      ['How can I get help?', 'Our team answers by email at support@kmerhosting.com and by live chat, Monday through Saturday. The Help Center and the documentation cover most tasks step by step. Never send passwords, card details or API keys in a message.'],
+      ['Where can I check service status?', 'Use status.kmerhosting.com for current platform status and incident information.'],
+      ['Are support response times guaranteed?', 'KmerHosting does not advertise one universal 24/7 human-response promise or guaranteed first-response time for every service. Any contractual support target must appear in the applicable order or service-specific agreement.'],
+      ['What SLA applies to my service?', 'KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting. Scheduled maintenance and issues outside our control are not counted, and service credits apply only when your order or a written agreement says so. The SLA page has the details.'],
+      ['Where is my data hosted?', 'Most KmerHosting services host customer data in Europe; LXC VPS servers are in Frankfurt. Data location can still vary by product and provider, as described on the Infrastructure page.'],
+      ['Is KmerHosting affiliated with KamerHosting?', 'No. KmerHosting is an independent hosting provider and its official website is kmerhosting.com. It is not affiliated with KamerHosting.'],
+      ['Is KmerHosting SOC 2 Type II certified?', 'KmerHosting does not present itself as the holder of Supabase’s SOC 2 Type II certification. Selected KmerHosting backend services use Supabase infrastructure, and the certification statement shown on the site belongs to Supabase’s audited scope.'],
+    ],
+  },
+]

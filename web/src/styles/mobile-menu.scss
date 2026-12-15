@@ -1,0 +1,114 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+
+// Menu of small screens (components/site-header.tsx, MobileMenu). It opens as a panel under the
+// top bar, like the quick actions of the dashboard: a see-through sheet with a soft shadow that
+// holds a grid of tiles, each one an icon above a short label.
+@include breakpoint.breakpoint-down(lg) {
+  .site-header .cds--side-nav.cds--side-nav--ux {
+    // Open under the top bar, and under the Black Friday banner when it shows, so the
+    // banner never covers the menu's close button.
+    inset-block: calc(3rem + var(--kh-promo-offset, 0px)) auto;
+    inset-inline: 0 auto;
+    inline-size: min(24rem, 100%);
+    max-inline-size: none;
+    block-size: auto;
+    max-block-size: calc(100dvh - 3rem - var(--kh-promo-offset, 0px));
+    overflow: hidden auto;
+    overscroll-behavior: contain;
+    border: 0;
+    border-end-start-radius: 1rem;
+    border-end-end-radius: 1rem;
+    background: color-mix(in srgb, var(--cds-background) 86%, transparent);
+    box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 14%);
+    -webkit-backdrop-filter: blur(1rem);
+    backdrop-filter: blur(1rem);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-0.5rem);
+    transition: opacity 150ms ease-out, transform 150ms ease-out, visibility 0s linear 150ms;
+  }
+
+  .site-header .cds--side-nav.cds--side-nav--ux.cds--side-nav--expanded {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity 150ms ease-out, transform 150ms ease-out;
+  }
+
+  .site-header .cds--side-nav__navigation,
+  .site-header .cds--side-nav__items {
+    block-size: auto;
+    overflow: visible;
+    padding: 0;
+    background: transparent;
+  }
+
+  .site-header .cds--side-nav__header-navigation {
+    display: block;
+    margin: 0;
+    border: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header .cds--side-nav.cds--side-nav--ux { transition: none; }
+}
+
+.mobile-menu {
+  display: grid;
+  gap: spacing.$spacing-05;
+  padding: spacing.$spacing-05;
+  list-style: none;
+}
+
+.mobile-menu__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: spacing.$spacing-03;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mobile-menu__grid > li { display: flex; }
+
+.mobile-menu__tile,
+.mobile-menu__tile:visited {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: spacing.$spacing-03;
+  min-inline-size: 0;
+  padding: spacing.$spacing-05 spacing.$spacing-02 spacing.$spacing-04;
+  border-radius: 0.75rem;
+  background: var(--cds-layer-01);
+  color: var(--cds-text-primary);
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 110ms ease;
+}
+
+.mobile-menu__tile:hover,
+.mobile-menu__tile:active { background: var(--cds-layer-hover-01); }
+
+.mobile-menu__tile:focus-visible {
+  outline: 2px solid var(--cds-focus);
+  outline-offset: -2px;
+}
+
+.mobile-menu__icon {
+  flex: none;
+  fill: var(--cds-icon-primary);
+}
+
+.mobile-menu__label {
+  @include type.type-style('label-01');
+  display: block;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}

@@ -1,0 +1,114 @@
+import { normalizeLocale, SUPPORTED_LOCALES } from '@kmerhosting/i18n'
+import type { Metadata } from '@/seo/metadata'
+import { request } from '@/request'
+
+export const siteUrl = 'https://kmerhosting.com'
+export const siteName = 'KmerHosting'
+export const brandColor = '#1A73E8'
+export const organizationId = `${siteUrl}/#organization`
+export const defaultOgImage = { url: '/brand/og-kmerhosting-2026.png', width: 1200, height: 630, alt: 'KmerHosting' }
+
+const localeSet = new Set<string>(SUPPORTED_LOCALES)
+
+// Open Graph wants language_TERRITORY. Each site locale maps to the territory its copy is written for.
+const ogLocales: Record<string, string> = {
+  en: 'en_US', fr: 'fr_FR', es: 'es_ES', pt: 'pt_PT', de: 'de_DE', 'zh-Hans': 'zh_CN', ar: 'ar_AR', hi: 'hi_IN',
+  bn: 'bn_IN', id: 'id_ID', ja: 'ja_JP', ru: 'ru_RU', it: 'it_IT', ko: 'ko_KR', tr: 'tr_TR', vi: 'vi_VN',
+  ur: 'ur_PK', nl: 'nl_NL', pl: 'pl_PL', fa: 'fa_IR',
+  ta: 'ta_IN', te: 'te_IN', mr: 'mr_IN', gu: 'gu_IN', pa: 'pa_IN',
+}
+
+export function ogLocale(locale: string) {
+  return ogLocales[locale] ?? locale.replace('-', '_')
+}
+
+export function unlocalizedPath(pathname: string) {
+  const safe = pathname.startsWith('/') ? pathname : `/${pathname}`
+  const segments = safe.split('/')
+  if (localeSet.has(segments[1] || '')) {
+    const rest = segments.slice(2).join('/')
+    return rest ? `/${rest}` : '/'
+  }
+  return safe || '/'
+}
+
+export function localizedUrl(locale: string, pathname: string) {
+  const suffix = pathname === '/' ? '' : pathname
+  return locale === 'en' ? `${siteUrl}${suffix || '/'}` : `${siteUrl}/${locale}${suffix}`
+}
+
+/** hreflang alternates for one unlocalized path: every site locale plus x-default (English). */
+export function languageAlternates(pathname: string) {
+  const languages: Record<string, string> = Object.fromEntries(SUPPORTED_LOCALES.map((code) => [code, localizedUrl(code, pathname)]))
+  return { ...languages, 'x-default': localizedUrl('en', pathname) }
+}
+
+export function requestLocale() {
+  return normalizeLocale(request().locale) || 'en'
+}
+
+export type SeoText = { title?: string; description?: string }
+
+type LocalizedMetadataOptions = {
+  /**
+   * Unlocalized path that is the canonical address of this page, when it differs from the requested
+   * path (for example a catalog page whose canonical address is a top-level landing page).
+   */
+  canonicalPath?: string
+}
+
+function plainTitle(title: Metadata['title']): string | undefined {
+  if (!title) return undefined
+  if (typeof title === 'string') return title
+  if ('absolute' in title && title.absolute) return title.absolute
+  if ('default' in title) return title.default
+  return undefined
+}
+
+/**
+ * Metadata for a subpage with a canonical URL, hreflang alternates, Open Graph and Twitter card
+ * tags that follow the page locale. Pass `translate` to replace the English title and description
+ * when the page has translated copy.
+ *
+ * As in Next.js, a page's openGraph and twitter objects replace the root layout's instead of being
+ * merged, so every page gets the complete set here (site name, image, locale).
+ */
+export function localizedMetadata(
+  base: Metadata,
+  translate?: (locale: string) => SeoText | undefined,
+  options: LocalizedMetadataOptions = {},
+): Metadata {
+  const info = request()
+  const locale = normalizeLocale(info.locale) || 'en'
+  const pathname = options.canonicalPath ?? unlocalizedPath(info.pathname || '/')
+  const canonical = localizedUrl(locale, pathname)
+  const text = translate?.(locale) || {}
+  const title = text.title ?? base.title
+  const description = text.description ?? base.description ?? undefined
+  const baseOg = base.openGraph ?? {}
+  const socialTitle = text.title ?? plainTitle(baseOg.title) ?? plainTitle(title)
+  const socialDescription = text.description ?? baseOg.description ?? description
+  const images = baseOg.images ?? [defaultOgImage]
+  return {
+    ...base,
+    title,
+    description,
+    alternates: { canonical, languages: languageAlternates(pathname) },
+    openGraph: {
+      ...baseOg,
+      type: 'website',
+      siteName,
+      locale: ogLocale(locale),
+      url: canonical,
+      title: socialTitle,
+      description: socialDescription,
+      images,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: socialTitle,
+      description: socialDescription,
+      images: [defaultOgImage.url],
+    },
+  }
+}

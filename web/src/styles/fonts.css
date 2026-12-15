@@ -1,0 +1,12 @@
+/* KmerHosting fonts, self-hosted (next/font/google in the Next.js site). The Carbon type tokens
+   read these two variables (see _carbon-fonts.scss). */
+:root {
+  --font-sans: 'Google Sans Flex Variable', system-ui, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Roboto Mono Variable', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Island and slot wrappers take no box, so the page layout is the same as without them. */
+kh-island,
+kh-slot {
+  display: contents;
+}

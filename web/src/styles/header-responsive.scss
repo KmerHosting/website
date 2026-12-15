@@ -1,0 +1,366 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+
+.site-header__auth-state-bridge {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  border: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.site-header__account-state {
+  display: flex;
+  align-items: center;
+  gap: spacing.$spacing-03;
+  block-size: 100%;
+  padding-inline: spacing.$spacing-03;
+}
+
+.site-header__dash-button.cds--btn {
+  min-block-size: 2rem;
+  block-size: 2rem;
+  min-inline-size: auto;
+  padding-inline: spacing.$spacing-05;
+  white-space: nowrap;
+}
+
+.site-header__profile-link {
+  display: grid;
+  inline-size: 2rem;
+  block-size: 2rem;
+  flex: 0 0 2rem;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--cds-border-subtle-01);
+  border-radius: 50%;
+  background: var(--cds-layer-01);
+  color: var(--cds-icon-primary);
+  text-decoration: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.site-header__profile-menu {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.site-header__profile-popover {
+  position: absolute;
+  inset-block-start: calc(100% + #{spacing.$spacing-03});
+  inset-inline-end: 0;
+  z-index: 10000;
+  display: grid;
+  gap: spacing.$spacing-04;
+  inline-size: min(22rem, calc(100vw - #{spacing.$spacing-08}));
+  padding: spacing.$spacing-05;
+  border: 1px solid var(--cds-border-subtle-01);
+  background: var(--cds-layer-01);
+  box-shadow: 0 0.25rem 1rem rgb(0 0 0 / 18%);
+  color: var(--cds-text-primary);
+}
+
+.site-header__profile-popover-identity,
+.site-header__profile-popover-credit {
+  display: grid;
+  gap: spacing.$spacing-02;
+}
+
+.site-header__profile-popover-identity span,
+.site-header__profile-popover-credit span {
+  color: var(--cds-text-secondary);
+  font-size: 0.75rem;
+}
+
+.site-header__profile-popover-credit {
+  padding-block-start: spacing.$spacing-04;
+  border-block-start: 1px solid var(--cds-border-subtle-01);
+}
+
+.site-header__profile-popover-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: spacing.$spacing-03;
+}
+
+// Profile circle like the dashboard: a true circle with white initials on the primary
+// colour. Beats the generic header button shape from the smooth UI layer.
+.cds--header .cds--btn.site-header__profile-link {
+  display: grid;
+  place-items: center;
+  inline-size: 2rem;
+  block-size: 2rem;
+  min-block-size: 2rem;
+  margin-inline: spacing.$spacing-03;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  clip-path: circle(50%);
+  background: var(--cds-link-primary);
+  color: var(--cds-text-on-color);
+}
+
+.cds--header .cds--btn.site-header__profile-link:hover {
+  background: var(--cds-link-primary-hover);
+}
+
+.site-header__profile-link:hover,
+.site-header__profile-link:focus-visible {
+  border-color: var(--cds-border-interactive);
+  outline: 2px solid var(--cds-focus);
+  outline-offset: 1px;
+}
+
+.site-header__profile-image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.site-header__profile-initials {
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+// Keep the brand visually centered while there is enough horizontal room.
+// Desktop keeps Carbon's normal left-aligned header layout.
+@include breakpoint.breakpoint-down(lg) {
+  .site-header__brand {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 50%;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-inline-size: 0;
+    block-size: 100%;
+    padding-inline: 0;
+    margin: 0;
+    transform: translateX(-50%);
+  }
+
+  .site-header__brand-image {
+    display: block;
+    inline-size: 2rem;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .site-header__brand-image {
+    inline-size: 2rem;
+  }
+}
+
+// Very narrow mobile headers cannot fit a centered wordmark plus the
+// hamburger and three Carbon global actions. Use the brand mark instead of
+// squeezing or overlapping controls. The language/theme/account actions stay
+// fully usable and keep their standard Carbon hit targets.
+@media (max-width: 26rem) {
+  .site-header__brand {
+    inset-inline-start: 3rem;
+    inline-size: 3rem;
+    background-image: url('/brand/logo-blue-transparent.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 2rem 2rem;
+    transform: none;
+  }
+
+  // The compact mark must remain legible when the Carbon theme switches to
+  // g100. Keep the supplied white mark as a real asset instead of applying a
+  // filter that would also affect anti-aliased brand pixels.
+  :root[data-carbon-theme='g100'] .site-header__brand {
+    background-image: url('/brand/logo-white-transparent.png');
+  }
+
+  .site-header__brand-image {
+    display: none;
+  }
+
+  .site-header__account-state {
+    padding-inline: spacing.$spacing-02;
+  }
+
+  .site-header__dash-button.cds--btn {
+    padding-inline: spacing.$spacing-04;
+  }
+
+  .site-header__profile-link {
+    inline-size: 1.75rem;
+    block-size: 1.75rem;
+    flex-basis: 1.75rem;
+  }
+
+  .cloud-hero {
+    padding-block: spacing.$spacing-09 spacing.$spacing-10;
+  }
+
+  .cloud-hero__platform {
+    min-block-size: 0;
+    margin-block-start: spacing.$spacing-08;
+  }
+
+  .cloud-hero__os-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cloud-hero__os-item {
+    min-block-size: 3.5rem;
+    gap: spacing.$spacing-04;
+    padding: spacing.$spacing-04;
+    border-inline-end: 0;
+  }
+
+  .cloud-hero__os-item:nth-child(odd) {
+    border-inline-end: 0;
+  }
+
+  .cloud-hero__os-item:last-child {
+    grid-column: auto;
+  }
+
+  .cloud-hero__os-item img {
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+  }
+
+  .cloud-hero__os-item span {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .hero__actions > .cds--btn {
+    inline-size: 100%;
+    max-inline-size: none;
+  }
+}
+
+// Nine header links: one line each, with tighter spacing below the widest screens so the longest
+// translations still fit (otherwise the header switches to the menu button, see site-header.tsx).
+.site-header .cds--header__nav a.cds--header__menu-item { white-space: nowrap; }
+
+@include breakpoint.breakpoint-between(lg, max) {
+  .site-header .cds--header__nav a.cds--header__menu-item { padding-inline: spacing.$spacing-03; }
+}
+
+// Desktop header without room for every link: menu button and side menu, as on small screens.
+@include breakpoint.breakpoint(lg) {
+  .site-header--fold .cds--header__nav {
+    position: absolute;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .site-header--fold .cds--header__menu-trigger,
+  .site-header--fold .cds--header__menu-toggle__hidden { display: flex; }
+  .site-header--fold .cds--side-nav__header-navigation { display: block; }
+  .site-header--fold .cds--side-nav--expanded + .cds--side-nav__overlay,
+  .site-header--fold .cds--side-nav__overlay-active {
+    position: fixed;
+    inset: 3rem 0 0;
+    display: block;
+    background-color: var(--cds-overlay);
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+// Long words in the menu tiles break with a hyphen at a real syllable, not in the middle.
+.mobile-menu__label { overflow-wrap: normal; word-break: normal; hyphens: auto; }
+
+// Desktop: logo far left, links spread across the middle (space-around), actions far right.
+@include breakpoint.breakpoint(lg) {
+  .site-header:not(.site-header--fold) .cds--header__nav {
+    display: flex;
+    flex: 1 1 auto;
+    min-inline-size: 0;
+  }
+  .site-header:not(.site-header--fold) .cds--header__nav::before { display: none; }
+  .site-header:not(.site-header--fold) .cds--header__nav .cds--header__menu-bar {
+    flex: 1 1 auto;
+    justify-content: space-evenly;
+    gap: spacing.$spacing-03;
+  }
+  .site-header .cds--header__global { flex: 0 0 auto; margin-inline-start: auto; }
+}
+
+// ---- Language menu: square flag, native name, English name, check on the current language ----
+.site-header__language-flag.fi {
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  border-radius: 0.1875rem;
+  box-shadow: inset 0 0 0 1px var(--cds-border-subtle-01), 0 0 0 1px var(--cds-border-subtle-01);
+  background-size: cover;
+}
+
+// The header button shows the current flag at the size of the other header icons.
+.site-header__language-menu .site-header__language-flag.fi {
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+
+.site-header__language-menu-options .cds--overflow-menu-options__option { inline-size: 100%; }
+
+.site-header__language-menu-options .cds--overflow-menu-options__btn.site-header__language-option {
+  inline-size: 100%;
+  max-inline-size: none;
+  padding-block: spacing.$spacing-03;
+}
+
+.site-header__language-row {
+  display: flex;
+  align-items: center;
+  gap: spacing.$spacing-04;
+  inline-size: 100%;
+  text-align: start;
+}
+
+.site-header__language-names {
+  display: grid;
+  flex: 1;
+  min-inline-size: 0;
+}
+
+.site-header__language-native {
+  color: var(--cds-text-primary);
+  @include type.type-style('body-compact-01');
+}
+
+.site-header__language-english {
+  color: var(--cds-text-secondary);
+  @include type.type-style('helper-text-01');
+}
+
+.site-header__language-check {
+  flex: none;
+  fill: var(--cds-link-primary);
+}
+
+.site-header__language-menu-options .site-header__language-option--current {
+  background: var(--cds-layer-selected-01);
+}
+
+// The native name keeps its own direction; the flag stays first in every row.
+.site-header__language-native[dir='rtl'] { justify-self: start; }
+
+// Phones and small tablets: Carbon places the menu from the button's right edge, which pushes it
+// off the left of the screen. Pin it inside the viewport, one language per row.
+@include breakpoint.breakpoint-down(md) {
+  .site-header__language-menu-options.cds--overflow-menu-options--open {
+    left: spacing.$spacing-05 !important;
+    right: spacing.$spacing-05 !important;
+    inline-size: auto;
+    grid-template-columns: 1fr;
+  }
+}

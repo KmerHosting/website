@@ -1,0 +1,280 @@
+import type { CatalogItem, PricingPlan } from '@/lib/catalog'
+import { getCatalogStatus } from '@/lib/catalog-availability'
+import { faqGroups } from '@/lib/faq-content'
+import { canonicalLandingFor } from '@/lib/service-landing'
+import { startingPrice } from '@/lib/structured-data'
+
+// /llms.txt and /llms-full.txt (https://llmstxt.org). Products, prices and availability come from
+// the catalog with the live dashboard overlay, so both files stay current without hand edits.
+
+const site = 'https://kmerhosting.com'
+
+export function serviceUrl(item: Pick<CatalogItem, 'slug'>) {
+  const landing = canonicalLandingFor(item.slug)
+  return `${site}${landing ? `/${landing.path}` : `/services/${item.slug}`}`
+}
+
+function usd(value: number) {
+  return `$${value.toFixed(2)}`
+}
+
+function priceLabel(plan: PricingPlan) {
+  const price = usd(Number(plan.priceValue))
+  if (plan.cadence === '/month') return `${price}/month`
+  if (plan.cadence === 'registration') return `${price} per registration`
+  return `${price} ${plan.cadence}`.trim()
+}
+
+function sentence(text: string) {
+  const trimmed = text.trim()
+  return /[.!?]$/.test(trimmed) ? trimmed : `${trimmed}.`
+}
+
+function startingLabel(item: CatalogItem) {
+  const from = startingPrice(item)
+  if (from === null) return ''
+  if (from === 0) return ' Free.'
+  const plan = item.pricing?.flatMap((group) => group.plans).find((candidate) => candidate.priceValue === from)
+  return ` From ${plan ? priceLabel(plan) : usd(from)}.`
+}
+
+// Listing order: website hosting first, then servers, email and domains. Unknown slugs go last.
+const listingOrder = [
+  'shared-hosting-directadmin', 'shared-hosting-cpanel', 'wordpress-hosting', 'php-hosting', 'nodejs-hosting',
+  'python-hosting', 'laravel-hosting', 'free-hosting', 'reseller-hosting-directadmin', 'lxc-vps-hosting', 'free-vps',
+  'kvm-vps-hosting', 'database-hosting', 'email-hosting', 'domain-registration', 'ssl-certificates', 'bare-metal-server',
+]
+
+function ordered(items: CatalogItem[]) {
+  const rank = (slug: string) => {
+    const index = listingOrder.indexOf(slug)
+    return index === -1 ? listingOrder.length : index
+  }
+  return [...items].sort((a, b) => rank(a.slug) - rank(b.slug))
+}
+
+function isOrderable(item: CatalogItem) {
+  return getCatalogStatus(item) === 'available' && startingPrice(item) !== null
+}
+
+function productLines(items: CatalogItem[]) {
+  return ordered(items).filter(isOrderable).map((item) => {
+    // Some short descriptions already state the starting price; the label is then left out.
+    const price = item.shortDescription.includes('$') ? '' : startingLabel(item)
+    return `- [${item.name}](${serviceUrl(item)}): ${sentence(item.shortDescription)}${price}`
+  })
+}
+
+// Available services with no price of their own (SSL Certificates): included with other plans.
+function includedLines(items: CatalogItem[]) {
+  return ordered(items)
+    .filter((item) => getCatalogStatus(item) === 'available' && startingPrice(item) === null)
+    .map((item) => `- [${item.name}](${serviceUrl(item)}): ${sentence(item.shortDescription)} No separate purchase needed.`)
+}
+
+function unavailableLines(items: CatalogItem[]) {
+  return ordered(items)
+    .filter((item) => getCatalogStatus(item) !== 'available')
+    .map((item) => {
+      const status = getCatalogStatus(item)
+      const state = status === 'out-of-stock'
+        ? 'Out of stock: not open to new orders at the moment. Existing services stay manageable from the dashboard.'
+        : 'Coming soon: cannot be ordered yet, and no launch date is promised.'
+      return `- [${item.name}](${serviceUrl(item)}): ${state}`
+    })
+}
+
+function freeHostingOpen(items: CatalogItem[]) {
+  const free = items.find((item) => item.slug === 'free-hosting')
+  return Boolean(free && isOrderable(free))
+}
+
+const intro = (items: CatalogItem[]) => {
+  const free = freeHostingOpen(items) ? ', Free Hosting' : ''
+  return `# KmerHosting
+
+> KmerHosting is an independent hosting provider. One KmerHosting account gives access to Shared Hosting with cPanel or DirectAdmin (including WordPress, PHP, Node.js, Python and Laravel plans)${free}, DirectAdmin Reseller Hosting, VPS Hosting (LXC), Database Hosting, domain registration and Email Hosting, all ordered, paid and managed from the KmerHosting Dashboard. Prices are in USD.
+
+The name is spelled “KmerHosting”, with no “a” after the “K”. KmerHosting is not affiliated with KamerHosting: they are separate businesses, not alternate spellings of the same company. The official website is ${site}.
+
+Prices and availability below are generated from the KmerHosting catalog and refreshed automatically. The KmerHosting Dashboard is authoritative for live availability, selectable billing terms and the final order total.`
+}
+
+const sharedSections = `## Account, billing and renewals
+
+- [KmerHosting Dashboard](https://dash.kmerhosting.com/): every service is ordered, paid, renewed and opened from here. Shared Hosting opens cPanel or DirectAdmin from the dashboard; VPS Hosting (LXC) and Database Hosting are deployed and managed at https://lxc.kmerhosting.com with the same account.
+- Prices are in USD. Customers add account credit by card (Visa, Mastercard), PayPal or Mobile Money (Orange Money, MTN MoMo), from $5. Orders and renewals are paid from that credit. When an amount is converted to another currency for a payment method, the live exchange rate at the time of payment applies, and the amount shown at checkout is authoritative.
+- Shared Hosting has no discount for longer billing periods: the monthly price is the same when billed for 1, 3, 6 or 12 months. Yearly paid Shared Hosting plans include one free first-year domain that can be claimed when ordering or later from the dashboard. Reseller Hosting billing terms: quarterly (5% off), every six months (10% off) and yearly (15% off).
+- Automatic renewal can be switched on or off per service on the dashboard's Renewals page. Invoices and receipts are available as PDF in the dashboard.
+- New Shared Hosting subscriptions have a 30-day money-back guarantee under the [Refund Policy](${site}/refund). A failed service payment is restored to account credit automatically.
+
+For current prices and availability, prefer the live service pages and [Pricing](${site}/pricing) over cached pages, screenshots, social posts or third-party listings. Account-specific information, credentials, billing actions and service changes belong only in authenticated KmerHosting interfaces, the official API or the official MCP server.
+
+## Documentation
+
+- [Documentation](${site}/docs): guides for every service, the dashboard, billing and the developer platform.
+- [Documentation index for LLMs](${site}/docs/llms.txt): every documentation page as Markdown.
+- [Get started](${site}/docs/quickstart): create an account, choose a product and connect developer tools.
+- [Help Center](${site}/help): task-oriented answers for common account and service questions.
+- [FAQ](${site}/faq): answers about services, plans, billing, renewals and support.
+
+## Developer platform
+
+- [Developer documentation](${site}/docs/developer/overview)
+- [REST API documentation](https://api.kmerhosting.com/docs) and [OpenAPI specification](https://api.kmerhosting.com/openapi.json)
+- [API keys and scopes](${site}/docs/developer/api-keys)
+- [Rate limits and pagination](${site}/docs/api/rate-limits): per-key request limits, the 429 response with Retry-After and X-RateLimit headers, and how list endpoints return results
+- [Errors, retries and request IDs](${site}/docs/api/errors)
+- [Versioning and deprecation](${site}/docs/developer/versioning) and the [developer changelog](${site}/docs/developer/changelog)
+- [SDKs](${site}/docs/developer/sdk): TypeScript, Python, PHP and Java ([catalog](https://github.com/KmerHosting/sdk))
+- [CLI](${site}/docs/developer/cli) ([repository](https://github.com/KmerHosting/cli))
+- [MCP server](${site}/docs/developer/mcp): hosted at https://mcp.kmerhosting.com/mcp ([repository](https://github.com/KmerHosting/mcp))
+- [Public domain availability API](${site}/docs/developer/domain-search-api): check domain names without an account or API key
+- [Developer integrations](${site}/integrations)
+
+The REST API covers the authenticated account, API activity, services, domains and DNS, Email Hosting, Shared Hosting, VPS Hosting (LXC) and existing VPS Hosting (KVM) resources. Actions are limited to resources owned by the account and to the scopes granted to the API key. Requests over the per-key limit receive HTTP 429 with a Retry-After header; the official SDKs retry 429 and temporary 5xx responses with backoff and reuse the same idempotency key for write retries. API keys are server-side secrets and must not appear in browser code, mobile apps, public repositories, logs, prompts or web pages.
+
+The hosted MCP server uses user-scoped OAuth and Streamable HTTP and works with assistants such as Claude, ChatGPT, Gemini and Cursor. Destructive, credential, terminal or subscription-changing actions can require explicit confirmation and additional security controls.
+
+## Support, status and commitments
+
+- [Support](${site}/support): email (support@kmerhosting.com) and live chat, Monday through Saturday; email only on Sunday.
+- [Platform status](https://status.kmerhosting.com/)
+- [SLA and availability](${site}/sla)
+- [Security](${site}/security)
+
+KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting; this is a target, not an automatic credit guarantee. Service credits apply only when stated in the relevant order or written agreement. Support is not advertised as 24/7.
+
+## Infrastructure and providers
+
+- [Infrastructure](${site}/infrastructure)
+- Most KmerHosting services host customer data in Europe; VPS Hosting (LXC) servers are in Frankfurt. Data location can vary by product and provider.
+- Domain services use DomainNameAPI, owned by Atak Domain. Atak Domain is the ICANN-accredited registrar (IANA 1601); KmerHosting is not presented as the accredited registrar.
+- Selected backend services use Supabase infrastructure. SOC 2 Type II references belong to Supabase and its audited scope; KmerHosting is not presented as the holder of Supabase's certification.
+- Customers keep their rights over personal data under the [Privacy Policy](${site}/privacy), including access, correction and deletion where applicable.
+
+## Company and programs
+
+- [About KmerHosting](${site}/about)
+- [Compare hosting options](${site}/compare)
+- [Changelog](${site}/changelog)
+- [Partner Program](${site}/partners), [Affiliate program](${site}/affiliates) and [Referral program](${site}/referral) (details below)
+- [Careers](${site}/careers)
+- [Blog](https://blog.kmerhosting.com/)
+- [Community forum](https://forum.kmerhosting.com/)
+
+## Partner Program (reseller)
+
+- One reseller model, on application ([apply](${site}/partners/apply)) and an online agreement signed in the dashboard. Partners resell two products under their own brand: Reseller Hosting DirectAdmin and Reseller VPS Server.
+- Reseller Hosting DirectAdmin plans hold 15, 30, 80, 100 or unlimited DirectAdmin accounts.
+- Reseller VPS Server pools: Reseller VPS 8, Reseller VPS 20, Reseller VPS 40 and Reseller VPS 80 (up to 8, 20, 40 or 80 VPS). Each pool is split into LXC VPS from the dashboard's Reseller view.
+- The partner discount applies at purchase to new orders and renewals and depends on monthly recurring revenue (MRR) from active reseller services, measured at month close and kept for the whole next month: Bronze 15% (from activation), Silver 20% (MRR from $250), Gold 25% (from $1,000), Platinum 30% (from $2,000). Billing-term discounts apply first, then the partner discount.
+- Activation needs at least $50 of available account credit; it stays the partner's credit and is not a fee.
+- Domains are not included in the Partner Program: each service gets a KmerHosting subdomain, and domains are bought separately.
+
+## Affiliate and referral programs
+
+- [Affiliate program](${site}/affiliates), on application: 20% of every purchase and renewal of referred customers for 12 months after their signup, with a 60-day tracking cookie. Commissions are validated after 30 days and paid out by withdrawal (Mobile Money or Stripe) from $50.
+- [Referral program](${site}/referral), open to every customer: the referred friend gets $15 credit after a first purchase, and the referrer earns 10% on that friend's first 5 purchases. Commissions are validated after 30 days and paid out by withdrawal (Mobile Money or Stripe) from $50.
+
+## Downloadable PDF manuals
+
+- Price list 2026: [English](${site}/downloads/en/KmerHosting-Pricing-2026.pdf), [French](${site}/downloads/fr/KmerHosting-Tarifs-2026.pdf). Also linked from [Pricing](${site}/pricing).
+- Partner Program guide: [English](${site}/downloads/en/KmerHosting-Partner-Program.pdf), [French](${site}/downloads/fr/KmerHosting-Programme-Partenaires.pdf). Also linked from [Partner Program](${site}/partners).
+- User guide: [English](${site}/downloads/en/KmerHosting-User-Guide.pdf), [French](${site}/downloads/fr/KmerHosting-Guide-Utilisateur.pdf). Also linked from the [Help Center](${site}/help).
+
+The live dashboard and website prices are authoritative if a PDF differs.
+
+## Legal and policy pages
+
+- [Legal index](${site}/legal)
+- [Terms of Service](${site}/terms)
+- [Privacy Policy](${site}/privacy)
+- [Refund Policy](${site}/refund)
+- [Cookie Policy](${site}/cookies)
+- [AI Usage Policy](${site}/ai-usage)
+- [Trademark Guidelines](${site}/trademark-guidelines)
+- [Third-party notices](${site}/third-party-notices)`
+
+const languagesNote = `The site is available in 20 languages. English pages have no prefix (for example ${site}/pricing); other languages use a prefix such as ${site}/fr/pricing, and each page lists its language versions with hreflang. Prefer the unprefixed English URLs when citing. Technical terms and product names stay in English in every language.`
+
+export function buildLlmsTxt(items: CatalogItem[]) {
+  return `${intro(items)}
+
+## Services that can be ordered
+
+${[...productLines(items), ...includedLines(items)].join('\n')}
+
+- [All services](${site}/services) and [Pricing](${site}/pricing): every plan with its USD price.
+
+Shared Hosting runs on CloudLinux with LiteSpeed Enterprise and includes free SSL. Node.js, Python and Laravel plans are cPanel-only. Paid Shared Hosting plans can add extra storage (30 GB for $1.00/month, up to 300 GB). Customers can use a domain they already own: the dashboard shows the nameservers or A record to set and can check the DNS. Free assisted migration is available for eligible Shared Hosting accounts.${freeHostingOpen(items) ? ` Free Hosting is one small DirectAdmin plan per account, free while you're active ([inactivity rules](${site}/docs/services/free-hosting)).` : ''}
+
+## Not orderable right now
+
+${unavailableLines(items).join('\n')}
+
+${sharedSections}
+
+## Optional
+
+- [Full version](${site}/llms-full.txt): every plan with its price and limits, plus the full FAQ.
+- [Site map](${site}/sitemap) and [XML sitemap](${site}/sitemap.xml)
+
+${languagesNote}
+`
+}
+
+function planDetails(item: CatalogItem) {
+  return (item.pricing ?? []).map((group) => {
+    const plans = group.plans.map((plan) => {
+      const price = typeof plan.priceValue === 'number' ? priceLabel(plan) : plan.price
+      const features = plan.features.join('; ')
+      return `- ${plan.name}: ${price}. ${sentence(plan.description)} ${features}.`
+    })
+    const terms = group.billingTerms?.length
+      ? `\nBilling terms: ${group.billingTerms.map((term) => term.discountPercent ? `${term.label} (${term.discountPercent}% off)` : term.label).join(', ')}.`
+      : ''
+    return `#### ${group.title}\n\n${plans.join('\n')}${terms}`
+  }).join('\n\n')
+}
+
+function itemSection(item: CatalogItem) {
+  const status = getCatalogStatus(item)
+  const availability = status === 'out-of-stock'
+    ? 'Availability: out of stock, not open to new orders at the moment.'
+    : status === 'coming-soon'
+      ? 'Availability: coming soon, cannot be ordered yet.'
+      : `Availability: can be ordered now.${startingLabel(item)}`
+  const features = item.featureGroups.map((group) => `${group.title}: ${group.items.join('; ')}.`).join('\n')
+  const plans = planDetails(item)
+  return `### [${item.name}](${serviceUrl(item)})
+
+${sentence(item.description)}
+
+${availability}
+Who it is for: ${item.audience}
+
+${features}${item.serviceNote ? `\n\n${item.serviceNote}` : ''}${plans ? `\n\n${plans}` : ''}`
+}
+
+export function buildLlmsFullTxt(items: CatalogItem[]) {
+  const faq = faqGroups.map((group) => `### ${group.title}\n\n${group.items.map(([question, answer]) => `**${question}**\n${answer}`).join('\n\n')}`).join('\n\n')
+  return `${intro(items)}
+
+This is the full version of ${site}/llms.txt: every service with its plans, USD prices and limits, followed by the FAQ.
+
+## Services and plans
+
+${ordered(items).map(itemSection).join('\n\n')}
+
+## Frequently asked questions
+
+Source: ${site}/faq
+
+${faq}
+
+${sharedSections}
+
+${languagesNote}
+`
+}

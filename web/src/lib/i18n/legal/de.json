@@ -1,0 +1,631 @@
+{
+  "_note": "Dies ist eine Übersetzung. Bei Abweichungen gilt die englische Fassung.",
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "description": "Wie KmerHosting personenbezogene Daten erhebt, verwendet, schützt und aufbewahrt.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "1. Für wen diese Erklärung gilt",
+        "paragraphs": [
+          "Diese Datenschutzerklärung erläutert, wie KmerHosting personenbezogene Daten verarbeitet, wenn Sie unsere Websites besuchen, uns kontaktieren, ein Konto erstellen oder nutzen, Support anfordern, eine Domain registrieren, Hosting erwerben, ein Produkt nutzen oder einen KmerHosting-Dienst auf andere Weise verwenden.",
+          "KmerHosting ist in Yaoundé, Kamerun, tätig und ist der für die hier beschriebene Verarbeitung der Website und der Dienste verantwortliche Diensteanbieter. Die für eine bestimmte Bestellung verantwortliche juristische Person ist in der jeweiligen Bestellung, Rechnung, Dienstseite oder Vereinbarung angegeben. Enthalten diese Dokumente dienstspezifische Datenschutzbestimmungen, ergänzen sie diese Erklärung."
+        ]
+      },
+      {
+        "id": "information",
+        "title": "2. Welche Daten wir erheben",
+        "paragraphs": [
+          "Welche Daten wir erheben, hängt davon ab, wie Sie mit KmerHosting interagieren. Wir bemühen uns, Daten zu erheben, die für den angegebenen Zweck relevant und angemessen erforderlich sind."
+        ],
+        "bullets": [
+          "Identitäts- und Kontaktdaten, etwa Ihr Name, Unternehmen, Ihre E-Mail-Adresse, Telefonnummer und Support-Kontaktdaten.",
+          "Konto- und Authentifizierungsdaten, etwa Kontokennungen, Anmelde-Metadaten, Wiederherstellungsinformationen, API-Kennungen und Sicherheitsprotokolle. Wir bitten Sie nicht, Passwörter oder private Schlüssel per E-Mail oder Chat zu senden.",
+          "Dienst- und Konfigurationsdaten, etwa Domains, Hosting-Tarife, Servereinstellungen, technische Präferenzen, Nutzungsgrenzen, Support-Diagnosen und Bereitstellungsdetails.",
+          "Abrechnungs- und Transaktionsdaten, etwa Rechnungen, Zahlungsstatus, Währung, steuerliche Angaben, Rückerstattungen und Referenzen des Zahlungsdienstleisters. Zahlungskartendaten sollten vom Zahlungsdienstleister verarbeitet werden und werden in Support-Nachrichten nicht angefordert.",
+          "Support- und Kommunikationsdaten, einschließlich Nachrichten, Anhängen, Tickets, Chat-Protokollen und Informationen, die Sie bei einer Hilfeanfrage freiwillig angeben.",
+          "Technische und Nutzungsdaten, einschließlich IP-Adresse, Browser, Gerät, Betriebssystem, besuchter Seiten, Referrer, Zeitstempel, Sicherheitsereignisse und Dienstprotokolle.",
+          "Cookie- und Browser-Speicherdaten, einschließlich Spracheinstellungen und technischer Kennungen, die von Website-Funktionen und der Analyse verwendet werden."
+        ]
+      },
+      {
+        "id": "sources",
+        "title": "3. Wie Daten erhoben werden",
+        "paragraphs": [
+          "Wir erhalten Daten direkt von Ihnen, wenn Sie ein Formular absenden, eine Support-Konversation eröffnen, eine Bestellung aufgeben, einen Dienst konfigurieren oder uns kontaktieren. Wir erhalten Daten außerdem automatisch vom Browser und von den Diensten, die Sie nutzen, etwa Sicherheitsprotokolle, Dienst-Telemetrie, Analyseereignisse und Chat-Ereignisse.",
+          "Wir können begrenzte Daten von Diensteanbietern erhalten, die Zahlungsabwicklung, Domainregistrierung, Hosting, E-Mail-Versand, Sicherheit, Kundensupport, Analyse oder Identitätsprüfung unterstützen. Wir verlangen von Dritten keine Daten, die für den jeweiligen Dienst nicht erforderlich sind."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "4. Wofür wir Daten verwenden",
+        "paragraphs": [
+          "Je nach Dienst und anwendbarem Recht verarbeiten wir personenbezogene Daten für die folgenden Zwecke und auf den folgenden Rechtsgrundlagen:"
+        ],
+        "bullets": [
+          "Um die von Ihnen angeforderten Dienste bereitzustellen, zu aktivieren, zu konfigurieren, zu warten und zu unterstützen, in der Regel weil die Verarbeitung für einen Vertrag oder für vorvertragliche Maßnahmen auf Ihre Anfrage erforderlich ist.",
+          "Um Zahlungen, Rechnungen, Verlängerungen, Rückerstattungen, Domainregistrierungen sowie steuerliche oder buchhalterische Unterlagen zu verarbeiten, in der Regel aufgrund vertraglicher und gesetzlicher Pflichten.",
+          "Um die Website und die Infrastruktur zu sichern, Missbrauch zu verhindern, Vorfälle zu untersuchen, Dienstregeln durchzusetzen und Nutzer und Eigentum zu schützen, in der Regel aufgrund berechtigter Interessen oder gesetzlicher Pflichten.",
+          "Um Fragen zu beantworten, Support-Konversationen zu führen, die Dienstqualität zu messen und betriebliche Hinweise mitzuteilen, in der Regel aufgrund des Dienstverhältnisses oder berechtigter Interessen.",
+          "Um optionale Newsletter oder Werbemitteilungen nur dann zu senden, wenn wir Ihre Erlaubnis oder eine andere anwendbare Rechtsgrundlage haben. Newsletter-Präferenzen sind getrennt von wesentlichen Dienst-, Abrechnungs-, Sicherheits- und Kontomitteilungen; Sie können sich jederzeit vom Marketing abmelden.",
+          "Um die Nutzung und Leistung der Website durch Analysen zu verstehen und um das Brevo-Support-Widget als Kundensupport-Kanal zu betreiben, wie unten gesondert beschrieben.",
+          "Um Gesetze, rechtmäßige Anfragen, Streitbeilegung und Audits einzuhalten sowie Rechtsansprüche geltend zu machen oder zu verteidigen."
+        ]
+      },
+      {
+        "id": "chat",
+        "title": "5. Live-Chat und Brevo Conversations",
+        "paragraphs": [
+          "KmerHosting lädt Brevo Conversations automatisch als Support-Kanal. Abhängig von der Konfiguration von Brevo und Ihrem Browser kann das Laden des Widgets es Brevo ermöglichen, Besucherkontext zu verarbeiten, etwa die aktuell angezeigte Seite, URL, das Land oder den ungefähren Standort, das Gerät, den Browser, den Referrer, die Verweildauer auf der Seite und die Widget-Aktivität, bevor Sie einen Chat öffnen oder absenden.",
+          "Wenn Sie im Chat-Kontaktformular Ihren Namen, Ihre E-Mail-Adresse, Telefonnummer oder andere Angaben machen, können diese Angaben und die Konversation einem Brevo-Kontakt zugeordnet werden, damit wir antworten und die Anfrage bearbeiten können. Senden Sie über den Chat keine Passwörter, privaten Schlüssel, Zahlungskartennummern, Authentifizierungs-Tokens oder vertraulichen Informationen Dritter.",
+          "Brevo ist ein eigenständiger Diensteanbieter. Dessen Verarbeitung unterliegt zudem seinen eigenen Bedingungen und seiner eigenen Datenschutzdokumentation. Wir verwenden das Widget, um Support zu leisten; das Öffnen des Widgets identifiziert Sie für sich genommen nicht als KmerHosting-Kunden. Wenn Sie ein Kontaktformular oder eine Nachricht absenden, können die von Ihnen angegebenen Daten verwendet werden, um Ihnen zu antworten und die Anfrage zu bearbeiten."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "6. Wann wir Daten weitergeben",
+        "paragraphs": [
+          "Wir können personenbezogene Daten an Diensteanbieter weitergeben, die sie auf unsere Weisung oder soweit zur Erbringung eines angeforderten Dienstes erforderlich verarbeiten. Zu diesen Anbietern können Infrastruktur- und Hosting-Anbieter, Zahlungsabwickler, Domain-Registries, E-Mail-Anbieter, Sicherheits- und Überwachungsanbieter, Kundensupport-Plattformen und professionelle Berater gehören.",
+          "Wir können Daten außerdem offenlegen, wenn dies gesetzlich vorgeschrieben ist, um auf ein gültiges Rechtsverfahren zu reagieren, um die Rechte und die Sicherheit von Nutzern oder von KmerHosting zu schützen oder im Zusammenhang mit einer Fusion, Übernahme, Finanzierung, Umstrukturierung oder dem Verkauf maßgeblicher Vermögenswerte. Wir verkaufen personenbezogene Daten nicht gegen Geld."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "7. Internationale Verarbeitung",
+        "paragraphs": [
+          "KmerHosting und seine Anbieter können Daten in anderen Ländern verarbeiten als in dem, in dem Sie leben. Verlangt das anwendbare Recht Garantien für eine internationale Übermittlung, verwenden wir einen anerkannten Übermittlungsmechanismus oder eine andere rechtmäßige Garantie. Die beteiligten Länder und Anbieter können je nach Dienst variieren; prüfen Sie daher gegebenenfalls die dienstspezifischen Informationen und die Hinweise der Anbieter."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "8. Aufbewahrung",
+        "paragraphs": [
+          "Wir bewahren Daten nur so lange auf, wie es für die in dieser Erklärung beschriebenen Zwecke angemessen erforderlich ist, einschließlich Dienstbereitstellung, Sicherheit, Support, Buchhaltung, Rechtskonformität, Streitbeilegung, Betrugsprävention und Durchsetzung von Vereinbarungen. Die Aufbewahrungsfristen unterscheiden sich je nach Kategorie und Dienst und können zudem von geltenden kamerunischen Rechtsvorschriften beeinflusst werden. Wenn Daten nicht mehr benötigt werden, löschen oder anonymisieren wir sie oder beschränken den Zugriff sicher, sofern eine Löschung nicht sofort möglich ist."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "9. Sicherheit",
+        "paragraphs": [
+          "Wir setzen angemessene administrative, technische und organisatorische Schutzmaßnahmen ein, die der Art der Daten und dem Risiko entsprechen. Dazu können Zugriffskontrollen, Authentifizierung, Verschlüsselung bei der Übertragung, soweit unterstützt, Protokollierung, Backups, Überwachung und Verfahren zur Reaktion auf Vorfälle gehören. Kein Internet-Übertragungs- oder Speichersystem ist vollkommen sicher; übermitteln Sie daher keine Geheimnisse über öffentliche Formulare, E-Mail oder Chat."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "10. Ihre Wahlmöglichkeiten und Rechte",
+        "paragraphs": [
+          "Je nach Ihrem Standort und dem anwendbaren Recht haben Sie möglicherweise das Recht, Auskunft über Ihre personenbezogenen Daten, deren Berichtigung, Löschung, Einschränkung der Verarbeitung oder Übertragbarkeit zu verlangen. Sie können außerdem bestimmten Verarbeitungen widersprechen, eine Einwilligung widerrufen, soweit die Verarbeitung auf einer Einwilligung beruht, nicht wesentliches Marketing ablehnen und Auskunft über die Zwecke, Kategorien, Empfänger und Aufbewahrung Ihrer Daten verlangen.",
+          "Senden Sie Anfragen an hello@kmerhosting.com. Wir müssen gegebenenfalls Ihre Identität überprüfen, die Daten einer anderen Person schützen oder begrenzte Daten aufbewahren, um Gesetze einzuhalten oder Rechtsansprüche geltend zu machen, auszuüben oder zu verteidigen. Wir antworten innerhalb der nach dem anwendbaren Recht vorgeschriebenen Frist."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "11. Kinder",
+        "paragraphs": [
+          "Die Dienste von KmerHosting richten sich an Unternehmen, Entwickler, Organisationen und andere Nutzer, die das jeweilige Dienstverhältnis rechtmäßig eingehen können. Wir erheben nicht wissentlich personenbezogene Daten von Kindern unter Verstoß gegen das anwendbare Recht. Wenn Sie glauben, dass ein Kind personenbezogene Daten angegeben hat, kontaktieren Sie uns, damit wir dies prüfen und angemessene Maßnahmen ergreifen können."
+        ]
+      },
+      {
+        "id": "incidents",
+        "title": "12. Vorfälle und Beschwerden",
+        "paragraphs": [
+          "Wenn Sie glauben, dass Ihre personenbezogenen Daten missbraucht wurden oder dass es zu einem Sicherheitsvorfall gekommen sein könnte, kontaktieren Sie umgehend hello@kmerhosting.com mit ausreichenden Angaben, damit wir den Vorfall untersuchen können. KmerHosting ist in Yaoundé, Kamerun, tätig und verarbeitet personenbezogene Daten in Übereinstimmung mit dem anwendbaren kamerunischen Recht, einschließlich des Gesetzes Nr. 2024/017 vom 23. Dezember 2024 über den Schutz personenbezogener Daten. Sie können sich außerdem bei einer zuständigen Aufsichtsbehörde beschweren, die für Ihre Situation zuständig ist. Ist eine kamerunische Datenschutzbehörde rechtlich zuständig, aber noch nicht funktionsfähig, hängt die Verfügbarkeit dieses Beschwerdewegs von ihrer förmlichen Errichtung und ihren Arbeitsverfahren ab."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "13. Änderungen und Kontakt",
+        "paragraphs": [
+          "Wir können diese Erklärung aktualisieren, wenn sich unsere Dienste, Anbieter, rechtlichen Pflichten oder Datenpraktiken ändern. Das Datum des Inkrafttretens am Anfang dieser Seite kennzeichnet die aktuelle Fassung. Bei wesentlichen Änderungen bringen wir diese Ihnen mit angemessenen Mitteln zur Kenntnis. Fragen und Datenschutzanfragen können an hello@kmerhosting.com gesendet werden."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "description": "Die Regeln, die gelten, wenn Sie die Websites, Konten und Dienste von KmerHosting nutzen.",
+    "sections": [
+      {
+        "id": "agreement",
+        "title": "1. Vereinbarung und Rangfolge der Dokumente",
+        "paragraphs": [
+          "Diese Nutzungsbedingungen regeln Ihren Zugang zu den Websites, Konten, Produkten und Diensten von KmerHosting. Mit der Nutzung eines Dienstes, der Erstellung eines Kontos oder der Annahme einer Bestellung erklären Sie sich mit diesen Bedingungen einverstanden. Eine Dienstbestellung, eine Tarifbeschreibung, eine Regel zur zulässigen Nutzung, ein Auftragsverarbeitungszusatz oder eine andere dienstspezifische Bedingung kann eine Bestimmung dieser Bedingungen für den betreffenden Dienst ergänzen oder ersetzen. Bei Widersprüchen zwischen Dokumenten hat für den betreffenden Dienst die dienstspezifische Vereinbarung oder Bestellung Vorrang, gefolgt von diesen Bedingungen."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "2. Berechtigung und Vertretungsmacht",
+        "paragraphs": [
+          "Sie müssen rechtlich in der Lage sein, eine verbindliche Vereinbarung einzugehen. Wenn Sie KmerHosting für ein Unternehmen oder eine Organisation nutzen, bestätigen Sie, dass Sie befugt sind, diese zu verpflichten. Sie müssen zutreffende, aktuelle Angaben machen und diese bei Änderungen aktualisieren."
+        ]
+      },
+      {
+        "id": "accounts",
+        "title": "3. Konten und Sicherheit",
+        "paragraphs": [
+          "Sie sind für Ihr Konto, Ihre Zugangsdaten, API-Schlüssel, Wiederherstellungsmethoden, berechtigten Nutzer und die über Ihr Konto ausgeführten Aktivitäten verantwortlich. Verwenden Sie eindeutige Zugangsdaten, schützen Sie Geheimnisse und benachrichtigen Sie uns umgehend unter support@kmerhosting.com, wenn Sie unbefugten Zugriff vermuten. Wir können eine Identitäts- oder Eigentumsprüfung verlangen, bevor wir den Kontozugang oder die Dienstkonfiguration ändern.",
+          "Die Erstellung eines Kontos meldet Sie nicht automatisch für Werbe-E-Mails an. Bei der Registrierung können Sie gesondert wählen, ob Sie die Newsletter und Produktankündigungen von KmerHosting erhalten möchten. Diese Wahl ist optional, ist keine Bedingung für die Kontoerstellung oder den Kauf eines Dienstes und kann jederzeit über den Abmeldelink in einem Newsletter oder in Ihren Kontoeinstellungen widerrufen werden. Das Ablehnen oder Widerrufen der Newsletter-Einwilligung beendet nicht die wesentlichen Nachrichten zu Verifizierung, Sicherheit, Rechnungen, Dienstaktivierung, Ablauf, Verlängerungen, Sperrungen, Vorfällen, Support-Anfragen oder anderen Ereignissen im Lebenszyklus des Dienstes."
+        ]
+      },
+      {
+        "id": "orders",
+        "title": "4. Dienste, Bestellungen und Verfügbarkeit",
+        "paragraphs": [
+          "Dienstbeschreibungen, Tarife, Limits, Preise, Abrechnungsintervalle, Verfügbarkeit und Aktivierungsvoraussetzungen werden auf der jeweiligen Seite oder in der jeweiligen Bestellung angezeigt. Eine Katalogseite ist keine Garantie dafür, dass jeder Tarif an jedem Standort oder zu jedem Zeitpunkt verfügbar ist. Wir können die Aktivierung ablehnen oder verzögern, wenn Angaben unvollständig sind, die Zahlung nicht bestätigt ist, die Bereitstellung nicht verfügbar ist oder die angeforderte Nutzung ein Sicherheits-, Rechts- oder Betriebsrisiko darstellt."
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "5. Zulässige Nutzung",
+        "paragraphs": [
+          "Sie müssen die Dienste von KmerHosting rechtmäßig und verantwortungsvoll nutzen, und zwar so, dass weder die Plattform noch andere Kunden oder Dritte geschädigt werden. Sie dürfen nicht:"
+        ],
+        "bullets": [
+          "Einen Dienst nutzen, um Betrug, Missbrauch, Belästigung, Identitätsvortäuschung, Diebstahl oder eine andere rechtswidrige Handlung zu begehen, zu erleichtern oder zu verschleiern.",
+          "Malware, Ransomware, Spyware, Phishing-Seiten, Werkzeuge zum Abgreifen von Zugangsdaten, unerwünschte Massennachrichten oder Inhalte verbreiten, die darauf ausgelegt sind, Sicherheitskontrollen zu umgehen.",
+          "Unbefugten Zugriff, Scanning, Ausnutzung von Schwachstellen, Denial-of-Service-Aktivitäten, das Abfangen von Datenverkehr oder die Störung eines anderen Systems, Kontos oder Netzwerks versuchen.",
+          "Inhalte hosten, die Rechte des geistigen Eigentums, Datenschutz-, Persönlichkeits-, Vertraulichkeitsrechte oder andere Rechte Dritter verletzen.",
+          "Einen Dienst so betreiben, dass ein unangemessener Ressourcenverbrauch, ein Sicherheitsrisiko, ein Reputationsschaden oder eine Störung für andere Kunden oder für KmerHosting entsteht.",
+          "Eine Domain, einen E-Mail-Dienst, einen VPS, eine API oder eine KI-Funktion nutzen, um KmerHosting, eine Behörde, eine Bank, einen Kunden oder eine andere Person oder Organisation falsch darzustellen."
+        ]
+      },
+      {
+        "id": "content",
+        "title": "6. Ihre Inhalte und geistiges Eigentum",
+        "paragraphs": [
+          "Sie behalten das Eigentum an Inhalten, Daten, Code, Domains und anderen Materialien, die Sie übermitteln oder hosten, vorbehaltlich der zum Betrieb des Dienstes erforderlichen Rechte. Sie gewähren KmerHosting das beschränkte Recht, diese Inhalte zu hosten, zu kopieren, zu übertragen, zu verarbeiten und anzuzeigen, und zwar nur soweit zur Bereitstellung, Sicherung, Unterstützung und Verbesserung des betreffenden Dienstes erforderlich.",
+          "Namen, Logos, Software, Dokumentation, Designs und Dienstmaterialien von KmerHosting bleiben im Eigentum von KmerHosting oder seiner Lizenzgeber. Sie dürfen sie nicht kopieren, zurückentwickeln (Reverse Engineering), weiterverkaufen oder Eigentumsvermerke entfernen, es sei denn, das anwendbare Recht oder eine ausdrücklich gewährte Lizenz erlaubt dies."
+        ]
+      },
+      {
+        "id": "service-responsibilities-infrastructure",
+        "title": "7. Verantwortlichkeiten beim Dienst und Infrastruktur",
+        "paragraphs": [
+          "Verfahren zur Domainregistrierung, -verlängerung, -übertragung, -sperrung und -streitbeilegung können von einer Registry oder einem Registrar kontrolliert werden und zusätzlichen Regeln unterliegen. Eine Domainbestellung ist erst abgeschlossen, wenn die Registrierung oder Übertragung von der zuständigen Registry akzeptiert wurde. Sie sind für zutreffende Inhaberdaten verantwortlich und dafür, auf Verifizierungs-, Verlängerungs-, Missbrauchs- und Streitigkeitsmitteilungen zu reagieren.",
+          "Bei E-Mail- und Hosting-Diensten müssen Sie Konten sichern, rechtmäßige E-Mail-Versandpraktiken einhalten, Backups schützen und Anwendungen sowie Zugangsdaten aktuell halten. Der Serverzugang überträgt nicht die Verantwortung für die Daten oder die Software, die Sie installieren.",
+          "Bei VPS und anderen Server-Diensten bleiben Sie für Anwendungen, Skripte, Container, Binärdateien, Daten, Lizenzen und Workloads verantwortlich, die Sie installieren oder betreiben. Verwalteter Support, sofern im anwendbaren Tarif oder in der Bestellung enthalten, bedeutet nicht, dass KmerHosting als Remote-Operator auf Abruf tätig wird oder beliebige vom Kunden bereitgestellte Befehle, Skripte, Binärdateien, Container oder Software Dritter ausführen muss. KmerHosting kann Anfragen zur Installation, Ausführung, Konfiguration oder Fehlerbehebung ablehnen, wenn die Software oder die angeforderte Tätigkeit nicht unterstützt wird, nicht vernünftig überprüft werden kann oder Sicherheits-, Missbrauchs-, Rechts-, Lizenz- oder Betriebsrisiken birgt. Unterstützung bei gängiger Software Dritter kann nach bestem Bemühen geleistet werden, sofern der anwendbare Tarif oder eine schriftliche Vereinbarung sie nicht ausdrücklich einschließt."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "8. Preise, Zahlung, Verlängerung und Steuern",
+        "paragraphs": [
+          "Sie verpflichten sich, die angezeigten oder vereinbarten Entgelte, Steuern, Registrierungsgebühren, Verlängerungsbeträge und sonstigen anfallenden Kosten zu zahlen. Preise können sich für künftige Bestellungen oder Verlängerungszeiträume ändern; es gilt der bei der jeweiligen Verlängerung oder Bestellung angezeigte Preis, sofern eine schriftliche Dienstvereinbarung nichts anderes vorsieht. Sie ermächtigen, dass die gewählte Zahlungsmethode für genehmigte Käufe und Verlängerungen belastet wird.",
+          "KmerHosting verwendet keinen festen kommerziellen Umrechnungskurs. Wenn eine Zahlungsmethode in einer anderen Währung abrechnet, wird der Betrag anhand des Live-Wechselkurses berechnet, der dem anwendbaren Zahlungs- oder Preisablauf von KmerHosting zum Zeitpunkt der Berechnung zur Verfügung steht. Maßgeblich sind der Betrag und die Währung, die im jeweiligen Checkout, in der Bestellung oder auf der Rechnung bestätigt werden; eine Bank oder ein Zahlungsdienstleister kann gesonderte Umrechnungskurse oder Gebühren erheben.",
+          "Ist eine Zahlung überfällig, können wir den betroffenen Dienst nach einer gesetzlich oder durch die anwendbare Bestellung vorgeschriebenen Mitteilung einschränken, sperren oder beenden. Eine Sperrung hebt bereits fällige Beträge nicht automatisch auf. Sie sind dafür verantwortlich, Ihre Abrechnungsdaten aktuell zu halten."
+        ]
+      },
+      {
+        "id": "suspension",
+        "title": "9. Sperrung und Beendigung",
+        "paragraphs": [
+          "Wir können einen Dienst sperren oder einschränken, um die Plattform zu schützen, auf Missbrauch oder Sicherheitsvorfälle zu reagieren, Gesetze einzuhalten, Zahlungsverzug zu behandeln oder diese Bedingungen durchzusetzen. Wir werden Sie benachrichtigen und Ihnen Gelegenheit geben, das Problem zu beheben, soweit dies praktikabel und rechtlich zulässig ist. Wir können einen Dienst beenden, wenn das Problem nicht vernünftigerweise behoben werden kann, ein Anbieter oder eine Registry den Dienst nicht mehr verfügbar macht oder das Dienstverhältnis endet.",
+          "Sie können die Nutzung eines Dienstes einstellen oder die Kündigung über das für diesen Dienst angezeigte Verfahren beantragen. Die Kündigung löscht nicht automatisch Daten, beendet nicht bereits entstandene Zahlungspflichten und macht keine Domain- oder Drittanbieter-Transaktion rückgängig."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "title": "10. Wartung, Backups und Datenverantwortung",
+        "paragraphs": [
+          "Dienste können aufgrund von Wartung, Upgrades, Netzwerkereignissen, Anbieterausfällen, Missbrauch, Angriffen oder Umständen außerhalb unserer angemessenen Kontrolle nicht verfügbar oder beeinträchtigt sein. Wir bemühen uns angemessen, betroffene Dienste wiederherzustellen, doch ist eine Katalogseite keine Verfügbarkeitsgarantie, sofern nicht eine gesonderte Service-Level-Zusage gilt.",
+          "Sie sind dafür verantwortlich, unabhängige, aktuelle Backups Ihrer Inhalte und Konfigurationen zu führen, sofern ein schriftlicher Dienst-Tarif nicht ausdrücklich eine Backup-Pflicht vorsieht. Eine Backup-Funktion ist kein Versprechen, dass jede Datei oder jeder Wiederherstellungspunkt stets verfügbar sein wird."
+        ]
+      },
+      {
+        "id": "third-parties",
+        "title": "11. Dienste Dritter",
+        "paragraphs": [
+          "Einige Dienste hängen von Dritten ab, darunter Domain-Registries, Zahlungsdienstleister, E-Mail-Anbieter, Infrastrukturanbieter, Brevo, externe Portale und verlinkte Websites. Deren Bedingungen, Verfügbarkeit, Preise, Datenschutzpraktiken und technische Anforderungen können Anwendung finden. Wir sind nicht verantwortlich für einen Dienst Dritter außerhalb unserer angemessenen Kontrolle, teilen aber wesentliche Dienstinformationen mit, soweit dies praktikabel ist."
+        ]
+      },
+      {
+        "id": "disclaimers",
+        "title": "12. Haftungsausschlüsse",
+        "paragraphs": [
+          "Soweit gesetzlich zulässig, werden Dienste vorbehaltlich der Verfügbarkeit und ohne Garantien erbracht, die über die für den jeweiligen Dienst ausdrücklich gegebenen schriftlichen Zusagen hinausgehen. Wir garantieren nicht, dass ein Dienst ununterbrochen, fehlerfrei, gegen jede Bedrohung gesichert, mit jeder Anwendung kompatibel oder für einen Zweck geeignet ist, den Sie nicht mit uns abgestimmt haben. Sie bleiben dafür verantwortlich zu beurteilen, ob ein Dienst für Ihre Workload und Ihr Risikoprofil geeignet ist."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "13. Haftungsbeschränkungen",
+        "paragraphs": [
+          "Soweit nach anwendbarem Recht zulässig, haftet KmerHosting nicht für mittelbare, zufällige, besondere, beispielhafte, Straf- oder Folgeschäden sowie nicht für entgangenen Gewinn, Umsatz, Geschäftswert, Gelegenheiten, erwartete Einsparungen oder Daten, die aus der Nutzung oder der Unmöglichkeit der Nutzung eines Dienstes entstehen. Nichts in diesen Bedingungen schließt eine Haftung aus, die rechtlich nicht ausgeschlossen werden kann, oder beschränkt Ihre zwingenden Verbraucherrechte. Eine dienstspezifische Haftungszusage hat Vorrang, wo sie ausdrücklich gilt."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "14. Änderungen und Kontakt",
+        "paragraphs": [
+          "Wir können diese Bedingungen aktualisieren, wenn sich Dienste, Anbieter oder rechtliche Anforderungen ändern. Wir aktualisieren das Datum des Inkrafttretens und kündigen wesentliche Änderungen, soweit erforderlich, angemessen an. Die fortgesetzte Nutzung nach dem Datum des Inkrafttretens bedeutet, dass die überarbeiteten Bedingungen für die künftige Nutzung gelten, vorbehaltlich zwingender Rechte und einer dienstspezifischen Vereinbarung. Fragen zu diesen Bedingungen können an hello@kmerhosting.com gesendet werden."
+        ]
+      },
+      {
+        "id": "law",
+        "title": "15. Anwendbares Recht und Streitigkeiten",
+        "paragraphs": [
+          "Diese Bedingungen unterliegen dem Recht Kameruns. Die Parteien sollten zunächst versuchen, eine Streitigkeit über den Support unter support@kmerhosting.com beizulegen. Ist eine informelle Lösung nicht möglich, sind die zuständigen Gerichte Kameruns zuständig, vorbehaltlich zwingender Verbraucherschutz-, Datenschutz- oder sonstiger Rechte, die rechtlich nicht ausgeschlossen oder beschränkt werden können. Eine dienstspezifische Bestellung oder Vereinbarung kann zusätzliche Streitbeilegungsverfahren für diesen Dienst vorsehen."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Cookie-Richtlinie",
+    "description": "Die wesentlichen Cookies und der Browser-Speicher, die für den Betrieb der Websites und Dienste von KmerHosting verwendet werden.",
+    "sections": [
+      {
+        "id": "what",
+        "title": "1. Was Cookies und ähnliche Technologien sind",
+        "paragraphs": [
+          "Cookies sind kleine Dateien, die eine Website in Ihrem Browser speichert. Ähnliche Technologien umfassen lokalen Speicher, Skripte, SDKs und Kennungen, die Einstellungen speichern oder Aktivitäten messen. Diese Richtlinie erläutert, wie KmerHosting sie auf seinen öffentlichen Websites und Dienstseiten verwendet."
+        ]
+      },
+      {
+        "id": "uses",
+        "title": "2. Wie KmerHosting sie verwendet",
+        "paragraphs": [
+          "KmerHosting verwendet Cookies und ähnliche Browser-Technologien für den Betrieb der Website, Spracheinstellungen, Sicherheit, Analyse, Support-Funktionen und Integrationen mit externen Diensten."
+        ],
+        "bullets": [
+          "Wesentliche und Präferenz-Technologien können die Website funktionsfähig halten, eine gewählte Sprache speichern, sicherheitsbezogene Zustände aufrechterhalten oder einen von Ihnen ausdrücklich angeforderten Dienst unterstützen.",
+          "Google Analytics wird verwendet, um Besuche, Nutzung, Leistung und Dienstqualität zu verstehen.",
+          "Brevo Conversations kann Cookies oder ähnliche Kennungen verwenden, wenn das Live-Chat-Support-Widget geladen wird.",
+          "Externe Portale, Zahlungsdienstleister, Domain-Registries, soziale Netzwerke und andere verlinkte Dienste können eigene Technologien nach ihren eigenen Richtlinien verwenden."
+        ]
+      },
+      {
+        "id": "browser-controls",
+        "title": "3. Browser-Einstellungen",
+        "paragraphs": [
+          "Sie können Cookies und Websitedaten über Ihre Browser-Einstellungen einsehen, löschen oder blockieren. Das Blockieren des Browser-Speichers kann dazu führen, dass Spracheinstellungen, Authentifizierung, Sicherheitskontrollen, Analyse, Chat oder angeforderte Dienste nicht wie erwartet funktionieren."
+        ]
+      },
+      {
+        "id": "third-party",
+        "title": "4. Dienste Dritter",
+        "paragraphs": [
+          "Dienste Dritter können eigene Cookies setzen oder Daten nach ihren eigenen Bedingungen und Datenschutzhinweisen erheben. KmerHosting hat keine Kontrolle über Browser-Speicher, der direkt von einer externen Website oder einem externen Anbieter erstellt wird."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "5. Änderungen und Kontakt",
+        "paragraphs": [
+          "Wir können diese Cookie-Richtlinie aktualisieren, wenn sich die Website, die Dienste oder die Anbieter ändern. Das Datum des Inkrafttretens kennzeichnet die aktuelle Fassung. Fragen zu Cookies oder Browser-Speicher können an hello@kmerhosting.com gesendet werden."
+        ]
+      }
+    ]
+  },
+  "aiUsage": {
+    "title": "Richtlinie zur KI-Nutzung",
+    "description": "Schutzmaßnahmen und Verantwortlichkeiten für die KI-gestützten Funktionen von KmerHosting.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Geltungsbereich",
+        "paragraphs": [
+          "Diese Richtlinie zur KI-Nutzung gilt für KmerHosting AI Agent und jede KmerHosting-Funktion, die Text, Code, Zusammenfassungen, Empfehlungen, Klassifizierungen, Befehle oder automatisierte Workflow-Unterstützung erzeugt. Sie ergänzt die Nutzungsbedingungen, die Datenschutzerklärung und die Bedingungen des jeweiligen Produkts, das die KI-Funktion enthält."
+        ]
+      },
+      {
+        "id": "capabilities",
+        "title": "2. Was KI-Funktionen leisten können",
+        "paragraphs": [
+          "KI-Funktionen können dabei helfen, technische Informationen zu erklären, Inhalte zu entwerfen, Protokolle oder Dokumente zusammenzufassen, Konfigurationen vorzuschlagen, Fragen zu beantworten, Code zu erzeugen oder eine operative Aktion vorzubereiten. Die genaue Leistungsfähigkeit hängt vom Produkt, den Kontoberechtigungen, dem Modell, dem verfügbaren Kontext und dem Dienststatus ab."
+        ]
+      },
+      {
+        "id": "limitations",
+        "title": "3. Genauigkeit und Einschränkungen",
+        "paragraphs": [
+          "KI-Ausgaben können unvollständig, veraltet, voreingenommen, unsicher oder falsch sein. Sie können wichtigen Kontext auslassen, eine Anfrage missverstehen, Code mit Schwachstellen erzeugen oder eine für Ihre Umgebung ungeeignete Änderung empfehlen. KI-Ausgaben sind keine professionelle Rechts-, Finanz-, medizinische, Sicherheits- oder Betriebsberatung und sollten nicht als endgültige Entscheidung behandelt werden."
+        ]
+      },
+      {
+        "id": "human-review",
+        "title": "4. Menschliche Prüfung und Verantwortung",
+        "paragraphs": [
+          "Sie sind dafür verantwortlich, erzeugte Inhalte, Befehle, Konfigurationsänderungen, Zugriffsbereiche und Empfehlungen zu prüfen, bevor Sie sich darauf verlassen oder sie anwenden. Behalten Sie einen menschlichen Freigabeschritt für Aktionen in der Produktion, sicherheitsrelevante, unumkehrbare, finanzielle, rechtliche oder kundenwirksame Aktionen bei. Überprüfen Sie Quellen, testen Sie Änderungen in einer sicheren Umgebung und führen Sie unabhängige Backups."
+        ]
+      },
+      {
+        "id": "inputs",
+        "title": "5. Informationen, die Sie nicht übermitteln dürfen",
+        "paragraphs": [
+          "Geben Sie nur Informationen an, die Sie verwenden dürfen und die für die angeforderte Aufgabe erforderlich sind. Sofern eine bestimmte KmerHosting-Funktion nicht ausdrücklich angemessene Schutzmaßnahmen dokumentiert, übermitteln Sie nicht:"
+        ],
+        "bullets": [
+          "Passwörter, private Schlüssel, Wiederherstellungscodes, API-Geheimnisse, Zugriffstokens, Zahlungskartendaten oder Authentifizierungs-Cookies.",
+          "Vertrauliche Informationen, die einer anderen Person, Firma, einem Kunden, Arbeitgeber oder Anbieter gehören, ohne Berechtigung.",
+          "Sensible personenbezogene Daten, die für das Funktionieren der Funktion nicht erforderlich sind.",
+          "Daten, die einer rechtlichen, vertraglichen, regulatorischen, exportkontrollrechtlichen oder Vertraulichkeitsbeschränkung unterliegen, die die Funktion nicht unterstützen kann."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "6. KI-Eingaben, -Ausgaben und -Anbieter",
+        "paragraphs": [
+          "KI-Anfragen und -Ausgaben können von KmerHosting und, wenn eine Funktion ein externes Modell oder einen externen Anbieter nutzt, von diesem Anbieter verarbeitet werden. Aufbewahrung, Sicherheit, Standort und Verwendung von KI-Daten hängen von der jeweiligen Funktion und der Konfiguration des Anbieters ab. Gehen Sie nicht davon aus, dass eine KI-Anfrage privat, flüchtig oder von der Aufbewahrung durch den Anbieter ausgenommen ist, sofern die Produktdokumentation dies nicht ausdrücklich angibt."
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "7. Automatisierte und Infrastruktur-Aktionen",
+        "paragraphs": [
+          "Wenn eine KI-Funktion eine operative Aktion vorbereiten oder ausführen kann, nutzen Sie die verfügbaren Berechtigungen, Bestätigungen, Geltungsbereiche und Audit-Kontrollen. Prüfen Sie vor der Freigabe das Ziel, den Befehl, die betroffenen Ressourcen, die geschätzten Auswirkungen und den Rollback-Plan. Sie bleiben dafür verantwortlich sicherzustellen, dass eine Aktion für Ihre Umgebung autorisiert und sicher ist."
+        ]
+      },
+      {
+        "id": "prohibited",
+        "title": "8. Verbotene Nutzungen",
+        "paragraphs": [
+          "Sie dürfen die KI-Funktionen von KmerHosting nicht verwenden, um Malware zu erzeugen, unbefugten Zugriff vorzunehmen, Sicherheitskontrollen zu umgehen, Betrug zu erleichtern, Phishing-Inhalte zu erstellen, folgenreiche Entscheidungen ohne angemessene menschliche Prüfung zu treffen, Rechte einer Person zu verletzen oder Daten unter Verstoß gegen Gesetze oder eine Vereinbarung mit Dritten zu verarbeiten."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "9. Verfügbarkeit und Änderungen",
+        "paragraphs": [
+          "KI-Funktionen können nicht verfügbar sein, Ratenbegrenzungen unterliegen, geändert oder eingestellt werden. KmerHosting kann Modelle, Prompts, Schutzmaßnahmen, unterstützte Eingaben und Workflows aktualisieren, um Zuverlässigkeit, Sicherheit oder Compliance zu verbessern. Eine frühere Ausgabe ist kein Versprechen, dass später dieselbe Ausgabe erzeugt wird."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "10. Fragen und Meldungen",
+        "paragraphs": [
+          "Melden Sie unsicheres, ungenaues, missbräuchliches oder datenschutzrelevantes KI-Verhalten an support@kmerhosting.com. Geben Sie den Namen der Funktion, die ungefähre Uhrzeit und eine Beschreibung des Problems an, senden Sie aber keine Geheimnisse oder unnötigen personenbezogenen Daten."
+        ]
+      }
+    ]
+  },
+  "trademark": {
+    "title": "Markenrichtlinien",
+    "description": "Wie Dritte auf KmerHosting Bezug nehmen und den Namen, das Logo und weitere Markenwerte von KmerHosting verwenden dürfen.",
+    "sections": [
+      {
+        "id": "ownership",
+        "title": "1. Inhaberschaft",
+        "paragraphs": [
+          "Der Name KmerHosting, das KmerHosting-Logo und die zugehörigen Markenwerte sind Marken oder anderes geistiges Eigentum von KmerHosting. Diese Richtlinien gewähren nur die unten beschriebene beschränkte Erlaubnis und übertragen kein Eigentum an Markenwerten von KmerHosting.",
+          "Verwenden Sie kein Registrierungssymbol wie ® für KmerHosting, es sei denn, KmerHosting hat ausdrücklich bestätigt, dass die betreffende Marke in der anwendbaren Jurisdiktion eingetragen ist."
+        ]
+      },
+      {
+        "id": "permitted-use",
+        "title": "2. Grundsätzlich erlaubte Verwendungen",
+        "paragraphs": [
+          "Sie dürfen den Namen KmerHosting und das offizielle Logo verwenden, um zutreffend auf KmerHosting, seine Produkte, Dienste, Integrationen oder Kompatibilität Bezug zu nehmen, auch in Artikeln, Videos, Tutorials, Rezensionen, Präsentationen, Verzeichnissen und Links zu KmerHosting-Diensten.",
+          "Ihre Verwendung muss sachlich, verhältnismäßig und gegenüber Ihrer eigenen Marke oder Ihren eigenen Inhalten klar nachrangig sein. Das KmerHosting-Logo darf nicht so dargestellt werden, dass bei vernünftiger Betrachtung der Eindruck entstehen könnte, Ihr Produkt, Ihr Unternehmen, Ihre Veranstaltung, Ihre Website oder Ihre Inhalte würden von KmerHosting betrieben."
+        ]
+      },
+      {
+        "id": "logo-rules",
+        "title": "3. Logo-Regeln",
+        "bullets": [
+          "Verwenden Sie nur offizielle KmerHosting-Logodateien, die von KmerHosting bereitgestellt werden.",
+          "Verzerren, strecken, drehen, beschneiden, zeichnen neu, färben um oder verändern Sie das Logo nicht anderweitig, außer durch die Wahl einer von KmerHosting bereitgestellten offiziellen hellen oder dunklen Variante.",
+          "Halten Sie rund um das Logo ausreichend Freiraum ein, damit es sich visuell von benachbartem Text, Logos und Oberflächenelementen abhebt.",
+          "Kombinieren Sie das KmerHosting-Logo nicht mit einem anderen Logo, Symbol oder einer anderen Wortmarke, um ein neues Logo zu schaffen.",
+          "Verwenden Sie das KmerHosting-Logo nicht als auffälligstes Branding auf einer Seite, einem Produkt oder Marketingmaterial, es sei denn, KmerHosting hat diese Verwendung ausdrücklich genehmigt.",
+          "Verwenden Sie das Logo nicht in einem irreführenden, rechtswidrigen, täuschenden, verleumderischen oder missbräuchlichen Zusammenhang."
+        ]
+      },
+      {
+        "id": "no-endorsement",
+        "title": "4. Keine unterstellte Billigung oder Partnerschaft",
+        "paragraphs": [
+          "Die Verwendung des Namens oder Logos von KmerHosting berechtigt Sie nicht, zu erklären oder anzudeuten, dass KmerHosting Sie sponsert, billigt, zertifiziert, genehmigt, in Sie investiert, Sie betreibt oder mit Ihnen verbunden ist, es sei denn, KmerHosting hat diese Beziehung ausdrücklich genehmigt.",
+          "Begriffe wie „Partner“, „offiziell“, „zertifiziert“, „von KmerHosting genehmigt“, „powered by KmerHosting“ oder ähnliche Aussagen sollten nur verwendet werden, wenn sie eine genehmigte Beziehung zutreffend beschreiben."
+        ]
+      },
+      {
+        "id": "names-domains",
+        "title": "5. Produktnamen, Firmennamen, Benutzernamen und Domains",
+        "bullets": [
+          "Verwenden Sie KmerHosting oder einen verwechslungsfähig ähnlichen Namen nicht ohne Erlaubnis als Namen Ihres Unternehmens, Produkts, Dienstes, Ihrer Anwendung, Ihres Pakets, Plugins, Marktplatz-Eintrags oder Projekts.",
+          "Registrieren oder verwenden Sie keinen Domainnamen, Social-Media-Benutzernamen oder Kontonamen, der bei vernünftiger Betrachtung mit einem offiziellen KmerHosting-Angebot verwechselt werden könnte.",
+          "Beschreibende Verweise sind zulässig, wenn sie die Beziehung klar machen, zum Beispiel „Integration für KmerHosting“ statt eines Namens, der wie ein offizielles KmerHosting-Produkt erscheint."
+        ]
+      },
+      {
+        "id": "screenshots",
+        "title": "6. Screenshots und Produktverweise",
+        "paragraphs": [
+          "Sie dürfen angemessene Screenshots öffentlicher KmerHosting-Seiten, Dokumentation oder Oberflächen für Kommentare, Bildung, Rezensionen oder eine zutreffende Produkterläuterung verwenden, sofern Sie keine personenbezogenen Daten, Zugangsdaten, privaten Kundendaten oder vertraulichen Materialien offenlegen.",
+          "Screenshots sollten nicht so bearbeitet werden, dass sie Funktionalität, Preise, Sicherheit, Verfügbarkeit oder Aussagen von KmerHosting falsch darstellen."
+        ]
+      },
+      {
+        "id": "official-assets",
+        "title": "7. Offizielle Logo-Dateien",
+        "paragraphs": [
+          "Verwenden Sie die von KmerHosting veröffentlichten offiziellen KmerHosting-Logodateien. Das Standardlogo ist unter https://kmerhosting.com/brand/logo-blue-transparent.png verfügbar, die weiße Variante für dunklen Hintergrund unter https://kmerhosting.com/brand/logo-white-transparent.png.",
+          "Wenn Sie ein anderes Format, eine andere Auflösung, eine andere Farbgestaltung oder eine von diesen Richtlinien nicht abgedeckte Verwendung benötigen, holen Sie eine Genehmigung ein, bevor Sie eine eigene Version erstellen."
+        ]
+      },
+      {
+        "id": "permission",
+        "title": "8. Genehmigungsanfragen",
+        "paragraphs": [
+          "Für Verwendungen, die von diesen Richtlinien nicht eindeutig abgedeckt sind, kontaktieren Sie hello@kmerhosting.com, bevor Sie den Namen oder das Logo von KmerHosting verwenden. Geben Sie an, wo die Marke erscheinen wird, die vorgesehene Zielgruppe, den Verwendungskontext und, falls verfügbar, einen Entwurf oder Screenshot."
+        ]
+      },
+      {
+        "id": "changes-enforcement",
+        "title": "9. Änderungen und missbräuchliche Verwendung",
+        "paragraphs": [
+          "KmerHosting kann diese Richtlinien aktualisieren, wenn sich seine Marke und seine Dienste weiterentwickeln. Wenn eine Verwendung Verwirrung stiftet, KmerHosting falsch darstellt oder anderweitig außerhalb dieser Richtlinien liegt, kann KmerHosting verlangen, dass die Verwendung korrigiert oder eingestellt wird.",
+          "Diese Richtlinien beschränken keine Rechte oder Erlaubnisse, die nach anwendbarem Recht bestehen können, und begründen keine Partnerschaft, Agentur, Franchise oder andere Geschäftsbeziehung."
+        ]
+      }
+    ]
+  },
+  "refund": {
+    "title": "Rückerstattungsrichtlinie",
+    "description": "Automatische Rückerstattungen als Kontoguthaben, Anspruchsvoraussetzungen und unterstützte externe Rückerstattungsmethoden.",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "1. Was diese Richtlinie abdeckt",
+        "paragraphs": [
+          "Diese Rückerstattungsrichtlinie erläutert, wie KmerHosting mit fehlgeschlagenen Dienstzahlungen, Wiedergutschriften auf das Kontoguthaben, Rückerstattungsanfragen, Kündigungen und externen Auszahlungen umgeht. Sie gilt zusammen mit der jeweiligen Bestellung, der Dienstbeschreibung, den Regeln des Registrars oder Anbieters, den Anforderungen des Zahlungsdienstleisters und etwaigen zwingenden Verbraucherrechten an Ihrem Standort.",
+          "KmerHosting bietet eine 30-tägige Geld-zurück-Garantie für berechtigte neue Shared-Hosting-Abonnements, einschließlich standardmäßiger oder anwendungsorientierter DirectAdmin- und cPanel-Tarife, vorbehaltlich der nachstehenden Voraussetzungen und Ausschlüsse. E-Mail-Hosting, VPS, Domains, Reseller-Hosting, dedizierte Server, Lizenzen, Add-ons und individuelle Dienste sind nicht abgedeckt, es sei denn, die anwendbare Bestellung sieht dies ausdrücklich vor."
+        ]
+      },
+      {
+        "id": "automatic-credit",
+        "title": "2. Automatische Rückerstattungen nach einer fehlgeschlagenen Dienstzahlung",
+        "paragraphs": [
+          "Wenn eine unterstützte Dienstzahlung von Ihrem KmerHosting-Kontoguthaben abgebucht wird, der Kauf, die Verlängerung, die Bereitstellung oder die anbieterseitige Transaktion jedoch fehlschlägt, wird der für diese fehlgeschlagene Dienstzahlung belastete Betrag automatisch Ihrem verfügbaren KmerHosting-Kontoguthaben wieder gutgeschrieben, nachdem die Plattform den Fehler erfasst hat. Für diese interne Guthabenwiederherstellung ist keine gesonderte Rückerstattungsanfrage erforderlich.",
+          "Der wiederhergestellte Betrag bleibt in Ihrem KmerHosting-Konto verfügbar und kann für andere unterstützte Dienste verwendet werden. Eine automatische Wiedergutschrift auf das Kontoguthaben ist nicht dasselbe wie eine externe Auszahlung auf ein Bankkonto, ein Mobile-Money-Konto oder eine Zahlungskarte."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "3. Wann eine zusätzliche Rückerstattung in Betracht kommt",
+        "paragraphs": [
+          "Für ein berechtigtes neues Shared-Hosting-Abonnement können Sie innerhalb von 30 Kalendertagen nach der erstmaligen Dienstaktivierung im Rahmen der 30-tägigen Geld-zurück-Garantie eine Rückerstattung beantragen. Der Antrag muss vom Kontoinhaber vor Ablauf der 30-Tage-Frist an billing@kmerhosting.com gesendet werden. Die normale Bereitstellung, Konfiguration und gewöhnliche Nutzung eines berechtigten Hosting-Kontos zu Testzwecken heben diese 30-Tage-Garantie für sich genommen nicht auf.",
+          "Wir können außerdem eine vollständige oder teilweise Rückerstattung, ein Kontoguthaben, einen Ersatz oder eine andere angemessene Abhilfe genehmigen, wenn ein qualifizierender Dienst nicht wie vereinbart erbracht wurde, eine doppelte Zahlung bestätigt wird, eine andere beworbene Dienstgarantie gilt oder ein zwingendes Verbraucherrecht eine Abhilfe verlangt. Die Berechtigung wird nach Dienst, Abrechnungszeitraum, Nutzung, Ursache des Problems und den anwendbaren Bedingungen beurteilt."
+        ]
+      },
+      {
+        "id": "exclusions",
+        "title": "4. Dienste und Entgelte, die ausgeschlossen sein können",
+        "bullets": [
+          "Domainregistrierung, -verlängerung, -übertragung, Privacy-Dienste, Registry- und andere Gebühren Dritter nach Übermittlung oder Aktivierung, es sei denn, eine Registry-Regel oder zwingendes Recht sieht etwas anderes vor.",
+          "Domain-Dienste, dedizierte Server, Lizenzen, Add-ons, Einrichtungsgebühren, Migrationsarbeiten, individuelle Arbeiten und andere Dienste, die nicht ausdrücklich als für die 30-tägige Geld-zurück-Garantie berechtigt bezeichnet sind.",
+          "Verbrauchsgüter-Dienste außerhalb des Hostings, nutzungsabhängige Entgelte oder bereits erbrachte Arbeiten, wenn die anwendbaren Bedingungen kein Rückerstattungsrecht vorsehen. Dieser Ausschluss hebt die 30-Tage-Garantie nicht schon deshalb auf, weil ein berechtigtes neues Hosting-Konto bereitgestellt oder zu Testzwecken normal genutzt wurde.",
+          "Individuelle Arbeiten, Einrichtung, Migration, Beratung, beschleunigte Arbeiten oder andere bereits ausgeführte Arbeiten.",
+          "Entgelte, die direkt an einen externen Anbieter gezahlt wurden, oder Entgelte, die der Rückerstattungsrichtlinie dieses Anbieters unterliegen.",
+          "Anfragen, die aus einem Verstoß gegen die Bedingungen oder die Regeln zur zulässigen Nutzung, aus Betrug, unbefugter Nutzung oder dem Versäumnis, erforderliche Angaben zu machen, resultieren.",
+          "Bank-, Währungsumrechnungs-, Steuer-, Rückbuchungs- und Verarbeitungsgebühren Dritter, wenn der jeweilige Anbieter sie nicht erstattet."
+        ]
+      },
+      {
+        "id": "cancellation",
+        "title": "5. Kündigung ist etwas anderes als eine Rückerstattung",
+        "paragraphs": [
+          "Das Deaktivieren der automatischen Verlängerung oder das Kündigen eines Dienstes beendet künftige Dienstzeiträume, wenn der Antrag vor der anwendbaren Verlängerungsfrist abgeschlossen wird. Es erstattet nicht automatisch den laufenden bezahlten Zeitraum, macht keine abgeschlossene Domain-Transaktion rückgängig und tilgt keine bereits fälligen Beträge. Bei einigen Diensten kann die Kündigung über deren eigene Verwaltungsoberfläche oder das Verfahren des Anbieters erforderlich sein."
+        ]
+      },
+      {
+        "id": "external-refunds",
+        "title": "6. Rückführung von Geldern außerhalb Ihres KmerHosting-Kontos",
+        "paragraphs": [
+          "Wenn Sie möchten, dass ein berechtigtes rückerstattetes Guthaben außerhalb Ihres KmerHosting-Kontos zurückgeführt wird, müssen Sie eine Auszahlungsanfrage stellen. Externe Rückerstattungen werden getrennt von der oben beschriebenen sofortigen Wiederherstellung des Kontoguthabens bearbeitet und erfolgen daher nicht sofort. Bearbeitungs- und Abwicklungszeiten variieren je nach Ihrem Land, der gewählten Auszahlungsmethode, der Verfügbarkeit von Bank oder Mobile Money, der Bearbeitung durch den Zahlungsdienstleister, Verifizierungsanforderungen und lokalen Arbeitstagen.",
+          "Wo eine direkte Rückerstattung auf die ursprüngliche Zahlungsmethode unterstützt wird, kann KmerHosting diese Methode verwenden. Ist sie nicht verfügbar oder nicht praktikabel, kann mit Ihrer Zustimmung ein alternativer unterstützter Auszahlungsweg genutzt werden."
+        ],
+        "bullets": [
+          "Mobile Money: Zahlung an eine gültige Mobile-Money-Nummer, sofern das betreffende Netz und Land unterstützt werden.",
+          "Banküberweisung: Zahlung auf vom Kunden angegebene und verifizierte Bankkontodaten.",
+          "Kartenauszahlung: Nutzung einer unterstützten sicheren direkten Kartenauszahlung oder eines vom Kunden bereitgestellten Zahlungslinks, wenn diese Methode verfügbar ist."
+        ]
+      },
+      {
+        "id": "request",
+        "title": "7. So beantragen Sie eine externe Rückerstattung",
+        "paragraphs": [
+          "Senden Sie eine E-Mail an billing@kmerhosting.com von der E-Mail-Adresse, die mit Ihrem KmerHosting-Konto verknüpft ist. Geben Sie die Rechnungs- oder Transaktionsreferenz, den Namen des Dienstes, das Kauf- oder Verlängerungsdatum, den angeforderten Betrag, den Grund der Anfrage und Ihre bevorzugte unterstützte Auszahlungsmethode an. Wir können zusätzliche Angaben anfordern, um den Kontoinhaber und das Ziel zu verifizieren, bevor wir Gelder freigeben.",
+          "Geben Sie bei Mobile Money oder Banküberweisung nur die Angaben an, die zur Durchführung der Auszahlung vernünftigerweise erforderlich sind. Senden Sie bei Kartenrückerstattungen keine vollständige Kartennummer, keinen CVV, keine PIN, kein Passwort, keinen Authentifizierungscode, keinen privaten Schlüssel und keine andere sensible Zugangsinformation per E-Mail, Chat oder Support-Ticket. Wird ein Kartenauszahlungslink verwendet, muss es sich um einen unterstützten sicheren Zahlungslink handeln."
+        ]
+      },
+      {
+        "id": "review",
+        "title": "8. Prüfung, Abwicklung und Zahlungsstreitigkeiten",
+        "paragraphs": [
+          "Wir können Kontounterlagen, Transaktionsdaten, den Dienststatus, Bereitstellungsprotokolle, Support-Kommunikation, die Nutzung und Zahlungsunterlagen Dritter prüfen, bevor wir eine externe Rückerstattung genehmigen. Wir teilen den genehmigten Betrag und die verfügbare Auszahlungsmethode mit. Eine Rückerstattungsentscheidung für einen Dienst oder eine Rechnung begründet keine Garantie für einen anderen Dienst.",
+          "Sobald eine externe Auszahlung veranlasst wurde, wird die endgültige Abwicklungszeit zum Teil von der empfangenden Bank, dem Mobile-Money-Betreiber, dem Kartennetzwerk oder dem Zahlungsdienstleister bestimmt. KmerHosting kann keine feste Abwicklungszeit garantieren, wenn diese externen Systeme beteiligt sind.",
+          "Wenn Sie glauben, dass ein Entgelt falsch ist, kontaktieren Sie nach Möglichkeit billing@kmerhosting.com, bevor Sie eine Rückbuchung veranlassen. Eine Rückbuchung oder Zahlungsstreitigkeit kann es erforderlich machen, dass wir die betroffene Transaktion oder den betroffenen Dienst einschränken, während der Zahlungsdienstleister den Fall prüft, ohne Rechte zu beschränken, auf die rechtlich nicht verzichtet werden kann."
+        ]
+      }
+    ]
+  },
+  "thirdParty": {
+    "title": "Marken und Hinweise Dritter",
+    "description": "Hinweise zu Inhaberschaft, Urhebernennung und Nichtverbundenheit für Marken Dritter und urheberrechtlich geschütztes Material, auf das KmerHosting Bezug nimmt.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Geltungsbereich",
+        "paragraphs": [
+          "KmerHosting kann Namen, Marken, Dienstleistungsmarken, Logos und Produktnamen Dritter anzeigen oder auf sie verweisen, um unterstützte Technologien, Kontrollpanels, Betriebssysteme, Zahlungsmethoden, Integrationen, Demo-Umgebungen und soziale Ziele zu kennzeichnen. Diese Marken bleiben Eigentum ihrer jeweiligen Inhaber.",
+          "Dass eine Marke eines Dritten auf KmerHosting erscheint, bedeutet für sich genommen nicht, dass der Markeninhaber KmerHosting sponsert, billigt, zertifiziert, betreibt oder mit KmerHosting verbunden ist. Eine tatsächliche geschäftliche, Reseller-, Integrations- oder Anbieterbeziehung wird, soweit relevant, gesondert beschrieben.",
+          "Marken- und Logorechte sind von Software-Urheberrechten und Open-Source-Lizenzrechten getrennt. Eine Open-Source-Softwarelizenz gewährt nicht automatisch uneingeschränkte Rechte zur Verwendung des Projektnamens oder -logos."
+        ]
+      },
+      {
+        "id": "control-panels",
+        "title": "2. Hosting- und Kontrollpanel-Marken",
+        "bullets": [
+          "cPanel® und WHM® sind eingetragene Marken von cPanel, L.L.C. KmerHosting verwendet den Namen und das Logo von cPanel nur, um cPanel-basiertes Hosting, zugehörige Funktionen und die offizielle cPanel-Demo-Umgebung zu kennzeichnen.",
+          "DirectAdmin ist Software von JBMC Software. KmerHosting verwendet den Namen DirectAdmin und die offiziellen grafischen Ressourcen nur, um DirectAdmin-basiertes Hosting, zugehörige Funktionen und die offizielle DirectAdmin-Demo-Umgebung zu kennzeichnen."
+        ]
+      },
+      {
+        "id": "operating-systems",
+        "title": "3. Marken von Betriebssystemen und Open-Source-Projekten",
+        "paragraphs": [
+          "Namen und Logos von Betriebssystemen können angezeigt werden, um ein verfügbares oder kompatibles Betriebssystem zu kennzeichnen. KmerHosting beansprucht kein Eigentum an diesen Projektmarken und deutet keine Billigung durch das Projekt an.",
+          "Logos von Programmiersprachen, Frameworks und Datenbanken auf der Startseite stammen von Devicon (MIT License, Copyright (c) 2015 konpa) und werden nur angezeigt, um Technologien zu kennzeichnen, die auf KmerHosting-Diensten laufen können. Die Marken bleiben Eigentum ihrer Inhaber."
+        ],
+        "bullets": [
+          "Linux® ist die eingetragene Marke von Linus Torvalds in den USA und anderen Ländern.",
+          "Debian ist eine eingetragene Marke von Software in the Public Interest, Inc. KmerHosting ist nicht mit dem Debian-Projekt verbunden und wird von diesem nicht gebilligt.",
+          "CentOS-Marken sind Marken von Red Hat, Inc. KmerHosting wird vom CentOS-Projekt nicht gebilligt.",
+          "Ubuntu ist eine eingetragene Marke von Canonical Ltd. KmerHosting ist nicht mit Canonical verbunden und wird von Canonical nicht allein deshalb gebilligt, weil Ubuntu angeboten oder erwähnt wird.",
+          "AlmaLinux-OS-Marken sind Marken der AlmaLinux OS Foundation. KmerHosting wird von der AlmaLinux OS Foundation nicht gebilligt.",
+          "Rocky-Linux-Marken sind Marken von The Rocky Enterprise Software Foundation. KmerHosting ist nicht mit der Foundation verbunden und wird von ihr nicht gebilligt.",
+          "FreeBSD und seine Marken stehen im Eigentum oder werden verwaltet von ihren jeweiligen Rechteinhabern, gegebenenfalls einschließlich The FreeBSD Foundation. Ihre Verwendung dient ausschließlich der Beschreibung unterstützter oder verfügbarer Software.",
+          "openSUSE und zugehörige Marken stehen im Eigentum ihrer jeweiligen Rechteinhaber. Ihre Verwendung dient ausschließlich der Beschreibung unterstützter oder verfügbarer Software."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "4. Marken von Zahlungs- und Finanzdienstleistungen",
+        "paragraphs": [
+          "Zahlungsnamen und -marken werden nur angezeigt, um Zahlungsmethoden oder -netzwerke zu kennzeichnen, die verfügbar sein können. Die Verfügbarkeit von Zahlungen kann je nach Dienst, Land, Währung, Konto, Anbieter und Checkout variieren. Die Anzeige einer Zahlungsmarke bedeutet nicht, dass die Zahlungsmarke KmerHosting billigt."
+        ],
+        "bullets": [
+          "Visa und die Visa-Marken sind Marken oder anderes geistiges Eigentum von Visa und seinen verbundenen Unternehmen.",
+          "Mastercard und die Mastercard-Marken sind Marken oder anderes geistiges Eigentum von Mastercard und seinen verbundenen Unternehmen.",
+          "PayPal und die PayPal-Marken sind Marken oder anderes geistiges Eigentum von PayPal und seinen verbundenen Unternehmen.",
+          "Apple und Apple Pay sind Marken von Apple Inc. Grafiken und Bezeichnung von Apple Pay unterliegen den jeweils geltenden Marketing- und Markenrichtlinien von Apple.",
+          "MTN-, MoMo- und MTN-Mobile-Money-Marken sind Eigentum der jeweiligen MTN-Rechteinhaber.",
+          "Orange- und Orange-Money-Marken sind Eigentum der jeweiligen Orange-Rechteinhaber."
+        ]
+      },
+      {
+        "id": "social-platforms",
+        "title": "5. Marken von Social-Media- und Entwicklerplattformen",
+        "paragraphs": [
+          "KmerHosting kann Namen oder Symbole von GitHub, YouTube, LinkedIn, Slack und X verwenden, um KmerHosting-Profile, Repositories, Community-Ziele oder Links zu diesen Diensten zu kennzeichnen. Diese Namen und Marken gehören ihren jeweiligen Inhabern und bedeuten keine Billigung von KmerHosting."
+        ]
+      },
+      {
+        "id": "images-media",
+        "title": "6. Bilder, Grafiken und anderes urheberrechtlich geschütztes Material",
+        "paragraphs": [
+          "Fotografien, Illustrationen, Screenshots, Grafiken und anderes urheberrechtlich geschütztes Material Dritter müssen aufgrund einer anwendbaren Lizenz, Erlaubnis, eines vertraglichen Rechts oder einer anderen rechtmäßigen Grundlage verwendet werden. Verlangt eine Lizenz eine sichtbare Urhebernennung oder einen bestimmten Hinweis, sollte KmerHosting diese neben dem Material oder in einem anwendbaren Abschnitt für Danksagungen oder Hinweise bereitstellen.",
+          "Ein allgemeiner Hinweis auf dieser Seite ersetzt keine Lizenz, Erlaubnis, Urhebernennung, Markenrichtlinie oder andere von einem Rechteinhaber verlangte Bedingung."
+        ]
+      },
+      {
+        "id": "brand-use",
+        "title": "7. Grundsätze zur Markenverwendung",
+        "bullets": [
+          "Logos Dritter sollten aus offiziellen Markenressourcen bezogen werden, wenn der Inhaber offizielle Grafiken verlangt.",
+          "Logos Dritter sollten nicht umgefärbt, verzerrt, mit dem KmerHosting-Logo kombiniert oder verändert werden, wenn die anwendbaren Markenregeln diese Änderungen untersagen.",
+          "Das KmerHosting-Branding sollte klar vom Branding Dritter unterscheidbar bleiben.",
+          "Aussagen zu Kompatibilität, Verfügbarkeit oder Support müssen sachlich sein und dürfen nicht als Zertifizierung, Partnerschaft oder Billigung dargestellt werden, sofern diese Beziehung nicht tatsächlich besteht.",
+          "Ändert ein Rechteinhaber seine Marken- oder Markenrechtsregeln, gelten die aktuellen, von diesem Rechteinhaber veröffentlichten Regeln vorrangig vor dieser Zusammenfassung."
+        ]
+      },
+      {
+        "id": "corrections",
+        "title": "8. Anfragen von Rechteinhabern und Berichtigungen",
+        "paragraphs": [
+          "Wenn Sie Inhaber oder Vertreter einer Marke, eines Logos, eines Bildes oder eines anderen urheberrechtlich geschützten Werks sind, das von KmerHosting angezeigt wird, und glauben, dass eine Urhebernennung fehlt, ein Asset veraltet ist oder eine Verwendung geändert werden sollte, kontaktieren Sie hello@kmerhosting.com unter Angabe der betroffenen Seite und der relevanten Rechteinformationen. KmerHosting prüft die Anfrage und nimmt, soweit erforderlich, angemessene Berichtigungen vor."
+        ]
+      }
+    ]
+  }
+}

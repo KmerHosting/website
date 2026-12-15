@@ -1,0 +1,631 @@
+{
+  "_note": "Bu bir çeviridir. Herhangi bir farklılık olması durumunda İngilizce sürüm geçerlidir.",
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "description": "KmerHosting'in kişisel bilgileri nasıl topladığı, kullandığı, koruduğu ve sakladığı.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "1. Bu politika kimler için geçerlidir",
+        "paragraphs": [
+          "Bu Gizlilik Politikası, web sitelerimizi ziyaret ettiğinizde, bizimle iletişime geçtiğinizde, bir hesap oluşturduğunuzda veya kullandığınızda, destek talep ettiğinizde, bir alan adı kaydettirdiğinizde, barındırma satın aldığınızda, bir ürünü kullandığınızda veya başka şekilde bir KmerHosting hizmetini kullandığınızda KmerHosting'in kişisel bilgileri nasıl işlediğini açıklar.",
+          "KmerHosting, Yaoundé, Kamerun'dan faaliyet gösterir ve burada açıklanan web sitesi ve hizmet işlemelerinden sorumlu hizmet sağlayıcıdır. Belirli bir siparişten sorumlu tüzel kişi, ilgili siparişte, faturada, hizmet sayfasında veya sözleşmede belirtilir. Bu belgeler hizmete özgü gizlilik koşulları içeriyorsa, bu politikayı tamamlarlar."
+        ]
+      },
+      {
+        "id": "information",
+        "title": "2. Topladığımız bilgiler",
+        "paragraphs": [
+          "Topladığımız bilgiler, KmerHosting ile nasıl etkileşim kurduğunuza bağlıdır. Belirtilen amaç bakımından ilgili ve makul ölçüde gerekli olan bilgileri toplamayı hedefleriz."
+        ],
+        "bullets": [
+          "Adınız, şirketiniz, e-posta adresiniz, telefon numaranız ve destek iletişim bilgileriniz gibi kimlik ve iletişim bilgileri.",
+          "Hesap tanımlayıcıları, oturum açma meta verileri, kurtarma bilgileri, API tanımlayıcıları ve güvenlik kayıtları gibi hesap ve kimlik doğrulama bilgileri. Sizden parolalarınızı veya özel anahtarlarınızı e-posta veya sohbet yoluyla göndermenizi istemeyiz.",
+          "Alan adları, barındırma planları, sunucu ayarları, teknik tercihler, kullanım sınırları, destek tanılamaları ve hazırlama (provisioning) ayrıntıları gibi hizmet ve yapılandırma bilgileri.",
+          "Faturalar, ödeme durumu, para birimi, vergi bilgileri, iadeler ve ödeme sağlayıcısı referansları gibi faturalama ve işlem bilgileri. Ödeme kartı bilgileri ödeme sağlayıcısı tarafından işlenmelidir ve destek mesajlarında istenmez.",
+          "Mesajlar, ekler, destek talepleri, sohbet kayıtları ve yardım isterken sağlamayı seçtiğiniz bilgiler dahil destek ve iletişim bilgileri.",
+          "IP adresi, tarayıcı, cihaz, işletim sistemi, ziyaret edilen sayfalar, yönlendiren sayfa (referrer), zaman damgaları, güvenlik olayları ve hizmet günlükleri dahil teknik ve kullanım bilgileri.",
+          "Dil tercihleri ve web sitesi özellikleri ile analitik tarafından kullanılan teknik tanımlayıcılar dahil çerez ve tarayıcı depolama bilgileri."
+        ]
+      },
+      {
+        "id": "sources",
+        "title": "3. Bilgilerin nasıl toplandığı",
+        "paragraphs": [
+          "Bir form gönderdiğinizde, bir destek görüşmesi başlattığınızda, sipariş verdiğinizde, bir hizmeti yapılandırdığınızda veya bizimle iletişime geçtiğinizde bilgileri doğrudan sizden alırız. Ayrıca güvenlik günlükleri, hizmet telemetrisi, analitik olayları ve sohbet olayları gibi, kullandığınız tarayıcıdan ve hizmetlerden otomatik olarak da bilgi alırız.",
+          "Ödeme işleme, alan adı kaydı, barındırma, e-posta teslimi, güvenlik, müşteri desteği, analitik veya kimlik doğrulamayı destekleyen hizmet sağlayıcılardan sınırlı bilgiler alabiliriz. Üçüncü taraflardan ilgili hizmet için gerekli olmayan bilgileri sağlamalarını istemeyiz."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "4. Bilgileri neden kullanırız",
+        "paragraphs": [
+          "Hizmete ve geçerli hukuka bağlı olarak, kişisel bilgileri aşağıdaki amaçlar ve hukuki dayanaklarla işleriz:"
+        ],
+        "bullets": [
+          "Talep ettiğiniz hizmetleri sağlamak, etkinleştirmek, yapılandırmak, sürdürmek ve desteklemek; bu işleme genellikle bir sözleşme için veya sözleşmeden önce talebiniz üzerine adım atmak için gereklidir.",
+          "Ödemeleri, faturaları, yenilemeleri, iadeleri, alan adı kayıtlarını ve vergi veya muhasebe kayıtlarını işlemek; genellikle sözleşmesel ve yasal yükümlülükler nedeniyle.",
+          "Web sitesini ve altyapıyı güvence altına almak, kötüye kullanımı önlemek, olayları araştırmak, hizmet kurallarını uygulamak ve kullanıcıları ile mülkiyeti korumak; genellikle meşru menfaatler veya yasal yükümlülükler nedeniyle.",
+          "Soruları yanıtlamak, destek görüşmelerini yönetmek, hizmet kalitesini ölçmek ve operasyonel bildirimleri iletmek; genellikle hizmet ilişkisi veya meşru menfaatler nedeniyle.",
+          "İsteğe bağlı bültenleri veya tanıtım iletişimlerini yalnızca iznimiz olduğunda veya geçerli başka bir hukuki dayanak bulunduğunda göndermek. Bülten tercihleri; temel hizmet, faturalama, güvenlik ve hesap iletişimlerinden ayrıdır; pazarlama iletilerinden istediğiniz zaman çıkabilirsiniz.",
+          "Web sitesi kullanımını ve performansını analitik aracılığıyla anlamak ve aşağıda ayrıca açıklandığı üzere Brevo destek widget'ını bir müşteri destek kanalı olarak işletmek.",
+          "Hukuka, yasal taleplere, uyuşmazlık çözümüne, denetimlere ve yasal hakların tesisine veya savunulmasına uymak."
+        ]
+      },
+      {
+        "id": "chat",
+        "title": "5. Canlı sohbet ve Brevo Conversations",
+        "paragraphs": [
+          "KmerHosting, bir destek kanalı olarak Brevo Conversations'ı otomatik olarak yükler. Brevo'nun yapılandırmasına ve tarayıcınıza bağlı olarak, widget'ın yüklenmesi, siz bir sohbeti açmadan veya göndermeden önce Brevo'nun o anda görüntülenen sayfa, URL, ülke veya yaklaşık konum, cihaz, tarayıcı, yönlendiren sayfa, sayfada geçirilen süre ve widget etkinliği gibi ziyaretçi bağlamını işlemesine izin verebilir.",
+          "Sohbet iletişim formunda adınızı, e-posta adresinizi, telefon numaranızı veya başka ayrıntıları sağlarsanız, yanıt verebilmemiz ve talebi yönetebilmemiz için bu ayrıntılar ve görüşme bir Brevo kişisiyle ilişkilendirilebilir. Sohbet yoluyla parolaları, özel anahtarları, ödeme kartı numaralarını, kimlik doğrulama belirteçlerini veya gizli üçüncü taraf bilgilerini göndermeyin.",
+          "Brevo ayrı bir hizmet sağlayıcıdır. Brevo'nun işlemesi aynı zamanda kendi koşulları ve gizlilik belgeleri tarafından da yönetilir. Widget'ı destek sağlamak için kullanırız; widget'ı açmanız tek başına sizi bir KmerHosting müşterisi olarak tanımlamaz. Bir iletişim formu veya mesaj gönderirseniz, sağladığınız bilgiler size yanıt vermek ve talebi yönetmek için kullanılabilir."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "6. Bilgileri ne zaman paylaşırız",
+        "paragraphs": [
+          "Kişisel bilgileri, bunları bizim talimatlarımızla veya talep edilen bir hizmeti sağlamak için gerektiği şekilde işleyen hizmet sağlayıcılarla paylaşabiliriz. Bu sağlayıcılar arasında altyapı ve barındırma sağlayıcıları, ödeme işlemcileri, alan adı sicilleri, e-posta sağlayıcıları, güvenlik ve izleme sağlayıcıları, müşteri destek platformları ve profesyonel danışmanlar bulunabilir.",
+          "Ayrıca hukuken gerekli olduğunda, geçerli bir yasal sürece yanıt vermek için, kullanıcıların veya KmerHosting'in haklarını ve güvenliğini korumak için veya bir birleşme, satın alma, finansman, yeniden yapılandırma ya da ilgili varlıkların satışı kapsamında bilgileri ifşa edebiliriz. Kişisel bilgileri para karşılığında satmayız."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "7. Uluslararası işleme",
+        "paragraphs": [
+          "KmerHosting ve sağlayıcıları, bilgileri yaşadığınız ülkeden farklı ülkelerde işleyebilir. Geçerli hukukun uluslararası bir aktarım için güvenceler gerektirdiği durumlarda, onaylı bir aktarım mekanizması veya başka bir hukuka uygun güvence kullanırız. İlgili ülkeler ve sağlayıcılar hizmete göre değişebilir; bu nedenle ilgili olduğunda hizmete özgü bilgileri ve sağlayıcı bildirimlerini inceleyin."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "8. Saklama",
+        "paragraphs": [
+          "Bilgileri yalnızca hizmet sunumu, güvenlik, destek, muhasebe, yasal uyum, uyuşmazlık çözümü, dolandırıcılığın önlenmesi ve sözleşmelerin uygulanması dahil bu politikada açıklanan amaçlar için makul ölçüde gerekli olduğu sürece saklarız. Saklama süreleri kategoriye ve hizmete göre farklılık gösterir ve ayrıca geçerli Kamerun yasal gereklilikleri tarafından etkilenebilir. Bilgilere artık ihtiyaç kalmadığında, bunları sileriz, anonimleştiririz veya silme hemen mümkün olmadığında güvenli şekilde kısıtlarız."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "9. Güvenlik",
+        "paragraphs": [
+          "Bilginin niteliğine ve riske uygun makul idari, teknik ve organizasyonel güvenceler kullanırız. Bunlar erişim kontrollerini, kimlik doğrulamayı, desteklenen yerlerde iletim sırasında şifrelemeyi, günlük kaydını, yedeklemeleri, izlemeyi ve olay müdahale prosedürlerini içerebilir. Hiçbir internet iletimi veya depolama sistemi tamamen güvenli değildir; bu nedenle gizli bilgileri herkese açık formlar, e-posta veya sohbet yoluyla göndermeyin."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "10. Tercihleriniz ve haklarınız",
+        "paragraphs": [
+          "Bulunduğunuz yere ve geçerli hukuka bağlı olarak, kişisel bilgilerinize erişim, bunların düzeltilmesi, silinmesi, işlenmesinin kısıtlanması veya taşınabilirliği için talepte bulunma hakkına sahip olabilirsiniz. Ayrıca belirli işlemelere itiraz edebilir, işleme rızaya dayanıyorsa rızanızı geri çekebilir, zorunlu olmayan pazarlamadan çıkabilir ve verilerinizin amaçları, kategorileri, alıcıları ve saklanması hakkında bilgi talep edebilirsiniz.",
+          "Talepleri hello@kmerhosting.com adresine gönderin. Kimliğinizi doğrulamamız, başka bir kişinin bilgilerini korumamız veya hukuka uymak ya da yasal hakları tesis etmek, kullanmak veya savunmak için sınırlı bilgileri saklamamız gerekebilir. Geçerli hukukun gerektirdiği süre içinde yanıt vereceğiz."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "11. Çocuklar",
+        "paragraphs": [
+          "KmerHosting hizmetleri; işletmelere, geliştiricilere, kuruluşlara ve ilgili hizmet ilişkisine hukuka uygun olarak girebilen diğer kullanıcılara yöneliktir. Geçerli hukuku ihlal ederek çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun kişisel bilgi sağladığına inanıyorsanız, inceleyip uygun işlemi yapabilmemiz için bizimle iletişime geçin."
+        ]
+      },
+      {
+        "id": "incidents",
+        "title": "12. Olaylar ve şikâyetler",
+        "paragraphs": [
+          "Kişisel bilgilerinizin kötüye kullanıldığına veya bir güvenlik olayının meydana gelmiş olabileceğine inanıyorsanız, araştırma yapabilmemiz için yeterli ayrıntıyla birlikte hello@kmerhosting.com adresiyle hemen iletişime geçin. KmerHosting, Yaoundé, Kamerun'dan faaliyet gösterir ve kişisel veri işlemeyi, 23 Aralık 2024 tarihli ve 2024/017 sayılı Kişisel Verilerin Korunmasına İlişkin Kanun dahil geçerli Kamerun hukukuna uygun olarak yürütür. Ayrıca durumunuz üzerinde yetkisi bulunan yetkili bir denetim otoritesine şikâyette bulunabilirsiniz. Bir Kamerun veri koruma otoritesinin hukuken yetkili olduğu ancak henüz faaliyette olmadığı durumlarda, bu şikâyet yolunun kullanılabilirliği, otoritenin resmen kurulmasına ve çalışma usullerine bağlıdır."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "13. Değişiklikler ve iletişim",
+        "paragraphs": [
+          "Hizmetlerimiz, sağlayıcılarımız, yasal yükümlülüklerimiz veya veri uygulamalarımız değiştiğinde bu politikayı güncelleyebiliriz. Bu sayfanın başındaki yürürlük tarihi, geçerli sürümü belirtir. Bir değişiklik önemliyse, dikkatinize sunmak için makul yollar kullanacağız. Sorular ve gizlilik talepleri hello@kmerhosting.com adresine gönderilebilir."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Hizmet Şartları",
+    "description": "KmerHosting web sitelerini, hesaplarını ve hizmetlerini kullandığınızda geçerli olan kurallar.",
+    "sections": [
+      {
+        "id": "agreement",
+        "title": "1. Sözleşme ve belge sırası",
+        "paragraphs": [
+          "Bu Hizmet Şartları, KmerHosting web sitelerine, hesaplarına, ürünlerine ve hizmetlerine erişiminizi düzenler. Bir hizmeti kullanarak, bir hesap oluşturarak veya bir siparişi kabul ederek bu Şartları kabul etmiş olursunuz. Bir hizmet siparişi, plan açıklaması, kabul edilebilir kullanım kuralı, veri işleme eki veya hizmete özgü başka bir şart, o hizmet için bu Şartların bir hükmüne ekleme yapabilir veya onun yerine geçebilir. Belgeler çeliştiğinde, o hizmet için önce hizmete özgü sözleşme veya sipariş, ardından bu Şartlar geçerlidir."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "2. Uygunluk ve yetki",
+        "paragraphs": [
+          "Bağlayıcı bir sözleşme yapabilecek hukuki ehliyete sahip olmalısınız. KmerHosting'i bir şirket veya kuruluş adına kullanıyorsanız, onu bağlama yetkinizin olduğunu teyit edersiniz. Doğru ve güncel bilgi sağlamalı ve değiştiğinde güncellemelisiniz."
+        ]
+      },
+      {
+        "id": "accounts",
+        "title": "3. Hesaplar ve güvenlik",
+        "paragraphs": [
+          "Hesabınızdan, kimlik bilgilerinizden, API anahtarlarınızdan, kurtarma yöntemlerinizden, yetkili kullanıcılarınızdan ve hesabınız üzerinden gerçekleştirilen faaliyetlerden siz sorumlusunuz. Benzersiz kimlik bilgileri kullanın, gizli bilgileri koruyun ve yetkisiz erişimden şüphelenirseniz support@kmerhosting.com adresinden bizi hemen bilgilendirin. Hesap erişimini veya hizmet yapılandırmasını değiştirmeden önce kimlik veya sahiplik doğrulaması isteyebiliriz.",
+          "Bir hesap oluşturmanız sizi otomatik olarak tanıtım e-postalarına kaydetmez. Kayıt sırasında, KmerHosting bültenlerini ve ürün duyurularını almayı ayrıca seçebilirsiniz. Bu tercih isteğe bağlıdır, hesap oluşturmanın veya hizmet satın almanın bir koşulu değildir ve bir bültendeki abonelikten çıkma bağlantısı veya hesap tercihleriniz aracılığıyla istediğiniz zaman geri çekilebilir. Bülten onayını reddetmek veya geri çekmek; doğrulama, güvenlik, faturalar, hizmet etkinleştirme, süre sonu, yenilemeler, askıya almalar, olaylar, destek talepleri veya diğer hizmet yaşam döngüsü olayları hakkındaki temel mesajları durdurmaz."
+        ]
+      },
+      {
+        "id": "orders",
+        "title": "4. Hizmetler, siparişler ve erişilebilirlik",
+        "paragraphs": [
+          "Hizmet açıklamaları, planlar, sınırlar, fiyatlar, faturalama dönemi, erişilebilirlik ve etkinleştirme gereklilikleri ilgili sayfada veya siparişte gösterilir. Bir katalog sayfası, her planın her konumda veya her an kullanılabilir olduğunun garantisi değildir. Bilgiler eksik olduğunda, ödeme onaylanmadığında, hazırlama (provisioning) mümkün olmadığında veya talep edilen kullanım bir güvenlik, hukuki ya da operasyonel risk oluşturduğunda etkinleştirmeyi reddedebilir veya geciktirebiliriz."
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "5. Kabul edilebilir kullanım",
+        "paragraphs": [
+          "KmerHosting hizmetlerini hukuka uygun, sorumlu ve platforma, diğer müşterilere veya üçüncü taraflara zarar vermeyecek şekilde kullanmalısınız. Şunları yapmamalısınız:"
+        ],
+        "bullets": [
+          "Bir hizmeti dolandırıcılık, kötüye kullanım, taciz, kimliğe bürünme, hırsızlık veya başka bir hukuka aykırı eylemi işlemek, kolaylaştırmak veya gizlemek için kullanmak.",
+          "Kötü amaçlı yazılım, fidye yazılımı, casus yazılım, kimlik avı sayfaları, kimlik bilgisi toplama araçları, istenmeyen toplu iletiler veya güvenlik kontrollerini atlatmak üzere tasarlanmış içerik dağıtmak.",
+          "Yetkisiz erişim, tarama, istismar, hizmet reddi faaliyeti, trafik dinleme veya başka bir sistemin, hesabın ya da ağın işleyişine müdahale girişiminde bulunmak.",
+          "Fikri mülkiyet, gizlilik, kişilik hakları, gizlilik yükümlülüğü veya diğer üçüncü taraf haklarını ihlal eden içerik barındırmak.",
+          "Bir hizmeti, diğer müşteriler veya KmerHosting için makul olmayan kaynak tüketimi, güvenlik riski, itibar zararı veya aksama yaratacak şekilde işletmek.",
+          "Bir alan adını, e-posta hizmetini, VPS'i, API'yi veya yapay zekâ özelliğini KmerHosting'i, bir devlet kurumunu, bir bankayı, bir müşteriyi veya başka bir kişiyi ya da kuruluşu yanlış temsil etmek için kullanmak."
+        ]
+      },
+      {
+        "id": "content",
+        "title": "6. İçeriğiniz ve fikri mülkiyet",
+        "paragraphs": [
+          "Gönderdiğiniz veya barındırdığınız içeriğin, verilerin, kodun, alan adlarının ve diğer materyallerin mülkiyeti, hizmetin işletilmesi için gereken haklar saklı kalmak üzere sizde kalır. KmerHosting'e, bu içeriği yalnızca ilgili hizmeti sağlamak, güvence altına almak, desteklemek ve geliştirmek için gerektiği ölçüde barındırma, kopyalama, iletme, işleme ve görüntüleme konusunda sınırlı bir hak verirsiniz.",
+          "KmerHosting adları, logoları, yazılımı, dokümantasyonu, tasarımları ve hizmet materyalleri KmerHosting'in veya lisans verenlerinin mülkiyetinde kalır. Geçerli hukukun veya açıkça verilmiş bir lisansın izin verdiği durumlar dışında, bunları kopyalayamaz, tersine mühendislik yapamaz, yeniden satamaz veya mülkiyet bildirimlerini kaldıramazsınız."
+        ]
+      },
+      {
+        "id": "service-responsibilities-infrastructure",
+        "title": "7. Hizmet sorumlulukları ve altyapı",
+        "paragraphs": [
+          "Alan adı kaydı, yenileme, transfer, askıya alma ve uyuşmazlık prosedürleri bir sicil veya kayıt kuruluşu tarafından kontrol edilebilir ve ek kurallara tabi olabilir. Bir alan adı siparişi, kayıt veya transfer ilgili sicil tarafından kabul edilene kadar tamamlanmış sayılmaz. Doğru kayıt sahibi bilgilerinden ve doğrulama, yenileme, kötüye kullanım ve uyuşmazlık bildirimlerine yanıt vermekten siz sorumlusunuz.",
+          "E-posta ve barındırma hizmetleri, hesaplarınızı güvence altına almanızı, hukuka uygun posta gönderme uygulamalarını sürdürmenizi, yedeklerinizi korumanızı ve uygulamalarınızı ile kimlik bilgilerinizi güncel tutmanızı gerektirir. Sunucu erişimi, yüklediğiniz veriler veya yazılımlar için sorumluluğu devretmez.",
+          "VPS ve diğer sunucu hizmetlerinde; yüklediğiniz veya çalıştırdığınız uygulamalardan, betiklerden, konteynerlerden, ikili dosyalardan, verilerden, lisanslardan ve iş yüklerinden siz sorumlu kalırsınız. Geçerli plana veya siparişe dahil olduğu durumlarda yönetilen destek, KmerHosting'in talep üzerine uzaktan operatör olarak hareket ettiği veya müşteri tarafından sağlanan rastgele komutları, betikleri, ikili dosyaları, konteynerleri ya da üçüncü taraf yazılımları çalıştırmak zorunda olduğu anlamına gelmez. KmerHosting, yazılım veya talep edilen faaliyet desteklenmediğinde, makul şekilde doğrulanamadığında veya güvenlik, kötüye kullanım, hukuki, lisanslama ya da operasyonel risk oluşturduğunda kurulum, çalıştırma, yapılandırma veya sorun giderme taleplerini reddedebilir. Yaygın üçüncü taraf yazılımlarla ilgili yardım, geçerli plan veya yazılı sözleşme bunu açıkça içermedikçe elinden gelen en iyi çabayla sağlanabilir."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "8. Fiyatlar, ödeme, yenileme ve vergiler",
+        "paragraphs": [
+          "Gösterilen veya üzerinde anlaşılan ücretleri, vergileri, kayıt ücretlerini, yenileme tutarlarını ve diğer geçerli maliyetleri ödemeyi kabul edersiniz. Fiyatlar gelecekteki siparişler veya yenileme dönemleri için değişebilir; yazılı bir hizmet sözleşmesi aksini belirtmedikçe, ilgili yenilemede veya siparişte gösterilen fiyat geçerlidir. Seçilen ödeme yönteminin onaylanan satın alımlar ve yenilemeler için tahsil edilmesine yetki verirsiniz.",
+          "KmerHosting sabit bir ticari dönüşüm oranı kullanmaz. Bir ödeme yöntemi başka bir para biriminde tahsilat yaptığında, tutar hesaplama anında geçerli KmerHosting ödeme veya fiyatlandırma akışında bulunan canlı döviz kuru kullanılarak hesaplanır. İlgili ödeme, sipariş veya faturada onaylanan tutar ve para birimi esastır ve bir banka veya ödeme sağlayıcısı ayrı dönüşüm oranları veya ücretler uygulayabilir.",
+          "Ödeme gecikmişse, kanunen veya geçerli siparişte gerekli olan bildirimden sonra etkilenen hizmeti sınırlayabilir, askıya alabilir veya sonlandırabiliriz. Askıya alma, halihazırda vadesi gelmiş tutarları otomatik olarak iptal etmez. Faturalama bilgilerinizi güncel tutmaktan siz sorumlusunuz."
+        ]
+      },
+      {
+        "id": "suspension",
+        "title": "9. Askıya alma ve sonlandırma",
+        "paragraphs": [
+          "Platformu korumak, kötüye kullanıma veya güvenlik olaylarına yanıt vermek, hukuka uymak, ödeme yapılmamasını ele almak veya bu Şartları uygulamak için bir hizmeti askıya alabilir veya kısıtlayabiliriz. Uygulanabilir ve hukuken izin verilen durumlarda, sorunu çözmeniz için bildirim yapacağız ve fırsat tanıyacağız. Sorun makul şekilde çözülemediğinde, bir sağlayıcı veya sicil hizmeti kullanılamaz hale getirdiğinde ya da hizmet ilişkisi sona erdiğinde bir hizmeti sonlandırabiliriz.",
+          "Bir hizmeti kullanmayı bırakabilir veya o hizmet için gösterilen süreci kullanarak iptal talep edebilirsiniz. İptal, verileri otomatik olarak silmez, halihazırda doğmuş ödeme yükümlülüklerini sona erdirmez ve bir alan adı veya üçüncü taraf işlemini geri almaz."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "title": "10. Bakım, yedeklemeler ve veri sorumluluğu",
+        "paragraphs": [
+          "Hizmetler bakım, yükseltmeler, ağ olayları, sağlayıcı arızaları, kötüye kullanım, saldırılar veya makul kontrolün dışındaki durumlar nedeniyle kullanılamayabilir veya performansı düşebilir. Etkilenen hizmetleri geri yüklemek için makul çaba göstereceğiz; ancak ayrı bir hizmet seviyesi taahhüdü geçerli olmadıkça, bir katalog sayfası kesintisiz çalışma süresi garantisi değildir.",
+          "Yazılı bir hizmet planı açıkça bir yedekleme yükümlülüğü sağlamadıkça, içeriğinizin ve yapılandırmalarınızın bağımsız ve güncel yedeklerini tutmaktan siz sorumlusunuz. Bir yedekleme özelliği, her dosyanın veya geri yükleme noktasının her zaman kullanılabilir olacağı anlamına gelmez."
+        ]
+      },
+      {
+        "id": "third-parties",
+        "title": "11. Üçüncü taraf hizmetleri",
+        "paragraphs": [
+          "Bazı hizmetler; alan adı sicilleri, ödeme sağlayıcıları, e-posta sağlayıcıları, altyapı sağlayıcıları, Brevo, harici portallar ve bağlantılı web siteleri dahil üçüncü taraflara bağlıdır. Bunların şartları, erişilebilirliği, fiyatlandırması, gizlilik uygulamaları ve teknik gereklilikleri geçerli olabilir. Makul kontrolümüzün dışındaki bir üçüncü taraf hizmetinden sorumlu değiliz, ancak uygulanabilir olduğunda önemli hizmet bilgilerini ileteceğiz."
+        ]
+      },
+      {
+        "id": "disclaimers",
+        "title": "12. Sorumluluk reddi",
+        "paragraphs": [
+          "Hukukun izin verdiği azami ölçüde, hizmetler mevcudiyete bağlı olarak ve ilgili hizmet için açıkça verilen yazılı taahhütlerin ötesinde garanti verilmeksizin sağlanır. Bir hizmetin kesintisiz, hatasız, her tehdide karşı güvenli, her uygulamayla uyumlu veya bizimle teyit etmediğiniz bir amaca uygun olacağını garanti etmiyoruz. Bir hizmetin iş yükünüze ve risk profilinize uygun olup olmadığını değerlendirmekten siz sorumlu kalırsınız."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "13. Sorumluluk sınırları",
+        "paragraphs": [
+          "Geçerli hukukun izin verdiği azami ölçüde, KmerHosting; bir hizmetin kullanımından veya kullanılamamasından kaynaklanan dolaylı, arızi, özel, örnek niteliğinde, cezai veya sonuç olarak ortaya çıkan zararlardan ya da kâr, gelir, itibar, fırsat, beklenen tasarruf veya veri kaybından sorumlu olmayacaktır. Bu Şartlardaki hiçbir hüküm, hukuka uygun olarak hariç tutulamayacak sorumluluğu hariç tutmaz veya zorunlu tüketici haklarınızı sınırlamaz. Hizmete özgü herhangi bir sorumluluk taahhüdü, açıkça uygulandığı yerde geçerlidir."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "14. Değişiklikler ve iletişim",
+        "paragraphs": [
+          "Hizmetler, sağlayıcılar veya yasal gereklilikler değiştiğinde bu Şartları güncelleyebiliriz. Yürürlük tarihini güncelleyeceğiz ve gerekli olduğunda önemli değişiklikler için makul bildirimde bulunacağız. Yürürlük tarihinden sonra kullanıma devam etmeniz, zorunlu haklar ve hizmete özgü her türlü sözleşme saklı kalmak üzere, gözden geçirilmiş Şartların gelecekteki kullanımınıza uygulanacağı anlamına gelir. Bu Şartlarla ilgili sorular hello@kmerhosting.com adresine gönderilebilir."
+        ]
+      },
+      {
+        "id": "law",
+        "title": "15. Uygulanacak hukuk ve uyuşmazlıklar",
+        "paragraphs": [
+          "Bu Şartlar Kamerun hukukuna tabidir. Taraflar önce bir uyuşmazlığı support@kmerhosting.com adresindeki destek aracılığıyla çözmeye çalışmalıdır. Gayriresmî bir çözüm mümkün olmazsa, hukuken hariç tutulamayacak veya sınırlanamayacak zorunlu tüketicinin korunması, gizlilik veya diğer haklar saklı kalmak üzere, Kamerun'un yetkili mahkemeleri yargı yetkisine sahip olacaktır. Hizmete özgü bir sipariş veya sözleşme, o hizmet için ek uyuşmazlık prosedürleri öngörebilir."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Çerez Politikası",
+    "description": "KmerHosting web sitelerini ve hizmetlerini işletmek için kullanılan temel çerezler ve tarayıcı depolama alanı.",
+    "sections": [
+      {
+        "id": "what",
+        "title": "1. Çerezler ve benzer teknolojiler nedir",
+        "paragraphs": [
+          "Çerezler, bir web sitesi tarafından tarayıcınızda saklanan küçük dosyalardır. Benzer teknolojiler arasında yerel depolama, betikler, SDK'lar ve ayarları hatırlayan veya etkinliği ölçen tanımlayıcılar bulunur. Bu politika, KmerHosting'in bunları herkese açık web sitelerinde ve hizmet sayfalarında nasıl kullandığını açıklar."
+        ]
+      },
+      {
+        "id": "uses",
+        "title": "2. KmerHosting bunları nasıl kullanır",
+        "paragraphs": [
+          "KmerHosting; web sitesi işleyişi, dil tercihleri, güvenlik, analitik, destek özellikleri ve harici hizmetlerle entegrasyonlar için çerezleri ve benzer tarayıcı teknolojilerini kullanır."
+        ],
+        "bullets": [
+          "Temel ve tercih teknolojileri, sitenin çalışmasını sağlayabilir, seçilen bir dili hatırlayabilir, güvenlikle ilgili durumu koruyabilir veya açıkça talep ettiğiniz bir hizmeti destekleyebilir.",
+          "Google Analytics; ziyaretleri, kullanımı, performansı ve hizmet kalitesini anlamak için kullanılır.",
+          "Brevo Conversations, canlı sohbet destek widget'ı yüklendiğinde çerezleri veya benzer tanımlayıcıları kullanabilir.",
+          "Harici portallar, ödeme sağlayıcıları, alan adı sicilleri, sosyal ağlar ve diğer bağlantılı hizmetler, kendi politikaları kapsamında kendi teknolojilerini kullanabilir."
+        ]
+      },
+      {
+        "id": "browser-controls",
+        "title": "3. Tarayıcı kontrolleri",
+        "paragraphs": [
+          "Çerezleri ve site verilerini tarayıcı ayarlarınız üzerinden inceleyebilir, silebilir veya engelleyebilirsiniz. Tarayıcı depolama alanını engellemek; dil tercihlerinin, kimlik doğrulamanın, güvenlik kontrollerinin, analitiğin, sohbetin veya talep edilen hizmetlerin beklendiği gibi çalışmasını engelleyebilir."
+        ]
+      },
+      {
+        "id": "third-party",
+        "title": "4. Üçüncü taraf hizmetleri",
+        "paragraphs": [
+          "Üçüncü taraf hizmetleri kendi çerezlerini yerleştirebilir veya kendi şartları ve gizlilik bildirimleri kapsamında bilgi toplayabilir. KmerHosting, harici bir web sitesi veya sağlayıcı tarafından doğrudan oluşturulan tarayıcı depolama alanını kontrol etmez."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "5. Değişiklikler ve iletişim",
+        "paragraphs": [
+          "Web sitesi, hizmetler veya sağlayıcılar değiştiğinde bu Çerez Politikasını güncelleyebiliriz. Yürürlük tarihi, geçerli sürümü belirtir. Çerezler veya tarayıcı depolama alanı hakkındaki sorular hello@kmerhosting.com adresine gönderilebilir."
+        ]
+      }
+    ]
+  },
+  "aiUsage": {
+    "title": "Yapay Zekâ Kullanım Politikası",
+    "description": "KmerHosting'in yapay zekâ destekli özellikleri için güvenceler ve sorumluluklar.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Kapsam",
+        "paragraphs": [
+          "Bu Yapay Zekâ Kullanım Politikası, KmerHosting AI Agent için ve metin, kod, özetler, öneriler, sınıflandırmalar, komutlar veya otomatik iş akışı yardımı üreten her KmerHosting özelliği için geçerlidir. Hizmet Şartlarını, Gizlilik Politikasını ve yapay zekâ özelliğini içeren belirli ürünün şartlarını tamamlar."
+        ]
+      },
+      {
+        "id": "capabilities",
+        "title": "2. Yapay zekâ özellikleri neler yapabilir",
+        "paragraphs": [
+          "Yapay zekâ özellikleri teknik bilgileri açıklamaya, içerik taslağı hazırlamaya, günlükleri veya belgeleri özetlemeye, yapılandırma önermeye, soruları yanıtlamaya, kod üretmeye veya bir operasyonel eylemi hazırlamaya yardımcı olabilir. Kesin yetenek; ürüne, hesap izinlerine, modele, mevcut bağlama ve hizmet durumuna bağlıdır."
+        ]
+      },
+      {
+        "id": "limitations",
+        "title": "3. Doğruluk ve sınırlamalar",
+        "paragraphs": [
+          "Yapay zekâ çıktısı eksik, güncelliğini yitirmiş, taraflı, güvensiz veya yanlış olabilir. Önemli bağlamı atlayabilir, bir talebi yanlış anlayabilir, güvenlik açıkları içeren kod üretebilir veya ortamınız için uygun olmayan bir değişiklik önerebilir. Yapay zekâ çıktısı profesyonel hukuki, mali, tıbbi, güvenlik veya operasyonel tavsiye değildir ve nihai bir karar olarak değerlendirilmemelidir."
+        ]
+      },
+      {
+        "id": "human-review",
+        "title": "4. İnsan incelemesi ve sorumluluk",
+        "paragraphs": [
+          "Üretilen içeriğe, komutlara, yapılandırma değişikliklerine, erişim kapsamlarına ve önerilere güvenmeden veya bunları uygulamadan önce incelemekten siz sorumlusunuz. Üretim, güvenlik açısından hassas, geri döndürülemez, mali, hukuki veya müşteriyi etkileyen eylemler için bir insan onay adımı bulundurun. Kaynakları doğrulayın, değişiklikleri güvenli bir ortamda test edin ve bağımsız yedekler tutun."
+        ]
+      },
+      {
+        "id": "inputs",
+        "title": "5. Göndermemeniz gereken bilgiler",
+        "paragraphs": [
+          "Yalnızca kullanma yetkinizin bulunduğu ve istenen görev için gerekli olan bilgileri sağlayın. Belirli bir KmerHosting özelliği uygun güvenceleri açıkça belgelemedikçe, şunları göndermeyin:"
+        ],
+        "bullets": [
+          "Parolalar, özel anahtarlar, kurtarma kodları, API gizli anahtarları, erişim belirteçleri, ödeme kartı verileri veya kimlik doğrulama çerezleri.",
+          "Yetki olmaksızın başka bir kişiye, şirkete, müşteriye, işverene veya sağlayıcıya ait gizli bilgiler.",
+          "Özelliğin çalışması için gerekli olmayan hassas kişisel bilgiler.",
+          "Özelliğin destekleyemeyeceği yasal, sözleşmesel, düzenleyici, ihracat kontrolü veya gizlilik kısıtlamasına tabi veriler."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "6. Yapay zekâ girdileri, çıktıları ve sağlayıcıları",
+        "paragraphs": [
+          "Yapay zekâ istekleri ve çıktıları KmerHosting tarafından ve bir özellik harici bir model veya sağlayıcı kullanıyorsa o sağlayıcı tarafından işlenebilir. Yapay zekâ verilerinin saklanması, güvenliği, konumu ve kullanımı; belirli özelliğe ve sağlayıcı yapılandırmasına bağlıdır. Ürün dokümantasyonu açıkça belirtmedikçe, bir yapay zekâ isteğinin özel, geçici olduğunu veya sağlayıcı tarafından saklamanın dışında tutulduğunu varsaymayın."
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "7. Otomatik ve altyapı eylemleri",
+        "paragraphs": [
+          "Bir yapay zekâ özelliğinin bir operasyonel eylemi hazırlayabildiği veya yürütebildiği durumlarda, mevcut izinleri, onayı, kapsamı ve denetim kontrollerini kullanın. Onaylamadan önce hedefi, komutu, etkilenen kaynakları, tahmini etkiyi ve geri alma planını inceleyin. Bir eylemin ortamınız için yetkili ve güvenli olduğundan emin olmaktan siz sorumlu kalırsınız."
+        ]
+      },
+      {
+        "id": "prohibited",
+        "title": "8. Yasaklanan kullanımlar",
+        "paragraphs": [
+          "KmerHosting yapay zekâ özelliklerini kötü amaçlı yazılım üretmek, yetkisiz erişim gerçekleştirmek, güvenlik kontrollerini atlatmak, dolandırıcılığı kolaylaştırmak, kimlik avı içeriği oluşturmak, uygun insan incelemesi olmadan yüksek etkili kararlar vermek, bir kişinin haklarını ihlal etmek veya bilgileri hukuku ya da bir üçüncü taraf sözleşmesini ihlal edecek şekilde işlemek için kullanamazsınız."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "9. Erişilebilirlik ve değişiklikler",
+        "paragraphs": [
+          "Yapay zekâ özellikleri kullanılamayabilir, hız sınırına tabi tutulabilir, değiştirilebilir veya sonlandırılabilir. KmerHosting; güvenilirliği, güvenliği veya uyumu artırmak için modelleri, istemleri, güvenceleri, desteklenen girdileri ve iş akışlarını güncelleyebilir. Önceki bir çıktı, aynı çıktının daha sonra üretileceği anlamına gelmez."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "10. Sorular ve bildirimler",
+        "paragraphs": [
+          "Güvensiz, yanlış, kötüye kullanıma yönelik veya gizlilik açısından hassas yapay zekâ davranışlarını support@kmerhosting.com adresine bildirin. Özellik adını, yaklaşık zamanı ve sorunun açıklamasını ekleyin, ancak gizli bilgileri veya gereksiz kişisel bilgileri göndermeyin."
+        ]
+      }
+    ]
+  },
+  "trademark": {
+    "title": "Ticari Marka Yönergeleri",
+    "description": "Üçüncü tarafların KmerHosting'e nasıl atıfta bulunabileceği ve KmerHosting adını, logosunu ve ilgili marka varlıklarını nasıl kullanabileceği.",
+    "sections": [
+      {
+        "id": "ownership",
+        "title": "1. Mülkiyet",
+        "paragraphs": [
+          "KmerHosting adı, KmerHosting logosu ve ilgili marka varlıkları KmerHosting'in ticari markaları veya diğer fikri mülkiyetidir. Bu yönergeler yalnızca aşağıda açıklanan sınırlı izni verir ve hiçbir KmerHosting marka varlığının mülkiyetini devretmez.",
+          "KmerHosting, ilgili markanın geçerli yargı bölgesinde tescilli olduğunu açıkça teyit etmedikçe, KmerHosting için ® gibi bir tescil sembolü kullanmayın."
+        ]
+      },
+      {
+        "id": "permitted-use",
+        "title": "2. Genellikle izin verilen kullanımlar",
+        "paragraphs": [
+          "KmerHosting adını ve resmî logosunu; makaleler, videolar, eğitimler, incelemeler, sunumlar, dizinler ve KmerHosting hizmetlerine bağlantılar dahil olmak üzere KmerHosting'e, ürünlerine, hizmetlerine, entegrasyonlarına veya uyumluluğuna doğru şekilde atıfta bulunmak için kullanabilirsiniz.",
+          "Kullanımınız olgusal, orantılı ve kendi markanıza veya içeriğinize kıyasla açıkça ikincil olmalıdır. KmerHosting logosu, insanların ürününüzün, şirketinizin, etkinliğinizin, web sitenizin veya içeriğinizin KmerHosting tarafından işletildiğine inanmasına makul şekilde yol açabilecek bir biçimde sunulmamalıdır."
+        ]
+      },
+      {
+        "id": "logo-rules",
+        "title": "3. Logo kuralları",
+        "bullets": [
+          "Yalnızca KmerHosting tarafından sağlanan resmî KmerHosting logo dosyalarını kullanın.",
+          "KmerHosting tarafından sağlanan resmî açık veya koyu varyantı seçmek dışında, logoyu bozmayın, germeyin, döndürmeyin, kırpmayın, yeniden çizmeyin, yeniden renklendirmeyin veya başka şekilde değiştirmeyin.",
+          "Logonun yakındaki metinlerden, logolardan ve arayüz öğelerinden görsel olarak ayrı kalması için etrafında yeterli boşluk bırakın.",
+          "Yeni bir logo oluşturmak için KmerHosting logosunu başka bir logo, sembol veya sözcük markasıyla birleştirmeyin.",
+          "KmerHosting bu kullanımı açıkça yetkilendirmedikçe, KmerHosting logosunu bir sayfada, üründe veya pazarlama materyalinde en belirgin marka unsuru olarak kullanmayın.",
+          "Logoyu yanıltıcı, hukuka aykırı, aldatıcı, iftira niteliğinde veya kötüye kullanıma yönelik bir bağlamda kullanmayın."
+        ]
+      },
+      {
+        "id": "no-endorsement",
+        "title": "4. Zımni onay veya ortaklık yoktur",
+        "paragraphs": [
+          "KmerHosting adını veya logosunu kullanmak, KmerHosting bu ilişkiyi açıkça yetkilendirmedikçe, KmerHosting'in sizi desteklediğini, onayladığını, sertifikalandırdığını, kabul ettiğini, size yatırım yaptığını, sizi işlettiğini veya sizinle bağlantılı olduğunu belirtmenize veya ima etmenize izin vermez.",
+          "“Ortak”, “resmî”, “sertifikalı”, “KmerHosting tarafından onaylanmış”, “KmerHosting tarafından desteklenen” gibi ifadeler veya benzer iddialar yalnızca yetkilendirilmiş bir ilişkiyi doğru şekilde tanımladıklarında kullanılmalıdır."
+        ]
+      },
+      {
+        "id": "names-domains",
+        "title": "5. Ürün adları, şirket adları, kullanıcı adları ve alan adları",
+        "bullets": [
+          "İzin almadan KmerHosting adını veya karışıklığa yol açacak kadar benzer bir adı şirketinizin, ürününüzün, hizmetinizin, uygulamanızın, paketinizin, eklentinizin, pazar yeri kaydınızın veya projenizin adı olarak kullanmayın.",
+          "Resmî bir KmerHosting mülkü ile karıştırılabilecek bir alan adı, sosyal medya kullanıcı adı veya hesap adı kaydetmeyin veya kullanmayın.",
+          "İlişkiyi açıkça belirttikleri sürece betimleyici atıflar kabul edilebilir; örneğin resmî bir KmerHosting ürünü gibi görünen bir ad yerine “KmerHosting için Entegrasyon” gibi."
+        ]
+      },
+      {
+        "id": "screenshots",
+        "title": "6. Ekran görüntüleri ve ürün atıfları",
+        "paragraphs": [
+          "Kişisel bilgileri, kimlik bilgilerini, özel müşteri verilerini veya gizli materyalleri açığa çıkarmamanız koşuluyla, yorum, eğitim, inceleme veya doğru ürün açıklaması amacıyla herkese açık KmerHosting sayfalarının, dokümantasyonunun veya arayüzlerinin makul ekran görüntülerini kullanabilirsiniz.",
+          "Ekran görüntüleri, KmerHosting işlevselliğini, fiyatlandırmasını, güvenliğini, erişilebilirliğini veya beyanlarını yanlış temsil edecek şekilde düzenlenmemelidir."
+        ]
+      },
+      {
+        "id": "official-assets",
+        "title": "7. Resmî logo varlıkları",
+        "paragraphs": [
+          "KmerHosting tarafından yayımlanan resmî KmerHosting logo varlıklarını kullanın. Standart logo https://kmerhosting.com/brand/logo-blue-transparent.png adresinde, koyu zemin üzerinde beyaz varyant ise https://kmerhosting.com/brand/logo-white-transparent.png adresinde mevcuttur.",
+          "Başka bir biçime, çözünürlüğe, renk uygulamasına veya bu yönergelerde kapsanmayan bir kullanıma ihtiyacınız varsa, kendi sürümünüzü oluşturmadan önce onay isteyin."
+        ]
+      },
+      {
+        "id": "permission",
+        "title": "8. İzin talepleri",
+        "paragraphs": [
+          "Bu yönergelerde açıkça kapsanmayan kullanımlar için, KmerHosting adını veya logosunu kullanmadan önce hello@kmerhosting.com adresiyle iletişime geçin. Markanın nerede görüneceğini, hedef kitleyi, kullanım bağlamını ve mümkünse bir taslak veya ekran görüntüsünü ekleyin."
+        ]
+      },
+      {
+        "id": "changes-enforcement",
+        "title": "9. Değişiklikler ve kötüye kullanım",
+        "paragraphs": [
+          "KmerHosting, markası ve hizmetleri geliştikçe bu yönergeleri güncelleyebilir. Bir kullanım karışıklığa yol açarsa, KmerHosting'i yanlış temsil ederse veya başka şekilde bu yönergelerin dışında kalırsa, KmerHosting kullanımın düzeltilmesini veya durdurulmasını talep edebilir.",
+          "Bu yönergeler, geçerli hukuk kapsamında var olabilecek hakları veya izinleri sınırlamaz ve bir ortaklık, vekillik, franchise veya başka bir ticari ilişki yaratmaz."
+        ]
+      }
+    ]
+  },
+  "refund": {
+    "title": "İade Politikası",
+    "description": "Otomatik hesap kredisi iadeleri, uygunluk kuralları ve desteklenen harici iade yöntemleri.",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "1. Bu politika neleri kapsar",
+        "paragraphs": [
+          "Bu İade Politikası, KmerHosting'in başarısız hizmet ödemelerini, hesap kredisi geri yüklemelerini, iade taleplerini, iptalleri ve harici ödemeleri nasıl ele aldığını açıklar. İlgili sipariş, hizmet açıklaması, kayıt kuruluşu veya sağlayıcı kuralları, ödeme sağlayıcısı gereklilikleri ve bulunduğunuz yerde geçerli olan zorunlu tüketici haklarıyla birlikte uygulanır.",
+          "KmerHosting, DirectAdmin ve cPanel standart veya uygulama odaklı planlar dahil olmak üzere uygun yeni Paylaşımlı Barındırma abonelikleri için, aşağıdaki gereklilikler ve istisnalar saklı kalmak üzere 30 günlük para iade garantisi sunar. E-posta Barındırma, VPS, alan adları, bayi barındırma, ayrılmış sunucular, lisanslar, eklentiler ve özel hizmetler, geçerli sipariş açıkça aksini belirtmedikçe kapsam dışındadır."
+        ]
+      },
+      {
+        "id": "automatic-credit",
+        "title": "2. Başarısız bir hizmet ödemesinden sonra otomatik iadeler",
+        "paragraphs": [
+          "Desteklenen bir hizmet ödemesi KmerHosting hesap krediinizden düşüldüğünde ancak satın alma, yenileme, hazırlama (provisioning) veya sağlayıcı tarafındaki işlem başarısız olduğunda, bu başarısız hizmet ödemesi için tahsil edilen tutar, hata platform tarafından kaydedildikten sonra otomatik olarak kullanılabilir KmerHosting hesap bakiyenize iade edilir. Bu dahili kredi geri yüklemesi için ayrı bir iade talebi gerekmez.",
+          "Geri yüklenen tutar KmerHosting hesabınızda kullanılabilir durumda kalır ve diğer desteklenen hizmetler için kullanılabilir. Otomatik bir hesap kredisi geri yüklemesi; bir banka hesabına, Mobile Money hesabına veya ödeme kartına yapılan harici bir ödeme ile aynı şey değildir."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "3. Ek bir iade ne zaman uygulanabilir",
+        "paragraphs": [
+          "Uygun bir yeni Paylaşımlı Barındırma aboneliği için, 30 günlük para iade garantisi kapsamında ilk hizmet etkinleştirmesinden sonraki 30 takvim günü içinde iade talep edebilirsiniz. Talep, 30 günlük süre dolmadan önce hesap sahibi tarafından billing@kmerhosting.com adresine gönderilmelidir. Uygun bir barındırma hesabının değerlendirme amacıyla normal hazırlanması, yapılandırılması ve olağan kullanımı, bu 30 günlük garantiyi tek başına iptal etmez.",
+          "Ayrıca, nitelikli bir hizmetin kararlaştırıldığı şekilde teslim edilmemesi, mükerrer bir ödemenin doğrulanması, ilan edilen başka bir hizmet garantisinin uygulanması veya zorunlu bir tüketici hakkının bir çözüm gerektirmesi durumunda tam veya kısmi iade, hesap kredisi, değişim ya da başka uygun bir çözümü onaylayabiliriz. Uygunluk; hizmete, faturalama dönemine, kullanıma, sorunun nedenine ve geçerli şartlara göre değerlendirilir."
+        ]
+      },
+      {
+        "id": "exclusions",
+        "title": "4. Hariç tutulabilecek hizmetler ve ücretler",
+        "bullets": [
+          "Bir sicil kuralı veya zorunlu hukuk aksini öngörmedikçe, gönderim veya etkinleştirmeden sonra alan adı kaydı, yenileme, transfer, gizlilik, sicil ve diğer üçüncü taraf ücretleri.",
+          "30 günlük para iade garantisi için uygun olduğu açıkça belirtilmeyen alan adı hizmetleri, ayrılmış sunucular, lisanslar, eklentiler, kurulum ücretleri, taşıma çalışmaları, özel çalışmalar ve diğer hizmetler.",
+          "Geçerli şartların iade hakkı sağlamadığı barındırma dışı tüketilebilir hizmetler, kullanıma dayalı ücretler veya halihazırda teslim edilmiş işler. Bu istisna, uygun yeni bir barındırma hesabının yalnızca hazırlanmış veya değerlendirme amacıyla normal şekilde kullanılmış olması nedeniyle 30 günlük garantiyi ortadan kaldırmaz.",
+          "Özel çalışmalar, kurulum, taşıma, danışmanlık, hızlandırılmış işler veya halihazırda gerçekleştirilmiş diğer işler.",
+          "Doğrudan harici bir sağlayıcıya ödenen ücretler veya o sağlayıcının iade politikası tarafından kontrol edilen ücretler.",
+          "Şartların, kabul edilebilir kullanım kurallarının ihlalinden, dolandırıcılıktan, yetkisiz kullanımdan veya gerekli bilgileri sağlamamaktan kaynaklanan talepler.",
+          "Geçerli sağlayıcının iade etmediği banka, döviz dönüşümü, vergi, ters ibraz (chargeback) ve üçüncü taraf işleme ücretleri."
+        ]
+      },
+      {
+        "id": "cancellation",
+        "title": "5. İptal, iadeden farklıdır",
+        "paragraphs": [
+          "Otomatik yenilemeyi devre dışı bırakmak veya bir hizmeti iptal etmek, talep geçerli yenileme son tarihinden önce tamamlandığında gelecekteki hizmet dönemlerini durdurur. Bu, mevcut ödenmiş dönemi otomatik olarak iade etmez, tamamlanmış bir alan adı işlemini geri almaz veya halihazırda vadesi gelmiş tutarları silmez. Bazı hizmetler, iptalin kendi özel yönetim arayüzü veya sağlayıcı süreci üzerinden yapılmasını gerektirebilir."
+        ]
+      },
+      {
+        "id": "external-refunds",
+        "title": "6. Fonların KmerHosting hesabınızın dışına iade edilmesi",
+        "paragraphs": [
+          "Uygun bir iade bakiyesinin KmerHosting hesabınızın dışına iade edilmesini istiyorsanız, bir ödeme talebi göndermelisiniz. Harici iadeler, yukarıda açıklanan anlık hesap kredisi geri yüklemesinden ayrı olarak işlenir ve bu nedenle anında gerçekleşmez. İşleme ve takas süreleri; ülkenize, seçilen ödeme yöntemine, bankacılık veya Mobile Money erişilebilirliğine, ödeme sağlayıcısı işlemesine, doğrulama gereklilikleri ve yerel iş günlerine göre değişir.",
+          "Orijinal ödeme yöntemine doğrudan iade desteklendiğinde, KmerHosting bu yöntemi kullanabilir. Bu yöntem kullanılamadığında veya uygulanabilir olmadığında, onayınızla desteklenen alternatif bir ödeme yolu kullanılabilir."
+        ],
+        "bullets": [
+          "Mobile Money: ilgili ağın ve ülkenin desteklendiği durumlarda geçerli bir Mobile Money numarasına ödeme.",
+          "Banka havalesi: müşteri tarafından sağlanan ve doğrulanan banka hesap bilgilerine ödeme.",
+          "Kart ödemesi: bu yöntem mevcut olduğunda, desteklenen güvenli bir doğrudan kart ödemesinin veya müşteri tarafından sağlanan bir ödeme bağlantısının kullanılması."
+        ]
+      },
+      {
+        "id": "request",
+        "title": "7. Harici iade nasıl talep edilir",
+        "paragraphs": [
+          "KmerHosting hesabınızla ilişkili e-posta adresinden billing@kmerhosting.com adresine e-posta gönderin. Fatura veya işlem referansını, hizmet adını, satın alma veya yenileme tarihini, talep edilen tutarı, talebin gerekçesini ve tercih ettiğiniz desteklenen ödeme yöntemini ekleyin. Fonları serbest bırakmadan önce hesap sahibini ve hedefi doğrulamak için ek bilgi isteyebiliriz.",
+          "Mobile Money veya banka havalesi için, yalnızca ödemeyi tamamlamak için makul ölçüde gerekli bilgileri sağlayın. Kart iadeleri için; tam kart numarasını, CVV'yi, PIN'i, parolayı, kimlik doğrulama kodunu, özel anahtarı veya diğer hassas kimlik bilgilerini e-posta, sohbet veya destek talebi yoluyla göndermeyin. Bir kart ödeme bağlantısı kullanılırsa, bu desteklenen güvenli bir ödeme bağlantısı olmalıdır."
+        ]
+      },
+      {
+        "id": "review",
+        "title": "8. İnceleme, takas ve ödeme uyuşmazlıkları",
+        "paragraphs": [
+          "Harici bir iadeyi onaylamadan önce hesap kayıtlarını, işlem verilerini, hizmet durumunu, hazırlama kayıtlarını, destek iletişimlerini, kullanımı ve üçüncü taraf ödeme kayıtlarını inceleyebiliriz. Onaylanan tutarı ve mevcut ödeme yöntemini size bildireceğiz. Bir hizmet veya fatura için verilen iade kararı, başka bir hizmet için garanti oluşturmaz.",
+          "Harici bir ödeme başlatıldıktan sonra, nihai takas süresi kısmen alıcı banka, Mobile Money operatörü, kart ağı veya ödeme sağlayıcısı tarafından kontrol edilir. KmerHosting, bu harici sistemlerin dahil olduğu durumlarda sabit bir takas süresi garanti edemez.",
+          "Bir ücretin hatalı olduğuna inanıyorsanız, mümkünse ters ibraz (chargeback) başlatmadan önce billing@kmerhosting.com adresiyle iletişime geçin. Bir ters ibraz veya ödeme uyuşmazlığı, ödeme sağlayıcısı vakayı incelerken etkilenen işlemi veya hizmeti kısıtlamamızı gerektirebilir; bu, hukuken feragat edilemeyecek hiçbir hakkı sınırlamaz."
+        ]
+      }
+    ]
+  },
+  "thirdParty": {
+    "title": "Üçüncü Taraf Ticari Markaları ve Bildirimleri",
+    "description": "KmerHosting tarafından atıfta bulunulan üçüncü taraf markaları ve telif hakkıyla korunan materyaller için mülkiyet, atıf ve bağlantısızlık bildirimleri.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Kapsam",
+        "paragraphs": [
+          "KmerHosting; desteklenen teknolojileri, kontrol panellerini, işletim sistemlerini, ödeme yöntemlerini, entegrasyonları, demo ortamlarını ve sosyal hedefleri tanımlamak için üçüncü taraf adlarını, ticari markalarını, hizmet markalarını, logolarını ve ürün adlarını görüntüleyebilir veya bunlara atıfta bulunabilir. Bu markalar ilgili sahiplerinin mülkiyetinde kalır.",
+          "KmerHosting üzerinde görünen bir üçüncü taraf markası, tek başına marka sahibinin KmerHosting'i desteklediği, onayladığı, sertifikalandırdığı, işlettiği veya onunla bağlantılı olduğu anlamına gelmez. Herhangi bir fiili ticari, bayilik, entegrasyon veya sağlayıcı ilişkisi, ilgili olduğunda ayrıca açıklanır.",
+          "Ticari marka ve logo hakları, yazılım telif hakkından ve açık kaynak lisans haklarından ayrıdır. Bir açık kaynak yazılım lisansı, proje adını veya logosunu kullanma konusunda otomatik olarak sınırsız haklar vermez."
+        ]
+      },
+      {
+        "id": "control-panels",
+        "title": "2. Barındırma ve kontrol paneli markaları",
+        "bullets": [
+          "cPanel® ve WHM®, cPanel, L.L.C.'nin tescilli ticari markalarıdır. KmerHosting, cPanel adını ve logosunu yalnızca cPanel tabanlı barındırmayı, ilgili işlevselliği ve resmî cPanel demo ortamını tanımlamak için kullanır.",
+          "DirectAdmin, JBMC Software tarafından sağlanan bir yazılımdır. KmerHosting, DirectAdmin adını ve resmî grafik kaynaklarını yalnızca DirectAdmin tabanlı barındırmayı, ilgili işlevselliği ve resmî DirectAdmin demo ortamını tanımlamak için kullanır."
+        ]
+      },
+      {
+        "id": "operating-systems",
+        "title": "3. İşletim sistemi ve açık kaynak proje markaları",
+        "paragraphs": [
+          "İşletim sistemi adları ve logoları, mevcut veya uyumlu bir işletim sistemini tanımlamak için gösterilebilir. KmerHosting bu proje markalarının mülkiyetini iddia etmez ve proje onayını ima etmez.",
+          "Ana sayfadaki programlama dili, çerçeve ve veritabanı logoları Devicon'dan (MIT Lisansı, Telif Hakkı (c) 2015 konpa) gelir ve yalnızca KmerHosting hizmetlerinde çalışabilen teknolojileri tanımlamak için gösterilir. Markalar sahiplerinin mülkiyetinde kalır."
+        ],
+        "bullets": [
+          "Linux®, Linus Torvalds'ın ABD'de ve diğer ülkelerde tescilli ticari markasıdır.",
+          "Debian, Software in the Public Interest, Inc. şirketinin sahip olduğu tescilli bir ticari markadır. KmerHosting, Debian Projesi ile bağlantılı değildir ve onun tarafından onaylanmamıştır.",
+          "CentOS markaları Red Hat, Inc. şirketinin ticari markalarıdır. KmerHosting, CentOS Projesi tarafından onaylanmamıştır.",
+          "Ubuntu, Canonical Ltd. şirketinin tescilli bir ticari markasıdır. KmerHosting, yalnızca Ubuntu sunulduğu veya atıfta bulunulduğu için Canonical ile bağlantılı değildir ve onun tarafından onaylanmamıştır.",
+          "AlmaLinux OS markaları AlmaLinux OS Foundation'ın ticari markalarıdır. KmerHosting, AlmaLinux OS Foundation tarafından onaylanmamıştır.",
+          "Rocky Linux markaları The Rocky Enterprise Software Foundation'ın ticari markalarıdır. KmerHosting, Vakıf ile bağlantılı değildir ve onun tarafından onaylanmamıştır.",
+          "FreeBSD ve markaları, uygulanabildiği ölçüde The FreeBSD Foundation dahil ilgili hak sahiplerinin mülkiyetinde veya yönetimindedir. Kullanımları yalnızca desteklenen veya mevcut yazılımı betimlemek amacıyladır.",
+          "openSUSE ve ilgili markalar, ilgili hak sahiplerinin mülkiyetindedir. Kullanımları yalnızca desteklenen veya mevcut yazılımı betimlemek amacıyladır."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "4. Ödeme ve finansal hizmet markaları",
+        "paragraphs": [
+          "Ödeme adları ve markaları yalnızca mevcut olabilecek ödeme yöntemlerini veya ağlarını tanımlamak için gösterilir. Ödeme kullanılabilirliği; hizmete, ülkeye, para birimine, hesaba, sağlayıcıya ve ödeme sayfasına göre değişebilir. Bir ödeme markasının görüntülenmesi, ödeme markasının KmerHosting'i onayladığı anlamına gelmez."
+        ],
+        "bullets": [
+          "Visa ve Visa marka işaretleri, Visa'nın ve bağlı kuruluşlarının ticari markaları veya diğer fikri mülkiyetidir.",
+          "Mastercard ve Mastercard marka işaretleri, Mastercard'ın ve bağlı kuruluşlarının ticari markaları veya diğer fikri mülkiyetidir.",
+          "PayPal ve PayPal markaları, PayPal'ın ve bağlı kuruluşlarının ticari markaları veya diğer fikri mülkiyetidir.",
+          "Apple ve Apple Pay, Apple Inc. şirketinin ticari markalarıdır. Apple Pay grafikleri ve adlandırması, Apple'ın geçerli pazarlama ve ticari marka yönergelerine tabidir.",
+          "MTN, MoMo ve MTN Mobile Money markaları, ilgili MTN hak sahiplerinin mülkiyetindedir.",
+          "Orange ve Orange Money markaları, ilgili Orange hak sahiplerinin mülkiyetindedir."
+        ]
+      },
+      {
+        "id": "social-platforms",
+        "title": "5. Sosyal ve geliştirici platformu markaları",
+        "paragraphs": [
+          "KmerHosting, KmerHosting profillerini, depolarını, topluluk hedeflerini veya bu hizmetlere bağlantıları tanımlamak için GitHub, YouTube, LinkedIn, Slack ve X adlarını veya simgelerini kullanabilir. Bu adlar ve markalar ilgili sahiplerine aittir ve KmerHosting'in onaylandığı anlamına gelmez."
+        ]
+      },
+      {
+        "id": "images-media",
+        "title": "6. Görseller, sanat eserleri ve telif hakkıyla korunan diğer materyaller",
+        "paragraphs": [
+          "Üçüncü taraf fotoğrafları, çizimleri, ekran görüntüleri, sanat eserleri ve telif hakkıyla korunan diğer materyaller; geçerli bir lisans, izin, sözleşmesel hak veya başka bir hukuki dayanak kapsamında kullanılmalıdır. Bir lisans görünür bir atıf veya belirli bir bildirim gerektirdiğinde, KmerHosting bunu materyalin yanında veya uygulanabilir bir katkı ya da bildirimler bölümünde sağlamalıdır.",
+          "Bu sayfadaki genel bir bildirim, bir hak sahibi tarafından gerekli kılınan bir lisansın, iznin, atfın, marka yönergesinin veya başka bir koşulun yerini almaz."
+        ]
+      },
+      {
+        "id": "brand-use",
+        "title": "7. Marka kullanım ilkeleri",
+        "bullets": [
+          "Sahibi resmî grafik gerektirdiğinde, üçüncü taraf logoları resmî marka kaynaklarından temin edilmelidir.",
+          "Geçerli marka kuralları bu değişiklikleri yasakladığında, üçüncü taraf logoları yeniden renklendirilmemeli, bozulmamalı, KmerHosting logosuyla birleştirilmemeli veya değiştirilmemelidir.",
+          "KmerHosting markası, üçüncü taraf markalarından açıkça ayırt edilebilir kalmalıdır.",
+          "Uyumluluk, erişilebilirlik veya destek beyanları olgusal olmalı ve böyle bir ilişki gerçekten mevcut olmadıkça sertifikasyon, ortaklık veya onay olarak sunulmamalıdır.",
+          "Bir hak sahibi marka veya ticari marka kurallarını değiştirirse, o hak sahibi tarafından yayımlanan güncel kurallar bu özete göre önceliklidir."
+        ]
+      },
+      {
+        "id": "corrections",
+        "title": "8. Hak sahibi talepleri ve düzeltmeler",
+        "paragraphs": [
+          "KmerHosting tarafından gösterilen bir ticari markanın, logonun, görselin veya telif hakkıyla korunan başka bir eserin sahibi veya temsilcisiyseniz ve bir atfın eksik olduğuna, bir varlığın güncelliğini yitirdiğine veya bir kullanımın değiştirilmesi gerektiğine inanıyorsanız, etkilenen sayfa ve ilgili hak bilgileriyle birlikte hello@kmerhosting.com adresiyle iletişime geçin. KmerHosting talebi inceleyecek ve gerekli olduğunda uygun düzeltmeleri yapacaktır."
+        ]
+      }
+    ]
+  }
+}

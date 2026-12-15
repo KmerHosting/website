@@ -1,0 +1,31 @@
+// Stylesheets in the order app/layout.tsx imported them. Each file compiles on its own, as with
+// Next.js, so each one can configure Carbon's Sass modules.
+import '@fontsource-variable/google-sans-flex/index.css'
+import '@fontsource-variable/roboto-mono/index.css'
+import './fonts.css'
+import 'flag-icons/css/flag-icons.min.css'
+import './globals.scss'
+import './carbon-alignment.scss'
+import './list-rhythm.scss'
+import './header-responsive.scss'
+import './mobile-menu.scss'
+import './footer-alignment.scss'
+import './payment-methods.scss'
+import './trust-standards.scss'
+import './order-links.scss'
+import './datacenter-locations.scss'
+import './status-screens.css'
+import './motion-effects.scss'
+import './scroll-scenes.scss'
+import './smooth-ui.scss'
+import './promo-banner.scss'
+import './partners.scss'
+import './verify-invoice.scss'
+import './manual-download.scss'
+import './language-suggestion.scss'
+// Same look as the dashboard and the LXC panel: flat rounded panels, small type, pill switchers.
+import './dash-look.scss'
+// 90 % scale from 672 px, like the dashboard's public screens (rollback: drop data-density).
+import './dash-density.scss'
+// Last: no focus outline after a mouse click (keyboard focus keeps its ring).
+import './no-click-focus.scss'

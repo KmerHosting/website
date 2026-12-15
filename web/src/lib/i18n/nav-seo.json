@@ -1,0 +1,227 @@
+{
+  "en": {
+    "navVps": "VPS",
+    "navDedicated": "Dedicated Servers",
+    "navReseller": "Reseller Hosting",
+    "navDatabase": "Database Hosting",
+    "navDomains": "Domains",
+    "navEmail": "Email",
+    "navShared": "Shared Hosting"
+  },
+  "fr": {
+    "navVps": "VPS",
+    "navDedicated": "Serveurs dédiés",
+    "navReseller": "Hébergement revendeur",
+    "navDatabase": "Bases de données",
+    "navDomains": "Domaines",
+    "navEmail": "E-mail",
+    "navShared": "Hébergement mutualisé"
+  },
+  "es": {
+    "navVps": "VPS",
+    "navDedicated": "Servidores dedicados",
+    "navReseller": "Hosting reseller",
+    "navDatabase": "Bases de datos",
+    "navDomains": "Dominios",
+    "navEmail": "Correo",
+    "navShared": "Hosting compartido"
+  },
+  "pt": {
+    "navVps": "VPS",
+    "navDedicated": "Servidores dedicados",
+    "navReseller": "Hospedagem revenda",
+    "navDatabase": "Bancos de dados",
+    "navDomains": "Domínios",
+    "navEmail": "E-mail",
+    "navShared": "Alojamento partilhado"
+  },
+  "de": {
+    "navVps": "VPS",
+    "navDedicated": "Dedizierte Server",
+    "navReseller": "Reseller-Hosting",
+    "navDatabase": "Datenbanken",
+    "navDomains": "Domains",
+    "navEmail": "E-Mail",
+    "navShared": "Shared Hosting"
+  },
+  "zh-Hans": {
+    "navVps": "VPS",
+    "navDedicated": "独立服务器",
+    "navReseller": "经销商主机",
+    "navDatabase": "数据库托管",
+    "navDomains": "域名",
+    "navEmail": "邮箱",
+    "navShared": "虚拟主机"
+  },
+  "ar": {
+    "navVps": "VPS",
+    "navDedicated": "خوادم مخصصة",
+    "navReseller": "استضافة الموزعين",
+    "navDatabase": "استضافة قواعد البيانات",
+    "navDomains": "النطاقات",
+    "navEmail": "البريد الإلكتروني",
+    "navShared": "الاستضافة المشتركة"
+  },
+  "hi": {
+    "navVps": "VPS",
+    "navDedicated": "डेडिकेटेड सर्वर",
+    "navReseller": "रीसेलर होस्टिंग",
+    "navDatabase": "डेटाबेस होस्टिंग",
+    "navDomains": "डोमेन",
+    "navEmail": "ईमेल",
+    "navShared": "शेयर्ड होस्टिंग"
+  },
+  "bn": {
+    "navVps": "VPS",
+    "navDedicated": "ডেডিকেটেড সার্ভার",
+    "navReseller": "রিসেলার হোস্টিং",
+    "navDatabase": "ডেটাবেস হোস্টিং",
+    "navDomains": "ডোমেইন",
+    "navEmail": "ইমেইল",
+    "navShared": "শেয়ার্ড হোস্টিং"
+  },
+  "id": {
+    "navVps": "VPS",
+    "navDedicated": "Server dedicated",
+    "navReseller": "Hosting Reseller",
+    "navDatabase": "Hosting Database",
+    "navDomains": "Domain",
+    "navEmail": "Email",
+    "navShared": "Shared hosting"
+  },
+  "ja": {
+    "navVps": "VPS",
+    "navDedicated": "専用サーバー",
+    "navReseller": "リセラーホスティング",
+    "navDatabase": "データベース",
+    "navDomains": "ドメイン",
+    "navEmail": "メール",
+    "navShared": "共有ホスティング"
+  },
+  "ru": {
+    "navVps": "VPS",
+    "navDedicated": "Выделенные серверы",
+    "navReseller": "Реселлер-хостинг",
+    "navDatabase": "Базы данных",
+    "navDomains": "Домены",
+    "navEmail": "Почта",
+    "navShared": "Виртуальный хостинг"
+  },
+  "it": {
+    "navVps": "VPS",
+    "navDedicated": "Server dedicati",
+    "navReseller": "Hosting rivenditori",
+    "navDatabase": "Database",
+    "navDomains": "Domini",
+    "navEmail": "E-mail",
+    "navShared": "Hosting condiviso"
+  },
+  "ko": {
+    "navVps": "VPS",
+    "navDedicated": "전용 서버",
+    "navReseller": "리셀러 호스팅",
+    "navDatabase": "데이터베이스",
+    "navDomains": "도메인",
+    "navEmail": "이메일",
+    "navShared": "공유 호스팅"
+  },
+  "tr": {
+    "navVps": "VPS",
+    "navDedicated": "Özel sunucular",
+    "navReseller": "Bayi Hosting",
+    "navDatabase": "Veritabanı",
+    "navDomains": "Alan adları",
+    "navEmail": "E-posta",
+    "navShared": "Paylaşımlı hosting"
+  },
+  "vi": {
+    "navVps": "VPS",
+    "navDedicated": "Máy chủ riêng",
+    "navReseller": "Hosting đại lý",
+    "navDatabase": "Cơ sở dữ liệu",
+    "navDomains": "Tên miền",
+    "navEmail": "Email",
+    "navShared": "Hosting chia sẻ"
+  },
+  "ur": {
+    "navVps": "VPS",
+    "navDedicated": "ڈیڈیکیٹڈ سرور",
+    "navReseller": "ری سیلر ہوسٹنگ",
+    "navDatabase": "ڈیٹا بیس ہوسٹنگ",
+    "navDomains": "ڈومین",
+    "navEmail": "ای میل",
+    "navShared": "شیئرڈ ہوسٹنگ"
+  },
+  "nl": {
+    "navVps": "VPS",
+    "navDedicated": "Dedicated servers",
+    "navReseller": "Resellerhosting",
+    "navDatabase": "Databases",
+    "navDomains": "Domeinen",
+    "navEmail": "E-mail",
+    "navShared": "Shared hosting"
+  },
+  "pl": {
+    "navVps": "VPS",
+    "navDedicated": "Serwery dedykowane",
+    "navReseller": "Hosting reseller",
+    "navDatabase": "Bazy danych",
+    "navDomains": "Domeny",
+    "navEmail": "E-mail",
+    "navShared": "Hosting współdzielony"
+  },
+  "fa": {
+    "navVps": "VPS",
+    "navDedicated": "سرور اختصاصی",
+    "navReseller": "هاست نمایندگی",
+    "navDatabase": "میزبانی پایگاه داده",
+    "navDomains": "دامنه",
+    "navEmail": "ایمیل",
+    "navShared": "هاست اشتراکی"
+  },
+  "ta": {
+    "navVps": "VPS",
+    "navDedicated": "பிரத்யேகச் சேவையகங்கள்",
+    "navReseller": "ரீசெல்லர் ஹோஸ்டிங்",
+    "navDatabase": "தரவுத்தள ஹோஸ்டிங்",
+    "navDomains": "டொமைன்கள்",
+    "navEmail": "மின்னஞ்சல்",
+    "navShared": "பகிரப்பட்ட ஹோஸ்டிங்"
+  },
+  "te": {
+    "navVps": "VPS",
+    "navDedicated": "ప్రత్యేక సర్వర్",
+    "navReseller": "రీసెల్లర్ హోస్టింగ్",
+    "navDatabase": "డేటాబేస్ హోస్టింగ్",
+    "navDomains": "డొమైన్‌లు",
+    "navEmail": "ఈమెయిల్",
+    "navShared": "షేర్డ్ హోస్టింగ్"
+  },
+  "mr": {
+    "navVps": "VPS",
+    "navDedicated": "डेडिकेटेड सर्व्हर",
+    "navReseller": "रीसेलर होस्टिंग",
+    "navDatabase": "डेटाबेस होस्टिंग",
+    "navDomains": "डोमेन",
+    "navEmail": "ईमेल",
+    "navShared": "शेअर्ड होस्टिंग"
+  },
+  "gu": {
+    "navVps": "VPS",
+    "navDedicated": "ડેડિકેટેડ સર્વર",
+    "navReseller": "રીસેલર હોસ્ટિંગ",
+    "navDatabase": "ડેટાબેઝ હોસ્ટિંગ",
+    "navDomains": "ડોમેન",
+    "navEmail": "ઇમેઇલ",
+    "navShared": "શેર્ડ હોસ્ટિંગ"
+  },
+  "pa": {
+    "navVps": "VPS",
+    "navDedicated": "ਡੈਡੀਕੇਟਿਡ ਸਰਵਰ",
+    "navReseller": "ਰੀਸੇਲਰ ਹੋਸਟਿੰਗ",
+    "navDatabase": "ਡਾਟਾਬੇਸ ਹੋਸਟਿੰਗ",
+    "navDomains": "ਡੋਮੇਨ",
+    "navEmail": "ਈਮੇਲ",
+    "navShared": "ਸ਼ੇਅਰਡ ਹੋਸਟਿੰਗ"
+  }
+}

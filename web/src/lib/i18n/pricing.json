@@ -1,0 +1,66 @@
+{
+  "hi": {
+    "featurePreview": "फ़ीचर पूर्वावलोकन",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin शेयर्ड होस्टिंग",
+    "serviceLabels.shared-hosting-cpanel": "cPanel शेयर्ड होस्टिंग",
+    "serviceLabels.email-hosting": "ईमेल होस्टिंग",
+    "serviceLabels.domain-registration": "डोमेन पंजीकरण"
+  },
+  "bn": {
+    "featurePreview": "ফিচারের পূর্বরূপ",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin শেয়ার্ড হোস্টিং",
+    "serviceLabels.shared-hosting-cpanel": "cPanel শেয়ার্ড হোস্টিং",
+    "serviceLabels.email-hosting": "ইমেল হোস্টিং",
+    "serviceLabels.domain-registration": "ডোমেইন নিবন্ধন"
+  },
+  "ur": {
+    "featurePreview": "فیچر کا پیش نظارہ",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin شیئرڈ ہوسٹنگ",
+    "serviceLabels.shared-hosting-cpanel": "cPanel شیئرڈ ہوسٹنگ",
+    "serviceLabels.email-hosting": "ای میل ہوسٹنگ",
+    "serviceLabels.domain-registration": "ڈومین رجسٹریشن"
+  },
+  "ru": {
+    "serviceLabels.shared-hosting-directadmin": "Виртуальный хостинг DirectAdmin",
+    "serviceLabels.shared-hosting-cpanel": "Виртуальный хостинг cPanel"
+  },
+  "tr": {
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin Paylaşımlı Hosting",
+    "serviceLabels.shared-hosting-cpanel": "cPanel Paylaşımlı Hosting"
+  },
+  "ta": {
+    "featurePreview": "அம்ச முன்னோட்டம்",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin பகிரப்பட்ட ஹோஸ்டிங்",
+    "serviceLabels.shared-hosting-cpanel": "cPanel பகிரப்பட்ட ஹோஸ்டிங்",
+    "serviceLabels.email-hosting": "மின்னஞ்சல் ஹோஸ்டிங்",
+    "serviceLabels.domain-registration": "டொமைன் பதிவு"
+  },
+  "te": {
+    "featurePreview": "ఫీచర్ ప్రివ్యూ",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin షేర్డ్ హోస్టింగ్",
+    "serviceLabels.shared-hosting-cpanel": "cPanel షేర్డ్ హోస్టింగ్",
+    "serviceLabels.email-hosting": "ఈమెయిల్ హోస్టింగ్",
+    "serviceLabels.domain-registration": "డొమైన్ నమోదు"
+  },
+  "mr": {
+    "featurePreview": "वैशिष्ट्य पूर्वावलोकन",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin शेअर्ड होस्टिंग",
+    "serviceLabels.shared-hosting-cpanel": "cPanel शेअर्ड होस्टिंग",
+    "serviceLabels.email-hosting": "ईमेल होस्टिंग",
+    "serviceLabels.domain-registration": "डोमेन नोंदणी"
+  },
+  "gu": {
+    "featurePreview": "ફીચર પૂર્વાવલોકન",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin શેર્ડ હોસ્ટિંગ",
+    "serviceLabels.shared-hosting-cpanel": "cPanel શેર્ડ હોસ્ટિંગ",
+    "serviceLabels.email-hosting": "ઇમેઇલ હોસ્ટિંગ",
+    "serviceLabels.domain-registration": "ડોમેન રજિસ્ટ્રેશન"
+  },
+  "pa": {
+    "featurePreview": "ਫ਼ੀਚਰ ਪੂਰਵ-ਦਰਸ਼ਨ",
+    "serviceLabels.shared-hosting-directadmin": "DirectAdmin ਸ਼ੇਅਰਡ ਹੋਸਟਿੰਗ",
+    "serviceLabels.shared-hosting-cpanel": "cPanel ਸ਼ੇਅਰਡ ਹੋਸਟਿੰਗ",
+    "serviceLabels.email-hosting": "ਈਮੇਲ ਹੋਸਟਿੰਗ",
+    "serviceLabels.domain-registration": "ਡੋਮੇਨ ਰਜਿਸਟ੍ਰੇਸ਼ਨ"
+  }
+}

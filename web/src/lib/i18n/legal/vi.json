@@ -1,0 +1,631 @@
+{
+  "_note": "Đây là bản dịch. Nếu có bất kỳ sự khác biệt nào, bản tiếng Anh sẽ được ưu tiên áp dụng.",
+  "privacy": {
+    "title": "Chính sách quyền riêng tư",
+    "description": "Cách KmerHosting thu thập, sử dụng, bảo vệ và lưu giữ thông tin cá nhân.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "1. Chính sách này áp dụng cho ai",
+        "paragraphs": [
+          "Chính sách quyền riêng tư này giải thích cách KmerHosting xử lý thông tin cá nhân khi bạn truy cập các trang web của chúng tôi, liên hệ với chúng tôi, tạo hoặc sử dụng tài khoản, yêu cầu hỗ trợ, đăng ký tên miền, mua dịch vụ lưu trữ, sử dụng một sản phẩm hoặc sử dụng bất kỳ dịch vụ nào khác của KmerHosting.",
+          "KmerHosting hoạt động từ Yaoundé, Cameroon, và là nhà cung cấp dịch vụ chịu trách nhiệm về việc xử lý đối với trang web và dịch vụ được mô tả tại đây. Pháp nhân chịu trách nhiệm đối với một đơn hàng cụ thể được nêu trên đơn hàng, hóa đơn, trang dịch vụ hoặc thỏa thuận liên quan. Nếu các tài liệu đó có điều khoản về quyền riêng tư riêng cho từng dịch vụ, các điều khoản đó bổ sung cho chính sách này."
+        ]
+      },
+      {
+        "id": "information",
+        "title": "2. Thông tin chúng tôi thu thập",
+        "paragraphs": [
+          "Thông tin chúng tôi thu thập phụ thuộc vào cách bạn tương tác với KmerHosting. Chúng tôi hướng tới việc thu thập thông tin có liên quan và cần thiết một cách hợp lý cho mục đích đã nêu."
+        ],
+        "bullets": [
+          "Thông tin nhận dạng và liên hệ, chẳng hạn như tên, công ty, địa chỉ email, số điện thoại và thông tin liên hệ hỗ trợ của bạn.",
+          "Thông tin tài khoản và xác thực, chẳng hạn như mã định danh tài khoản, siêu dữ liệu đăng nhập, thông tin khôi phục, mã định danh API và hồ sơ bảo mật. Chúng tôi không yêu cầu bạn gửi mật khẩu hoặc khóa riêng qua email hoặc trò chuyện.",
+          "Thông tin dịch vụ và cấu hình, chẳng hạn như tên miền, gói lưu trữ, cài đặt máy chủ, tùy chọn kỹ thuật, giới hạn sử dụng, dữ liệu chẩn đoán hỗ trợ và chi tiết cung cấp dịch vụ.",
+          "Thông tin thanh toán và giao dịch, chẳng hạn như hóa đơn, trạng thái thanh toán, đơn vị tiền tệ, thông tin thuế, hoàn tiền và mã tham chiếu của nhà cung cấp thanh toán. Thông tin thẻ thanh toán nên được nhà cung cấp thanh toán xử lý và không được yêu cầu trong tin nhắn hỗ trợ.",
+          "Thông tin hỗ trợ và liên lạc, bao gồm tin nhắn, tệp đính kèm, phiếu hỗ trợ, bản ghi trò chuyện và thông tin bạn chọn cung cấp khi yêu cầu trợ giúp.",
+          "Thông tin kỹ thuật và sử dụng, bao gồm địa chỉ IP, trình duyệt, thiết bị, hệ điều hành, các trang đã truy cập, trang giới thiệu (referrer), dấu thời gian, sự kiện bảo mật và nhật ký dịch vụ.",
+          "Thông tin về cookie và bộ nhớ trình duyệt, bao gồm tùy chọn ngôn ngữ và các mã định danh kỹ thuật được các tính năng của trang web và công cụ phân tích sử dụng."
+        ]
+      },
+      {
+        "id": "sources",
+        "title": "3. Cách thông tin được thu thập",
+        "paragraphs": [
+          "Chúng tôi nhận thông tin trực tiếp từ bạn khi bạn gửi biểu mẫu, mở cuộc trò chuyện hỗ trợ, đặt hàng, cấu hình dịch vụ hoặc liên hệ với chúng tôi. Chúng tôi cũng nhận thông tin tự động từ trình duyệt và các dịch vụ bạn sử dụng, chẳng hạn như nhật ký bảo mật, dữ liệu đo từ xa của dịch vụ, sự kiện phân tích và sự kiện trò chuyện.",
+          "Chúng tôi có thể nhận thông tin giới hạn từ các nhà cung cấp dịch vụ hỗ trợ xử lý thanh toán, đăng ký tên miền, lưu trữ, gửi email, bảo mật, hỗ trợ khách hàng, phân tích hoặc xác minh danh tính. Chúng tôi không yêu cầu bên thứ ba cung cấp thông tin không cần thiết cho dịch vụ liên quan."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "4. Lý do chúng tôi sử dụng thông tin",
+        "paragraphs": [
+          "Tùy theo dịch vụ và pháp luật hiện hành, chúng tôi xử lý thông tin cá nhân cho các mục đích và dựa trên các cơ sở pháp lý sau:"
+        ],
+        "bullets": [
+          "Để cung cấp, kích hoạt, cấu hình, duy trì và hỗ trợ các dịch vụ bạn yêu cầu, thông thường vì việc xử lý là cần thiết để thực hiện hợp đồng hoặc để thực hiện các bước theo yêu cầu của bạn trước khi giao kết hợp đồng.",
+          "Để xử lý thanh toán, hóa đơn, gia hạn, hoàn tiền, đăng ký tên miền và hồ sơ thuế hoặc kế toán, thông thường do nghĩa vụ theo hợp đồng và nghĩa vụ pháp lý.",
+          "Để bảo mật trang web và hạ tầng, ngăn chặn lạm dụng, điều tra sự cố, thực thi quy tắc dịch vụ và bảo vệ người dùng cũng như tài sản, thông thường dựa trên lợi ích hợp pháp hoặc nghĩa vụ pháp lý.",
+          "Để trả lời câu hỏi, quản lý các cuộc trò chuyện hỗ trợ, đo lường chất lượng dịch vụ và truyền đạt thông báo vận hành, thông thường dựa trên mối quan hệ dịch vụ hoặc lợi ích hợp pháp.",
+          "Để gửi bản tin tùy chọn hoặc thông tin quảng bá chỉ khi chúng tôi có sự cho phép của bạn hoặc cơ sở pháp lý hiện hành khác. Tùy chọn bản tin tách biệt với các thông tin liên lạc thiết yếu về dịch vụ, thanh toán, bảo mật và tài khoản; bạn có thể hủy đăng ký nhận tiếp thị bất cứ lúc nào.",
+          "Để hiểu mức độ sử dụng và hiệu suất của trang web thông qua công cụ phân tích, và để vận hành tiện ích hỗ trợ Brevo như một kênh hỗ trợ khách hàng như được mô tả riêng bên dưới.",
+          "Để tuân thủ pháp luật, các yêu cầu hợp pháp, giải quyết tranh chấp, kiểm toán, cũng như xác lập hoặc bảo vệ các yêu cầu pháp lý."
+        ]
+      },
+      {
+        "id": "chat",
+        "title": "5. Trò chuyện trực tiếp và Brevo Conversations",
+        "paragraphs": [
+          "KmerHosting tự động tải Brevo Conversations như một kênh hỗ trợ. Tùy thuộc vào cấu hình của Brevo và trình duyệt của bạn, việc tải tiện ích có thể cho phép Brevo xử lý ngữ cảnh của khách truy cập, chẳng hạn như trang đang xem, URL, quốc gia hoặc vị trí xấp xỉ, thiết bị, trình duyệt, trang giới thiệu, thời gian trên trang và hoạt động của tiện ích, trước khi bạn mở hoặc gửi cuộc trò chuyện.",
+          "Nếu bạn cung cấp tên, địa chỉ email, số điện thoại hoặc thông tin khác trong biểu mẫu liên hệ của cuộc trò chuyện, các thông tin đó và cuộc trò chuyện có thể được liên kết với một liên hệ Brevo để chúng tôi có thể trả lời và xử lý yêu cầu. Không gửi mật khẩu, khóa riêng, số thẻ thanh toán, mã xác thực hoặc thông tin bí mật của bên thứ ba qua trò chuyện.",
+          "Brevo là một nhà cung cấp dịch vụ riêng biệt. Việc xử lý của Brevo cũng chịu sự điều chỉnh của các điều khoản và tài liệu về quyền riêng tư của chính Brevo. Chúng tôi sử dụng tiện ích này để cung cấp hỗ trợ; việc mở tiện ích tự nó không xác định bạn là khách hàng của KmerHosting. Nếu bạn gửi biểu mẫu liên hệ hoặc tin nhắn, thông tin bạn cung cấp có thể được dùng để trả lời bạn và xử lý yêu cầu."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "6. Khi nào chúng tôi chia sẻ thông tin",
+        "paragraphs": [
+          "Chúng tôi có thể chia sẻ thông tin cá nhân với các nhà cung cấp dịch vụ xử lý thông tin đó theo chỉ dẫn của chúng tôi hoặc khi cần thiết để cung cấp dịch vụ được yêu cầu. Các nhà cung cấp này có thể bao gồm nhà cung cấp hạ tầng và lưu trữ, bộ xử lý thanh toán, cơ quan đăng ký tên miền, nhà cung cấp email, nhà cung cấp bảo mật và giám sát, nền tảng hỗ trợ khách hàng và cố vấn chuyên môn.",
+          "Chúng tôi cũng có thể tiết lộ thông tin khi pháp luật yêu cầu, để đáp ứng một thủ tục pháp lý hợp lệ, để bảo vệ quyền và sự an toàn của người dùng hoặc KmerHosting, hoặc liên quan đến việc sáp nhập, mua lại, huy động vốn, tái cơ cấu hoặc bán tài sản liên quan. Chúng tôi không bán thông tin cá nhân để lấy tiền."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "7. Xử lý quốc tế",
+        "paragraphs": [
+          "KmerHosting và các nhà cung cấp của chúng tôi có thể xử lý thông tin tại các quốc gia khác với quốc gia nơi bạn sinh sống. Khi pháp luật hiện hành yêu cầu các biện pháp bảo vệ đối với việc chuyển giao quốc tế, chúng tôi sẽ sử dụng cơ chế chuyển giao được phê duyệt hoặc biện pháp bảo vệ hợp pháp khác. Các quốc gia và nhà cung cấp liên quan có thể khác nhau tùy theo dịch vụ, vì vậy hãy xem thông tin riêng của dịch vụ và thông báo của nhà cung cấp khi cần."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "8. Lưu giữ",
+        "paragraphs": [
+          "Chúng tôi chỉ lưu giữ thông tin trong thời gian cần thiết một cách hợp lý cho các mục đích được mô tả trong chính sách này, bao gồm cung cấp dịch vụ, bảo mật, hỗ trợ, kế toán, tuân thủ pháp luật, giải quyết tranh chấp, phòng chống gian lận và thực thi các thỏa thuận. Thời hạn lưu giữ khác nhau tùy theo danh mục và dịch vụ, và cũng có thể chịu ảnh hưởng của các yêu cầu pháp lý hiện hành của Cameroon. Khi không còn cần thông tin, chúng tôi sẽ xóa, ẩn danh hóa hoặc hạn chế một cách an toàn khi chưa thể xóa ngay."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "9. Bảo mật",
+        "paragraphs": [
+          "Chúng tôi sử dụng các biện pháp bảo vệ hợp lý về hành chính, kỹ thuật và tổ chức, phù hợp với bản chất của thông tin và mức độ rủi ro. Các biện pháp này có thể bao gồm kiểm soát truy cập, xác thực, mã hóa khi truyền tải nếu được hỗ trợ, ghi nhật ký, sao lưu, giám sát và quy trình ứng phó sự cố. Không có hệ thống truyền hoặc lưu trữ nào trên internet an toàn tuyệt đối, vì vậy không gửi thông tin bí mật qua biểu mẫu công khai, email hoặc trò chuyện."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "10. Lựa chọn và quyền của bạn",
+        "paragraphs": [
+          "Tùy theo vị trí của bạn và pháp luật hiện hành, bạn có thể có quyền yêu cầu truy cập, chỉnh sửa, xóa, hạn chế xử lý hoặc chuyển giao thông tin cá nhân của mình. Bạn cũng có thể phản đối một số hoạt động xử lý nhất định, rút lại sự đồng ý khi việc xử lý dựa trên sự đồng ý, từ chối tiếp thị không thiết yếu, và yêu cầu thông tin về mục đích, danh mục, bên nhận và thời hạn lưu giữ dữ liệu của bạn.",
+          "Gửi yêu cầu đến hello@kmerhosting.com. Chúng tôi có thể cần xác minh danh tính của bạn, bảo vệ thông tin của người khác hoặc giữ lại thông tin giới hạn để tuân thủ pháp luật hoặc để xác lập, thực hiện hoặc bảo vệ các yêu cầu pháp lý. Chúng tôi sẽ phản hồi trong thời hạn mà pháp luật hiện hành yêu cầu."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "11. Trẻ em",
+        "paragraphs": [
+          "Các dịch vụ của KmerHosting dành cho doanh nghiệp, nhà phát triển, tổ chức và những người dùng khác có thể hợp pháp tham gia mối quan hệ dịch vụ liên quan. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em vi phạm pháp luật hiện hành. Nếu bạn tin rằng một trẻ em đã cung cấp thông tin cá nhân, hãy liên hệ với chúng tôi để chúng tôi xem xét và có hành động phù hợp."
+        ]
+      },
+      {
+        "id": "incidents",
+        "title": "12. Sự cố và khiếu nại",
+        "paragraphs": [
+          "Nếu bạn tin rằng thông tin cá nhân của mình bị sử dụng sai mục đích hoặc có thể đã xảy ra sự cố bảo mật, hãy liên hệ ngay với hello@kmerhosting.com kèm đủ chi tiết để chúng tôi điều tra. KmerHosting hoạt động từ Yaoundé, Cameroon, và xử lý dữ liệu cá nhân theo pháp luật hiện hành của Cameroon, bao gồm Luật số 2024/017 ngày 23 tháng 12 năm 2024 về bảo vệ dữ liệu cá nhân. Bạn cũng có thể khiếu nại với cơ quan giám sát có thẩm quyền đối với trường hợp của bạn. Khi một cơ quan bảo vệ dữ liệu của Cameroon có thẩm quyền về mặt pháp lý nhưng chưa đi vào hoạt động, khả năng sử dụng kênh khiếu nại đó phụ thuộc vào việc cơ quan này được chính thức thành lập và các thủ tục hoạt động của cơ quan."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "13. Thay đổi và liên hệ",
+        "paragraphs": [
+          "Chúng tôi có thể cập nhật chính sách này khi dịch vụ, nhà cung cấp, nghĩa vụ pháp lý hoặc thông lệ xử lý dữ liệu của chúng tôi thay đổi. Ngày hiệu lực ở đầu trang này cho biết phiên bản hiện hành. Nếu thay đổi là quan trọng, chúng tôi sẽ sử dụng các phương tiện hợp lý để thông báo cho bạn. Câu hỏi và yêu cầu về quyền riêng tư có thể được gửi đến hello@kmerhosting.com."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Điều khoản dịch vụ",
+    "description": "Các quy tắc áp dụng khi bạn sử dụng trang web, tài khoản và dịch vụ của KmerHosting.",
+    "sections": [
+      {
+        "id": "agreement",
+        "title": "1. Thỏa thuận và thứ tự ưu tiên của tài liệu",
+        "paragraphs": [
+          "Các Điều khoản dịch vụ này điều chỉnh việc bạn truy cập các trang web, tài khoản, sản phẩm và dịch vụ của KmerHosting. Bằng việc sử dụng một dịch vụ, tạo tài khoản hoặc chấp nhận một đơn hàng, bạn đồng ý với các Điều khoản này. Đơn đặt dịch vụ, mô tả gói, quy tắc sử dụng chấp nhận được, phụ lục xử lý dữ liệu hoặc điều khoản riêng khác của dịch vụ có thể bổ sung hoặc thay thế một quy định của các Điều khoản này đối với dịch vụ đó. Nếu các tài liệu mâu thuẫn, thỏa thuận hoặc đơn hàng riêng của dịch vụ sẽ được ưu tiên áp dụng đối với dịch vụ đó, sau đó đến các Điều khoản này."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "2. Điều kiện và thẩm quyền",
+        "paragraphs": [
+          "Bạn phải có đủ năng lực pháp lý để giao kết một thỏa thuận ràng buộc. Nếu bạn sử dụng KmerHosting cho một công ty hoặc tổ chức, bạn xác nhận rằng bạn có thẩm quyền ràng buộc công ty hoặc tổ chức đó. Bạn phải cung cấp thông tin chính xác, cập nhật và cập nhật lại khi có thay đổi."
+        ]
+      },
+      {
+        "id": "accounts",
+        "title": "3. Tài khoản và bảo mật",
+        "paragraphs": [
+          "Bạn chịu trách nhiệm về tài khoản, thông tin xác thực, khóa API, phương thức khôi phục, người dùng được ủy quyền và hoạt động được thực hiện thông qua tài khoản của bạn. Hãy sử dụng thông tin xác thực duy nhất, bảo vệ các bí mật và thông báo ngay cho chúng tôi tại support@kmerhosting.com nếu bạn nghi ngờ có truy cập trái phép. Chúng tôi có thể yêu cầu xác minh danh tính hoặc quyền sở hữu trước khi thay đổi quyền truy cập tài khoản hoặc cấu hình dịch vụ.",
+          "Việc tạo tài khoản không tự động đăng ký bạn nhận email quảng bá. Trong quá trình đăng ký, bạn có thể chọn riêng để nhận bản tin và thông báo sản phẩm của KmerHosting. Lựa chọn này là tùy chọn, không phải điều kiện để tạo tài khoản hoặc mua dịch vụ, và có thể được rút lại bất cứ lúc nào thông qua liên kết hủy đăng ký trong bản tin hoặc tùy chọn tài khoản của bạn. Việc từ chối hoặc rút lại sự đồng ý nhận bản tin không chấm dứt các thông báo thiết yếu về xác minh, bảo mật, hóa đơn, kích hoạt dịch vụ, hết hạn, gia hạn, đình chỉ, sự cố, yêu cầu hỗ trợ hoặc các sự kiện khác trong vòng đời dịch vụ."
+        ]
+      },
+      {
+        "id": "orders",
+        "title": "4. Dịch vụ, đơn hàng và tính khả dụng",
+        "paragraphs": [
+          "Mô tả dịch vụ, gói, giới hạn, giá, chu kỳ thanh toán, tính khả dụng và yêu cầu kích hoạt được hiển thị trên trang hoặc đơn hàng liên quan. Một trang danh mục không phải là bảo đảm rằng mọi gói đều khả dụng ở mọi địa điểm hoặc vào mọi thời điểm. Chúng tôi có thể từ chối hoặc trì hoãn việc kích hoạt khi thông tin chưa đầy đủ, thanh toán chưa được xác nhận, việc cung cấp dịch vụ (provisioning) không khả dụng hoặc việc sử dụng được yêu cầu gây ra rủi ro về bảo mật, pháp lý hoặc vận hành."
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "5. Sử dụng chấp nhận được",
+        "paragraphs": [
+          "Bạn phải sử dụng các dịch vụ của KmerHosting một cách hợp pháp, có trách nhiệm và không gây hại cho nền tảng, các khách hàng khác hoặc bên thứ ba. Bạn không được:"
+        ],
+        "bullets": [
+          "Sử dụng dịch vụ để thực hiện, tạo điều kiện hoặc che giấu hành vi gian lận, lạm dụng, quấy rối, mạo danh, trộm cắp hoặc hành vi bất hợp pháp khác.",
+          "Phát tán phần mềm độc hại, mã độc tống tiền, phần mềm gián điệp, trang lừa đảo (phishing), công cụ thu thập thông tin xác thực, thư hàng loạt không mong muốn hoặc nội dung được thiết kế để né tránh các biện pháp kiểm soát bảo mật.",
+          "Cố gắng truy cập trái phép, quét, khai thác lỗ hổng, tấn công từ chối dịch vụ, chặn lưu lượng hoặc can thiệp vào hệ thống, tài khoản hoặc mạng khác.",
+          "Lưu trữ nội dung xâm phạm quyền sở hữu trí tuệ, quyền riêng tư, quyền công khai, quyền bảo mật hoặc các quyền khác của bên thứ ba.",
+          "Vận hành dịch vụ theo cách gây tiêu thụ tài nguyên không hợp lý, rủi ro bảo mật, tổn hại danh tiếng hoặc gián đoạn cho các khách hàng khác hoặc KmerHosting.",
+          "Sử dụng tên miền, dịch vụ email, VPS, API hoặc tính năng AI để trình bày sai về KmerHosting, một cơ quan chính phủ, một ngân hàng, một khách hàng hoặc một cá nhân hay tổ chức khác."
+        ]
+      },
+      {
+        "id": "content",
+        "title": "6. Nội dung của bạn và sở hữu trí tuệ",
+        "paragraphs": [
+          "Bạn giữ quyền sở hữu đối với nội dung, dữ liệu, mã, tên miền và các tài liệu khác mà bạn gửi hoặc lưu trữ, tùy thuộc vào các quyền cần thiết để vận hành dịch vụ. Bạn cấp cho KmerHosting quyền có giới hạn để lưu trữ, sao chép, truyền, xử lý và hiển thị nội dung đó chỉ khi cần thiết để cung cấp, bảo mật, hỗ trợ và cải thiện dịch vụ liên quan.",
+          "Tên, logo, phần mềm, tài liệu, thiết kế và tài liệu dịch vụ của KmerHosting vẫn thuộc sở hữu của KmerHosting hoặc các bên cấp phép của KmerHosting. Bạn không được sao chép, dịch ngược, bán lại hoặc gỡ bỏ các thông báo về quyền sở hữu, trừ khi pháp luật hiện hành hoặc giấy phép được cấp rõ ràng cho phép."
+        ]
+      },
+      {
+        "id": "service-responsibilities-infrastructure",
+        "title": "7. Trách nhiệm dịch vụ và hạ tầng",
+        "paragraphs": [
+          "Các thủ tục đăng ký, gia hạn, chuyển nhượng, đình chỉ và giải quyết tranh chấp tên miền có thể do cơ quan đăng ký hoặc nhà đăng ký kiểm soát và có thể chịu các quy tắc bổ sung. Đơn đặt tên miền chưa hoàn tất cho đến khi cơ quan đăng ký liên quan chấp nhận việc đăng ký hoặc chuyển nhượng. Bạn chịu trách nhiệm cung cấp thông tin chủ sở hữu tên miền chính xác và phản hồi các thông báo xác minh, gia hạn, lạm dụng và tranh chấp.",
+          "Các dịch vụ email và lưu trữ yêu cầu bạn bảo mật tài khoản, duy trì thông lệ gửi thư hợp pháp, bảo vệ bản sao lưu, đồng thời cập nhật ứng dụng và thông tin xác thực. Quyền truy cập máy chủ không chuyển giao trách nhiệm đối với dữ liệu hoặc phần mềm mà bạn cài đặt.",
+          "Đối với VPS và các dịch vụ máy chủ khác, bạn vẫn chịu trách nhiệm về các ứng dụng, tập lệnh, container, tệp nhị phân, dữ liệu, giấy phép và khối lượng công việc mà bạn cài đặt hoặc vận hành. Hỗ trợ được quản lý, khi được bao gồm trong gói hoặc đơn hàng áp dụng, không có nghĩa là KmerHosting đóng vai trò người vận hành từ xa theo yêu cầu hoặc phải thực thi các lệnh, tập lệnh, tệp nhị phân, container hoặc phần mềm của bên thứ ba tùy ý do khách hàng cung cấp. KmerHosting có thể từ chối các yêu cầu cài đặt, thực thi, cấu hình hoặc khắc phục sự cố khi phần mềm hoặc hoạt động được yêu cầu không được hỗ trợ, không thể xác minh một cách hợp lý hoặc gây ra rủi ro về bảo mật, lạm dụng, pháp lý, cấp phép hoặc vận hành. Việc hỗ trợ đối với phần mềm phổ biến của bên thứ ba có thể được cung cấp trên cơ sở nỗ lực tối đa, trừ khi gói áp dụng hoặc thỏa thuận bằng văn bản nêu rõ là có bao gồm."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "8. Giá, thanh toán, gia hạn và thuế",
+        "paragraphs": [
+          "Bạn đồng ý thanh toán các khoản phí được hiển thị hoặc đã thỏa thuận, thuế, phí đăng ký, số tiền gia hạn và các chi phí áp dụng khác. Giá có thể thay đổi đối với các đơn hàng hoặc kỳ gia hạn trong tương lai; giá hiển thị tại thời điểm gia hạn hoặc đặt hàng liên quan sẽ được áp dụng, trừ khi thỏa thuận dịch vụ bằng văn bản quy định khác. Bạn ủy quyền cho phương thức thanh toán đã chọn bị tính phí đối với các giao dịch mua và gia hạn đã được phê duyệt.",
+          "KmerHosting không sử dụng tỷ giá quy đổi thương mại cố định. Khi một phương thức thanh toán tính phí bằng đơn vị tiền tệ khác, số tiền được tính bằng tỷ giá hối đoái trực tiếp có sẵn cho luồng thanh toán hoặc định giá áp dụng của KmerHosting tại thời điểm tính toán. Số tiền và đơn vị tiền tệ được xác nhận trên trang thanh toán, đơn hàng hoặc hóa đơn áp dụng sẽ có giá trị quyết định, và ngân hàng hoặc nhà cung cấp thanh toán có thể áp dụng tỷ giá quy đổi hoặc phí riêng.",
+          "Nếu thanh toán quá hạn, chúng tôi có thể hạn chế, đình chỉ hoặc chấm dứt dịch vụ bị ảnh hưởng sau bất kỳ thông báo nào mà pháp luật hoặc đơn hàng áp dụng yêu cầu. Việc đình chỉ không tự động hủy các khoản đã đến hạn. Bạn chịu trách nhiệm giữ thông tin thanh toán luôn được cập nhật."
+        ]
+      },
+      {
+        "id": "suspension",
+        "title": "9. Đình chỉ và chấm dứt",
+        "paragraphs": [
+          "Chúng tôi có thể đình chỉ hoặc hạn chế một dịch vụ để bảo vệ nền tảng, ứng phó với lạm dụng hoặc sự cố bảo mật, tuân thủ pháp luật, xử lý việc không thanh toán hoặc thực thi các Điều khoản này. Chúng tôi sẽ thông báo và tạo cơ hội để bạn giải quyết vấn đề khi khả thi và được pháp luật cho phép. Chúng tôi có thể chấm dứt một dịch vụ khi vấn đề không thể được giải quyết một cách hợp lý, khi nhà cung cấp hoặc cơ quan đăng ký khiến dịch vụ không khả dụng, hoặc khi mối quan hệ dịch vụ kết thúc.",
+          "Bạn có thể ngừng sử dụng một dịch vụ hoặc yêu cầu hủy bằng quy trình được hiển thị cho dịch vụ đó. Việc hủy không tự động xóa dữ liệu, chấm dứt các nghĩa vụ thanh toán đã phát sinh hoặc đảo ngược một giao dịch tên miền hay giao dịch của bên thứ ba."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "title": "10. Bảo trì, sao lưu và trách nhiệm đối với dữ liệu",
+        "paragraphs": [
+          "Dịch vụ có thể không khả dụng hoặc bị suy giảm do bảo trì, nâng cấp, sự cố mạng, lỗi nhà cung cấp, lạm dụng, tấn công hoặc các hoàn cảnh nằm ngoài khả năng kiểm soát hợp lý. Chúng tôi sẽ nỗ lực hợp lý để khôi phục các dịch vụ bị ảnh hưởng, nhưng một trang danh mục không phải là cam kết về thời gian hoạt động trừ khi có cam kết mức độ dịch vụ riêng được áp dụng.",
+          "Bạn chịu trách nhiệm duy trì các bản sao lưu độc lập, cập nhật cho nội dung và cấu hình của mình, trừ khi gói dịch vụ bằng văn bản quy định rõ nghĩa vụ sao lưu. Tính năng sao lưu không phải là lời hứa rằng mọi tệp hoặc điểm khôi phục sẽ luôn khả dụng."
+        ]
+      },
+      {
+        "id": "third-parties",
+        "title": "11. Dịch vụ của bên thứ ba",
+        "paragraphs": [
+          "Một số dịch vụ phụ thuộc vào bên thứ ba, bao gồm cơ quan đăng ký tên miền, nhà cung cấp thanh toán, nhà cung cấp email, nhà cung cấp hạ tầng, Brevo, cổng thông tin bên ngoài và các trang web được liên kết. Điều khoản, tính khả dụng, giá, thông lệ về quyền riêng tư và yêu cầu kỹ thuật của họ có thể được áp dụng. Chúng tôi không chịu trách nhiệm về dịch vụ của bên thứ ba nằm ngoài khả năng kiểm soát hợp lý của chúng tôi, nhưng sẽ thông báo thông tin dịch vụ quan trọng khi khả thi."
+        ]
+      },
+      {
+        "id": "disclaimers",
+        "title": "12. Tuyên bố miễn trừ",
+        "paragraphs": [
+          "Trong phạm vi tối đa mà pháp luật cho phép, các dịch vụ được cung cấp tùy thuộc vào tình trạng khả dụng và không có bảo đảm nào ngoài các cam kết bằng văn bản được đưa ra rõ ràng cho dịch vụ liên quan. Chúng tôi không bảo đảm rằng dịch vụ sẽ không bị gián đoạn, không có lỗi, an toàn trước mọi mối đe dọa, tương thích với mọi ứng dụng hoặc phù hợp với một mục đích mà bạn chưa xác nhận với chúng tôi. Bạn vẫn chịu trách nhiệm đánh giá xem dịch vụ có phù hợp với khối lượng công việc và hồ sơ rủi ro của bạn hay không."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "13. Giới hạn trách nhiệm",
+        "paragraphs": [
+          "Trong phạm vi tối đa mà pháp luật hiện hành cho phép, KmerHosting sẽ không chịu trách nhiệm đối với tổn thất gián tiếp, ngẫu nhiên, đặc biệt, mang tính răn đe, trừng phạt hoặc hệ quả, hoặc đối với việc mất lợi nhuận, doanh thu, uy tín, cơ hội, khoản tiết kiệm dự kiến hoặc dữ liệu phát sinh từ việc sử dụng hoặc không thể sử dụng dịch vụ. Không có nội dung nào trong các Điều khoản này loại trừ trách nhiệm mà pháp luật không cho phép loại trừ hoặc hạn chế các quyền bắt buộc của người tiêu dùng của bạn. Mọi cam kết về trách nhiệm riêng của dịch vụ sẽ được ưu tiên áp dụng khi cam kết đó được áp dụng rõ ràng."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "14. Thay đổi và liên hệ",
+        "paragraphs": [
+          "Chúng tôi có thể cập nhật các Điều khoản này khi dịch vụ, nhà cung cấp hoặc yêu cầu pháp lý thay đổi. Chúng tôi sẽ cập nhật ngày hiệu lực và thông báo hợp lý về các thay đổi quan trọng khi được yêu cầu. Việc tiếp tục sử dụng sau ngày hiệu lực có nghĩa là các Điều khoản đã sửa đổi áp dụng cho việc sử dụng trong tương lai, tùy thuộc vào các quyền bắt buộc và mọi thỏa thuận riêng của dịch vụ. Câu hỏi về các Điều khoản này có thể được gửi đến hello@kmerhosting.com."
+        ]
+      },
+      {
+        "id": "law",
+        "title": "15. Luật điều chỉnh và tranh chấp",
+        "paragraphs": [
+          "Các Điều khoản này được điều chỉnh bởi pháp luật của Cameroon. Trước hết, các bên nên cố gắng giải quyết tranh chấp thông qua bộ phận hỗ trợ tại support@kmerhosting.com. Nếu không thể giải quyết không chính thức, các tòa án có thẩm quyền của Cameroon sẽ có thẩm quyền xét xử, tùy thuộc vào các quyền bắt buộc về bảo vệ người tiêu dùng, quyền riêng tư hoặc các quyền khác mà pháp luật không cho phép loại trừ hoặc hạn chế. Đơn hàng hoặc thỏa thuận riêng của dịch vụ có thể quy định thêm các thủ tục giải quyết tranh chấp cho dịch vụ đó."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Chính sách cookie",
+    "description": "Các cookie thiết yếu và bộ nhớ trình duyệt được sử dụng để vận hành các trang web và dịch vụ của KmerHosting.",
+    "sections": [
+      {
+        "id": "what",
+        "title": "1. Cookie và các công nghệ tương tự là gì",
+        "paragraphs": [
+          "Cookie là các tệp nhỏ được trang web lưu trong trình duyệt của bạn. Các công nghệ tương tự bao gồm bộ nhớ cục bộ, tập lệnh, SDK và mã định danh ghi nhớ cài đặt hoặc đo lường hoạt động. Chính sách này giải thích cách KmerHosting sử dụng chúng trên các trang web công khai và trang dịch vụ của mình."
+        ]
+      },
+      {
+        "id": "uses",
+        "title": "2. Cách KmerHosting sử dụng chúng",
+        "paragraphs": [
+          "KmerHosting sử dụng cookie và các công nghệ trình duyệt tương tự cho việc vận hành trang web, tùy chọn ngôn ngữ, bảo mật, phân tích, tính năng hỗ trợ và tích hợp với các dịch vụ bên ngoài."
+        ],
+        "bullets": [
+          "Các công nghệ thiết yếu và tùy chọn có thể giúp trang web hoạt động, ghi nhớ ngôn ngữ đã chọn, duy trì trạng thái liên quan đến bảo mật hoặc hỗ trợ một dịch vụ mà bạn yêu cầu rõ ràng.",
+          "Google Analytics được sử dụng để hiểu lượt truy cập, mức độ sử dụng, hiệu suất và chất lượng dịch vụ.",
+          "Brevo Conversations có thể sử dụng cookie hoặc mã định danh tương tự khi tiện ích hỗ trợ trò chuyện trực tiếp được tải.",
+          "Cổng thông tin bên ngoài, nhà cung cấp thanh toán, cơ quan đăng ký tên miền, mạng xã hội và các dịch vụ được liên kết khác có thể sử dụng công nghệ riêng của họ theo chính sách riêng của họ."
+        ]
+      },
+      {
+        "id": "browser-controls",
+        "title": "3. Kiểm soát trình duyệt",
+        "paragraphs": [
+          "Bạn có thể xem, xóa hoặc chặn cookie và dữ liệu trang web thông qua cài đặt trình duyệt. Việc chặn bộ nhớ trình duyệt có thể khiến tùy chọn ngôn ngữ, xác thực, các biện pháp kiểm soát bảo mật, phân tích, trò chuyện hoặc các dịch vụ được yêu cầu không hoạt động như mong đợi."
+        ]
+      },
+      {
+        "id": "third-party",
+        "title": "4. Dịch vụ của bên thứ ba",
+        "paragraphs": [
+          "Các dịch vụ của bên thứ ba có thể đặt cookie riêng hoặc thu thập thông tin theo điều khoản và thông báo quyền riêng tư của họ. KmerHosting không kiểm soát bộ nhớ trình duyệt do trang web hoặc nhà cung cấp bên ngoài trực tiếp tạo ra."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "5. Thay đổi và liên hệ",
+        "paragraphs": [
+          "Chúng tôi có thể cập nhật Chính sách cookie này khi trang web, dịch vụ hoặc nhà cung cấp thay đổi. Ngày hiệu lực cho biết phiên bản hiện hành. Câu hỏi về cookie hoặc bộ nhớ trình duyệt có thể được gửi đến hello@kmerhosting.com."
+        ]
+      }
+    ]
+  },
+  "aiUsage": {
+    "title": "Chính sách sử dụng AI",
+    "description": "Các biện pháp bảo vệ và trách nhiệm đối với các tính năng có hỗ trợ AI của KmerHosting.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Phạm vi",
+        "paragraphs": [
+          "Chính sách sử dụng AI này áp dụng cho KmerHosting AI Agent và bất kỳ tính năng nào của KmerHosting tạo ra văn bản, mã, bản tóm tắt, đề xuất, phân loại, lệnh hoặc hỗ trợ quy trình làm việc tự động. Chính sách này bổ sung cho Điều khoản dịch vụ, Chính sách quyền riêng tư và các điều khoản của sản phẩm cụ thể có chứa tính năng AI."
+        ]
+      },
+      {
+        "id": "capabilities",
+        "title": "2. Các tính năng AI có thể làm gì",
+        "paragraphs": [
+          "Các tính năng AI có thể giúp giải thích thông tin kỹ thuật, soạn thảo nội dung, tóm tắt nhật ký hoặc tài liệu, đề xuất cấu hình, trả lời câu hỏi, tạo mã hoặc chuẩn bị một hành động vận hành. Khả năng cụ thể phụ thuộc vào sản phẩm, quyền của tài khoản, mô hình, ngữ cảnh khả dụng và trạng thái dịch vụ."
+        ]
+      },
+      {
+        "id": "limitations",
+        "title": "3. Độ chính xác và giới hạn",
+        "paragraphs": [
+          "Kết quả của AI có thể chưa đầy đủ, lỗi thời, thiên lệch, không an toàn hoặc không chính xác. Nó có thể bỏ sót ngữ cảnh quan trọng, hiểu sai yêu cầu, tạo mã có lỗ hổng hoặc đề xuất một thay đổi không phù hợp với môi trường của bạn. Kết quả của AI không phải là tư vấn chuyên môn về pháp lý, tài chính, y tế, bảo mật hoặc vận hành và không nên được coi là quyết định cuối cùng."
+        ]
+      },
+      {
+        "id": "human-review",
+        "title": "4. Rà soát của con người và trách nhiệm",
+        "paragraphs": [
+          "Bạn chịu trách nhiệm rà soát nội dung được tạo, lệnh, thay đổi cấu hình, phạm vi truy cập và đề xuất trước khi dựa vào hoặc áp dụng chúng. Hãy duy trì bước phê duyệt của con người đối với các hành động trên môi trường sản xuất, nhạy cảm về bảo mật, không thể hoàn tác, liên quan đến tài chính, pháp lý hoặc ảnh hưởng đến khách hàng. Hãy xác minh nguồn, kiểm thử thay đổi trong môi trường an toàn và duy trì các bản sao lưu độc lập."
+        ]
+      },
+      {
+        "id": "inputs",
+        "title": "5. Thông tin bạn không được gửi",
+        "paragraphs": [
+          "Chỉ cung cấp thông tin mà bạn được phép sử dụng và cần thiết cho tác vụ được yêu cầu. Trừ khi một tính năng cụ thể của KmerHosting ghi rõ trong tài liệu các biện pháp bảo vệ phù hợp, không gửi:"
+        ],
+        "bullets": [
+          "Mật khẩu, khóa riêng, mã khôi phục, bí mật API, mã truy cập, dữ liệu thẻ thanh toán hoặc cookie xác thực.",
+          "Thông tin bí mật thuộc về người khác, công ty, khách hàng, người sử dụng lao động hoặc nhà cung cấp khác khi chưa được ủy quyền.",
+          "Thông tin cá nhân nhạy cảm không cần thiết để tính năng hoạt động.",
+          "Dữ liệu chịu hạn chế về pháp lý, hợp đồng, quy định, kiểm soát xuất khẩu hoặc bảo mật mà tính năng không thể hỗ trợ."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "6. Đầu vào, đầu ra và nhà cung cấp AI",
+        "paragraphs": [
+          "Các yêu cầu và kết quả AI có thể được KmerHosting xử lý và, khi một tính năng sử dụng mô hình hoặc nhà cung cấp bên ngoài, được nhà cung cấp đó xử lý. Việc lưu giữ, bảo mật, vị trí và sử dụng dữ liệu AI phụ thuộc vào tính năng cụ thể và cấu hình của nhà cung cấp. Đừng cho rằng một yêu cầu AI là riêng tư, tạm thời hoặc không bị nhà cung cấp lưu giữ, trừ khi tài liệu sản phẩm nêu rõ như vậy."
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "7. Hành động tự động và hành động trên hạ tầng",
+        "paragraphs": [
+          "Khi một tính năng AI có thể chuẩn bị hoặc thực thi một hành động vận hành, hãy sử dụng các biện pháp kiểm soát về quyền, xác nhận, phạm vi và kiểm toán hiện có. Hãy xem xét mục tiêu, lệnh, tài nguyên bị ảnh hưởng, tác động ước tính và kế hoạch khôi phục trước khi phê duyệt. Bạn vẫn chịu trách nhiệm đảm bảo rằng một hành động được ủy quyền và an toàn đối với môi trường của bạn."
+        ]
+      },
+      {
+        "id": "prohibited",
+        "title": "8. Các hành vi sử dụng bị cấm",
+        "paragraphs": [
+          "Bạn không được sử dụng các tính năng AI của KmerHosting để tạo phần mềm độc hại, thực hiện truy cập trái phép, né tránh các biện pháp kiểm soát bảo mật, tạo điều kiện cho gian lận, tạo nội dung lừa đảo (phishing), đưa ra các quyết định có tác động lớn mà không có sự rà soát phù hợp của con người, xâm phạm quyền của một cá nhân hoặc xử lý thông tin vi phạm pháp luật hoặc thỏa thuận với bên thứ ba."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "9. Tính khả dụng và thay đổi",
+        "paragraphs": [
+          "Các tính năng AI có thể không khả dụng, bị giới hạn tốc độ, bị sửa đổi hoặc bị ngừng cung cấp. KmerHosting có thể cập nhật mô hình, lời nhắc, biện pháp bảo vệ, đầu vào được hỗ trợ và quy trình làm việc để cải thiện độ tin cậy, bảo mật hoặc tuân thủ. Một kết quả trước đó không phải là lời hứa rằng cùng kết quả đó sẽ được tạo ra sau này."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "10. Câu hỏi và báo cáo",
+        "paragraphs": [
+          "Báo cáo hành vi AI không an toàn, không chính xác, lạm dụng hoặc nhạy cảm về quyền riêng tư đến support@kmerhosting.com. Hãy nêu tên tính năng, thời điểm xấp xỉ và mô tả vấn đề, nhưng không gửi các bí mật hoặc thông tin cá nhân không cần thiết."
+        ]
+      }
+    ]
+  },
+  "trademark": {
+    "title": "Hướng dẫn về nhãn hiệu",
+    "description": "Cách các bên thứ ba có thể đề cập đến KmerHosting và sử dụng tên, logo cùng các tài sản thương hiệu liên quan của KmerHosting.",
+    "sections": [
+      {
+        "id": "ownership",
+        "title": "1. Quyền sở hữu",
+        "paragraphs": [
+          "Tên KmerHosting, logo KmerHosting và các tài sản thương hiệu liên quan là nhãn hiệu hoặc tài sản trí tuệ khác của KmerHosting. Các hướng dẫn này chỉ cấp quyền hạn chế được mô tả dưới đây và không chuyển giao quyền sở hữu của bất kỳ tài sản thương hiệu nào của KmerHosting.",
+          "Không sử dụng ký hiệu đăng ký như ® cho KmerHosting, trừ khi KmerHosting đã xác nhận rõ ràng rằng nhãn hiệu liên quan đã được đăng ký tại khu vực pháp lý áp dụng."
+        ]
+      },
+      {
+        "id": "permitted-use",
+        "title": "2. Các cách sử dụng thường được cho phép",
+        "paragraphs": [
+          "Bạn có thể sử dụng tên KmerHosting và logo chính thức để đề cập chính xác đến KmerHosting, các sản phẩm, dịch vụ, tích hợp hoặc khả năng tương thích của KmerHosting, bao gồm trong bài viết, video, hướng dẫn, bài đánh giá, bài thuyết trình, danh bạ và liên kết đến các dịch vụ của KmerHosting.",
+          "Việc sử dụng của bạn phải dựa trên sự thật, tương xứng và rõ ràng chỉ mang tính phụ so với thương hiệu hoặc nội dung của chính bạn. Logo KmerHosting không được trình bày theo cách có thể khiến mọi người tin một cách hợp lý rằng sản phẩm, công ty, sự kiện, trang web hoặc nội dung của bạn do KmerHosting vận hành."
+        ]
+      },
+      {
+        "id": "logo-rules",
+        "title": "3. Quy tắc về logo",
+        "bullets": [
+          "Chỉ sử dụng các tệp logo KmerHosting chính thức do KmerHosting cung cấp.",
+          "Không bóp méo, kéo giãn, xoay, cắt, vẽ lại, đổi màu hoặc sửa đổi logo theo bất kỳ cách nào khác, ngoại trừ việc chọn biến thể sáng hoặc tối chính thức do KmerHosting cung cấp.",
+          "Giữ đủ khoảng trống xung quanh logo để logo luôn tách biệt rõ về mặt thị giác với văn bản, logo và các thành phần giao diện lân cận.",
+          "Không kết hợp logo KmerHosting với logo, biểu tượng hoặc nhãn hiệu chữ khác để tạo thành một logo mới.",
+          "Không sử dụng logo KmerHosting làm yếu tố thương hiệu nổi bật nhất trên một trang, sản phẩm hoặc tài liệu tiếp thị, trừ khi KmerHosting đã cho phép rõ ràng việc sử dụng đó.",
+          "Không sử dụng logo trong bối cảnh gây hiểu lầm, bất hợp pháp, lừa dối, phỉ báng hoặc lạm dụng."
+        ]
+      },
+      {
+        "id": "no-endorsement",
+        "title": "4. Không ngụ ý sự chứng thực hoặc hợp tác",
+        "paragraphs": [
+          "Việc sử dụng tên hoặc logo KmerHosting không cho phép bạn tuyên bố hoặc ngụ ý rằng KmerHosting tài trợ, chứng thực, chứng nhận, phê duyệt, đầu tư vào, vận hành hoặc có liên kết với bạn, trừ khi KmerHosting đã cho phép rõ ràng mối quan hệ đó.",
+          "Các thuật ngữ như “đối tác”, “chính thức”, “được chứng nhận”, “được KmerHosting phê duyệt”, “được cung cấp bởi KmerHosting” hoặc các tuyên bố tương tự chỉ nên được sử dụng khi chúng mô tả chính xác một mối quan hệ đã được ủy quyền."
+        ]
+      },
+      {
+        "id": "names-domains",
+        "title": "5. Tên sản phẩm, tên công ty, tên người dùng và tên miền",
+        "bullets": [
+          "Không sử dụng KmerHosting hoặc tên tương tự gây nhầm lẫn làm tên công ty, sản phẩm, dịch vụ, ứng dụng, gói, plugin, mục trên chợ ứng dụng hoặc dự án của bạn nếu chưa được phép.",
+          "Không đăng ký hoặc sử dụng tên miền, tên người dùng mạng xã hội hoặc tên tài khoản có thể bị nhầm một cách hợp lý với tài sản chính thức của KmerHosting.",
+          "Các cách đề cập mang tính mô tả là chấp nhận được khi chúng làm rõ mối quan hệ, ví dụ “Tích hợp cho KmerHosting” thay vì một cái tên có vẻ là sản phẩm chính thức của KmerHosting."
+        ]
+      },
+      {
+        "id": "screenshots",
+        "title": "6. Ảnh chụp màn hình và tham chiếu sản phẩm",
+        "paragraphs": [
+          "Bạn có thể sử dụng ảnh chụp màn hình hợp lý của các trang, tài liệu hoặc giao diện công khai của KmerHosting cho mục đích bình luận, giáo dục, đánh giá hoặc giải thích sản phẩm chính xác, với điều kiện bạn không để lộ thông tin cá nhân, thông tin xác thực, dữ liệu khách hàng riêng tư hoặc tài liệu bí mật.",
+          "Ảnh chụp màn hình không nên bị chỉnh sửa theo cách làm sai lệch chức năng, giá, bảo mật, tính khả dụng hoặc các tuyên bố của KmerHosting."
+        ]
+      },
+      {
+        "id": "official-assets",
+        "title": "7. Tài sản logo chính thức",
+        "paragraphs": [
+          "Sử dụng các tài sản logo KmerHosting chính thức do KmerHosting công bố. Logo tiêu chuẩn có tại https://kmerhosting.com/brand/logo-blue-transparent.png và biến thể màu trắng trên nền tối có tại https://kmerhosting.com/brand/logo-white-transparent.png.",
+          "Nếu bạn cần định dạng, độ phân giải, cách xử lý màu khác hoặc một cách sử dụng không được các hướng dẫn này đề cập, hãy xin phê duyệt trước khi tự tạo phiên bản của riêng bạn."
+        ]
+      },
+      {
+        "id": "permission",
+        "title": "8. Yêu cầu cấp phép",
+        "paragraphs": [
+          "Đối với các cách sử dụng không được các hướng dẫn này đề cập rõ ràng, hãy liên hệ hello@kmerhosting.com trước khi sử dụng tên hoặc logo KmerHosting. Nêu rõ nơi nhãn hiệu sẽ xuất hiện, đối tượng dự kiến, bối cảnh sử dụng và bản nháp hoặc ảnh chụp màn hình nếu có."
+        ]
+      },
+      {
+        "id": "changes-enforcement",
+        "title": "9. Thay đổi và sử dụng sai",
+        "paragraphs": [
+          "KmerHosting có thể cập nhật các hướng dẫn này khi thương hiệu và dịch vụ của KmerHosting phát triển. Nếu một cách sử dụng gây nhầm lẫn, trình bày sai về KmerHosting hoặc nằm ngoài các hướng dẫn này, KmerHosting có thể yêu cầu chỉnh sửa hoặc ngừng việc sử dụng đó.",
+          "Các hướng dẫn này không giới hạn các quyền hoặc sự cho phép có thể tồn tại theo pháp luật hiện hành, và không tạo ra quan hệ đối tác, đại lý, nhượng quyền thương mại hoặc quan hệ thương mại nào khác."
+        ]
+      }
+    ]
+  },
+  "refund": {
+    "title": "Chính sách hoàn tiền",
+    "description": "Hoàn tiền tự động vào tín dụng tài khoản, quy tắc đủ điều kiện và các phương thức hoàn tiền bên ngoài được hỗ trợ.",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "1. Chính sách này bao gồm những gì",
+        "paragraphs": [
+          "Chính sách hoàn tiền này giải thích cách KmerHosting xử lý các khoản thanh toán dịch vụ không thành công, việc khôi phục tín dụng tài khoản, yêu cầu hoàn tiền, việc hủy dịch vụ và các khoản chi trả bên ngoài. Chính sách này áp dụng cùng với đơn hàng, mô tả dịch vụ, quy tắc của nhà đăng ký hoặc nhà cung cấp, yêu cầu của nhà cung cấp thanh toán và mọi quyền bắt buộc của người tiêu dùng áp dụng tại nơi bạn ở.",
+          "KmerHosting cung cấp bảo đảm hoàn tiền trong 30 ngày cho các gói đăng ký Shared Hosting mới đủ điều kiện, bao gồm các gói tiêu chuẩn hoặc tập trung vào ứng dụng của DirectAdmin và cPanel, tùy thuộc vào các yêu cầu và trường hợp loại trừ dưới đây. Email Hosting, VPS, tên miền, lưu trữ đại lý, máy chủ chuyên dụng, giấy phép, tiện ích bổ sung và dịch vụ tùy chỉnh không được bao gồm trừ khi đơn hàng áp dụng nêu rõ khác."
+        ]
+      },
+      {
+        "id": "automatic-credit",
+        "title": "2. Hoàn tiền tự động sau khi thanh toán dịch vụ không thành công",
+        "paragraphs": [
+          "Khi một khoản thanh toán dịch vụ được hỗ trợ bị trừ từ tín dụng tài khoản KmerHosting của bạn nhưng giao dịch mua, gia hạn, cung cấp dịch vụ hoặc giao dịch phía nhà cung cấp không thành công, số tiền đã bị tính cho khoản thanh toán dịch vụ không thành công đó sẽ được tự động trả lại vào số dư tài khoản KmerHosting khả dụng của bạn sau khi nền tảng ghi nhận sự cố. Không cần yêu cầu hoàn tiền riêng cho việc khôi phục tín dụng nội bộ này.",
+          "Số tiền được khôi phục vẫn khả dụng trong tài khoản KmerHosting của bạn và có thể được dùng cho các dịch vụ được hỗ trợ khác. Việc tự động khôi phục tín dụng tài khoản không giống với việc chi trả bên ngoài vào tài khoản ngân hàng, tài khoản Mobile Money hoặc thẻ thanh toán."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "3. Khi nào có thể áp dụng hoàn tiền bổ sung",
+        "paragraphs": [
+          "Đối với gói đăng ký Shared Hosting mới đủ điều kiện, bạn có thể yêu cầu hoàn tiền trong vòng 30 ngày theo lịch kể từ khi dịch vụ được kích hoạt lần đầu theo bảo đảm hoàn tiền 30 ngày. Yêu cầu phải được chủ tài khoản gửi đến billing@kmerhosting.com trước khi hết thời hạn 30 ngày. Việc cung cấp, cấu hình bình thường và sử dụng thông thường tài khoản lưu trữ đủ điều kiện để đánh giá tự nó không hủy bảo đảm 30 ngày này.",
+          "Chúng tôi cũng có thể phê duyệt hoàn tiền toàn bộ hoặc một phần, tín dụng tài khoản, thay thế hoặc biện pháp khắc phục phù hợp khác khi một dịch vụ đủ điều kiện không được cung cấp như đã thỏa thuận, một khoản thanh toán trùng lặp được xác nhận, một bảo đảm dịch vụ được quảng cáo khác được áp dụng hoặc một quyền bắt buộc của người tiêu dùng yêu cầu biện pháp khắc phục. Tính đủ điều kiện được đánh giá theo dịch vụ, kỳ thanh toán, mức sử dụng, nguyên nhân của vấn đề và các điều khoản áp dụng."
+        ]
+      },
+      {
+        "id": "exclusions",
+        "title": "4. Dịch vụ và khoản phí có thể bị loại trừ",
+        "bullets": [
+          "Phí đăng ký, gia hạn, chuyển nhượng, bảo mật thông tin, phí cơ quan đăng ký tên miền và các khoản phí khác của bên thứ ba sau khi đã gửi hoặc kích hoạt, trừ khi quy tắc của cơ quan đăng ký hoặc pháp luật bắt buộc quy định khác.",
+          "Dịch vụ tên miền, máy chủ chuyên dụng, giấy phép, tiện ích bổ sung, phí thiết lập, công việc di chuyển, công việc tùy chỉnh và các dịch vụ khác không được nêu rõ là đủ điều kiện hưởng bảo đảm hoàn tiền 30 ngày.",
+          "Các dịch vụ tiêu hao không phải lưu trữ, các khoản phí tính theo mức sử dụng hoặc công việc đã được giao khi các điều khoản áp dụng không quy định quyền hoàn tiền. Trường hợp loại trừ này không làm mất bảo đảm 30 ngày chỉ vì một tài khoản lưu trữ mới đủ điều kiện đã được cung cấp hoặc sử dụng bình thường để đánh giá.",
+          "Công việc tùy chỉnh, thiết lập, di chuyển, tư vấn, công việc gấp hoặc công việc khác đã được thực hiện.",
+          "Các khoản phí thanh toán trực tiếp cho nhà cung cấp bên ngoài hoặc các khoản phí chịu sự điều chỉnh của chính sách hoàn tiền của nhà cung cấp đó.",
+          "Các yêu cầu phát sinh từ việc vi phạm Điều khoản, quy tắc sử dụng chấp nhận được, gian lận, sử dụng trái phép hoặc không cung cấp thông tin bắt buộc.",
+          "Phí ngân hàng, quy đổi tiền tệ, thuế, tranh chấp thanh toán (chargeback) và phí xử lý của bên thứ ba khi nhà cung cấp áp dụng không hoàn lại các khoản này."
+        ]
+      },
+      {
+        "id": "cancellation",
+        "title": "5. Hủy dịch vụ khác với hoàn tiền",
+        "paragraphs": [
+          "Việc tắt gia hạn tự động hoặc hủy một dịch vụ sẽ dừng các kỳ dịch vụ trong tương lai khi yêu cầu được hoàn tất trước hạn chót gia hạn áp dụng. Việc đó không tự động hoàn tiền cho kỳ đã thanh toán hiện tại, đảo ngược giao dịch tên miền đã hoàn tất hoặc xóa các khoản đã đến hạn. Một số dịch vụ có thể yêu cầu hủy thông qua giao diện quản lý riêng hoặc quy trình của nhà cung cấp."
+        ]
+      },
+      {
+        "id": "external-refunds",
+        "title": "6. Hoàn trả tiền ra ngoài tài khoản KmerHosting của bạn",
+        "paragraphs": [
+          "Nếu bạn muốn số dư hoàn tiền đủ điều kiện được trả ra ngoài tài khoản KmerHosting của mình, bạn phải gửi yêu cầu chi trả. Các khoản hoàn tiền bên ngoài được xử lý riêng với việc khôi phục tín dụng tài khoản ngay lập tức được mô tả ở trên và do đó không diễn ra tức thì. Thời gian xử lý và thanh toán bù trừ khác nhau tùy theo quốc gia của bạn, phương thức chi trả đã chọn, tính khả dụng của ngân hàng hoặc Mobile Money, việc xử lý của nhà cung cấp thanh toán, yêu cầu xác minh và ngày làm việc tại địa phương.",
+          "Khi hỗ trợ hoàn tiền trực tiếp về phương thức thanh toán ban đầu, KmerHosting có thể sử dụng phương thức đó. Khi không khả dụng hoặc không thực tế, một kênh chi trả thay thế được hỗ trợ có thể được sử dụng với sự chấp thuận của bạn."
+        ],
+        "bullets": [
+          "Mobile Money: thanh toán vào số Mobile Money hợp lệ khi mạng và quốc gia liên quan được hỗ trợ.",
+          "Chuyển khoản ngân hàng: thanh toán vào thông tin tài khoản ngân hàng do khách hàng cung cấp và đã được xác minh.",
+          "Chi trả qua thẻ: sử dụng hình thức chi trả trực tiếp qua thẻ an toàn được hỗ trợ hoặc liên kết thanh toán do khách hàng cung cấp khi phương thức này khả dụng."
+        ]
+      },
+      {
+        "id": "request",
+        "title": "7. Cách yêu cầu hoàn tiền bên ngoài",
+        "paragraphs": [
+          "Gửi email đến billing@kmerhosting.com từ địa chỉ email gắn với tài khoản KmerHosting của bạn. Nêu mã tham chiếu hóa đơn hoặc giao dịch, tên dịch vụ, ngày mua hoặc gia hạn, số tiền yêu cầu, lý do yêu cầu và phương thức chi trả được hỗ trợ mà bạn ưu tiên. Chúng tôi có thể yêu cầu thêm thông tin để xác minh chủ tài khoản và đích nhận tiền trước khi giải ngân.",
+          "Đối với Mobile Money hoặc chuyển khoản ngân hàng, chỉ cung cấp thông tin cần thiết một cách hợp lý để hoàn tất việc chi trả. Đối với hoàn tiền qua thẻ, không gửi số thẻ đầy đủ, CVV, mã PIN, mật khẩu, mã xác thực, khóa riêng hoặc thông tin xác thực nhạy cảm khác qua email, trò chuyện hoặc phiếu hỗ trợ. Nếu sử dụng liên kết chi trả qua thẻ, đó phải là liên kết thanh toán an toàn được hỗ trợ."
+        ]
+      },
+      {
+        "id": "review",
+        "title": "8. Xem xét, thanh toán bù trừ và tranh chấp thanh toán",
+        "paragraphs": [
+          "Chúng tôi có thể xem xét hồ sơ tài khoản, dữ liệu giao dịch, trạng thái dịch vụ, hồ sơ cung cấp dịch vụ, thông tin liên lạc hỗ trợ, mức sử dụng và hồ sơ thanh toán của bên thứ ba trước khi phê duyệt hoàn tiền bên ngoài. Chúng tôi sẽ thông báo số tiền được phê duyệt và phương thức chi trả khả dụng. Quyết định hoàn tiền cho một dịch vụ hoặc hóa đơn không tạo ra bảo đảm cho dịch vụ khác.",
+          "Sau khi một khoản chi trả bên ngoài đã được khởi tạo, thời gian thanh toán bù trừ cuối cùng một phần do ngân hàng nhận, nhà khai thác Mobile Money, mạng thẻ hoặc nhà cung cấp thanh toán kiểm soát. KmerHosting không thể bảo đảm thời gian thanh toán bù trừ cố định khi có liên quan đến các hệ thống bên ngoài đó.",
+          "Nếu bạn cho rằng một khoản phí không chính xác, hãy liên hệ billing@kmerhosting.com trước khi khởi tạo tranh chấp thanh toán (chargeback) nếu có thể. Tranh chấp thanh toán có thể yêu cầu chúng tôi hạn chế giao dịch hoặc dịch vụ bị ảnh hưởng trong khi nhà cung cấp thanh toán xem xét vụ việc, mà không giới hạn bất kỳ quyền nào không thể bị từ bỏ theo pháp luật."
+        ]
+      }
+    ]
+  },
+  "thirdParty": {
+    "title": "Nhãn hiệu và thông báo của bên thứ ba",
+    "description": "Thông báo về quyền sở hữu, ghi nguồn và không liên kết đối với các thương hiệu của bên thứ ba và tài liệu có bản quyền được KmerHosting đề cập.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Phạm vi",
+        "paragraphs": [
+          "KmerHosting có thể hiển thị hoặc đề cập tên, nhãn hiệu, nhãn hiệu dịch vụ, logo và tên sản phẩm của bên thứ ba để xác định các công nghệ được hỗ trợ, bảng điều khiển, hệ điều hành, phương thức thanh toán, tích hợp, môi trường demo và các điểm đến mạng xã hội. Các nhãn hiệu này vẫn thuộc sở hữu của chủ sở hữu tương ứng.",
+          "Việc một nhãn hiệu của bên thứ ba xuất hiện trên KmerHosting không tự nó có nghĩa là chủ sở hữu nhãn hiệu tài trợ, chứng thực, chứng nhận, vận hành hoặc có liên kết với KmerHosting. Bất kỳ mối quan hệ thương mại, đại lý, tích hợp hoặc nhà cung cấp thực tế nào sẽ được mô tả riêng khi có liên quan.",
+          "Quyền nhãn hiệu và logo tách biệt với bản quyền phần mềm và quyền theo giấy phép nguồn mở. Giấy phép phần mềm nguồn mở không tự động cấp quyền không hạn chế để sử dụng tên hoặc logo của dự án."
+        ]
+      },
+      {
+        "id": "control-panels",
+        "title": "2. Nhãn hiệu lưu trữ và bảng điều khiển",
+        "bullets": [
+          "cPanel® và WHM® là nhãn hiệu đã đăng ký của cPanel, L.L.C. KmerHosting chỉ sử dụng tên và logo cPanel để xác định dịch vụ lưu trữ dựa trên cPanel, chức năng liên quan và môi trường demo cPanel chính thức.",
+          "DirectAdmin là phần mềm do JBMC Software cung cấp. KmerHosting chỉ sử dụng tên DirectAdmin và các tài nguyên đồ họa chính thức để xác định dịch vụ lưu trữ dựa trên DirectAdmin, chức năng liên quan và môi trường demo DirectAdmin chính thức."
+        ]
+      },
+      {
+        "id": "operating-systems",
+        "title": "3. Nhãn hiệu hệ điều hành và dự án nguồn mở",
+        "paragraphs": [
+          "Tên và logo hệ điều hành có thể được hiển thị để xác định một hệ điều hành khả dụng hoặc tương thích. KmerHosting không tuyên bố quyền sở hữu các nhãn hiệu dự án đó và không ngụ ý sự chứng thực của dự án.",
+          "Logo ngôn ngữ lập trình, framework và cơ sở dữ liệu trên trang chủ đến từ Devicon (Giấy phép MIT, Bản quyền (c) 2015 konpa) và chỉ được hiển thị để xác định các công nghệ có thể chạy trên các dịch vụ của KmerHosting. Các nhãn hiệu vẫn thuộc sở hữu của chủ sở hữu."
+        ],
+        "bullets": [
+          "Linux® là nhãn hiệu đã đăng ký của Linus Torvalds tại Hoa Kỳ và các quốc gia khác.",
+          "Debian là nhãn hiệu đã đăng ký thuộc sở hữu của Software in the Public Interest, Inc. KmerHosting không có liên kết với hoặc được chứng thực bởi Dự án Debian.",
+          "Các nhãn hiệu CentOS là nhãn hiệu của Red Hat, Inc. KmerHosting không được Dự án CentOS chứng thực.",
+          "Ubuntu là nhãn hiệu đã đăng ký của Canonical Ltd. KmerHosting không có liên kết với hoặc được chứng thực bởi Canonical chỉ vì Ubuntu được cung cấp hoặc được đề cập.",
+          "Các nhãn hiệu AlmaLinux OS là nhãn hiệu của AlmaLinux OS Foundation. KmerHosting không được AlmaLinux OS Foundation chứng thực.",
+          "Các nhãn hiệu Rocky Linux là nhãn hiệu của The Rocky Enterprise Software Foundation. KmerHosting không có liên kết với hoặc được chứng thực bởi Quỹ này.",
+          "FreeBSD và các nhãn hiệu của nó thuộc sở hữu hoặc được quản lý bởi các chủ sở hữu quyền tương ứng, bao gồm The FreeBSD Foundation khi áp dụng. Việc sử dụng chỉ nhằm mô tả phần mềm được hỗ trợ hoặc khả dụng.",
+          "openSUSE và các nhãn hiệu liên quan thuộc sở hữu của các chủ sở hữu quyền tương ứng. Việc sử dụng chỉ nhằm mô tả phần mềm được hỗ trợ hoặc khả dụng."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "4. Nhãn hiệu thanh toán và dịch vụ tài chính",
+        "paragraphs": [
+          "Tên và nhãn hiệu thanh toán chỉ được hiển thị để xác định các phương thức hoặc mạng thanh toán có thể khả dụng. Tính khả dụng của thanh toán có thể khác nhau tùy theo dịch vụ, quốc gia, đơn vị tiền tệ, tài khoản, nhà cung cấp và trang thanh toán. Việc hiển thị một nhãn hiệu thanh toán không ngụ ý rằng thương hiệu thanh toán đó chứng thực KmerHosting."
+        ],
+        "bullets": [
+          "Visa và các nhãn hiệu thương hiệu Visa là nhãn hiệu hoặc tài sản trí tuệ khác của Visa và các pháp nhân liên kết của Visa.",
+          "Mastercard và các nhãn hiệu thương hiệu Mastercard là nhãn hiệu hoặc tài sản trí tuệ khác của Mastercard và các pháp nhân liên kết của Mastercard.",
+          "PayPal và các nhãn hiệu PayPal là nhãn hiệu hoặc tài sản trí tuệ khác của PayPal và các pháp nhân liên kết của PayPal.",
+          "Apple và Apple Pay là nhãn hiệu của Apple Inc. Hình ảnh và tên gọi Apple Pay tuân theo các hướng dẫn tiếp thị và nhãn hiệu áp dụng của Apple.",
+          "Các nhãn hiệu MTN, MoMo và MTN Mobile Money là tài sản của các chủ sở hữu quyền MTN tương ứng.",
+          "Các nhãn hiệu Orange và Orange Money là tài sản của các chủ sở hữu quyền Orange tương ứng."
+        ]
+      },
+      {
+        "id": "social-platforms",
+        "title": "5. Nhãn hiệu mạng xã hội và nền tảng dành cho nhà phát triển",
+        "paragraphs": [
+          "KmerHosting có thể sử dụng tên hoặc biểu tượng của GitHub, YouTube, LinkedIn, Slack và X để xác định hồ sơ, kho mã, điểm đến cộng đồng của KmerHosting hoặc liên kết đến các dịch vụ đó. Các tên và nhãn hiệu đó thuộc về chủ sở hữu tương ứng và không ngụ ý sự chứng thực đối với KmerHosting."
+        ]
+      },
+      {
+        "id": "images-media",
+        "title": "6. Hình ảnh, tác phẩm nghệ thuật và tài liệu có bản quyền khác",
+        "paragraphs": [
+          "Ảnh chụp, hình minh họa, ảnh chụp màn hình, tác phẩm nghệ thuật của bên thứ ba và tài liệu có bản quyền khác phải được sử dụng theo giấy phép, sự cho phép, quyền theo hợp đồng áp dụng hoặc cơ sở hợp pháp khác. Khi giấy phép yêu cầu ghi nguồn hiển thị hoặc thông báo cụ thể, KmerHosting cần cung cấp thông tin đó bên cạnh tài liệu hoặc trong phần ghi công hay thông báo áp dụng.",
+          "Một thông báo chung trên trang này không thay thế cho giấy phép, sự cho phép, việc ghi nguồn, hướng dẫn thương hiệu hoặc điều kiện khác mà chủ sở hữu quyền yêu cầu."
+        ]
+      },
+      {
+        "id": "brand-use",
+        "title": "7. Nguyên tắc sử dụng thương hiệu",
+        "bullets": [
+          "Logo của bên thứ ba nên được lấy từ các nguồn thương hiệu chính thức khi chủ sở hữu yêu cầu sử dụng tác phẩm đồ họa chính thức.",
+          "Logo của bên thứ ba không nên bị đổi màu, bóp méo, kết hợp với logo KmerHosting hoặc bị thay đổi khi các quy tắc thương hiệu áp dụng cấm những thay đổi đó.",
+          "Thương hiệu KmerHosting cần luôn được phân biệt rõ ràng với thương hiệu của bên thứ ba.",
+          "Các tuyên bố về tính tương thích, tính khả dụng hoặc hỗ trợ phải dựa trên sự thật và không được trình bày như là chứng nhận, hợp tác hoặc chứng thực, trừ khi mối quan hệ đó thực sự tồn tại.",
+          "Nếu một chủ sở hữu quyền thay đổi quy tắc về thương hiệu hoặc nhãn hiệu của mình, các quy tắc hiện hành do chủ sở hữu quyền đó công bố sẽ được ưu tiên so với bản tóm tắt này."
+        ]
+      },
+      {
+        "id": "corrections",
+        "title": "8. Yêu cầu của chủ sở hữu quyền và chỉnh sửa",
+        "paragraphs": [
+          "Nếu bạn sở hữu hoặc đại diện cho một nhãn hiệu, logo, hình ảnh hoặc tác phẩm có bản quyền khác được KmerHosting hiển thị và tin rằng thiếu phần ghi nguồn, một tài sản đã lỗi thời hoặc một cách sử dụng cần được thay đổi, hãy liên hệ hello@kmerhosting.com kèm trang bị ảnh hưởng và thông tin quyền liên quan. KmerHosting sẽ xem xét yêu cầu và thực hiện các chỉnh sửa phù hợp khi cần thiết."
+        ]
+      }
+    ]
+  }
+}

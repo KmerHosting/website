@@ -1,0 +1,321 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/motion' as motion;
+
+// ---- Header ---------------------------------------------------------------------
+// Flush with the page at the top; once the page scrolls it turns translucent with a
+// soft blur, hides while scrolling down and slides back on the first scroll up.
+html { scroll-behavior: smooth; }
+// The wheel glide drives scrolling itself, so the CSS smoothing must not fight it.
+html.kh-lerp { scroll-behavior: auto; }
+
+.site-header.cds--header {
+  border-block-end: 0;
+  transition:
+    transform motion.$duration-moderate-02 motion.motion(standard, expressive),
+    background-color motion.$duration-moderate-01 motion.motion(standard, productive);
+}
+
+// The blur lives on a layer behind the bar, not on the bar itself: a backdrop filter on the
+// header would trap the fixed mobile menu inside the 48px bar once the page has scrolled.
+.site-header.cds--header::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+}
+
+html.kh-scrolled .site-header.cds--header {
+  background-color: color-mix(in srgb, var(--cds-background) 80%, transparent);
+}
+
+html.kh-scrolled .site-header.cds--header::before {
+  backdrop-filter: saturate(1.6) blur(14px);
+}
+
+html.kh-nav-hidden .site-header.cds--header {
+  transform: translateY(-100%);
+}
+
+// An open mobile menu keeps the bar in place: a moved bar would carry the menu off screen.
+html.kh-nav-hidden .site-header.cds--header:has(.cds--side-nav--expanded) {
+  transform: none;
+}
+
+// Navigation links: no grey block on hover, a thin line grows under the label instead.
+.site-header .cds--header__menu-bar > li > a.cds--header__menu-item:not(.cds--header__menu-title) {
+  position: relative;
+  background-color: transparent;
+  color: var(--cds-text-secondary);
+  transition: color motion.$duration-fast-02 motion.motion(standard, productive);
+}
+
+.site-header .cds--header__menu-bar > li > a.cds--header__menu-item:not(.cds--header__menu-title)::before {
+  position: absolute;
+  inset-inline: spacing.$spacing-05;
+  inset-block-end: spacing.$spacing-03;
+  block-size: 2px;
+  background: var(--cds-interactive);
+  content: '';
+  opacity: 0;
+  transition: opacity motion.$duration-fast-02 motion.motion(standard, productive);
+}
+
+.site-header .cds--header__menu-bar > li > a.cds--header__menu-item:not(.cds--header__menu-title):hover,
+.site-header .cds--header__menu-bar > li > a.cds--header__menu-item[aria-current='page'] {
+  background-color: transparent;
+  color: var(--cds-text-primary);
+}
+
+.site-header .cds--header__menu-bar > li > a.cds--header__menu-item:not(.cds--header__menu-title):hover::before,
+.site-header .cds--header__menu-bar > li > a.cds--header__menu-item[aria-current='page']::before {
+  opacity: 1;
+}
+
+// Carbon draws its own line under the current link; keep only ours so a clicked link
+// shows a single underline.
+.site-header .cds--header__menu-bar .cds--header__menu-item::after,
+.site-header .cds--header__menu-bar .cds--header__menu-item--current::after {
+  display: none;
+}
+
+// Reading progress, a thin primary line under the header.
+.kh-scroll-progress {
+  position: fixed;
+  z-index: 8001;
+  // --kh-promo-offset is the height of the Black Friday banner (0 when it is hidden).
+  inset-block-start: calc(#{spacing.$spacing-09} + var(--kh-promo-offset, 0px));
+  inset-inline: 0;
+  block-size: 2px;
+  background: var(--cds-interactive);
+  pointer-events: none;
+  transform: scaleX(var(--kh-scroll-progress, 0));
+  transform-origin: left;
+  transition: inset-block-start motion.$duration-moderate-02 motion.motion(standard, expressive);
+}
+
+html.kh-nav-hidden .kh-scroll-progress { inset-block-start: var(--kh-promo-offset, 0px); }
+
+// ---- Reveal on scroll -------------------------------------------------------------
+// Only content that starts below the fold is marked, so nothing flashes on load.
+.kh-reveal {
+  opacity: 0;
+  transform: translateY(spacing.$spacing-07);
+  transition:
+    opacity 700ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--kh-reveal-delay, 0ms),
+    transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--kh-reveal-delay, 0ms);
+}
+
+.kh-reveal.kh-revealed {
+  opacity: 1;
+  transform: none;
+}
+
+// ---- Language and framework rails --------------------------------------------------
+.stack-rails {
+  overflow: hidden;
+  background: var(--cds-background);
+  border-block: 1px solid var(--cds-border-subtle-01);
+}
+
+.stack-rails__rail {
+  overflow: hidden;
+
+  & + & { border-block-start: 1px solid var(--cds-border-subtle-01); }
+}
+
+.stack-rails__track {
+  display: flex;
+  inline-size: max-content;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  will-change: transform;
+}
+
+.stack-rails__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: spacing.$spacing-04;
+  min-inline-size: clamp(8.5rem, 12vw, 11rem);
+  padding: spacing.$spacing-07 spacing.$spacing-05;
+  border-inline-end: 1px solid var(--cds-border-subtle-01);
+
+  .stack-rails__name {
+    @include type.type-style('body-compact-01');
+    color: var(--cds-text-secondary);
+    transition: color motion.$duration-fast-02 motion.motion(standard, productive);
+  }
+
+  &:hover .stack-rails__name { color: var(--cds-text-primary); }
+}
+
+.stack-rails__tile {
+  display: grid;
+  place-items: center;
+  inline-size: 4.5rem;
+  block-size: 4.5rem;
+  border-radius: 1.25rem;
+  background: var(--cds-layer-01);
+  transition:
+    transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    background-color motion.$duration-fast-02 motion.motion(standard, productive);
+}
+
+.stack-rails__logo {
+  display: block;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  object-fit: contain;
+}
+
+.stack-rails__rail:nth-child(2) .stack-rails__tile { border-radius: 50%; }
+
+.stack-rails__item:hover .stack-rails__tile {
+  background: var(--cds-layer-hover-01);
+}
+
+:root[data-carbon-theme='g90'] .stack-rails__logo--mono,
+:root[data-carbon-theme='g100'] .stack-rails__logo--mono,
+:root[data-carbon-theme='g90'] .datacenter-locations__brands img,
+:root[data-carbon-theme='g100'] .datacenter-locations__brands img {
+  filter: invert(1);
+}
+
+// ---- Service cards -------------------------------------------------------------------
+.service-tile {
+  transition:
+    transform motion.$duration-moderate-02 motion.motion(standard, expressive),
+    background-color motion.$duration-fast-02 motion.motion(standard, productive),
+    border-color motion.$duration-fast-02 motion.motion(standard, productive);
+}
+
+.service-tile__logo,
+.service-tile__visual > svg {
+  transition: transform motion.$duration-moderate-02 motion.motion(standard, expressive);
+}
+
+.service-card-link:hover .service-tile {
+  background: var(--cds-layer-hover-01);
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  .site-header.cds--header,
+  .kh-scroll-progress,
+  .stack-rails__tile,
+  .service-tile,
+  .service-tile__logo { transition: none; }
+
+  html.kh-nav-hidden .site-header.cds--header { transform: none; }
+
+  .stack-rails__track {
+    flex-wrap: wrap;
+    justify-content: center;
+    inline-size: auto;
+  }
+}
+
+// ---- Language tooltip -----------------------------------------------------------------------
+.stack-rails__item { cursor: default; outline-offset: -2px; }
+
+.stack-rails__tip {
+  position: fixed;
+  z-index: 9000;
+  display: grid;
+  gap: spacing.$spacing-02;
+  max-inline-size: 16rem;
+  padding: spacing.$spacing-04 spacing.$spacing-05;
+  border-radius: 0.625rem;
+  background: var(--cds-background-inverse);
+  color: var(--cds-text-inverse);
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - #{spacing.$spacing-03}));
+  animation: kh-tip-in motion.$duration-fast-02 motion.motion(entrance, productive) both;
+
+  strong { @include type.type-style('heading-compact-01'); }
+  span { @include type.type-style('body-compact-01'); }
+}
+
+@keyframes kh-tip-in {
+  from { opacity: 0; translate: 0 4px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+// ---- Footer arrival --------------------------------------------------------------------------
+// The footer content settles into place and a large wordmark rises from the bottom as the
+// visitor reaches the end of the page.
+.site-footer { overflow: hidden; }
+
+// The footer itself scrolls normally; only the large wordmark moves a little slower.
+
+.site-footer__mark {
+  margin: spacing.$spacing-07 0 0;
+  padding-inline: spacing.$spacing-05;
+  font-size: clamp(4rem, 15vw, 15rem);
+  font-weight: 600;
+  padding-block-end: clamp(1.5rem, 3vw, 3rem);
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  color: var(--cds-layer-01);
+  transform: translateY(calc((1 - var(--kh-footer-progress, 1)) * 30%));
+  will-change: transform;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer__mark { transform: none; }
+  .stack-rails__tip { animation: none; }
+}
+
+// Social links and copyright under the newsletter form.
+.site-footer__brand-meta {
+  display: grid;
+  gap: spacing.$spacing-04;
+  margin-block-start: spacing.$spacing-07;
+}
+
+.site-footer__brand-meta .site-footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: spacing.$spacing-02;
+
+  a {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+    border-radius: 999px;
+    background: var(--cds-layer-01);
+    color: var(--cds-icon-primary);
+    transition: background-color 160ms ease-out;
+  }
+
+  a:hover { background: var(--cds-layer-hover-01); }
+
+  svg { fill: currentColor; }
+}
+
+.site-footer__copyright {
+  @include type.type-style('label-01');
+  margin: 0;
+  color: var(--cds-text-secondary);
+}
+
+// Pricing billing note: no full-width lines around it, just space.
+.pricing-billing-note {
+  padding-block: spacing.$spacing-07;
+
+  .cds--inline-notification { max-inline-size: none; }
+}
+
+.pricing-billing-note + .payment-methods { border-block-start: 0; }
+
+main :has(+ .pricing-billing-note),
+main :has(+ .pricing-billing-note) .section:last-child { border-block-end: 0; }

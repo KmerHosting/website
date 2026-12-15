@@ -1,0 +1,163 @@
+{
+  "es": {
+    "eyebrow": "Navegación",
+    "title": "Mapa del sitio",
+    "main": "Páginas principales",
+    "services": "Servicios",
+    "subtitle": "Explora desde un solo lugar las principales páginas, servicios y recursos de KmerHosting."
+  },
+  "pt": {
+    "eyebrow": "Navegação",
+    "title": "Mapa do site",
+    "main": "Páginas principais",
+    "services": "Serviços",
+    "subtitle": "Navegue de um só lugar pelas principais páginas, serviços e recursos da KmerHosting."
+  },
+  "de": {
+    "eyebrow": "Navigation",
+    "title": "Sitemap",
+    "main": "Hauptseiten",
+    "services": "Dienste",
+    "subtitle": "Finden Sie die wichtigsten KmerHosting-Seiten, Dienste und Ressourcen an einem Ort."
+  },
+  "it": {
+    "eyebrow": "Navigazione",
+    "title": "Mappa del sito",
+    "main": "Pagine principali",
+    "services": "Servizi",
+    "subtitle": "Esplora da un unico posto le principali pagine, i servizi e le risorse di KmerHosting."
+  },
+  "nl": {
+    "eyebrow": "Navigatie",
+    "title": "Sitemap",
+    "main": "Hoofdpagina's",
+    "services": "Diensten",
+    "subtitle": "Blader op één plek door de belangrijkste KmerHosting-pagina’s, diensten en resources."
+  },
+  "pl": {
+    "eyebrow": "Nawigacja",
+    "title": "Mapa witryny",
+    "main": "Strony główne",
+    "services": "Usługi",
+    "subtitle": "Przeglądaj w jednym miejscu najważniejsze strony, usługi i zasoby KmerHosting."
+  },
+  "ru": {
+    "eyebrow": "Навигация",
+    "title": "Карта сайта",
+    "main": "Основные страницы",
+    "services": "Услуги",
+    "subtitle": "Быстрый доступ к основным страницам, услугам и ресурсам KmerHosting в одном месте."
+  },
+  "tr": {
+    "eyebrow": "Gezinme",
+    "title": "Site haritası",
+    "main": "Ana sayfalar",
+    "services": "Hizmetler",
+    "subtitle": "KmerHosting’in ana sayfalarına, hizmetlerine ve kaynaklarına tek bir yerden göz atın."
+  },
+  "vi": {
+    "eyebrow": "Điều hướng",
+    "title": "Sơ đồ trang web",
+    "main": "Trang chính",
+    "services": "Dịch vụ",
+    "subtitle": "Duyệt các trang chính, dịch vụ và tài nguyên của KmerHosting tại một nơi."
+  },
+  "zh-Hans": {
+    "eyebrow": "导航",
+    "title": "网站地图",
+    "main": "主要页面",
+    "services": "服务",
+    "subtitle": "从一处浏览 KmerHosting 的主要页面、服务和资源。"
+  },
+  "ja": {
+    "eyebrow": "ナビゲーション",
+    "title": "サイトマップ",
+    "main": "主要ページ",
+    "services": "サービス",
+    "subtitle": "KmerHosting の主要なページ、サービス、リソースを 1 か所からご覧いただけます。"
+  },
+  "ko": {
+    "eyebrow": "탐색",
+    "title": "사이트맵",
+    "main": "주요 페이지",
+    "services": "서비스",
+    "subtitle": "KmerHosting의 주요 페이지, 서비스, 리소스를 한곳에서 둘러보세요."
+  },
+  "ar": {
+    "eyebrow": "التنقل",
+    "title": "خريطة الموقع",
+    "main": "الصفحات الرئيسية",
+    "services": "الخدمات",
+    "subtitle": "تصفّح صفحات KmerHosting الرئيسية وخدماتها ومواردها من مكان واحد."
+  },
+  "fa": {
+    "eyebrow": "ناوبری",
+    "title": "نقشه سایت",
+    "main": "صفحات اصلی",
+    "services": "خدمات",
+    "subtitle": "صفحه‌های اصلی، سرویس‌ها و منابع KmerHosting را از یک‌جا مرور کنید."
+  },
+  "ur": {
+    "eyebrow": "نیویگیشن",
+    "title": "سائٹ میپ",
+    "main": "اہم صفحات",
+    "services": "خدمات",
+    "subtitle": "KmerHosting کے اہم صفحات، سروسز اور وسائل ایک ہی جگہ سے دیکھیں۔"
+  },
+  "hi": {
+    "eyebrow": "नेविगेशन",
+    "title": "साइट मैप",
+    "main": "मुख्य पेज",
+    "services": "सेवाएँ",
+    "subtitle": "मुख्य KmerHosting पेज, सेवाएँ और संसाधन एक ही जगह से देखें।"
+  },
+  "bn": {
+    "eyebrow": "নেভিগেশন",
+    "title": "সাইট ম্যাপ",
+    "main": "প্রধান পেজ",
+    "services": "সেবা",
+    "subtitle": "এক জায়গা থেকে KmerHosting-এর প্রধান পৃষ্ঠা, সেবা ও রিসোর্স দেখুন।"
+  },
+  "id": {
+    "eyebrow": "Navigasi",
+    "title": "Peta situs",
+    "main": "Halaman utama",
+    "services": "Layanan",
+    "subtitle": "Jelajahi halaman utama, layanan, dan sumber daya KmerHosting dari satu tempat."
+  },
+  "ta": {
+    "eyebrow": "வழிசெலுத்தல்",
+    "title": "தளவரைபடம்",
+    "main": "முக்கியப் பக்கங்கள்",
+    "services": "சேவைகள்",
+    "subtitle": "KmerHosting-இன் முக்கியப் பக்கங்கள், சேவைகள் மற்றும் வளங்களை ஒரே இடத்தில் பாருங்கள்."
+  },
+  "te": {
+    "eyebrow": "నావిగేషన్",
+    "title": "సైట్ మ్యాప్",
+    "main": "ప్రధాన పేజీలు",
+    "services": "సేవలు",
+    "subtitle": "ప్రధాన KmerHosting పేజీలు, సేవలు, వనరులను ఒకే చోట చూడండి."
+  },
+  "mr": {
+    "eyebrow": "नेव्हिगेशन",
+    "title": "साइट मॅप",
+    "main": "मुख्य पेज",
+    "services": "सेवा",
+    "subtitle": "मुख्य KmerHosting पेजे, सेवा आणि संसाधने एकाच ठिकाणाहून पहा."
+  },
+  "gu": {
+    "eyebrow": "નેવિગેશન",
+    "title": "સાઇટ મેપ",
+    "main": "મુખ્ય પેજ",
+    "services": "સેવાઓ",
+    "subtitle": "મુખ્ય KmerHosting પેજ, સેવાઓ અને સંસાધનો એક જ જગ્યાએથી જુઓ."
+  },
+  "pa": {
+    "eyebrow": "ਨੈਵੀਗੇਸ਼ਨ",
+    "title": "ਸਾਈਟ ਮੈਪ",
+    "main": "ਮੁੱਖ ਪੰਨੇ",
+    "services": "ਸੇਵਾਵਾਂ",
+    "subtitle": "ਮੁੱਖ KmerHosting ਪੰਨੇ, ਸੇਵਾਵਾਂ ਅਤੇ ਸਰੋਤ ਇੱਕੋ ਥਾਂ ਤੋਂ ਵੇਖੋ."
+  }
+}

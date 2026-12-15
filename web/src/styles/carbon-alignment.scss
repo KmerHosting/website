@@ -1,0 +1,251 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/theme';
+@use '@carbon/styles/scss/themes';
+@use 'brand';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+@use '@carbon/styles/scss/motion' as motion;
+
+// Emit every canonical Carbon theme so GlobalTheme and local Theme boundaries
+// can switch without redefining semantic roles in application CSS.
+:root,
+[data-carbon-theme='white'] {
+  @include theme.theme(themes.$white);
+  @include theme.theme(brand.$light);
+}
+
+[data-carbon-theme='g10'] {
+  @include theme.theme(themes.$g10);
+  @include theme.theme(brand.$light);
+}
+
+[data-carbon-theme='g90'] {
+  @include theme.theme(themes.$g90);
+  @include theme.theme(brand.$dark);
+}
+
+[data-carbon-theme='g100'] {
+  @include theme.theme(themes.$g100);
+  @include theme.theme(brand.$dark);
+}
+
+// Local <Theme> zones (.cds--*) re-emit Carbon's own blue, so they get the brand blue too.
+.cds--white,
+.cds--g10 {
+  @include theme.theme(brand.$light);
+}
+
+.cds--g90,
+.cds--g100 {
+  @include theme.theme(brand.$dark);
+}
+
+// Keep the canonical Carbon HeaderName spacing while restoring the complete
+// KmerHosting brand asset instead of reconstructing the brand from mark + text.
+.site-header__brand-image {
+  display: block;
+  inline-size: 2rem;
+  block-size: 2rem;
+  object-fit: contain;
+}
+
+// Use Carbon's purpose-built OverflowMenu for the account action. This keeps
+// the trigger at the canonical 48px header-action size and lets Carbon own the
+// floating menu positioning, focus management, escape handling and outside-click
+// behavior on desktop and mobile.
+.site-header__account-menu.cds--header__action {
+  block-size: spacing.$spacing-09;
+  inline-size: spacing.$spacing-09;
+  min-inline-size: spacing.$spacing-09;
+}
+
+.site-header__account-menu-options {
+  min-inline-size: 10rem;
+}
+
+// Keep the complete language catalogue available without letting a long list
+// run below the viewport on short screens. Carbon owns the menu positioning;
+// this only gives its language menu a bounded, keyboard-scrollable surface.
+.site-header__language-menu-options {
+  inline-size: min(26rem, calc(100vw - #{spacing.$spacing-08}));
+  min-inline-size: 0;
+  max-block-size: calc(100vh - #{spacing.$spacing-10});
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+// Two columns so all 20 languages are visible at once instead of a short scrolling list
+// that hides everything after the first eight. A narrow screen collapses to one column.
+.site-header__language-menu-options.cds--overflow-menu-options--open {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+}
+
+.site-header__language-menu-options .cds--overflow-menu-options__btn {
+  block-size: auto;
+  min-block-size: spacing.$spacing-09;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+// OverflowMenuItem renders an anchor when href is supplied. Carbon provides the
+// menu interaction states but leaves the browser's default anchor decoration in
+// place, so keep these navigation items visually consistent with Carbon menus.
+.site-header__account-menu-options a.cds--overflow-menu-options__btn,
+.site-header__account-menu-options a.cds--overflow-menu-options__btn:visited,
+.site-header__account-menu-options a.cds--overflow-menu-options__btn:hover,
+.site-header__account-menu-options a.cds--overflow-menu-options__btn:focus,
+.site-header__account-menu-options a.cds--overflow-menu-options__btn:active {
+  text-decoration: none;
+}
+
+// Carbon breadcrumbs are intentionally inline below md. For catalog pages the
+// three-item path is more legible as one horizontal row; long names can scroll
+// instead of stacking every breadcrumb onto a separate line.
+@include breakpoint.breakpoint-down(md) {
+  .catalog-detail__breadcrumb {
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+  }
+
+  .catalog-detail__breadcrumb .cds--breadcrumb {
+    display: flex;
+    flex-wrap: nowrap;
+    inline-size: max-content;
+  }
+}
+
+.catalog-demo {
+  border-block-start: 1px solid var(--cds-border-subtle-01);
+  background: var(--cds-layer-01);
+}
+
+.catalog-demo__tile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: spacing.$spacing-06;
+  align-items: start;
+  padding: spacing.$spacing-06;
+  border: 1px solid var(--cds-border-subtle-01);
+}
+
+.catalog-demo__summary {
+  display: flex;
+  min-inline-size: 0;
+  gap: spacing.$spacing-05;
+  align-items: center;
+}
+
+.catalog-demo__logo {
+  inline-size: spacing.$spacing-09;
+  block-size: spacing.$spacing-09;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+
+.catalog-demo__name {
+  color: var(--cds-text-primary);
+  @include type.type-style('heading-compact-02');
+}
+
+.catalog-demo__description {
+  max-inline-size: 38rem;
+  margin-block-start: spacing.$spacing-02;
+  color: var(--cds-text-secondary);
+  @include type.type-style('body-compact-01');
+}
+
+.catalog-demo__button-content {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing.$spacing-03;
+}
+
+.catalog-demo__button-content img {
+  inline-size: spacing.$spacing-05;
+  block-size: spacing.$spacing-05;
+  object-fit: contain;
+}
+
+.catalog-demo__credentials {
+  grid-column: 1 / -1;
+  padding-block-start: spacing.$spacing-05;
+  border-block-start: 1px solid var(--cds-border-subtle-01);
+}
+
+.catalog-demo__credentials-title {
+  margin-block-end: spacing.$spacing-03;
+  color: var(--cds-text-primary);
+  @include type.type-style('heading-compact-01');
+}
+
+.catalog-demo__credential-value {
+  color: var(--cds-text-primary);
+  @include type.type-style('code-01');
+}
+
+.catalog-demo__credentials-note {
+  margin-block-start: spacing.$spacing-03;
+  color: var(--cds-text-secondary);
+  @include type.type-style('body-compact-01');
+}
+
+.catalog-demo__credentials-note code {
+  color: var(--cds-text-primary);
+  @include type.type-style('code-01');
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .catalog-demo__tile {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-demo__button {
+    inline-size: 100%;
+    max-inline-size: none;
+  }
+
+  .catalog-demo__credentials {
+    grid-column: 1;
+  }
+}
+
+// Marketing page transitions are an expressive Carbon moment. Component-level
+// interactions remain productive and quick, matching Carbon motion guidance.
+.carbon-motion-page {
+  animation: carbon-page-enter motion.$duration-moderate-02 motion.motion(entrance, expressive) both;
+}
+
+@keyframes carbon-page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(spacing.$spacing-03);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.service-tile,
+.pricing-card,
+.site-footer a {
+  transition:
+    background-color motion.$duration-fast-02 motion.motion(standard, productive),
+    color motion.$duration-fast-02 motion.motion(standard, productive),
+    border-color motion.$duration-fast-02 motion.motion(standard, productive);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carbon-motion-page {
+    animation: none;
+  }
+
+  .service-tile,
+  .pricing-card,
+  .site-footer a {
+    transition: none;
+  }
+}

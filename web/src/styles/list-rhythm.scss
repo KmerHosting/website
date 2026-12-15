@@ -1,0 +1,48 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+
+// Global rhythm for Carbon structured lists used across the site.
+// Keep separators visually detached from content and center row icons vertically.
+.section .cds--structured-list-row .cds--structured-list-td {
+  padding-block: spacing.$spacing-05;
+  vertical-align: middle;
+}
+
+.section .cds--structured-list-row .cds--structured-list-td > svg {
+  vertical-align: middle;
+}
+
+.section .cds--structured-list-row .cds--structured-list-td > svg:only-child {
+  display: block;
+  margin-block: auto;
+}
+
+.section .cds--structured-list-row .cds--structured-list-td > svg + strong {
+  margin-inline-start: spacing.$spacing-03;
+}
+
+// Feature-list icons should sit on the visual center of their label.
+.pricing-card__features li {
+  align-items: center;
+}
+
+// The About support block is intentionally denser than a primary marketing
+// section. The selector is semantic so the compact treatment cannot leak to
+// unrelated sections.
+section[aria-labelledby='about-support-title'] {
+  padding-block: spacing.$spacing-09;
+}
+
+section[aria-labelledby='about-support-title'] .section-label {
+  margin-block-end: spacing.$spacing-03;
+}
+
+section[aria-labelledby='about-support-title'] .section__title {
+  max-inline-size: 32rem;
+  @include type.type-style('heading-04');
+}
+
+section[aria-labelledby='about-support-title'] .section .cds--structured-list-row .cds--structured-list-td {
+  padding-block: spacing.$spacing-04;
+}

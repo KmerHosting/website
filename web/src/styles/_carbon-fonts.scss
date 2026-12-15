@@ -1,0 +1,21 @@
+// Carbon bakes font-family names into its tokens at compile time. Every stylesheet that loads Carbon
+// starts with this partial so the tokens point at the KmerHosting fonts (self-hosted, see
+// fonts.css) and Carbon's IBM Plex @font-face rules stay off.
+@use '@carbon/styles/scss/config' with (
+  $css--font-face: false
+);
+@use '@carbon/styles/scss/type' with (
+  $font-families: (
+    'mono': (var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace),
+    'sans': (var(--font-sans), system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif),
+    'sans-condensed': (var(--font-sans), system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif),
+    'sans-arabic': (var(--font-sans), system-ui, -apple-system, sans-serif),
+    'sans-devanagari': (var(--font-sans), system-ui, -apple-system, sans-serif),
+    'sans-hebrew': (var(--font-sans), system-ui, -apple-system, sans-serif),
+    'sans-jp': (var(--font-sans), system-ui, -apple-system, sans-serif),
+    'sans-kr': (var(--font-sans), system-ui, -apple-system, sans-serif),
+    'sans-thai-looped': (var(--font-sans), system-ui, -apple-system, sans-serif),
+    'sans-thai': (var(--font-sans), system-ui, -apple-system, sans-serif),
+    'serif': (var(--font-sans), system-ui, -apple-system, serif),
+  )
+);

@@ -1,0 +1,92 @@
+import { For } from 'solid-js'
+import { requestLocale } from '@/request'
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  Column,
+  Grid,
+  Link,
+} from '@/carbon'
+import { COMMON_MESSAGES } from '@kmerhosting/i18n'
+import { legalUiCopy } from '@/lib/public-pages-i18n'
+import legalFrench from '@/lib/i18n/legal-fr.json'
+import { legalByLocale } from '@/lib/i18n/legal'
+
+export type PolicySection = {
+  id: string
+  title: string
+  paragraphs?: string[]
+  bullets?: string[]
+}
+
+type LegalPolicyPageProps = {
+  eyebrow: string
+  title: string
+  description: string
+  effectiveDate: string
+  sections: PolicySection[]
+  contactEmail?: string
+  /** Key of the French version in lib/i18n/legal-fr.json. */
+  policy?: keyof typeof legalFrench
+}
+
+function localDate(value: string, locale: string) {
+  const date = new Date(`${value} 00:00:00 UTC`)
+  return Number.isNaN(date.getTime()) ? value : new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date)
+}
+
+export function LegalPolicyPage(props: LegalPolicyPageProps) {
+  const contactEmail = props.contactEmail ?? 'hello@kmerhosting.com'
+  const policy = props.policy
+  const locale = requestLocale()
+  const copy = legalUiCopy(locale)
+  const prefix = locale === 'en' ? '' : `/${locale}`
+  // English is the source. Every other language has a translation and a note that English prevails.
+  type Translated = { title: string; description: string; sections: PolicySection[] }
+  const table = locale === 'fr' ? (legalFrench as Record<string, unknown>) : legalByLocale[locale]
+  const french = policy && table?.[policy] ? (table[policy] as Translated) : null
+  const title = french?.title ?? props.title
+  const description = french?.description ?? props.description
+  const sections = french?.sections ?? props.sections
+  const effectiveDate = locale === 'en' ? props.effectiveDate : localDate(props.effectiveDate, locale)
+  const englishNote = locale === 'en' ? undefined : ((table?._note as string | undefined) ?? (locale === 'fr' ? (legalFrench as Record<string, unknown>)._note as string | undefined : undefined))
+  return (
+    <main id="main-content" class="page-main legal-policy-page">
+      <section class="catalog-detail__hero" aria-labelledby="policy-title">
+        <Grid>
+          <Column sm={4} md={8} lg={12}>
+            <Breadcrumb noTrailingSlash class="catalog-detail__breadcrumb page-breadcrumb">
+              <BreadcrumbItem href={`${prefix}/`}>{COMMON_MESSAGES[locale].home}</BreadcrumbItem>
+              <BreadcrumbItem href={`${prefix}/legal`}>{copy.legal}</BreadcrumbItem>
+              <BreadcrumbItem isCurrentPage>{title}</BreadcrumbItem>
+            </Breadcrumb>
+          </Column>
+          <Column sm={4} md={6} lg={10}>
+            <h1 id="policy-title" class="catalog-detail__title">{title}</h1>
+            <p class="catalog-detail__subtitle">{description}</p>
+            <p class="legal-policy-page__date">{copy.effective}: {effectiveDate}</p>
+            {englishNote ? <p class="legal-policy-page__note" lang={locale}>{englishNote}</p> : null}
+          </Column>
+        </Grid>
+      </section>
+      <section class="section legal-policy-page__body" aria-labelledby="policy-sections-title">
+        <Grid>
+          <Column sm={4} md={8} lg={9}>
+            <div class="legal-policy-page__back"><Link href={`${prefix}/legal`}>{copy.allPolicies}</Link></div>
+            <h2 id="policy-sections-title" class="sr-only">{copy.sections}</h2>
+            <div class="legal-policy-page__sections">
+              <For each={sections}>{(section) => (
+                <section id={section.id} class="legal-policy-page__section" aria-labelledby={`${section.id}-title`}>
+                  <h2 id={`${section.id}-title`}>{section.title}</h2>
+                  <For each={section.paragraphs}>{(paragraph) => <p>{paragraph}</p>}</For>
+                  {section.bullets ? <ul><For each={section.bullets}>{(bullet) => <li>{bullet}</li>}</For></ul> : null}
+                </section>
+              )}</For>
+            </div>
+            <p class="legal-policy-page__contact">{copy.contact} <Link href={`mailto:${contactEmail}`}>{contactEmail}</Link>.</p>
+          </Column>
+        </Grid>
+      </section>
+    </main>
+  )
+}

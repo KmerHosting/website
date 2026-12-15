@@ -1,0 +1,105 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+
+// Price cards that open their order form, and the demo buttons of the pricing groups.
+
+.pricing-card-link,
+.pricing-card-link:hover,
+.pricing-card-link:focus,
+.pricing-card-link:visited {
+  display: flex;
+  color: inherit;
+  text-decoration: none;
+}
+
+.pricing-card-link > .pricing-card {
+  flex: 1;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease;
+}
+
+.pricing-card-link:hover > .pricing-card {
+  background: var(--cds-layer-hover-01);
+}
+
+.pricing-card-link:focus-visible {
+  outline: 2px solid var(--cds-focus);
+  outline-offset: 2px;
+}
+
+.pricing-card__order {
+  display: inline-flex;
+  align-items: center;
+  gap: spacing.$spacing-03;
+  margin-block-start: auto;
+  padding-block-start: spacing.$spacing-05;
+  color: var(--cds-link-primary);
+  @include type.type-style('body-compact-01');
+}
+
+
+.pricing-card__order svg { transition: transform 0.15s ease; }
+
+[dir='rtl'] .pricing-card__order svg { transform: scaleX(-1); }
+
+.price-group__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$spacing-05;
+}
+
+.panel-demo__button { border-radius: 999px; }
+
+.panel-demo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$spacing-04 spacing.$spacing-07;
+  margin-block-start: spacing.$spacing-05;
+  padding: spacing.$spacing-05;
+  border: 1px solid var(--cds-border-subtle-01);
+  border-radius: 1rem;
+  background: var(--cds-layer-01);
+}
+
+.panel-demo__title {
+  flex: 1 0 100%;
+  margin: 0;
+  @include type.type-style('heading-compact-01');
+}
+
+.panel-demo__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: spacing.$spacing-04 spacing.$spacing-07;
+  margin: 0;
+}
+
+.panel-demo__list > div {
+  display: flex;
+  align-items: center;
+  gap: spacing.$spacing-03;
+}
+
+.panel-demo__list dt {
+  color: var(--cds-text-secondary);
+  @include type.type-style('label-01');
+}
+
+.panel-demo__list dd { margin: 0; }
+
+.panel-demo__note {
+  flex: 1 0 100%;
+  margin: 0;
+  color: var(--cds-text-secondary);
+  @include type.type-style('helper-text-01');
+}
+
+.panel-demo .cds--btn { border-radius: 999px; }
+
+@include breakpoint.breakpoint-down(md) {
+  .price-group__actions { gap: spacing.$spacing-04; }
+}

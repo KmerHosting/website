@@ -1,0 +1,631 @@
+{
+  "_note": "Ini adalah terjemahan. Jika terdapat perbedaan, versi bahasa Inggris yang berlaku.",
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "description": "Bagaimana KmerHosting mengumpulkan, menggunakan, melindungi, dan menyimpan informasi pribadi.",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "1. Kepada siapa kebijakan ini berlaku",
+        "paragraphs": [
+          "Kebijakan Privasi ini menjelaskan bagaimana KmerHosting menangani informasi pribadi ketika Anda mengunjungi situs web kami, menghubungi kami, membuat atau menggunakan akun, meminta dukungan, mendaftarkan domain, membeli hosting, menggunakan produk, atau menggunakan layanan KmerHosting dengan cara lain.",
+          "KmerHosting beroperasi dari Yaoundé, Kamerun, dan merupakan penyedia layanan yang bertanggung jawab atas pemrosesan situs web dan layanan yang dijelaskan di sini. Badan hukum yang bertanggung jawab atas suatu pesanan tertentu tercantum pada pesanan, faktur, halaman layanan, atau perjanjian terkait. Jika dokumen-dokumen tersebut memuat ketentuan privasi khusus layanan, ketentuan itu melengkapi kebijakan ini."
+        ]
+      },
+      {
+        "id": "information",
+        "title": "2. Informasi yang kami kumpulkan",
+        "paragraphs": [
+          "Informasi yang kami kumpulkan bergantung pada cara Anda berinteraksi dengan KmerHosting. Kami berupaya mengumpulkan informasi yang relevan dan cukup diperlukan untuk tujuan yang dinyatakan."
+        ],
+        "bullets": [
+          "Informasi identitas dan kontak, seperti nama, perusahaan, alamat email, nomor telepon, dan detail kontak dukungan Anda.",
+          "Informasi akun dan autentikasi, seperti pengenal akun, metadata login, informasi pemulihan, pengenal API, dan catatan keamanan. Kami tidak meminta Anda mengirim kata sandi atau kunci pribadi melalui email atau obrolan.",
+          "Informasi layanan dan konfigurasi, seperti domain, paket hosting, pengaturan server, preferensi teknis, batas penggunaan, diagnostik dukungan, dan detail provisioning.",
+          "Informasi penagihan dan transaksi, seperti faktur, status pembayaran, mata uang, informasi pajak, pengembalian dana, dan referensi penyedia pembayaran. Detail kartu pembayaran harus ditangani oleh penyedia pembayaran dan tidak diminta dalam pesan dukungan.",
+          "Informasi dukungan dan komunikasi, termasuk pesan, lampiran, tiket, transkrip obrolan, dan informasi yang Anda pilih untuk diberikan saat meminta bantuan.",
+          "Informasi teknis dan penggunaan, termasuk alamat IP, peramban, perangkat, sistem operasi, halaman yang dikunjungi, perujuk, stempel waktu, peristiwa keamanan, dan log layanan.",
+          "Informasi cookie dan penyimpanan peramban, termasuk preferensi bahasa dan pengenal teknis yang digunakan oleh fitur situs web dan analitik."
+        ]
+      },
+      {
+        "id": "sources",
+        "title": "3. Bagaimana informasi dikumpulkan",
+        "paragraphs": [
+          "Kami menerima informasi langsung dari Anda ketika Anda mengirimkan formulir, membuka percakapan dukungan, melakukan pemesanan, mengonfigurasi layanan, atau menghubungi kami. Kami juga menerima informasi secara otomatis dari peramban dan layanan yang Anda gunakan, seperti log keamanan, telemetri layanan, peristiwa analitik, dan peristiwa obrolan.",
+          "Kami dapat menerima informasi terbatas dari penyedia layanan yang mendukung pemrosesan pembayaran, pendaftaran domain, hosting, pengiriman email, keamanan, dukungan pelanggan, analitik, atau verifikasi identitas. Kami tidak meminta pihak ketiga memberikan informasi yang tidak diperlukan untuk layanan terkait."
+        ]
+      },
+      {
+        "id": "purposes",
+        "title": "4. Mengapa kami menggunakan informasi",
+        "paragraphs": [
+          "Bergantung pada layanan dan hukum yang berlaku, kami memproses informasi pribadi untuk tujuan dan dasar hukum berikut:"
+        ],
+        "bullets": [
+          "Untuk menyediakan, mengaktifkan, mengonfigurasi, memelihara, dan mendukung layanan yang Anda minta, umumnya karena pemrosesan diperlukan untuk suatu kontrak atau untuk mengambil langkah atas permintaan Anda sebelum kontrak dibuat.",
+          "Untuk memproses pembayaran, faktur, perpanjangan, pengembalian dana, pendaftaran domain, serta catatan pajak atau akuntansi, umumnya karena kewajiban kontraktual dan hukum.",
+          "Untuk mengamankan situs web dan infrastruktur, mencegah penyalahgunaan, menyelidiki insiden, menegakkan aturan layanan, dan melindungi pengguna serta properti, umumnya karena kepentingan yang sah atau kewajiban hukum.",
+          "Untuk menjawab pertanyaan, mengelola percakapan dukungan, mengukur kualitas layanan, dan menyampaikan pemberitahuan operasional, umumnya karena hubungan layanan atau kepentingan yang sah.",
+          "Untuk mengirim buletin opsional atau komunikasi promosi hanya jika kami memiliki izin Anda atau dasar hukum lain yang berlaku. Preferensi buletin terpisah dari komunikasi layanan esensial, penagihan, keamanan, dan akun; Anda dapat berhenti berlangganan pemasaran kapan saja.",
+          "Untuk memahami penggunaan dan kinerja situs web melalui analitik, dan untuk mengoperasikan widget dukungan Brevo sebagai saluran dukungan pelanggan sebagaimana dijelaskan secara terpisah di bawah.",
+          "Untuk mematuhi hukum, permintaan yang sah, penyelesaian sengketa, audit, serta penetapan atau pembelaan klaim hukum."
+        ]
+      },
+      {
+        "id": "chat",
+        "title": "5. Obrolan langsung dan Brevo Conversations",
+        "paragraphs": [
+          "KmerHosting memuat Brevo Conversations secara otomatis sebagai saluran dukungan. Bergantung pada konfigurasi Brevo dan peramban Anda, pemuatan widget dapat memungkinkan Brevo memproses konteks pengunjung seperti halaman yang sedang dilihat, URL, negara atau perkiraan lokasi, perangkat, peramban, perujuk, waktu di halaman, dan aktivitas widget sebelum Anda membuka atau mengirim obrolan.",
+          "Jika Anda memberikan nama, alamat email, nomor telepon, atau detail lain pada formulir kontak obrolan, detail tersebut dan percakapan dapat dikaitkan dengan kontak Brevo agar kami dapat membalas dan mengelola permintaan. Jangan mengirim kata sandi, kunci pribadi, nomor kartu pembayaran, token autentikasi, atau informasi rahasia pihak ketiga melalui obrolan.",
+          "Brevo adalah penyedia layanan terpisah. Pemrosesannya juga diatur oleh ketentuan dan dokumentasi privasinya sendiri. Kami menggunakan widget untuk memberikan dukungan; membuka widget tidak dengan sendirinya mengidentifikasi Anda sebagai pelanggan KmerHosting. Jika Anda mengirim formulir kontak atau pesan, informasi yang Anda berikan dapat digunakan untuk membalas Anda dan mengelola permintaan."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "6. Kapan kami membagikan informasi",
+        "paragraphs": [
+          "Kami dapat membagikan informasi pribadi kepada penyedia layanan yang memprosesnya sesuai instruksi kami atau sebagaimana diperlukan untuk menyediakan layanan yang diminta. Penyedia ini dapat mencakup penyedia infrastruktur dan hosting, pemroses pembayaran, registri domain, penyedia email, penyedia keamanan dan pemantauan, platform dukungan pelanggan, dan penasihat profesional.",
+          "Kami juga dapat mengungkapkan informasi ketika diwajibkan oleh hukum, untuk menanggapi proses hukum yang sah, untuk melindungi hak dan keselamatan pengguna atau KmerHosting, atau sehubungan dengan merger, akuisisi, pendanaan, restrukturisasi, atau penjualan aset terkait. Kami tidak menjual informasi pribadi demi uang."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "7. Pemrosesan internasional",
+        "paragraphs": [
+          "KmerHosting dan penyedianya dapat memproses informasi di negara yang berbeda dari negara tempat Anda tinggal. Jika hukum yang berlaku mensyaratkan perlindungan untuk transfer internasional, kami akan menggunakan mekanisme transfer yang disetujui atau perlindungan sah lainnya. Negara dan penyedia yang terlibat dapat berbeda menurut layanan, sehingga tinjau informasi khusus layanan dan pemberitahuan penyedia bila relevan."
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "8. Penyimpanan",
+        "paragraphs": [
+          "Kami menyimpan informasi hanya selama waktu yang cukup diperlukan untuk tujuan yang dijelaskan dalam kebijakan ini, termasuk penyediaan layanan, keamanan, dukungan, akuntansi, kepatuhan hukum, penyelesaian sengketa, pencegahan penipuan, dan penegakan perjanjian. Periode penyimpanan berbeda menurut kategori dan layanan dan juga dapat dipengaruhi oleh persyaratan hukum Kamerun yang berlaku. Ketika informasi tidak lagi diperlukan, kami menghapusnya, menganonimkannya, atau membatasinya secara aman jika penghapusan tidak dapat segera dilakukan."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "9. Keamanan",
+        "paragraphs": [
+          "Kami menggunakan perlindungan administratif, teknis, dan organisasi yang wajar dan sesuai dengan sifat informasi serta risikonya. Hal ini dapat mencakup kontrol akses, autentikasi, enkripsi saat transit jika didukung, pencatatan log, pencadangan, pemantauan, dan prosedur penanganan insiden. Tidak ada transmisi internet atau sistem penyimpanan yang sepenuhnya aman, jadi jangan mengirimkan rahasia melalui formulir publik, email, atau obrolan."
+        ]
+      },
+      {
+        "id": "rights",
+        "title": "10. Pilihan dan hak Anda",
+        "paragraphs": [
+          "Bergantung pada lokasi Anda dan hukum yang berlaku, Anda dapat memiliki hak untuk meminta akses ke, perbaikan, penghapusan, pembatasan, atau portabilitas informasi pribadi Anda. Anda juga dapat menolak pemrosesan tertentu, menarik persetujuan jika pemrosesan bergantung pada persetujuan, menolak pemasaran yang tidak esensial, dan meminta informasi tentang tujuan, kategori, penerima, dan penyimpanan data Anda.",
+          "Kirim permintaan ke hello@kmerhosting.com. Kami mungkin perlu memverifikasi identitas Anda, melindungi informasi orang lain, atau menyimpan informasi terbatas untuk mematuhi hukum atau menetapkan, melaksanakan, atau membela klaim hukum. Kami akan menanggapi dalam jangka waktu yang disyaratkan oleh hukum yang berlaku."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "11. Anak-anak",
+        "paragraphs": [
+          "Layanan KmerHosting ditujukan bagi bisnis, pengembang, organisasi, dan pengguna lain yang secara sah dapat menjalin hubungan layanan terkait. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak yang melanggar hukum yang berlaku. Jika Anda yakin seorang anak telah memberikan informasi pribadi, hubungi kami agar kami dapat meninjau dan mengambil tindakan yang sesuai."
+        ]
+      },
+      {
+        "id": "incidents",
+        "title": "12. Insiden dan keluhan",
+        "paragraphs": [
+          "Jika Anda yakin bahwa informasi pribadi Anda telah disalahgunakan atau insiden keamanan mungkin telah terjadi, segera hubungi hello@kmerhosting.com dengan detail yang cukup agar kami dapat menyelidiki. KmerHosting beroperasi dari Yaoundé, Kamerun, dan menangani pemrosesan data pribadi sesuai dengan hukum Kamerun yang berlaku, termasuk Undang-Undang No. 2024/017 tanggal 23 Desember 2024 tentang perlindungan data pribadi. Anda juga dapat mengajukan keluhan kepada otoritas pengawas yang berwenang dan memiliki yurisdiksi atas situasi Anda. Jika otoritas perlindungan data Kamerun secara hukum berwenang tetapi belum beroperasi, ketersediaan jalur keluhan tersebut bergantung pada pembentukan formal dan prosedur operasionalnya."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "13. Perubahan dan kontak",
+        "paragraphs": [
+          "Kami dapat memperbarui kebijakan ini ketika layanan, penyedia, kewajiban hukum, atau praktik data kami berubah. Tanggal efektif di bagian atas halaman ini menunjukkan versi saat ini. Jika perubahan bersifat material, kami akan menggunakan cara yang wajar untuk menyampaikannya kepada Anda. Pertanyaan dan permintaan terkait privasi dapat dikirim ke hello@kmerhosting.com."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Ketentuan Layanan",
+    "description": "Aturan yang berlaku ketika Anda menggunakan situs web, akun, dan layanan KmerHosting.",
+    "sections": [
+      {
+        "id": "agreement",
+        "title": "1. Perjanjian dan urutan dokumen",
+        "paragraphs": [
+          "Ketentuan Layanan ini mengatur akses Anda ke situs web, akun, produk, dan layanan KmerHosting. Dengan menggunakan layanan, membuat akun, atau menerima pesanan, Anda menyetujui Ketentuan ini. Pesanan layanan, deskripsi paket, aturan penggunaan yang dapat diterima, adendum pemrosesan data, atau ketentuan khusus layanan lainnya dapat menambah atau menggantikan suatu ketentuan dalam Ketentuan ini untuk layanan tersebut. Jika dokumen-dokumen bertentangan, perjanjian atau pesanan khusus layanan berlaku untuk layanan tersebut, diikuti oleh Ketentuan ini."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "2. Kelayakan dan kewenangan",
+        "paragraphs": [
+          "Anda harus cakap secara hukum untuk membuat perjanjian yang mengikat. Jika Anda menggunakan KmerHosting untuk sebuah perusahaan atau organisasi, Anda menyatakan bahwa Anda berwenang mengikatnya. Anda harus memberikan informasi yang akurat dan terkini serta memperbaruinya ketika berubah."
+        ]
+      },
+      {
+        "id": "accounts",
+        "title": "3. Akun dan keamanan",
+        "paragraphs": [
+          "Anda bertanggung jawab atas akun, kredensial, kunci API, metode pemulihan, pengguna yang diberi wewenang, dan aktivitas yang dilakukan melalui akun Anda. Gunakan kredensial yang unik, lindungi rahasia, dan segera beri tahu kami di support@kmerhosting.com jika Anda mencurigai adanya akses tidak sah. Kami dapat meminta verifikasi identitas atau kepemilikan sebelum mengubah akses akun atau konfigurasi layanan.",
+          "Membuat akun tidak secara otomatis mendaftarkan Anda ke email promosi. Selama pendaftaran, Anda dapat memilih secara terpisah untuk menerima buletin dan pengumuman produk KmerHosting. Pilihan ini bersifat opsional, bukan syarat pembuatan akun atau pembelian layanan, dan dapat ditarik kapan saja melalui tautan berhenti berlangganan dalam buletin atau preferensi akun Anda. Menolak atau menarik persetujuan buletin tidak menghentikan pesan esensial tentang verifikasi, keamanan, faktur, aktivasi layanan, kedaluwarsa, perpanjangan, penangguhan, insiden, permintaan dukungan, atau peristiwa siklus hidup layanan lainnya."
+        ]
+      },
+      {
+        "id": "orders",
+        "title": "4. Layanan, pesanan, dan ketersediaan",
+        "paragraphs": [
+          "Deskripsi layanan, paket, batasan, harga, siklus penagihan, ketersediaan, dan persyaratan aktivasi ditampilkan pada halaman atau pesanan terkait. Halaman katalog bukan jaminan bahwa setiap paket tersedia di setiap lokasi atau setiap saat. Kami dapat menolak atau menunda aktivasi jika informasi tidak lengkap, pembayaran belum dikonfirmasi, provisioning tidak tersedia, atau penggunaan yang diminta menimbulkan risiko keamanan, hukum, atau operasional."
+        ]
+      },
+      {
+        "id": "acceptable-use",
+        "title": "5. Penggunaan yang dapat diterima",
+        "paragraphs": [
+          "Anda harus menggunakan layanan KmerHosting secara sah, bertanggung jawab, dan dengan cara yang tidak merugikan platform, pelanggan lain, atau pihak ketiga. Anda tidak boleh:"
+        ],
+        "bullets": [
+          "Menggunakan layanan untuk melakukan, memfasilitasi, atau menyembunyikan penipuan, penyalahgunaan, pelecehan, peniruan identitas, pencurian, atau tindakan melanggar hukum lainnya.",
+          "Mendistribusikan malware, ransomware, spyware, halaman phishing, alat pengumpul kredensial, pesan massal yang tidak diminta, atau konten yang dirancang untuk menghindari kontrol keamanan.",
+          "Mencoba akses tidak sah, pemindaian, eksploitasi, aktivitas denial-of-service, penyadapan lalu lintas, atau gangguan terhadap sistem, akun, atau jaringan lain.",
+          "Menghosting konten yang melanggar hak kekayaan intelektual, privasi, publisitas, kerahasiaan, atau hak pihak ketiga lainnya.",
+          "Mengoperasikan layanan dengan cara yang menimbulkan konsumsi sumber daya yang tidak wajar, risiko keamanan, kerugian reputasi, atau gangguan bagi pelanggan lain atau KmerHosting.",
+          "Menggunakan domain, layanan email, VPS, API, atau fitur AI untuk menyalahgambarkan KmerHosting, badan pemerintah, bank, pelanggan, atau orang atau organisasi lain."
+        ]
+      },
+      {
+        "id": "content",
+        "title": "6. Konten Anda dan kekayaan intelektual",
+        "paragraphs": [
+          "Anda mempertahankan kepemilikan atas konten, data, kode, domain, dan materi lain yang Anda kirimkan atau host, dengan tunduk pada hak yang diperlukan untuk mengoperasikan layanan. Anda memberikan kepada KmerHosting hak terbatas untuk menghosting, menyalin, mentransmisikan, memproses, dan menampilkan konten tersebut hanya sebagaimana diperlukan untuk menyediakan, mengamankan, mendukung, dan meningkatkan layanan terkait.",
+          "Nama, logo, perangkat lunak, dokumentasi, desain, dan materi layanan KmerHosting tetap dimiliki oleh KmerHosting atau pemberi lisensinya. Anda tidak boleh menyalin, melakukan rekayasa balik, menjual kembali, atau menghapus pemberitahuan kepemilikan kecuali jika hukum yang berlaku atau lisensi yang diberikan secara tegas mengizinkannya."
+        ]
+      },
+      {
+        "id": "service-responsibilities-infrastructure",
+        "title": "7. Tanggung jawab layanan dan infrastruktur",
+        "paragraphs": [
+          "Prosedur pendaftaran, perpanjangan, transfer, penangguhan, dan sengketa domain dapat dikendalikan oleh registri atau registrar dan dapat tunduk pada aturan tambahan. Pesanan domain belum selesai sampai pendaftaran atau transfer diterima oleh registri terkait. Anda bertanggung jawab atas keakuratan informasi registran dan untuk menanggapi pemberitahuan verifikasi, perpanjangan, penyalahgunaan, dan sengketa.",
+          "Layanan email dan hosting mengharuskan Anda mengamankan akun, menjaga praktik pengiriman email yang sah, melindungi cadangan, serta menjaga aplikasi dan kredensial tetap diperbarui. Akses server tidak mengalihkan tanggung jawab atas data atau perangkat lunak yang Anda instal.",
+          "Untuk VPS dan layanan server lainnya, Anda tetap bertanggung jawab atas aplikasi, skrip, kontainer, biner, data, lisensi, dan beban kerja yang Anda instal atau operasikan. Dukungan terkelola, jika termasuk dalam paket atau pesanan yang berlaku, tidak berarti bahwa KmerHosting bertindak sebagai operator jarak jauh sesuai permintaan atau wajib menjalankan perintah, skrip, biner, kontainer, atau perangkat lunak pihak ketiga yang disediakan pelanggan secara sembarang. KmerHosting dapat menolak permintaan instalasi, eksekusi, konfigurasi, atau pemecahan masalah jika perangkat lunak atau aktivitas yang diminta tidak didukung, tidak dapat diverifikasi secara wajar, atau menimbulkan risiko keamanan, penyalahgunaan, hukum, lisensi, atau operasional. Bantuan dengan perangkat lunak pihak ketiga yang umum dapat diberikan atas dasar upaya terbaik kecuali paket yang berlaku atau perjanjian tertulis secara tegas mencakupnya."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "8. Harga, pembayaran, perpanjangan, dan pajak",
+        "paragraphs": [
+          "Anda setuju untuk membayar biaya yang ditampilkan atau disepakati, pajak, biaya pendaftaran, jumlah perpanjangan, dan biaya lain yang berlaku. Harga dapat berubah untuk pesanan atau periode perpanjangan di masa mendatang; harga yang ditampilkan pada perpanjangan atau pesanan terkait berlaku kecuali perjanjian layanan tertulis menyatakan lain. Anda mengizinkan metode pembayaran yang dipilih untuk ditagih atas pembelian dan perpanjangan yang disetujui.",
+          "KmerHosting tidak menggunakan kurs konversi komersial tetap. Ketika metode pembayaran menagih dalam mata uang lain, jumlah dihitung menggunakan kurs langsung yang tersedia bagi alur pembayaran atau penetapan harga KmerHosting yang berlaku pada saat perhitungan. Jumlah dan mata uang yang dikonfirmasi pada checkout, pesanan, atau faktur yang berlaku menjadi acuan, dan bank atau penyedia pembayaran dapat menerapkan kurs konversi atau biaya tersendiri.",
+          "Jika pembayaran terlambat, kami dapat membatasi, menangguhkan, atau menghentikan layanan yang terdampak setelah pemberitahuan apa pun yang disyaratkan oleh hukum atau pesanan yang berlaku. Penangguhan tidak secara otomatis membatalkan jumlah yang sudah jatuh tempo. Anda bertanggung jawab menjaga detail penagihan tetap terkini."
+        ]
+      },
+      {
+        "id": "suspension",
+        "title": "9. Penangguhan dan penghentian",
+        "paragraphs": [
+          "Kami dapat menangguhkan atau membatasi layanan untuk melindungi platform, menanggapi penyalahgunaan atau insiden keamanan, mematuhi hukum, menangani tunggakan pembayaran, atau menegakkan Ketentuan ini. Kami akan memberikan pemberitahuan dan kesempatan untuk menyelesaikan masalah jika praktis dan diizinkan secara hukum. Kami dapat menghentikan layanan ketika masalah tidak dapat diselesaikan secara wajar, penyedia atau registri membuat layanan tidak tersedia, atau hubungan layanan berakhir.",
+          "Anda dapat berhenti menggunakan layanan atau meminta pembatalan menggunakan proses yang ditampilkan untuk layanan tersebut. Pembatalan tidak secara otomatis menghapus data, mengakhiri kewajiban pembayaran yang sudah timbul, atau membatalkan transaksi domain atau pihak ketiga."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "title": "10. Pemeliharaan, pencadangan, dan tanggung jawab data",
+        "paragraphs": [
+          "Layanan dapat tidak tersedia atau menurun kinerjanya karena pemeliharaan, peningkatan, peristiwa jaringan, kegagalan penyedia, penyalahgunaan, serangan, atau keadaan di luar kendali yang wajar. Kami akan melakukan upaya yang wajar untuk memulihkan layanan yang terdampak, tetapi halaman katalog bukan jaminan uptime kecuali berlaku komitmen tingkat layanan yang terpisah.",
+          "Anda bertanggung jawab untuk memelihara cadangan independen dan terkini atas konten dan konfigurasi Anda kecuali paket layanan tertulis secara tegas menyatakan kewajiban pencadangan. Fitur pencadangan bukan janji bahwa setiap berkas atau titik pemulihan akan selalu tersedia."
+        ]
+      },
+      {
+        "id": "third-parties",
+        "title": "11. Layanan pihak ketiga",
+        "paragraphs": [
+          "Beberapa layanan bergantung pada pihak ketiga, termasuk registri domain, penyedia pembayaran, penyedia email, penyedia infrastruktur, Brevo, portal eksternal, dan situs web tertaut. Ketentuan, ketersediaan, harga, praktik privasi, dan persyaratan teknis mereka dapat berlaku. Kami tidak bertanggung jawab atas layanan pihak ketiga di luar kendali kami yang wajar, tetapi kami akan menyampaikan informasi layanan yang material jika praktis."
+        ]
+      },
+      {
+        "id": "disclaimers",
+        "title": "12. Penafian",
+        "paragraphs": [
+          "Sejauh diizinkan oleh hukum, layanan disediakan sesuai ketersediaan dan tanpa jaminan di luar komitmen tertulis yang secara tegas dibuat untuk layanan terkait. Kami tidak menjamin bahwa layanan akan tidak terputus, bebas kesalahan, aman terhadap setiap ancaman, kompatibel dengan setiap aplikasi, atau cocok untuk tujuan yang belum Anda konfirmasikan kepada kami. Anda tetap bertanggung jawab untuk menilai apakah suatu layanan sesuai untuk beban kerja dan profil risiko Anda."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "13. Batasan tanggung jawab",
+        "paragraphs": [
+          "Sejauh diizinkan oleh hukum yang berlaku, KmerHosting tidak akan bertanggung jawab atas kerugian tidak langsung, insidental, khusus, teladan, punitif, atau konsekuensial, atau atas hilangnya keuntungan, pendapatan, niat baik, peluang, penghematan yang diantisipasi, atau data yang timbul dari penggunaan atau ketidakmampuan menggunakan layanan. Tidak ada dalam Ketentuan ini yang mengecualikan tanggung jawab yang secara hukum tidak dapat dikecualikan atau membatasi hak konsumen Anda yang bersifat wajib. Setiap komitmen tanggung jawab khusus layanan berlaku jika secara tegas diterapkan."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "14. Perubahan dan kontak",
+        "paragraphs": [
+          "Kami dapat memperbarui Ketentuan ini ketika layanan, penyedia, atau persyaratan hukum berubah. Kami akan memperbarui tanggal efektif dan memberikan pemberitahuan yang wajar untuk perubahan material jika diwajibkan. Penggunaan yang berlanjut setelah tanggal efektif berarti bahwa Ketentuan yang direvisi berlaku untuk penggunaan di masa mendatang, dengan tunduk pada hak yang bersifat wajib dan perjanjian khusus layanan apa pun. Pertanyaan tentang Ketentuan ini dapat dikirim ke hello@kmerhosting.com."
+        ]
+      },
+      {
+        "id": "law",
+        "title": "15. Hukum yang berlaku dan sengketa",
+        "paragraphs": [
+          "Ketentuan ini diatur oleh hukum Kamerun. Para pihak harus terlebih dahulu mencoba menyelesaikan sengketa melalui dukungan di support@kmerhosting.com. Jika penyelesaian secara informal tidak memungkinkan, pengadilan yang berwenang di Kamerun akan memiliki yurisdiksi, dengan tunduk pada hak perlindungan konsumen, privasi, atau hak lain yang bersifat wajib yang secara hukum tidak dapat dikecualikan atau dibatasi. Pesanan atau perjanjian khusus layanan dapat mengatur prosedur sengketa tambahan untuk layanan tersebut."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Kebijakan Cookie",
+    "description": "Cookie esensial dan penyimpanan peramban yang digunakan untuk mengoperasikan situs web dan layanan KmerHosting.",
+    "sections": [
+      {
+        "id": "what",
+        "title": "1. Apa itu cookie dan teknologi serupa",
+        "paragraphs": [
+          "Cookie adalah berkas kecil yang disimpan oleh situs web di peramban Anda. Teknologi serupa meliputi penyimpanan lokal, skrip, SDK, dan pengenal yang mengingat pengaturan atau mengukur aktivitas. Kebijakan ini menjelaskan bagaimana KmerHosting menggunakannya pada situs web publik dan halaman layanannya."
+        ]
+      },
+      {
+        "id": "uses",
+        "title": "2. Bagaimana KmerHosting menggunakannya",
+        "paragraphs": [
+          "KmerHosting menggunakan cookie dan teknologi peramban serupa untuk pengoperasian situs web, preferensi bahasa, keamanan, analitik, fitur dukungan, dan integrasi dengan layanan eksternal."
+        ],
+        "bullets": [
+          "Teknologi esensial dan preferensi dapat menjaga situs tetap berfungsi, mengingat bahasa yang dipilih, mempertahankan status terkait keamanan, atau mendukung layanan yang Anda minta secara eksplisit.",
+          "Google Analytics digunakan untuk memahami kunjungan, penggunaan, kinerja, dan kualitas layanan.",
+          "Brevo Conversations dapat menggunakan cookie atau pengenal serupa ketika widget dukungan obrolan langsung dimuat.",
+          "Portal eksternal, penyedia pembayaran, registri domain, jaringan sosial, dan layanan tertaut lainnya dapat menggunakan teknologi mereka sendiri berdasarkan kebijakan mereka sendiri."
+        ]
+      },
+      {
+        "id": "browser-controls",
+        "title": "3. Kontrol peramban",
+        "paragraphs": [
+          "Anda dapat meninjau, menghapus, atau memblokir cookie dan data situs melalui pengaturan peramban Anda. Memblokir penyimpanan peramban dapat menyebabkan preferensi bahasa, autentikasi, kontrol keamanan, analitik, obrolan, atau layanan yang diminta tidak berfungsi sebagaimana mestinya."
+        ]
+      },
+      {
+        "id": "third-party",
+        "title": "4. Layanan pihak ketiga",
+        "paragraphs": [
+          "Layanan pihak ketiga dapat menetapkan cookie mereka sendiri atau mengumpulkan informasi berdasarkan ketentuan dan pemberitahuan privasi mereka sendiri. KmerHosting tidak mengendalikan penyimpanan peramban yang dibuat langsung oleh situs web atau penyedia eksternal."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "5. Perubahan dan kontak",
+        "paragraphs": [
+          "Kami dapat memperbarui Kebijakan Cookie ini ketika situs web, layanan, atau penyedia berubah. Tanggal efektif menunjukkan versi saat ini. Pertanyaan tentang cookie atau penyimpanan peramban dapat dikirim ke hello@kmerhosting.com."
+        ]
+      }
+    ]
+  },
+  "aiUsage": {
+    "title": "Kebijakan Penggunaan AI",
+    "description": "Perlindungan dan tanggung jawab untuk fitur berbantuan AI KmerHosting.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Ruang lingkup",
+        "paragraphs": [
+          "Kebijakan Penggunaan AI ini berlaku untuk KmerHosting AI Agent dan setiap fitur KmerHosting yang menghasilkan teks, kode, ringkasan, rekomendasi, klasifikasi, perintah, atau bantuan alur kerja otomatis. Kebijakan ini melengkapi Ketentuan Layanan, Kebijakan Privasi, dan ketentuan produk spesifik yang memuat fitur AI tersebut."
+        ]
+      },
+      {
+        "id": "capabilities",
+        "title": "2. Apa yang dapat dilakukan fitur AI",
+        "paragraphs": [
+          "Fitur AI dapat membantu menjelaskan informasi teknis, menyusun konten, merangkum log atau dokumen, menyarankan konfigurasi, menjawab pertanyaan, menghasilkan kode, atau menyiapkan tindakan operasional. Kemampuan yang tepat bergantung pada produk, izin akun, model, konteks yang tersedia, dan status layanan."
+        ]
+      },
+      {
+        "id": "limitations",
+        "title": "3. Akurasi dan keterbatasan",
+        "paragraphs": [
+          "Keluaran AI dapat tidak lengkap, usang, bias, tidak aman, atau salah. Keluaran tersebut dapat menghilangkan konteks penting, salah memahami permintaan, menghasilkan kode dengan kerentanan, atau merekomendasikan perubahan yang tidak sesuai dengan lingkungan Anda. Keluaran AI bukan nasihat profesional di bidang hukum, keuangan, medis, keamanan, atau operasional dan tidak boleh diperlakukan sebagai keputusan akhir."
+        ]
+      },
+      {
+        "id": "human-review",
+        "title": "4. Peninjauan manusia dan tanggung jawab",
+        "paragraphs": [
+          "Anda bertanggung jawab untuk meninjau konten yang dihasilkan, perintah, perubahan konfigurasi, cakupan akses, dan rekomendasi sebelum mengandalkan atau menerapkannya. Pertahankan langkah persetujuan manusia untuk tindakan produksi, yang sensitif terhadap keamanan, tidak dapat dibatalkan, keuangan, hukum, atau berdampak pada pelanggan. Verifikasi sumber, uji perubahan di lingkungan yang aman, dan pertahankan cadangan independen."
+        ]
+      },
+      {
+        "id": "inputs",
+        "title": "5. Informasi yang tidak boleh Anda kirimkan",
+        "paragraphs": [
+          "Berikan hanya informasi yang Anda berwenang untuk gunakan dan yang diperlukan untuk tugas yang diminta. Kecuali fitur KmerHosting tertentu secara tegas mendokumentasikan perlindungan yang sesuai, jangan kirimkan:"
+        ],
+        "bullets": [
+          "Kata sandi, kunci pribadi, kode pemulihan, rahasia API, token akses, data kartu pembayaran, atau cookie autentikasi.",
+          "Informasi rahasia milik orang, perusahaan, pelanggan, pemberi kerja, atau penyedia lain tanpa otorisasi.",
+          "Informasi pribadi sensitif yang tidak diperlukan agar fitur berfungsi.",
+          "Data yang tunduk pada pembatasan hukum, kontraktual, regulasi, pengendalian ekspor, atau kerahasiaan yang tidak dapat didukung oleh fitur tersebut."
+        ]
+      },
+      {
+        "id": "data",
+        "title": "6. Masukan, keluaran, dan penyedia AI",
+        "paragraphs": [
+          "Permintaan dan keluaran AI dapat diproses oleh KmerHosting dan, jika fitur menggunakan model atau penyedia eksternal, oleh penyedia tersebut. Penyimpanan, keamanan, lokasi, dan penggunaan data AI bergantung pada fitur tertentu dan konfigurasi penyedia. Jangan berasumsi bahwa permintaan AI bersifat privat, sementara, atau dikecualikan dari penyimpanan penyedia kecuali dokumentasi produk secara tegas menyatakannya."
+        ]
+      },
+      {
+        "id": "automation",
+        "title": "7. Tindakan otomatis dan infrastruktur",
+        "paragraphs": [
+          "Jika fitur AI dapat menyiapkan atau menjalankan tindakan operasional, gunakan kontrol izin, konfirmasi, cakupan, dan audit yang tersedia. Tinjau target, perintah, sumber daya yang terdampak, perkiraan dampak, dan rencana rollback sebelum persetujuan. Anda tetap bertanggung jawab untuk memastikan bahwa suatu tindakan diizinkan dan aman bagi lingkungan Anda."
+        ]
+      },
+      {
+        "id": "prohibited",
+        "title": "8. Penggunaan yang dilarang",
+        "paragraphs": [
+          "Anda tidak boleh menggunakan fitur AI KmerHosting untuk menghasilkan malware, melakukan akses tidak sah, menghindari kontrol keamanan, memfasilitasi penipuan, membuat konten phishing, membuat keputusan berdampak tinggi tanpa peninjauan manusia yang sesuai, melanggar hak seseorang, atau memproses informasi yang melanggar hukum atau perjanjian pihak ketiga."
+        ]
+      },
+      {
+        "id": "availability",
+        "title": "9. Ketersediaan dan perubahan",
+        "paragraphs": [
+          "Fitur AI dapat tidak tersedia, dibatasi lajunya, dimodifikasi, atau dihentikan. KmerHosting dapat memperbarui model, prompt, perlindungan, masukan yang didukung, dan alur kerja untuk meningkatkan keandalan, keamanan, atau kepatuhan. Keluaran sebelumnya bukan janji bahwa keluaran yang sama akan dihasilkan di kemudian hari."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "10. Pertanyaan dan laporan",
+        "paragraphs": [
+          "Laporkan perilaku AI yang tidak aman, tidak akurat, kasar, atau sensitif terhadap privasi ke support@kmerhosting.com. Sertakan nama fitur, perkiraan waktu, dan deskripsi masalah, tetapi jangan kirimkan rahasia atau informasi pribadi yang tidak perlu."
+        ]
+      }
+    ]
+  },
+  "trademark": {
+    "title": "Pedoman Merek Dagang",
+    "description": "Bagaimana pihak ketiga dapat merujuk KmerHosting dan menggunakan nama, logo, dan aset merek KmerHosting terkait.",
+    "sections": [
+      {
+        "id": "ownership",
+        "title": "1. Kepemilikan",
+        "paragraphs": [
+          "Nama KmerHosting, logo KmerHosting, dan aset merek terkait adalah merek dagang atau kekayaan intelektual lain milik KmerHosting. Pedoman ini hanya memberikan izin terbatas yang dijelaskan di bawah dan tidak mengalihkan kepemilikan atas aset merek KmerHosting mana pun.",
+          "Jangan menggunakan simbol pendaftaran seperti ® untuk KmerHosting kecuali KmerHosting telah secara tegas mengonfirmasi bahwa merek terkait terdaftar di yurisdiksi yang berlaku."
+        ]
+      },
+      {
+        "id": "permitted-use",
+        "title": "2. Penggunaan yang umumnya diizinkan",
+        "paragraphs": [
+          "Anda dapat menggunakan nama KmerHosting dan logo resmi untuk merujuk secara akurat pada KmerHosting, produk, layanan, integrasi, atau kompatibilitasnya, termasuk dalam artikel, video, tutorial, ulasan, presentasi, direktori, dan tautan ke layanan KmerHosting.",
+          "Penggunaan Anda harus faktual, proporsional, dan jelas bersifat sekunder terhadap merek atau konten Anda sendiri. Logo KmerHosting tidak boleh ditampilkan dengan cara yang secara wajar dapat membuat orang percaya bahwa produk, perusahaan, acara, situs web, atau konten Anda dioperasikan oleh KmerHosting."
+        ]
+      },
+      {
+        "id": "logo-rules",
+        "title": "3. Aturan logo",
+        "bullets": [
+          "Gunakan hanya berkas logo KmerHosting resmi yang disediakan oleh KmerHosting.",
+          "Jangan mendistorsi, meregangkan, memutar, memotong, menggambar ulang, mewarnai ulang, atau mengubah logo dengan cara lain, kecuali dengan memilih varian terang atau gelap resmi yang disediakan oleh KmerHosting.",
+          "Sisakan ruang kosong yang cukup di sekitar logo agar tetap terlihat berbeda dari teks, logo, dan elemen antarmuka di dekatnya.",
+          "Jangan menggabungkan logo KmerHosting dengan logo, simbol, atau merek kata lain untuk membuat logo baru.",
+          "Jangan menggunakan logo KmerHosting sebagai branding yang paling menonjol pada halaman, produk, atau materi pemasaran kecuali KmerHosting telah secara tegas mengizinkan penggunaan tersebut.",
+          "Jangan menggunakan logo dalam konteks yang menyesatkan, melanggar hukum, menipu, mencemarkan nama baik, atau kasar."
+        ]
+      },
+      {
+        "id": "no-endorsement",
+        "title": "4. Tidak ada dukungan atau kemitraan yang tersirat",
+        "paragraphs": [
+          "Menggunakan nama atau logo KmerHosting tidak memperbolehkan Anda menyatakan atau menyiratkan bahwa KmerHosting mensponsori, mendukung, mensertifikasi, menyetujui, berinvestasi pada, mengoperasikan, atau berafiliasi dengan Anda kecuali KmerHosting telah secara tegas mengizinkan hubungan tersebut.",
+          "Istilah seperti “mitra”, “resmi”, “tersertifikasi”, “disetujui oleh KmerHosting”, “didukung oleh KmerHosting”, atau klaim serupa hanya boleh digunakan ketika secara akurat menggambarkan hubungan yang diizinkan."
+        ]
+      },
+      {
+        "id": "names-domains",
+        "title": "5. Nama produk, nama perusahaan, nama pengguna, dan domain",
+        "bullets": [
+          "Jangan menggunakan KmerHosting atau nama yang sangat mirip sebagai nama perusahaan, produk, layanan, aplikasi, paket, plugin, daftar marketplace, atau proyek Anda tanpa izin.",
+          "Jangan mendaftarkan atau menggunakan nama domain, nama pengguna media sosial, atau nama akun yang secara wajar dapat disalahartikan sebagai properti resmi KmerHosting.",
+          "Rujukan deskriptif dapat diterima jika memperjelas hubungan, misalnya “Integration for KmerHosting”, bukan nama yang tampak seperti produk resmi KmerHosting."
+        ]
+      },
+      {
+        "id": "screenshots",
+        "title": "6. Tangkapan layar dan rujukan produk",
+        "paragraphs": [
+          "Anda dapat menggunakan tangkapan layar yang wajar dari halaman publik, dokumentasi, atau antarmuka KmerHosting untuk komentar, pendidikan, ulasan, atau penjelasan produk yang akurat, dengan syarat Anda tidak mengungkap informasi pribadi, kredensial, data pelanggan pribadi, atau materi rahasia.",
+          "Tangkapan layar tidak boleh diedit dengan cara yang menyesatkan mengenai fungsi, harga, keamanan, ketersediaan, atau pernyataan KmerHosting."
+        ]
+      },
+      {
+        "id": "official-assets",
+        "title": "7. Aset logo resmi",
+        "paragraphs": [
+          "Gunakan aset logo KmerHosting resmi yang dipublikasikan oleh KmerHosting. Logo standar tersedia di https://kmerhosting.com/brand/logo-blue-transparent.png dan varian putih di atas latar gelap tersedia di https://kmerhosting.com/brand/logo-white-transparent.png.",
+          "Jika Anda memerlukan format, resolusi, perlakuan warna lain, atau penggunaan yang tidak tercakup dalam pedoman ini, mintalah persetujuan sebelum membuat versi Anda sendiri."
+        ]
+      },
+      {
+        "id": "permission",
+        "title": "8. Permintaan izin",
+        "paragraphs": [
+          "Untuk penggunaan yang tidak jelas tercakup dalam pedoman ini, hubungi hello@kmerhosting.com sebelum menggunakan nama atau logo KmerHosting. Sertakan di mana merek akan muncul, audiens yang dituju, konteks penggunaan, dan draf atau tangkapan layar jika tersedia."
+        ]
+      },
+      {
+        "id": "changes-enforcement",
+        "title": "9. Perubahan dan penyalahgunaan",
+        "paragraphs": [
+          "KmerHosting dapat memperbarui pedoman ini seiring berkembangnya merek dan layanannya. Jika suatu penggunaan menimbulkan kebingungan, menyalahgambarkan KmerHosting, atau berada di luar pedoman ini, KmerHosting dapat meminta agar penggunaan tersebut diperbaiki atau dihentikan.",
+          "Pedoman ini tidak membatasi hak atau izin yang mungkin ada berdasarkan hukum yang berlaku, dan tidak menciptakan kemitraan, keagenan, waralaba, atau hubungan komersial lainnya."
+        ]
+      }
+    ]
+  },
+  "refund": {
+    "title": "Kebijakan Pengembalian Dana",
+    "description": "Pengembalian dana otomatis ke kredit akun, aturan kelayakan, dan metode pengembalian dana eksternal yang didukung.",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "1. Apa yang dicakup kebijakan ini",
+        "paragraphs": [
+          "Kebijakan Pengembalian Dana ini menjelaskan bagaimana KmerHosting menangani pembayaran layanan yang gagal, pemulihan kredit akun, permintaan pengembalian dana, pembatalan, dan pembayaran keluar eksternal. Kebijakan ini berlaku bersama pesanan terkait, deskripsi layanan, aturan registrar atau penyedia, persyaratan penyedia pembayaran, dan hak konsumen wajib yang berlaku di lokasi Anda.",
+          "KmerHosting menawarkan jaminan uang kembali 30 hari untuk langganan Shared Hosting baru yang memenuhi syarat, termasuk paket standar atau berfokus aplikasi DirectAdmin dan cPanel, dengan tunduk pada persyaratan dan pengecualian di bawah. Email Hosting, VPS, domain, reseller hosting, server khusus, lisensi, add-on, dan layanan kustom tidak dicakup kecuali pesanan yang berlaku menyatakan lain secara tegas."
+        ]
+      },
+      {
+        "id": "automatic-credit",
+        "title": "2. Pengembalian dana otomatis setelah pembayaran layanan yang gagal",
+        "paragraphs": [
+          "Ketika pembayaran layanan yang didukung dipotong dari kredit akun KmerHosting Anda tetapi pembelian, perpanjangan, provisioning, atau transaksi di sisi penyedia gagal, jumlah yang ditagihkan untuk pembayaran layanan yang gagal tersebut secara otomatis dikembalikan ke saldo akun KmerHosting Anda yang tersedia setelah kegagalan dicatat oleh platform. Tidak diperlukan permintaan pengembalian dana terpisah untuk pemulihan kredit internal ini.",
+          "Jumlah yang dipulihkan tetap tersedia di akun KmerHosting Anda dan dapat digunakan untuk layanan lain yang didukung. Pemulihan kredit akun otomatis tidak sama dengan pembayaran keluar eksternal ke rekening bank, akun Mobile Money, atau kartu pembayaran."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "3. Kapan pengembalian dana tambahan dapat berlaku",
+        "paragraphs": [
+          "Untuk langganan Shared Hosting baru yang memenuhi syarat, Anda dapat meminta pengembalian dana dalam 30 hari kalender setelah aktivasi layanan awal berdasarkan jaminan uang kembali 30 hari. Permintaan harus diajukan oleh pemegang akun ke billing@kmerhosting.com sebelum periode 30 hari berakhir. Provisioning normal, konfigurasi, dan penggunaan biasa akun hosting yang memenuhi syarat untuk evaluasi tidak dengan sendirinya membatalkan jaminan 30 hari ini.",
+          "Kami juga dapat menyetujui pengembalian dana penuh atau sebagian, kredit akun, penggantian, atau solusi lain yang sesuai ketika layanan yang memenuhi syarat tidak disampaikan sebagaimana disepakati, pembayaran ganda dikonfirmasi, jaminan layanan lain yang diiklankan berlaku, atau hak konsumen wajib mengharuskan suatu solusi. Kelayakan dinilai berdasarkan layanan, periode penagihan, penggunaan, penyebab masalah, dan ketentuan yang berlaku."
+        ]
+      },
+      {
+        "id": "exclusions",
+        "title": "4. Layanan dan biaya yang dapat dikecualikan",
+        "bullets": [
+          "Pendaftaran domain, perpanjangan, transfer, privasi, registri, dan biaya pihak ketiga lainnya setelah pengajuan atau aktivasi, kecuali aturan registri atau hukum wajib menentukan lain.",
+          "Layanan domain, server khusus, lisensi, add-on, biaya penyiapan, pekerjaan migrasi, pekerjaan kustom, dan layanan lain yang tidak secara tegas diidentifikasi memenuhi syarat untuk jaminan uang kembali 30 hari.",
+          "Layanan habis pakai non-hosting, biaya berbasis penggunaan, atau pekerjaan yang telah diserahkan jika ketentuan yang berlaku tidak memberikan hak pengembalian dana. Pengecualian ini tidak menghapus jaminan 30 hari hanya karena akun hosting baru yang memenuhi syarat telah disediakan atau digunakan secara normal untuk evaluasi.",
+          "Pekerjaan kustom, penyiapan, migrasi, konsultasi, pekerjaan dipercepat, atau pekerjaan lain yang telah dilakukan.",
+          "Biaya yang dibayarkan langsung kepada penyedia eksternal atau biaya yang diatur oleh kebijakan pengembalian dana penyedia tersebut.",
+          "Permintaan yang timbul dari pelanggaran Ketentuan, aturan penggunaan yang dapat diterima, penipuan, penggunaan tidak sah, atau kegagalan memberikan informasi yang diperlukan.",
+          "Biaya bank, konversi mata uang, pajak, chargeback, dan pemrosesan pihak ketiga jika penyedia yang berlaku tidak mengembalikannya."
+        ]
+      },
+      {
+        "id": "cancellation",
+        "title": "5. Pembatalan berbeda dari pengembalian dana",
+        "paragraphs": [
+          "Menonaktifkan perpanjangan otomatis atau membatalkan layanan menghentikan periode layanan di masa mendatang ketika permintaan diselesaikan sebelum batas waktu perpanjangan yang berlaku. Hal ini tidak secara otomatis mengembalikan dana periode berbayar saat ini, membatalkan transaksi domain yang telah selesai, atau menghapus jumlah yang sudah jatuh tempo. Beberapa layanan mungkin mengharuskan pembatalan melalui antarmuka manajemen khusus atau proses penyedia."
+        ]
+      },
+      {
+        "id": "external-refunds",
+        "title": "6. Mengembalikan dana di luar akun KmerHosting Anda",
+        "paragraphs": [
+          "Jika Anda ingin saldo pengembalian dana yang memenuhi syarat dikembalikan di luar akun KmerHosting Anda, Anda harus mengajukan permintaan pembayaran keluar. Pengembalian dana eksternal diproses terpisah dari pemulihan kredit akun segera yang dijelaskan di atas dan karena itu tidak instan. Waktu pemrosesan dan penyelesaian bervariasi menurut negara Anda, metode pembayaran keluar yang dipilih, ketersediaan perbankan atau Mobile Money, pemrosesan penyedia pembayaran, persyaratan verifikasi, dan hari kerja setempat.",
+          "Jika pengembalian dana langsung ke metode pembayaran asli didukung, KmerHosting dapat menggunakan metode tersebut. Jika tidak tersedia atau tidak praktis, jalur pembayaran keluar alternatif yang didukung dapat digunakan dengan persetujuan Anda."
+        ],
+        "bullets": [
+          "Mobile Money: pembayaran ke nomor Mobile Money yang valid jika jaringan dan negara terkait didukung.",
+          "Transfer bank: pembayaran ke detail rekening bank yang diberikan dan diverifikasi oleh pelanggan.",
+          "Pembayaran keluar kartu: penggunaan pembayaran kartu langsung yang aman dan didukung atau tautan pembayaran yang diberikan oleh pelanggan jika metode ini tersedia."
+        ]
+      },
+      {
+        "id": "request",
+        "title": "7. Cara meminta pengembalian dana eksternal",
+        "paragraphs": [
+          "Kirim email ke billing@kmerhosting.com dari alamat email yang terkait dengan akun KmerHosting Anda. Sertakan referensi faktur atau transaksi, nama layanan, tanggal pembelian atau perpanjangan, jumlah yang diminta, alasan permintaan, dan metode pembayaran keluar yang didukung yang Anda inginkan. Kami dapat meminta informasi tambahan untuk memverifikasi pemegang akun dan tujuan sebelum melepaskan dana.",
+          "Untuk Mobile Money atau transfer bank, berikan hanya informasi yang secara wajar diperlukan untuk menyelesaikan pembayaran keluar. Untuk pengembalian dana kartu, jangan mengirim nomor kartu lengkap, CVV, PIN, kata sandi, kode autentikasi, kunci pribadi, atau kredensial sensitif lain melalui email, obrolan, atau tiket dukungan. Jika tautan pembayaran keluar kartu digunakan, tautan tersebut harus berupa tautan pembayaran aman yang didukung."
+        ]
+      },
+      {
+        "id": "review",
+        "title": "8. Peninjauan, penyelesaian, dan sengketa pembayaran",
+        "paragraphs": [
+          "Kami dapat meninjau catatan akun, data transaksi, status layanan, catatan provisioning, komunikasi dukungan, penggunaan, dan catatan pembayaran pihak ketiga sebelum menyetujui pengembalian dana eksternal. Kami akan menyampaikan jumlah yang disetujui dan metode pembayaran keluar yang tersedia. Keputusan pengembalian dana untuk satu layanan atau faktur tidak menciptakan jaminan untuk layanan lain.",
+          "Setelah pembayaran keluar eksternal dimulai, waktu penyelesaian akhir dikendalikan sebagian oleh bank penerima, operator Mobile Money, jaringan kartu, atau penyedia pembayaran. KmerHosting tidak dapat menjamin waktu penyelesaian yang tetap jika sistem eksternal tersebut terlibat.",
+          "Jika Anda yakin suatu tagihan tidak benar, hubungi billing@kmerhosting.com sebelum memulai chargeback jika memungkinkan. Chargeback atau sengketa pembayaran dapat mengharuskan kami membatasi transaksi atau layanan yang terdampak selama penyedia pembayaran meninjau kasus tersebut, tanpa membatasi hak apa pun yang secara hukum tidak dapat dilepaskan."
+        ]
+      }
+    ]
+  },
+  "thirdParty": {
+    "title": "Merek Dagang dan Pemberitahuan Pihak Ketiga",
+    "description": "Pemberitahuan kepemilikan, atribusi, dan non-afiliasi untuk merek pihak ketiga dan materi berhak cipta yang dirujuk oleh KmerHosting.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Ruang lingkup",
+        "paragraphs": [
+          "KmerHosting dapat menampilkan atau merujuk nama, merek dagang, merek jasa, logo, dan nama produk pihak ketiga untuk mengidentifikasi teknologi yang didukung, panel kontrol, sistem operasi, metode pembayaran, integrasi, lingkungan demo, dan tujuan media sosial. Merek-merek ini tetap menjadi milik pemiliknya masing-masing.",
+          "Munculnya merek pihak ketiga di KmerHosting tidak dengan sendirinya berarti bahwa pemilik merek mensponsori, mendukung, mensertifikasi, mengoperasikan, atau berafiliasi dengan KmerHosting. Setiap hubungan komersial, reseller, integrasi, atau penyedia yang sebenarnya dijelaskan secara terpisah jika relevan.",
+          "Hak merek dagang dan logo terpisah dari hak cipta perangkat lunak dan hak lisensi sumber terbuka. Lisensi perangkat lunak sumber terbuka tidak secara otomatis memberikan hak tanpa batas untuk menggunakan nama atau logo proyek."
+        ]
+      },
+      {
+        "id": "control-panels",
+        "title": "2. Merek hosting dan panel kontrol",
+        "bullets": [
+          "cPanel® dan WHM® adalah merek dagang terdaftar dari cPanel, L.L.C. KmerHosting menggunakan nama dan logo cPanel hanya untuk mengidentifikasi hosting berbasis cPanel, fungsionalitas terkait, dan lingkungan demo cPanel resmi.",
+          "DirectAdmin adalah perangkat lunak yang disediakan oleh JBMC Software. KmerHosting menggunakan nama DirectAdmin dan sumber daya grafis resmi hanya untuk mengidentifikasi hosting berbasis DirectAdmin, fungsionalitas terkait, dan lingkungan demo DirectAdmin resmi."
+        ]
+      },
+      {
+        "id": "operating-systems",
+        "title": "3. Merek sistem operasi dan proyek sumber terbuka",
+        "paragraphs": [
+          "Nama dan logo sistem operasi dapat ditampilkan untuk mengidentifikasi sistem operasi yang tersedia atau kompatibel. KmerHosting tidak mengklaim kepemilikan atas merek proyek tersebut dan tidak menyiratkan dukungan dari proyek.",
+          "Logo bahasa pemrograman, framework, dan basis data di beranda berasal dari Devicon (MIT License, Copyright (c) 2015 konpa) dan ditampilkan hanya untuk mengidentifikasi teknologi yang dapat berjalan pada layanan KmerHosting. Merek tersebut tetap menjadi milik pemiliknya."
+        ],
+        "bullets": [
+          "Linux® adalah merek dagang terdaftar milik Linus Torvalds di AS dan negara lain.",
+          "Debian adalah merek dagang terdaftar milik Software in the Public Interest, Inc. KmerHosting tidak berafiliasi dengan atau didukung oleh Debian Project.",
+          "Merek CentOS adalah merek dagang Red Hat, Inc. KmerHosting tidak didukung oleh CentOS Project.",
+          "Ubuntu adalah merek dagang terdaftar milik Canonical Ltd. KmerHosting tidak berafiliasi dengan atau didukung oleh Canonical hanya karena Ubuntu ditawarkan atau dirujuk.",
+          "Merek AlmaLinux OS adalah merek dagang AlmaLinux OS Foundation. KmerHosting tidak didukung oleh AlmaLinux OS Foundation.",
+          "Merek Rocky Linux adalah merek dagang The Rocky Enterprise Software Foundation. KmerHosting tidak berafiliasi dengan atau didukung oleh Foundation tersebut.",
+          "FreeBSD dan mereknya dimiliki atau dikelola oleh pemegang haknya masing-masing, termasuk The FreeBSD Foundation jika berlaku. Penggunaannya semata-mata bersifat deskriptif terhadap perangkat lunak yang didukung atau tersedia.",
+          "openSUSE dan merek terkait dimiliki oleh pemegang haknya masing-masing. Penggunaannya semata-mata bersifat deskriptif terhadap perangkat lunak yang didukung atau tersedia."
+        ]
+      },
+      {
+        "id": "payments",
+        "title": "4. Merek pembayaran dan layanan keuangan",
+        "paragraphs": [
+          "Nama dan merek pembayaran ditampilkan hanya untuk mengidentifikasi metode atau jaringan pembayaran yang mungkin tersedia. Ketersediaan pembayaran dapat bervariasi menurut layanan, negara, mata uang, akun, penyedia, dan checkout. Penampilan merek pembayaran tidak menyiratkan bahwa merek pembayaran tersebut mendukung KmerHosting."
+        ],
+        "bullets": [
+          "Visa dan merek Visa adalah merek dagang atau kekayaan intelektual lain milik Visa dan entitas afiliasinya.",
+          "Mastercard dan merek Mastercard adalah merek dagang atau kekayaan intelektual lain milik Mastercard dan entitas afiliasinya.",
+          "PayPal dan merek PayPal adalah merek dagang atau kekayaan intelektual lain milik PayPal dan entitas afiliasinya.",
+          "Apple dan Apple Pay adalah merek dagang Apple Inc. Karya seni dan penamaan Apple Pay tunduk pada pedoman pemasaran dan merek dagang Apple yang berlaku.",
+          "Merek MTN, MoMo, dan MTN Mobile Money adalah milik pemegang hak MTN masing-masing.",
+          "Merek Orange dan Orange Money adalah milik pemegang hak Orange masing-masing."
+        ]
+      },
+      {
+        "id": "social-platforms",
+        "title": "5. Merek platform sosial dan pengembang",
+        "paragraphs": [
+          "KmerHosting dapat menggunakan nama atau ikon GitHub, YouTube, LinkedIn, Slack, dan X untuk mengidentifikasi profil, repositori, tujuan komunitas KmerHosting, atau tautan ke layanan tersebut. Nama dan merek tersebut milik pemiliknya masing-masing dan tidak menyiratkan dukungan terhadap KmerHosting."
+        ]
+      },
+      {
+        "id": "images-media",
+        "title": "6. Gambar, karya seni, dan materi berhak cipta lainnya",
+        "paragraphs": [
+          "Foto, ilustrasi, tangkapan layar, karya seni, dan materi berhak cipta pihak ketiga lainnya harus digunakan berdasarkan lisensi, izin, hak kontraktual, atau dasar hukum lain yang berlaku. Jika lisensi mensyaratkan atribusi yang terlihat atau pemberitahuan tertentu, KmerHosting harus menyediakannya di samping materi tersebut atau di bagian kredit atau pemberitahuan yang berlaku.",
+          "Pemberitahuan umum di halaman ini tidak menggantikan lisensi, izin, atribusi, pedoman merek, atau ketentuan lain yang disyaratkan oleh pemegang hak."
+        ]
+      },
+      {
+        "id": "brand-use",
+        "title": "7. Prinsip penggunaan merek",
+        "bullets": [
+          "Logo pihak ketiga sebaiknya diperoleh dari sumber daya merek resmi jika pemiliknya mensyaratkan karya seni resmi.",
+          "Logo pihak ketiga tidak boleh diwarnai ulang, didistorsi, digabungkan dengan logo KmerHosting, atau diubah jika aturan merek yang berlaku melarang perubahan tersebut.",
+          "Branding KmerHosting harus tetap jelas dapat dibedakan dari branding pihak ketiga.",
+          "Pernyataan kompatibilitas, ketersediaan, atau dukungan harus faktual dan tidak boleh disajikan sebagai sertifikasi, kemitraan, atau dukungan kecuali hubungan tersebut benar-benar ada.",
+          "Jika pemegang hak mengubah aturan merek atau merek dagangnya, aturan terkini yang dipublikasikan oleh pemegang hak tersebut berlaku di atas ringkasan ini."
+        ]
+      },
+      {
+        "id": "corrections",
+        "title": "8. Permintaan dan koreksi dari pemegang hak",
+        "paragraphs": [
+          "Jika Anda memiliki atau mewakili merek dagang, logo, gambar, atau karya berhak cipta lain yang ditampilkan oleh KmerHosting dan yakin bahwa atribusi hilang, aset sudah usang, atau suatu penggunaan harus diubah, hubungi hello@kmerhosting.com dengan menyertakan halaman yang terdampak dan informasi hak yang relevan. KmerHosting akan meninjau permintaan tersebut dan melakukan koreksi yang sesuai jika diperlukan."
+        ]
+      }
+    ]
+  }
+}

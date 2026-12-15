@@ -1,0 +1,56 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+
+// kmerhosting.com/verify-invoice
+
+.page-main .verify-invoice__section { padding-block-start: spacing.$spacing-05; }
+
+.page-main .verify-invoice__card {
+  display: grid;
+  gap: spacing.$spacing-06;
+  max-inline-size: 46rem;
+  padding: spacing.$spacing-06;
+  border: 1px solid var(--cds-border-subtle-01);
+  border-radius: var(--kh-radius-lg);
+}
+
+.page-main .verify-invoice__card--valid { border-color: var(--cds-support-success); }
+.page-main .verify-invoice__card--cancelled { border-color: var(--cds-support-error); }
+
+.verify-invoice__head {
+  display: flex;
+  align-items: flex-start;
+  gap: spacing.$spacing-05;
+
+  h2 { margin: 0; @include type.type-style('heading-03'); }
+  p { margin: spacing.$spacing-02 0 0; color: var(--cds-text-secondary); @include type.type-style('body-01'); }
+}
+
+.verify-invoice__icon { flex: none; fill: var(--cds-link-primary); }
+.verify-invoice__card--valid .verify-invoice__icon { fill: var(--cds-support-success); }
+.verify-invoice__card--cancelled .verify-invoice__icon { fill: var(--cds-support-error); }
+.verify-invoice__card--error .verify-invoice__icon { fill: var(--cds-support-warning); }
+
+.verify-invoice__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: spacing.$spacing-05;
+  margin: 0;
+  padding-block-start: spacing.$spacing-05;
+  border-block-start: 1px solid var(--cds-border-subtle-01);
+
+  dt { color: var(--cds-text-secondary); @include type.type-style('label-01'); }
+  dd { margin: spacing.$spacing-02 0 0; overflow-wrap: anywhere; @include type.type-style('body-02'); }
+}
+
+.verify-invoice__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: spacing.$spacing-03;
+}
+
+@include breakpoint.breakpoint-down(md) {
+  .verify-invoice__fields { grid-template-columns: minmax(0, 1fr); }
+}

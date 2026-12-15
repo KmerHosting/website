@@ -1,0 +1,71 @@
+{
+  "es": {
+    "sendingOff": "Este buzón de demostración no puede enviar correos."
+  },
+  "pt": {
+    "sendingOff": "Esta caixa de correio de demonstração não pode enviar e-mails."
+  },
+  "de": {
+    "sendingOff": "Dieses Demo-Postfach kann keine E-Mails senden."
+  },
+  "zh-Hans": {
+    "sendingOff": "此演示邮箱无法发送邮件。"
+  },
+  "ar": {
+    "sendingOff": "لا يمكن لصندوق البريد التجريبي هذا إرسال الرسائل."
+  },
+  "hi": {
+    "sendingOff": "यह डेमो मेलबॉक्स ईमेल नहीं भेज सकता।"
+  },
+  "bn": {
+    "sendingOff": "এই ডেমো মেলবক্স থেকে ইমেল পাঠানো যায় না।"
+  },
+  "id": {
+    "sendingOff": "Kotak surat demo ini tidak dapat mengirim email."
+  },
+  "ja": {
+    "sendingOff": "このデモ用メールボックスからはメールを送信できません。"
+  },
+  "ru": {
+    "sendingOff": "Этот демонстрационный ящик не может отправлять письма."
+  },
+  "it": {
+    "sendingOff": "Questa casella demo non può inviare email."
+  },
+  "ko": {
+    "sendingOff": "이 데모 메일함은 이메일을 보낼 수 없습니다."
+  },
+  "tr": {
+    "sendingOff": "Bu demo posta kutusu e-posta gönderemez."
+  },
+  "vi": {
+    "sendingOff": "Hộp thư dùng thử này không thể gửi email."
+  },
+  "ur": {
+    "sendingOff": "یہ ڈیمو میل باکس ای میل نہیں بھیج سکتا۔"
+  },
+  "nl": {
+    "sendingOff": "Deze demomailbox kan geen e-mail versturen."
+  },
+  "pl": {
+    "sendingOff": "Ta skrzynka demo nie może wysyłać wiadomości."
+  },
+  "fa": {
+    "sendingOff": "این صندوق پستی نمایشی نمی‌تواند ایمیل ارسال کند."
+  },
+  "ta": {
+    "sendingOff": "இந்த டெமோ அஞ்சல்பெட்டியால் மின்னஞ்சல் அனுப்ப முடியாது."
+  },
+  "te": {
+    "sendingOff": "ఈ డెమో మెయిల్‌బాక్స్ నుంచి ఈమెయిల్ పంపడం సాధ్యం కాదు."
+  },
+  "mr": {
+    "sendingOff": "हा डेमो मेलबॉक्स ईमेल पाठवू शकत नाही."
+  },
+  "gu": {
+    "sendingOff": "આ ડેમો મેઇલબોક્સ ઇમેઇલ મોકલી શકતું નથી."
+  },
+  "pa": {
+    "sendingOff": "ਇਹ ਡੈਮੋ ਮੇਲਬਾਕਸ ਈਮੇਲ ਨਹੀਂ ਭੇਜ ਸਕਦਾ."
+  }
+}

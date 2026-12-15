@@ -1,0 +1,50 @@
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/type' as type;
+
+// Language choice for the downloadable PDF manuals (components/manual-download.tsx).
+
+.manual-download__body {
+  display: grid;
+  gap: spacing.$spacing-03;
+  padding-block-end: spacing.$spacing-05;
+}
+
+.cds--modal.manual-download .manual-download__choice {
+  display: flex;
+  align-items: center;
+  gap: spacing.$spacing-04;
+  min-block-size: 0;
+  padding: spacing.$spacing-05;
+  background: var(--cds-layer-02);
+}
+
+// Hover: a light background tint only.
+.cds--modal.manual-download .manual-download__choice:hover {
+  background: var(--cds-layer-hover-02);
+}
+
+.manual-download__choice .cds--tile--icon {
+  display: none;
+}
+
+.manual-download__icon,
+.manual-download__action {
+  flex-shrink: 0;
+  fill: var(--cds-icon-primary);
+}
+
+.manual-download__text {
+  display: grid;
+  flex: 1;
+  gap: spacing.$spacing-01;
+}
+
+.manual-download__language {
+  @include type.type-style('heading-02');
+  color: var(--cds-text-primary);
+}
+
+.manual-download__meta {
+  @include type.type-style('label-01');
+  color: var(--cds-text-secondary);
+}
