@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.61.0](https://github.com/KmerHosting/website-rust/compare/v1.60.1...v1.61.0) (2026-12-15)
+
+
+### Features
+
+* **deploy:** static release builds from GitHub, installed without a compiler ([9cbd83f](https://github.com/KmerHosting/website-rust/commit/9cbd83facc579f4563881015e569f1c33ddb6fb2))
+
 ## [1.60.1](https://github.com/KmerHosting/website-rust/compare/v1.60.0...v1.60.1) (2026-12-15)
 
 
