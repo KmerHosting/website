@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.59.0](https://github.com/KmerHosting/website-rust/compare/v1.58.0...v1.59.0) (2026-12-15)
+
+
+### Features
+
+* **server:** serve the website with Rust ([7c11ee1](https://github.com/KmerHosting/website-rust/commit/7c11ee17f43b2e24e6de0c2d46819a813eff7d5a))
+* **web:** port the pages and components to SolidJS ([003cd90](https://github.com/KmerHosting/website-rust/commit/003cd90a86b9ecfbc8efbafa96ee554020ecadd3))
+
 ## [1.58.0](https://github.com/KmerHosting/website/compare/v1.57.0...v1.58.0) (2026-12-13)
 
 

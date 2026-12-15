@@ -1,6 +1,6 @@
 {
   "name": "kmerhosting-website",
-  "version": "1.58.0",
+  "version": "1.59.0",
   "private": true,
   "type": "module",
   "packageManager": "bun@1.4.0",
