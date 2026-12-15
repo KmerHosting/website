@@ -148,7 +148,7 @@ requireText(integrationsPage, '<IntegrationsClient copy={integrationsCopy(locale
 for (const toolName of ["name: 'MCP'", "name: 'SDK'", "name: 'REST API'", "name: 'CLI'"]) {
   requireText(integrationsClient, toolName, 'Developer integrations page must expose MCP, SDK, REST API and CLI.')
 }
-requireText(integrationsClient, 'https://github.com/KmerHosting/mcp', 'Developer integrations page must link official GitHub repositories.')
+requireText(integrationsClient, 'https://github.com/KmerHosting/mcp-rust', 'Developer integrations page must link official GitHub repositories.')
 requireText(integrationsClient, 'https://kmerhosting.com/docs/developer/mcp', 'Developer integrations page must link official documentation.')
 requireText(integrationsClient, "['/developer-tools/cursor.svg', 'Cursor', true]", 'MCP integration card must show Cursor.')
 requireText(integrationsClient, "['/developer-tools/mcp.svg', 'Others', true]", 'MCP integration card must finish with an Others MCP option.')
