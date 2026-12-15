@@ -12,33 +12,33 @@
 :root,
 [data-carbon-theme='white'] {
   @include theme.theme(themes.$white);
-  @include theme.theme(brand.$light);
+  @include brand.tokens(brand.$light);
 }
 
 [data-carbon-theme='g10'] {
   @include theme.theme(themes.$g10);
-  @include theme.theme(brand.$light);
+  @include brand.tokens(brand.$light);
 }
 
 [data-carbon-theme='g90'] {
   @include theme.theme(themes.$g90);
-  @include theme.theme(brand.$dark);
+  @include brand.tokens(brand.$dark);
 }
 
 [data-carbon-theme='g100'] {
   @include theme.theme(themes.$g100);
-  @include theme.theme(brand.$dark);
+  @include brand.tokens(brand.$dark);
 }
 
 // Local <Theme> zones (.cds--*) re-emit Carbon's own blue, so they get the brand blue too.
 .cds--white,
 .cds--g10 {
-  @include theme.theme(brand.$light);
+  @include brand.tokens(brand.$light);
 }
 
 .cds--g90,
 .cds--g100 {
-  @include theme.theme(brand.$dark);
+  @include brand.tokens(brand.$dark);
 }
 
 // Keep the canonical Carbon HeaderName spacing while restoring the complete
