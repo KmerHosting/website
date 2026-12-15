@@ -15,7 +15,7 @@
 [![SolidJS 1.9](https://img.shields.io/badge/SolidJS-1.9-2c4f7c.svg?logo=solid&logoColor=white)](https://www.solidjs.com)
 [![Ubuntu 24.04](https://img.shields.io/badge/CI-Ubuntu%2024.04-e95420.svg?logo=ubuntu&logoColor=white)](.github/workflows/ci.yml)
 
-[Live](https://kmerhosting.com) · [Development](docs/DEVELOPMENT.md) · [Porting notes](PORTING.md) · [Test deployment](DEPLOY-TEST.md)
+[Live](https://kmerhosting.com) · [Development](docs/DEVELOPMENT.md) · [Production](DEPLOY-PROD.md)
 
 </div>
 
@@ -23,7 +23,7 @@
 
 Home, products, pricing, help, legal and partner pages, rendered to full HTML at build time in
 25 languages and served by a small axum server that also answers the API routes, the sitemap,
-`robots.txt` and `llms.txt`. Same URLs, same HTML and same behaviour as the Next.js site.
+`robots.txt` and `llms.txt`.
 
 ## Highlights
 
@@ -40,11 +40,11 @@ cd web && bun install --frozen-lockfile && bun run build    # writes web/dist
 cd ../server && cargo run --release                         # http://0.0.0.0:5555
 ```
 
-## Deploy
+## Production
 
-`deploy/` holds `kmerhosting.com.service` and the auto-deploy script.
-[DEPLOY-TEST.md](DEPLOY-TEST.md) runs a copy on `website-test.kmerhosting.com`.
-[DEPLOY-PROD.md](DEPLOY-PROD.md) is the step-by-step switch of production to this version, with rollback.
+Serves [kmerhosting.com](https://kmerhosting.com). `deploy/` holds the systemd unit and the
+release deploy script. [DEPLOY-PROD.md](DEPLOY-PROD.md) covers deployment, health checks,
+rollback and updates from GitHub releases.
 
 ## License
 
