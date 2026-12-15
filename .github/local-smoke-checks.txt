@@ -1,0 +1,34 @@
+# The Rust server against a fresh build (CI job "End to end"): METHOD URL CODES [TEXT IN BODY]
+GET http://127.0.0.1:5555/api/health 200 kmerhosting-web
+GET http://127.0.0.1:5555/fr/api/health 200 kmerhosting-web
+GET http://127.0.0.1:5555/api/v1 200 kmerhosting-public-api-v1
+GET http://127.0.0.1:5555/api/v1/catalog/offers 200 "services"
+POST http://127.0.0.1:5555/api/health 405
+GET http://127.0.0.1:5555/ 200 <html lang="en"
+GET http://127.0.0.1:5555/en 200 Web Hosting
+GET http://127.0.0.1:5555/fr 200 <html lang="fr"
+GET http://127.0.0.1:5555/ar 200 dir="rtl"
+GET http://127.0.0.1:5555/zh-Hans/pricing 200 <html lang="zh-Hans"
+GET http://127.0.0.1:5555/en/pricing 200 rel="canonical"
+GET http://127.0.0.1:5555/en/domain-registration 200 hreflang="x-default"
+GET http://127.0.0.1:5555/en/email-hosting 200
+GET http://127.0.0.1:5555/en/faq 200
+GET http://127.0.0.1:5555/en/services/lxc-vps-hosting 200
+GET http://127.0.0.1:5555/en/affiliates/apply 200 kh-island
+GET http://127.0.0.1:5555/en/verify-invoice 200 noindex
+GET http://127.0.0.1:5555/en/nope 404 404
+GET http://127.0.0.1:5555/services/unknown 404
+GET http://127.0.0.1:5555/fr/ 308
+GET http://127.0.0.1:5555/roadmap 308
+GET http://127.0.0.1:5555/login 307
+GET http://127.0.0.1:5555/privacy-policy 307
+GET http://127.0.0.1:5555/maintenance 307
+GET http://127.0.0.1:5555/sitemap.xml 200 <urlset
+GET http://127.0.0.1:5555/robots.txt 200 Sitemap: https://kmerhosting.com/sitemap.xml
+GET http://127.0.0.1:5555/manifest.webmanifest 200 KmerHosting
+GET http://127.0.0.1:5555/llms.txt 200 KmerHosting
+GET http://127.0.0.1:5555/llms-full.txt 200 KmerHosting
+GET http://127.0.0.1:5555/favicon.ico 200
+GET http://127.0.0.1:5555/brand/logo-mark-white.png 200
+GET http://127.0.0.1:5555/.well-known/security.txt 200
+GET http://127.0.0.1:5555/.vite/manifest.json 404

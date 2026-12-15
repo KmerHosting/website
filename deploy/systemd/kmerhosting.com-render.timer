@@ -1,0 +1,13 @@
+# Every 10 minutes, as the live catalog revalidation of the Next.js site (lib/live-catalog.ts).
+
+[Unit]
+Description=Render kmerhosting.com pages with live prices every 10 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=10min
+RandomizedDelaySec=30s
+Unit=kmerhosting.com-render.service
+
+[Install]
+WantedBy=timers.target

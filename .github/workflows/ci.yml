@@ -1,0 +1,183 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  conventional-title:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Validate Conventional Commit PR title
+        shell: bash
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          set -Eeuo pipefail
+          if [[ ! "$PR_TITLE" =~ ^(feat|fix|perf|refactor|docs|style|test|build|ci|chore|revert)(\([a-z0-9._/-]+\))?(!)?:[[:space:]].+ ]]; then
+            echo "PR titles must follow Conventional Commits, for example: feat: add service catalog"
+            exit 1
+          fi
+
+  server:
+    name: Server (Rust)
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: server
+
+      - name: Format
+        run: cargo fmt --check
+
+      - name: Clippy
+        run: cargo clippy --all-targets --all-features --locked -- -D warnings
+
+      - name: Tests
+        run: cargo test --locked
+
+      - name: Release build
+        run: cargo build --release --locked
+
+  server-audit:
+    name: Server dependencies (cargo audit)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-audit
+
+      - name: RustSec advisories
+        working-directory: server
+        run: cargo audit
+
+  web:
+    name: Website (Solid)
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # The sitemap dates each page with the last commit that touched it.
+          fetch-depth: 0
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.0
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Carbon source guardrails
+        run: bun run audit:carbon
+
+      - name: Catalog consistency
+        run: bun run audit:catalog
+
+      - name: Public pages translations
+        run: bun run test:i18n
+
+      - name: Live catalog parser
+        run: bun run test:live-catalog
+
+      - name: Islands registry
+        run: bun run test:islands
+
+      - name: TypeScript
+        run: bun run typecheck
+
+      - name: Build and prerender (static prices, offline)
+        run: bun run build
+        env:
+          KH_LIVE_CATALOG: "0"
+
+  e2e:
+    name: End to end (server + build)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: server
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.0
+
+      - name: Build the website
+        working-directory: web
+        run: bun install --frozen-lockfile && bun run build
+        env:
+          KH_LIVE_CATALOG: "0"
+
+      - name: Build the server
+        working-directory: server
+        run: cargo build --locked
+
+      - name: Start the server
+        run: |
+          PORT=5555 HOST=127.0.0.1 PLATFORM_STATUS_URL=off WEB_DIST=web/dist \
+            server/target/debug/kmerhosting-website > server.log 2>&1 &
+          for _ in $(seq 1 30); do
+            curl -fsS --max-time 1 http://127.0.0.1:5555/api/health >/dev/null && exit 0
+            sleep 1
+          done
+          cat server.log
+          exit 1
+
+      - name: Local checks
+        run: bash .github/scripts/smoke.sh .github/local-smoke-checks.txt
+
+      - name: Server log
+        if: always()
+        run: cat server.log || true
+
+  # Hits the live catalog (dashboard-public-catalog). Informative only: a network problem or an
+  # outage there must not fail CI.
+  live-catalog:
+    name: Live catalog (network, non-blocking)
+    runs-on: ubuntu-24.04
+    continue-on-error: true
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.0
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Live catalog answers and parses
+        run: bun run check:live-catalog

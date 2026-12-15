@@ -1,0 +1,19 @@
+# Builds and switches to the commit checked out in /opt/kmerhosting.com. Started (without waiting)
+# by /usr/local/sbin/kmerhosting.com-deploy, which the "Deploy website release" workflow runs over
+# SSH; the workflow then waits for /var/lib/kmerhosting.com/deployed-sha and /api/health.
+# Installed as /etc/systemd/system/kmerhosting.com-auto-deploy.service.
+
+[Unit]
+Description=Build and deploy kmerhosting.com from /opt/kmerhosting.com
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/opt/kmerhosting.com
+# The build runs as the site account; only the switch and the restart need root.
+Environment=KH_BUILD_USER=kmerhosting
+Environment=PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/cargo/bin:/root/.cargo/bin:/root/.bun/bin
+ExecStart=/opt/kmerhosting.com/deploy/auto-deploy.sh
+TimeoutStartSec=30min

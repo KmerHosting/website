@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# /usr/local/sbin/kmerhosting.com-deploy: starts a deployment of the commit checked out in
+# /opt/kmerhosting.com and returns at once. The "Deploy website release" workflow then waits for
+# /var/lib/kmerhosting.com/deployed-sha to name that commit and for /api/health to answer.
+set -Eeuo pipefail
+systemctl start --no-block kmerhosting.com-auto-deploy.service

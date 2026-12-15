@@ -1,0 +1,14 @@
+# Public website
+GET https://kmerhosting.com/ 200 KmerHosting
+GET https://kmerhosting.com/en 200 Web Hosting
+GET https://kmerhosting.com/fr 200
+GET https://kmerhosting.com/en/pricing 200
+GET https://kmerhosting.com/en/domain-registration 200
+GET https://kmerhosting.com/en/email-hosting 200
+GET https://kmerhosting.com/en/faq 200
+GET https://kmerhosting.com/sitemap.xml 200 <urlset
+GET https://kmerhosting.com/robots.txt 200 Sitemap
+GET https://kmerhosting.com/llms.txt 200 KmerHosting
+GET https://kmerhosting.com/api/health 200 kmerhosting-web
+GET https://kmerhosting.com/api/v1/catalog/offers 200 services
+GET https://status.kmerhosting.com/ 200

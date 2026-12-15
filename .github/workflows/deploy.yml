@@ -1,0 +1,119 @@
+name: Deploy website release
+
+# Manual for now: this repository does not deploy by itself until the owner switches production
+# from the Next.js site to it. To deploy every release as before, add back:
+#   release:
+#     types: [published]
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to deploy
+        required: true
+        type: string
+  workflow_call:
+    inputs:
+      tag:
+        description: Release tag to deploy
+        required: true
+        type: string
+    secrets:
+      KMERHOSTING_DEPLOY_HOST:
+        required: true
+      KMERHOSTING_DEPLOY_USER:
+        required: true
+      KMERHOSTING_DEPLOY_KEY:
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-kmerhosting-website
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, kh-ubuntu-24.04]
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.event.release.tag_name }}
+      DEPLOY_HOST: ${{ secrets.KMERHOSTING_DEPLOY_HOST }}
+      DEPLOY_USER: ${{ secrets.KMERHOSTING_DEPLOY_USER }}
+      DEPLOY_KEY: ${{ secrets.KMERHOSTING_DEPLOY_KEY }}
+
+    steps:
+      - name: Validate deployment configuration
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          test -n "$RELEASE_TAG"
+          test -n "$DEPLOY_HOST"
+          test -n "$DEPLOY_USER"
+          test -n "$DEPLOY_KEY"
+
+      - name: Deploy release on production server
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          ssh_dir="$(mktemp -d)"
+          trap 'rm -rf "$ssh_dir"' EXIT
+          printf '%s\n' "$DEPLOY_KEY" > "$ssh_dir/kmerhosting_deploy"
+          chmod 600 "$ssh_dir/kmerhosting_deploy"
+          ssh-keyscan -H "$DEPLOY_HOST" > "$ssh_dir/known_hosts"
+          ssh -i "$ssh_dir/kmerhosting_deploy" \
+            -o BatchMode=yes \
+            -o IdentitiesOnly=yes \
+            -o "UserKnownHostsFile=$ssh_dir/known_hosts" \
+            "$DEPLOY_USER@$DEPLOY_HOST" \
+            "RELEASE_TAG='$RELEASE_TAG' bash -s" <<'REMOTE'
+          set -Eeuo pipefail
+          repo=/opt/kmerhosting.com
+          cd "$repo"
+
+          git fetch --tags --prune origin main
+          release_sha="$(git rev-parse "$RELEASE_TAG^{commit}")"
+          main_sha="$(git rev-parse origin/main)"
+          if [ "$release_sha" != "$main_sha" ]; then
+            echo "Release $RELEASE_TAG is not the current main commit" >&2
+            exit 1
+          fi
+          test -z "$(git status --porcelain --untracked-files=no)"
+          /usr/local/sbin/kmerhosting.com-deploy
+
+          health_ok=0
+          for attempt in $(seq 1 180); do
+            deployed_sha="$(cat /var/lib/kmerhosting.com/deployed-sha 2>/dev/null || true)"
+            if [ "$deployed_sha" = "$release_sha" ] && \
+              systemctl is-active --quiet kmerhosting.com.service && \
+              curl -fsS --max-time 2 http://127.0.0.1:5555/api/health >/dev/null; then
+              echo "Release health check passed on attempt $attempt"
+              health_ok=1
+              break
+            fi
+            sleep 2
+          done
+
+          if [ "$health_ok" -ne 1 ]; then
+            echo "Release $RELEASE_TAG did not become healthy" >&2
+            journalctl -u kmerhosting.com-auto-deploy.service -n 120 --no-pager >&2 || true
+            journalctl -u kmerhosting.com.service -n 120 --no-pager >&2 || true
+            exit 1
+          fi
+
+          homepage_tmp=$(mktemp)
+          trap 'rm -f "$homepage_tmp"' EXIT
+          if ! curl -fsS --max-time 15 http://127.0.0.1:5555/en -o "$homepage_tmp"; then
+            echo "Homepage request failed" >&2
+            journalctl -u kmerhosting.com.service -n 120 --no-pager >&2 || true
+            exit 1
+          fi
+
+          if ! grep -q '<html lang="en"' "$homepage_tmp" || ! grep -q 'rel="canonical"' "$homepage_tmp"; then
+            echo "Homepage is not the prerendered English page" >&2
+            journalctl -u kmerhosting.com.service -n 120 --no-pager >&2 || true
+            exit 1
+          fi
+
+          echo "Homepage check passed"
+          echo "Deployed $RELEASE_TAG"
+          REMOTE

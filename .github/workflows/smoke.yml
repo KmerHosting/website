@@ -1,0 +1,32 @@
+name: Smoke
+
+# Is the public website (kmerhosting.com) up and answering as expected? Light: curl only, under a minute.
+# Runs after each CI run on main (which deploys releases), every 6 hours, and on demand. Checks list: .github/smoke-checks.txt
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website-smoke
+  cancel-in-progress: true
+
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: .github
+
+      - name: Live checks
+        run: bash .github/scripts/smoke.sh .github/smoke-checks.txt
