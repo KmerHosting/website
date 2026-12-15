@@ -128,7 +128,7 @@ function LanguageMenu(props: { locale: KmerLocale; copy: HeaderCopy; pathname: s
 
   return (
     <span class="cds--overflow-menu__wrapper" aria-owns={open() ? menuId : undefined}>
-      <span class="cds--popover-container cds--popover--caret cds--popover--high-contrast cds--popover--auto-align cds--autoalign cds--popover--top cds--tooltip cds--icon-tooltip">
+      <span class="cds--popover-container cds--popover--caret cds--popover--high-contrast cds--popover--bottom cds--tooltip cds--icon-tooltip">
         <div class="cds--tooltip-trigger__wrapper">
           <button
             ref={trigger}
@@ -144,7 +144,7 @@ function LanguageMenu(props: { locale: KmerLocale; copy: HeaderCopy; pathname: s
           </button>
         </div>
         <span aria-hidden="true" id={tooltipId} role="tooltip" class="cds--popover">
-          <span class="cds--popover-content cds--tooltip-content">{label()}<span class="cds--popover-caret cds--popover--auto-align" /></span>
+          <span class="cds--popover-content cds--tooltip-content">{label()}<span class="cds--popover-caret" /></span>
         </span>
       </span>
       <Show when={open()}>
@@ -287,7 +287,7 @@ export function SiteHeader(props: { locale: KmerLocale; copy: HeaderCopy; pathna
       </nav>
       <div class="cds--header__global">
         <LanguageMenu locale={props.locale} copy={props.copy} pathname={props.pathname} closeSideNav={closeSideNav} />
-        <span class="cds--popover-container cds--popover--caret cds--popover--high-contrast cds--popover--auto-align cds--autoalign cds--popover--bottom-end cds--tooltip cds--icon-tooltip">
+        <span class="cds--popover-container cds--popover--caret cds--popover--high-contrast cds--popover--bottom-end cds--tooltip cds--icon-tooltip">
           <div class="cds--tooltip-trigger__wrapper">
             <button
               aria-label={isDark() ? props.copy.useLightTheme : props.copy.useDarkTheme}
@@ -304,7 +304,7 @@ export function SiteHeader(props: { locale: KmerLocale; copy: HeaderCopy; pathna
           <span aria-hidden="true" id={themeTooltip} role="tooltip" class="cds--popover">
             <span class="cds--popover-content cds--tooltip-content">
               {isDark() ? props.copy.useLightTheme : props.copy.useDarkTheme}
-              <span class="cds--popover-caret cds--popover--auto-align" />
+              <span class="cds--popover-caret" />
             </span>
           </span>
         </span>

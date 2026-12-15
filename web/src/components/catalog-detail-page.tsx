@@ -6,7 +6,6 @@ import {
   Column,
   Grid,
   InlineNotification,
-  Tag,
 } from '@/carbon'
 import { Checkmark, CurrencyDollar, Help, Launch } from '@/carbon/icons'
 import { WAITLIST_PRODUCTS } from '@/lib/waitlist-i18n'
@@ -86,11 +85,6 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
             </Breadcrumb>
           </Column>
           <Column sm={4} md={6} lg={10}>
-            {isUnavailable ? (
-              <Tag type={isComingSoon ? 'blue' : 'red'}>
-                {copy.availabilitySupport}
-              </Tag>
-            ) : null}
             <h1 id="catalog-title" class="catalog-detail__title" itemProp="name">{item.name}</h1>
             {isDomainPage ? (
               <DomainSearchBox locale={stripLocale} />
