@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.60.1](https://github.com/KmerHosting/website-rust/compare/v1.60.0...v1.60.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ui:** readable disabled buttons, icon fields, lighter auth screens ([5ef3552](https://github.com/KmerHosting/website-rust/commit/5ef355212d4a1896096a235c0c29b6ced57ebe25))
+
 ## [1.60.0](https://github.com/KmerHosting/website-rust/compare/v1.59.0...v1.60.0) (2026-12-15)
 
 
