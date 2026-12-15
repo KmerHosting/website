@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.61.1](https://github.com/KmerHosting/website-rust/compare/v1.61.0...v1.61.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **integrations:** link the Rust MCP, CLI and API repositories ([3681ef7](https://github.com/KmerHosting/website-rust/commit/3681ef7b6430f0b6ef042e6517fe937e591a3067))
+
 ## [1.61.0](https://github.com/KmerHosting/website-rust/compare/v1.60.1...v1.61.0) (2026-12-15)
 
 
