@@ -1,16 +1,14 @@
 name: Smoke
 
 # Is the public website (kmerhosting.com) up and answering as expected? Light: curl only, under a minute.
-# Runs after each CI run on main (which deploys releases), every 6 hours, and on demand. Checks list: .github/smoke-checks.txt
+# Checks list: .github/smoke-checks.txt
+# While kmerhosting.com still runs the Next.js site (KmerHosting/website), these checks test that site
+# and not this port, so this runs on demand only. Once the Rust site is deployed, add back:
+#   schedule: - cron: "17 */6 * * *"
+#   workflow_run: { workflows: [CI], types: [completed], branches: [main] }
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 */6 * * *"
-  workflow_run:
-    workflows: [CI]
-    types: [completed]
-    branches: [main]
 
 permissions:
   contents: read

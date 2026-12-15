@@ -34,7 +34,8 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: [self-hosted, kh-ubuntu-24.04]
+    # GitHub-hosted: the production server must accept SSH from GitHub's runners.
+    runs-on: ubuntu-24.04
     env:
       RELEASE_TAG: ${{ inputs.tag || github.event.release.tag_name }}
       DEPLOY_HOST: ${{ secrets.KMERHOSTING_DEPLOY_HOST }}
