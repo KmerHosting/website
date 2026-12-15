@@ -181,6 +181,8 @@ Production runs the Rust server as the systemd service `kmerhosting.com.service`
 
 `deploy.yml` drives this over SSH, as before. It no longer runs on every published release: switching production from the Next.js site is the owner's call, after which the `release: published` trigger can be added back.
 
+A test copy runs next to production on `website-test.kmerhosting.com`: see [DEPLOY-TEST.md](DEPLOY-TEST.md).
+
 To verify a deployment:
 
 - `GET https://kmerhosting.com/api/health` answers successfully.
