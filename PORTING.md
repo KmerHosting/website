@@ -152,6 +152,6 @@ All pages are rendered in the 25 languages, with the same `<title>`, description
 ## For the owner
 
 - `@kmerhosting/i18n` is installed from `https://codeload.github.com/KmerHosting/i18n/tar.gz/refs/tags/v0.4.0`, as in the source. CI must be able to download it (it does today for the Next.js site).
-- `LICENSE` in this repository is AGPL-3.0 (it came with the empty repository); the source README says "private, all rights reserved". Pick one.
+- `LICENSE` is AGPL-3.0, as the owner confirmed; the source README said "private, all rights reserved".
 - The source README said 20 languages; the site has 25. This README says 25.
 - Production switch: install the units in `deploy/`, point `/opt/kmerhosting.com` at this repository, check the `User=` lines, then add `release: published` back to `deploy.yml`.
