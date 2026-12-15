@@ -3,6 +3,8 @@ GET http://127.0.0.1:5555/api/health 200 kmerhosting-web
 GET http://127.0.0.1:5555/fr/api/health 200 kmerhosting-web
 GET http://127.0.0.1:5555/api/v1 200 kmerhosting-public-api-v1
 GET http://127.0.0.1:5555/api/v1/catalog/offers 200 "services"
+GET http://127.0.0.1:5555/api/live-catalog 200 "prices"
+POST http://127.0.0.1:5555/api/live-catalog 405
 POST http://127.0.0.1:5555/api/health 405
 GET http://127.0.0.1:5555/ 200 <html lang="en"
 GET http://127.0.0.1:5555/en 200 Web Hosting

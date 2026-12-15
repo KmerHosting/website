@@ -12,6 +12,7 @@ import { installScrollEffects } from '@/behaviors/scroll-effects'
 import { installLanguageSuggestion } from '@/behaviors/language-suggestion'
 import { installStatusScreens } from '@/behaviors/status'
 import { installDatacenterMap } from '@/behaviors/datacenter-map'
+import { installLivePrices } from '@/behaviors/live-prices'
 
 async function hydrateIslands() {
   const elements = Array.from(document.querySelectorAll<HTMLElement>('kh-island'))
@@ -35,6 +36,7 @@ installLanguageSuggestion()
 installStatusScreens()
 installConnectionStatus()
 installDatacenterMap()
+installLivePrices()
 void hydrateIslands().then(() => {
   // After hydration, so islands first render with the server's theme and then switch.
   installTheme()

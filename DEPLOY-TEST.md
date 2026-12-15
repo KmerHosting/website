@@ -6,10 +6,9 @@ search engines.
 
 ## Rules
 
-- Never stop, restart, edit or replace `kmerhosting.com.service`, its render or auto-deploy
-  units, `/var/lib/kmerhosting.com`, its nginx site or its certificate. Everything here is new.
+- Never stop, restart, edit or replace `kmerhosting.com.service`, its auto-deploy unit, `/var/lib/kmerhosting.com`, its nginx site or its certificate. Everything here is new.
 - Never change Supabase (no migration, function deploy, secret or setting).
-- Do not install `kmerhosting.com-render.timer` or `auto-deploy.sh` for the test copy.
+- Do not install `auto-deploy.sh` for the test copy.
 - Run `nginx -t` before every `systemctl reload nginx`; if it fails, remove the new site and stop.
 
 ## Layout
@@ -27,8 +26,9 @@ search engines.
 
 - DNS: `website-test.kmerhosting.com` points to this server.
 - Rust stable (1.85 or later) and Bun 1.4 or later.
-- The pages are rendered at build time (25 languages, about 1,350 pages) with the live catalog,
-  so the server needs to reach `igihzeyfgwhnuiflamvn.supabase.co`.
+- The pages are rendered at build time (25 languages, about 1,350 pages, and the pages that
+  change when Free Hosting or Free VPS closes) with the live catalog, and the server reads the
+  catalog again every 10 minutes, so this server needs to reach `igihzeyfgwhnuiflamvn.supabase.co`.
 
 ## Build
 
@@ -42,8 +42,10 @@ cargo build --release --locked
 install -D -m 0755 target/release/kmerhosting-website /opt/kmerhosting-test/bin/kmerhosting-website
 ```
 
-`NEXT_PUBLIC_SUPABASE_URL` sends the forms through this host's `/supabase/` (see below). Prices
-are those of the build: run the build again to refresh them (production does it every 10 minutes).
+`NEXT_PUBLIC_SUPABASE_URL` sends the forms through this host's `/supabase/` (see below). The
+running server follows the live catalog by itself: it serves the pages for the current
+availability of Free Hosting and Free VPS, and the pricing blocks show a price changed since the
+build. `curl -fsS http://127.0.0.1:15555/api/live-catalog` shows what it read.
 
 ## Install
 

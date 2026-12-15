@@ -19,6 +19,7 @@ use tower_http::compression::CompressionLayer;
 use tower_http::services::ServeFile;
 
 use crate::dates;
+use crate::live::{self, LiveCatalog};
 use crate::locale;
 use crate::platform::PlatformStatus;
 use crate::site::{Site, Special, escape_html, fill_slot};
@@ -26,6 +27,16 @@ use crate::site::{Site, Special, escape_html, fill_slot};
 pub struct AppState {
     pub site: Site,
     pub status: PlatformStatus,
+    pub live: LiveCatalog,
+}
+
+impl AppState {
+    /// The set of pages that matches the live availability of Free Hosting and Free VPS; `None`
+    /// for the base set (both open, or nothing known yet).
+    fn set(&self) -> Option<String> {
+        let key = self.live.availability().key();
+        (key != live::BASE_SET).then_some(key)
+    }
 }
 
 pub type Shared = Arc<AppState>;
@@ -43,6 +54,8 @@ const METADATA_CACHE: &str = "public, max-age=0, must-revalidate";
 const LONG_CACHE: &str = "public, max-age=2592000, stale-while-revalidate=86400";
 const ASSET_CACHE: &str = "public, max-age=31536000, immutable";
 const HTML: &str = "text/html; charset=utf-8";
+/// `/api/live-catalog`: read again by the browser at most once a minute.
+const LIVE_CACHE: &str = "public, max-age=60, stale-while-revalidate=600";
 
 const REF_COOKIE: &str = "kh_ref";
 const SUB_COOKIE: &str = "kh_ref_sub";
@@ -232,6 +245,13 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
             .unwrap_or_else(|| reply(StatusCode::OK, body, content_type, cache));
     }
 
+    if inner == "/api/live-catalog" {
+        if let Some(response) = get_only(&method) {
+            return response;
+        }
+        return live_catalog(state).await;
+    }
+
     let data = match inner {
         "/api/v1/catalog/offers" => Some(("catalog-offers.json", "application/json", "no-store")),
         "/sitemap.xml" => Some(("sitemap.xml", "application/xml", METADATA_CACHE)),
@@ -251,7 +271,7 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
         if let Some(response) = get_only(&method) {
             return response;
         }
-        return match state.site.data(name).await {
+        return match state.site.data(state.set().as_deref(), name).await {
             Some(bytes) => reply(StatusCode::OK, Body::from(bytes), content_type, cache),
             None => {
                 tracing::error!(file = name, "data file missing from the build");
@@ -286,10 +306,54 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
         return redirect(StatusCode::TEMPORARY_REDIRECT, &target);
     }
 
-    match state.site.page(visit.locale, inner).await {
+    match state
+        .site
+        .page(state.set().as_deref(), visit.locale, inner)
+        .await
+    {
         Some(html) => html_response(state, visit, html, StatusCode::OK).await,
         None => status_page(state, visit, Special::NotFound, StatusCode::NOT_FOUND).await,
     }
+}
+
+/// `GET /api/live-catalog`: the live prices by key, read by the pricing islands and the compare
+/// page (web/src/lib/live-prices.ts), the availability of the free plans, and whether the prices
+/// the pages were rendered with are still the live ones (`pagesCurrent`; the structured data and
+/// llms.txt keep the prices of the build until the next one).
+async fn live_catalog(state: &AppState) -> Response {
+    let body = match state.live.current() {
+        Some(data) => {
+            let rendered = state
+                .site
+                .data(None, "live-prices.json")
+                .await
+                .and_then(|bytes| serde_json::from_slice::<serde_json::Value>(&bytes).ok());
+            let pages_current = rendered
+                .as_ref()
+                .and_then(|rendered| live::pages_current(rendered, &data));
+            let fetched_at = data.fetched_at.and_then(|at| {
+                at.format(&time::format_description::well_known::Rfc3339)
+                    .ok()
+            });
+            serde_json::json!({
+                "status": "ok",
+                "currency": "USD",
+                "prices": data.prices,
+                "freeHostingOpen": data.availability.hosting_open,
+                "freeVpsOpen": data.availability.vps_open,
+                "pages": data.availability.key(),
+                "pagesCurrent": pages_current,
+                "fetchedAt": fetched_at,
+            })
+        }
+        None => serde_json::json!({ "status": "unavailable", "currency": "USD", "prices": {} }),
+    };
+    reply(
+        StatusCode::OK,
+        Body::from(body.to_string()),
+        "application/json",
+        LIVE_CACHE,
+    )
 }
 
 async fn static_response(file: std::path::PathBuf, path: &str, request: Request) -> Response {
@@ -333,7 +397,11 @@ async fn status_page(
     special: Special,
     status: StatusCode,
 ) -> Response {
-    match state.site.special(visit.locale, special).await {
+    match state
+        .site
+        .special(state.set().as_deref(), visit.locale, special)
+        .await
+    {
         Some(html) => html_response(state, visit, html, status).await,
         None => reply(
             status,
@@ -354,7 +422,11 @@ async fn maintenance(
 ) -> Response {
     let now = OffsetDateTime::now_utc();
     let retry = dates::retry_after(platform.expected_end.as_deref(), now).to_string();
-    let mut response = match state.site.special(visit.locale, Special::Maintenance).await {
+    let mut response = match state
+        .site
+        .special(state.set().as_deref(), visit.locale, Special::Maintenance)
+        .await
+    {
         Some(mut html) => {
             if let Some(reason) = &platform.reason {
                 fill_slot(

@@ -1,7 +1,7 @@
 import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
 import { Button, Column, Grid } from '@/carbon'
-import { InfoSection } from '@/components/info-section'
+import { InfoSection, type InfoRow } from '@/components/info-section'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { liveServices } from '@/lib/live-catalog'
 import type { CatalogItem } from '@/lib/catalog'
@@ -17,6 +17,19 @@ function lowestPrice(item?: CatalogItem) {
   return values.length ? Math.min(...values) : null
 }
 
+/**
+ * The plans behind a "from" price, as JSON `[[key, price], ...]` (key null for a plan without a
+ * live price), so
+ * behaviors/live-prices.ts can show a lower or higher starting price from the live catalog.
+ */
+function liveFrom(item: CatalogItem | undefined, price: number): Record<string, string> {
+  const plans = item?.pricing?.flatMap((group) => group.plans).filter((plan) => typeof plan.priceValue === 'number' && plan.priceValue > 0) ?? []
+  return {
+    'data-kh-live-from': JSON.stringify(plans.map((plan) => [plan.liveKey ?? null, plan.priceValue])),
+    'data-kh-live-price': price.toFixed(2),
+  }
+}
+
 export default function ComparePage() {
   const locale = requestLocale()
   const copy = compareCopy(locale)
@@ -24,17 +37,19 @@ export default function ComparePage() {
   const services = liveServices()
   const bySlug = (slug: string) => services.find((item) => item.slug === slug)
 
-  function priceAndStatus(slug: string): Array<[string, string]> {
+  function priceAndStatus(slug: string): InfoRow[] {
     const item = bySlug(slug)
     const price = lowestPrice(item)
     const available = item ? getCatalogStatus(item) === 'available' : false
     return [
-      [copy.rowLabels.price, available && price !== null ? `${copy.from} $${price.toFixed(2)}${copy.perMonth}` : copy.unavailable],
+      available && price !== null
+        ? [copy.rowLabels.price, `${copy.from} $${price.toFixed(2)}${copy.perMonth}`, liveFrom(item, price)]
+        : [copy.rowLabels.price, copy.unavailable],
       [copy.rowLabels.status, available ? copy.statusAvailable : copy.statusOutOfStock],
     ]
   }
 
-  const rows = (labels: string[], values: string[], slug: string): Array<[string, string]> => [
+  const rows = (labels: string[], values: string[], slug: string): InfoRow[] => [
     ...labels.map((label, index): [string, string] => [label, values[index]]),
     ...priceAndStatus(slug),
   ]

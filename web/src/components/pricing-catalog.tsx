@@ -1,6 +1,7 @@
 // Pricing catalog (island): the category switcher and the price groups under it. Order links
 // and panel demos are resolved on the server (sections/pricing-catalog.tsx) and passed in.
-import { createSignal, For, Show } from 'solid-js'
+import { createSignal, For, onMount, Show } from 'solid-js'
+import { createStore } from 'solid-js/store'
 import type { KmerLocale } from '@kmerhosting/i18n'
 import { Button, Column, ContentSwitcher, Grid, Layer, Link, Tag } from '@/carbon'
 import { Checkmark, Help, View } from '@/carbon/icons'
@@ -11,6 +12,7 @@ import type { OrderLink } from '@/lib/order-links'
 import type { PanelDemo } from '@/lib/panel-demos'
 import { PricingCard } from '@/components/pricing-card'
 import { PanelDemoButton, PanelDemoDetails } from '@/components/panel-demo-inline'
+import { fetchLivePrices, priceChanges } from '@/lib/live-prices'
 
 const pricingViews = ['All', 'Hosting', 'Domains', 'Email', 'Other'] as const
 type PricingView = (typeof pricingViews)[number]
@@ -138,7 +140,20 @@ function PriceGroup(props: { entry: PricingEntry; compact: boolean; locale: Kmer
 
 export function PricingCatalog(props: PricingCatalogProps) {
   const [view, setView] = createSignal<PricingView>('All')
-  const visible = () => (view() === 'All' ? props.entries : props.entries.filter(({ category }) => category === view()))
+  // Rendered with the prices of the build; a price changed since then is shown once the live
+  // list arrives.
+  const [entries, setEntries] = createStore(props.entries)
+  onMount(() => {
+    void fetchLivePrices().then((prices) => {
+      if (!prices) return
+      entries.forEach((entry, index) => {
+        for (const change of priceChanges([entry.group], prices)) {
+          setEntries(index, 'group', 'plans', change.plan, { price: change.price, priceValue: change.priceValue })
+        }
+      })
+    })
+  })
+  const visible = () => (view() === 'All' ? entries : entries.filter(({ category }) => category === view()))
   const titleId = () => (props.compact ? 'pricing-title' : 'pricing-catalog-title')
 
   return (

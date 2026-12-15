@@ -9,7 +9,8 @@ import { setRequest } from '@/request'
 import { mergeMetadata, renderHead } from '@/seo/metadata'
 
 export { routeList, specialPages } from '@/routes'
-export { getLiveServices, setLiveServices } from '@/lib/live-catalog'
+export { applyLivePayload, fetchLivePayload, getLiveServices, livePriceMap, setLiveServices, withAvailability } from '@/lib/live-catalog'
+export { services } from '@/lib/catalog'
 
 export type RenderOptions = {
   /** Path without a locale prefix, for example "/pricing". */

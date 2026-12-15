@@ -44,3 +44,56 @@ for (const bad of [null, undefined, 'x', 42, [], {}, { currency: 'EUR' }, { curr
   assert(applyLivePayload(services, bad).every((s, i) => JSON.stringify(s) === JSON.stringify(services[i]) || bad === undefined), 'bad payload must leave catalog unchanged')
 }
 console.log('Live catalog tests passed.')
+
+// Live price keys and the map the Rust server serves (server/src/live.rs builds the same keys).
+import { liveKeyFor, livePriceMap, withAvailability, withLiveKeys } from '../src/lib/live-catalog'
+import { changedPrice, parseLivePrices, priceChanges } from '../src/lib/live-prices'
+import { lowestLivePrice } from '../src/behaviors/live-prices'
+
+assert(liveKeyFor('lxc-vps-hosting', 'Tiny 1G') === 'lxc:t1g', 'lxc key')
+assert(liveKeyFor('email-hosting', 'Mail Plus') === 'email:plus', 'email key')
+assert(liveKeyFor('reseller-hosting-directadmin', 'Scale') === 'shared:da-reseller-scale', 'reseller key')
+assert(liveKeyFor('shared-hosting-directadmin', 'DA Starter') === 'shared-name:DA Starter', 'shared key')
+assert(liveKeyFor('domain-registration', 'x') === undefined, 'no key outside priced services')
+const keyed = withLiveKeys(services)
+const keyedPlan = keyed.find((s) => s.slug === 'lxc-vps-hosting')!.pricing![0].plans.find((p) => p.name === 'Tiny 512')!
+assert(keyedPlan.liveKey === 'lxc:t512', 'withLiveKeys must set the key')
+assert(plan('lxc-vps-hosting', 'Tiny 512').liveKey === undefined, 'withLiveKeys must not mutate the catalog')
+// Every priced plan with a known code gets a key.
+for (const item of keyed.filter((s) => ['lxc-vps-hosting', 'email-hosting', 'reseller-hosting-directadmin'].includes(s.slug))) {
+  for (const p of item.pricing!.flatMap((g) => g.plans)) assert(p.liveKey, `${item.slug} ${p.name} must have a live key`)
+}
+
+const map = livePriceMap(payload)!
+assert(JSON.stringify(map) === JSON.stringify({
+  'email:starter': 2.5,
+  'lxc:t512': 1.99,
+  'shared-name:DA Starter': 3.49,
+  'shared-name:DAResellerLaunch': 5.5,
+  'shared:da-reseller-launch': 5.5,
+  'shared:da-starter': 3.49,
+}), `price map: ${JSON.stringify(map)}`)
+assert(livePriceMap({ currency: 'EUR' }) === null, 'non-USD payload has no map')
+
+const closed = applyLivePayload(services, withAvailability(payload, false, true))
+assert(closed.find((s) => s.slug === 'free-hosting')!.status === 'out-of-stock', 'forced closed hosting')
+assert(closed.find((s) => s.slug === 'free-vps')!.status === undefined, 'forced open vps')
+assert(get('lxc-vps-hosting', 'Tiny 512').price === closed.find((s) => s.slug === 'lxc-vps-hosting')!.pricing![0].plans.find((p) => p.name === 'Tiny 512')!.price, 'withAvailability keeps prices')
+const onlyFlags = applyLivePayload(services, withAvailability(null, true, false))
+assert(onlyFlags.find((s) => s.slug === 'free-vps')!.status === 'out-of-stock', 'flags without a payload')
+assert(JSON.stringify(onlyFlags.find((s) => s.slug === 'lxc-vps-hosting')) === JSON.stringify(services.find((s) => s.slug === 'lxc-vps-hosting')), 'no payload keeps static prices')
+
+const prices = parseLivePrices({ prices: { 'lxc:t1g': 2.49, 'lxc:t512': 1, bad: -1, nan: 'x' } })!
+assert(JSON.stringify(prices) === JSON.stringify({ 'lxc:t1g': 2.49, 'lxc:t512': 1 }), 'parseLivePrices keeps valid prices')
+assert(parseLivePrices({ status: 'unavailable' }) === null && parseLivePrices(null) === null, 'no list')
+assert(changedPrice({ liveKey: 'lxc:t512', priceValue: 1 }, prices) === null, 'same price is no change')
+assert(changedPrice({ liveKey: 'lxc:t1g', priceValue: 1.99 }, prices) === 2.49, 'changed price')
+assert(changedPrice({ priceValue: 1.99 }, prices) === null, 'no key is no change')
+const lxcGroups = keyed.find((s) => s.slug === 'lxc-vps-hosting')!.pricing!
+const changes = priceChanges(lxcGroups, prices)
+assert(changes.length === 1 && changes[0].price === '$2.49' && changes[0].priceValue === 2.49, `priceChanges: ${JSON.stringify(changes)}`)
+
+assert(lowestLivePrice(JSON.stringify([['lxc:t512', 1], ['lxc:t1g', 1.99], [null, 0.5]]), { 'lxc:t512': 3 }) === 0.5, 'static plan counts')
+assert(lowestLivePrice(JSON.stringify([['lxc:t512', 1], ['lxc:t1g', 1.99]]), { 'lxc:t512': 3 }) === 1.99, 'live price raises the start')
+assert(lowestLivePrice('not json', {}) === null, 'bad spec')
+console.log('Live price key tests passed.')

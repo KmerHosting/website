@@ -10,6 +10,7 @@ use axum::http::{Request, Response, StatusCode};
 use http_body_util::BodyExt;
 use tower::ServiceExt;
 use website::app::{AppState, router};
+use website::live::{self, LiveCatalog};
 use website::platform::{PlatformState, PlatformStatus};
 use website::site::Site;
 
@@ -24,6 +25,7 @@ fn write(root: &Path, relative: &str, content: &str) {
 struct Fixture {
     _dir: tempfile::TempDir,
     status: PlatformStatus,
+    live: LiveCatalog,
     app: Router,
 }
 
@@ -85,6 +87,23 @@ fn fixture() -> Fixture {
         })
         .to_string(),
     );
+    write(
+        root,
+        "_pages-1/_data/live-prices.json",
+        r#"{"prices":{"lxc:t1g":1.99,"lxc:t512":1},"renderedAt":"2026-12-15T07:00:00.000Z"}"#,
+    );
+    // Free VPS closed: the pages that change, and a data file.
+    let closed = "_pages-1/_status/hosting-open-vps-closed";
+    write(
+        root,
+        &format!("{closed}/en/pricing.html"),
+        &format!("<html lang=\"en\">{SLOT}pricing, free vps out of stock</html>"),
+    );
+    write(
+        root,
+        &format!("{closed}/_data/llms.txt"),
+        "# KmerHosting (free vps closed)",
+    );
     std::os::unix::fs::symlink("_pages-1", root.join("_pages")).unwrap();
     write(root, "favicon.ico", "ico");
     write(root, "brand/logo_transparent_white.png", "png");
@@ -100,13 +119,16 @@ fn fixture() -> Fixture {
     write(root, ".vite/manifest.json", "{}");
 
     let status = PlatformStatus::fixed(PlatformState::default());
+    let live = LiveCatalog::fixed(None);
     let state = Arc::new(AppState {
         site: Site::new(root),
         status: status.clone(),
+        live: live.clone(),
     });
     Fixture {
         _dir: dir,
         status,
+        live,
         app: router(state),
     }
 }
@@ -540,6 +562,7 @@ async fn maintenance_without_a_build_sends_the_plain_page() {
             reason: None,
             expected_end: None,
         }),
+        live: LiveCatalog::fixed(None),
     });
     let app = router(state);
     let (response, body) = get(&app, "/pricing").await;
@@ -556,4 +579,96 @@ async fn compression() {
         .unwrap();
     let (response, _) = send(&f.app, request).await;
     assert_eq!(header(&response, "content-encoding"), "gzip");
+}
+
+fn live_payload(vps_open: bool, t1g: f64) -> serde_json::Value {
+    serde_json::json!({
+        "currency": "USD",
+        "sharedHosting": [{"code": "free-da", "open": true}],
+        "lxc": [{"code": "free", "open": vps_open}, {"code": "t512", "price": 1.0}, {"code": "t1g", "price": t1g}]
+    })
+}
+
+#[tokio::test]
+async fn pages_follow_the_live_availability() {
+    let f = fixture();
+    // Nothing read yet: the base set.
+    let (_, body) = get(&f.app, "/pricing").await;
+    assert!(body.contains(">pricing</html>"));
+
+    f.live.set(live::parse(&live_payload(false, 1.99)));
+    let (response, body) = get(&f.app, "/pricing").await;
+    assert_eq!(response.status(), StatusCode::OK);
+    assert!(body.contains("free vps out of stock"), "{body}");
+    // A page the set does not change, and another language, come from the base set.
+    let (_, body) = get(&f.app, "/fr/pricing").await;
+    assert!(body.contains(">pricing</html>"));
+    let (_, body) = get(&f.app, "/").await;
+    assert!(body.contains("home"));
+    let (_, body) = get(&f.app, "/llms.txt").await;
+    assert_eq!(body, "# KmerHosting (free vps closed)");
+    let (_, body) = get(&f.app, "/sitemap.xml").await;
+    assert_eq!(body, "<urlset></urlset>");
+
+    // Open again.
+    f.live.set(live::parse(&live_payload(true, 1.99)));
+    let (_, body) = get(&f.app, "/pricing").await;
+    assert!(body.contains(">pricing</html>"));
+    let (_, body) = get(&f.app, "/llms.txt").await;
+    assert_eq!(body, "# KmerHosting");
+
+    // A set the build did not write falls back to the base set.
+    f.live.set(live::parse(&serde_json::json!({"currency": "USD", "sharedHosting": [{"code": "free-da", "open": false}]})));
+    let (response, body) = get(&f.app, "/pricing").await;
+    assert_eq!(response.status(), StatusCode::OK);
+    assert!(body.contains(">pricing</html>"));
+}
+
+#[tokio::test]
+async fn live_catalog_endpoint() {
+    let f = fixture();
+    let (response, body) = get(&f.app, "/api/live-catalog").await;
+    assert_eq!(response.status(), StatusCode::OK);
+    assert_eq!(header(&response, "content-type"), "application/json");
+    assert_eq!(
+        header(&response, "cache-control"),
+        "public, max-age=60, stale-while-revalidate=600"
+    );
+    let json: serde_json::Value = serde_json::from_str(&body).unwrap();
+    assert_eq!(
+        json,
+        serde_json::json!({"status": "unavailable", "currency": "USD", "prices": {}})
+    );
+
+    f.live.set(live::parse(&live_payload(false, 1.99)));
+    let (_, body) = get(&f.app, "/api/live-catalog").await;
+    let json: serde_json::Value = serde_json::from_str(&body).unwrap();
+    assert_eq!(json["status"], "ok");
+    assert_eq!(
+        json["prices"],
+        serde_json::json!({"lxc:t1g": 1.99, "lxc:t512": 1.0})
+    );
+    assert_eq!(json["freeHostingOpen"], true);
+    assert_eq!(json["freeVpsOpen"], false);
+    assert_eq!(json["pages"], "hosting-open-vps-closed");
+    assert_eq!(json["pagesCurrent"], true);
+
+    // A price moved since the build.
+    f.live.set(live::parse(&live_payload(true, 2.49)));
+    let (_, body) = get(&f.app, "/api/live-catalog").await;
+    let json: serde_json::Value = serde_json::from_str(&body).unwrap();
+    assert_eq!(json["prices"]["lxc:t1g"], 2.49);
+    assert_eq!(json["pagesCurrent"], false);
+
+    // Also under a language prefix (next.config.mjs rewrites it), and GET only.
+    let (response, _) = get(&f.app, "/fr/api/live-catalog").await;
+    assert_eq!(response.status(), StatusCode::OK);
+    let (response, _) = send(
+        &f.app,
+        Request::post("/api/live-catalog")
+            .body(Body::empty())
+            .unwrap(),
+    )
+    .await;
+    assert_eq!(response.status(), StatusCode::METHOD_NOT_ALLOWED);
 }

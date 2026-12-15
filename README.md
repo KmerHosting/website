@@ -28,7 +28,7 @@ Home, products, pricing, help, legal and partner pages, rendered to full HTML at
 ## Highlights
 
 - **Static first.** About 1,350 prerendered pages, with small SolidJS islands where the page is interactive.
-- **Live prices** from the public dashboard catalog, refreshed every 10 minutes in production.
+- **Live prices** from the public dashboard catalog, read by the Rust server every 10 minutes.
 - **Maintenance switch** from the admin console, answered with a real 503.
 - **Carbon Design System**, all prices in USD.
 - **Checked.** Carbon, catalog, i18n and island audits, typecheck, build, clippy and smoke tests.
@@ -42,7 +42,7 @@ cd ../server && cargo run --release                         # http://0.0.0.0:555
 
 ## Deploy
 
-`deploy/` holds `kmerhosting.com.service`, the render timer and the auto-deploy script.
+`deploy/` holds `kmerhosting.com.service` and the auto-deploy script.
 [DEPLOY-TEST.md](DEPLOY-TEST.md) runs a copy on `website-test.kmerhosting.com`.
 
 ## License

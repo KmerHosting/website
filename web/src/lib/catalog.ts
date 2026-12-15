@@ -6,6 +6,8 @@ export type PricingPlan = {
   description: string
   features: string[]
   previewFeatures?: string[]
+  /** Key of the plan's price in the live catalog (/api/live-catalog), set by lib/live-catalog.ts. */
+  liveKey?: string
 }
 
 export type CatalogStatus = 'available' | 'coming-soon' | 'out-of-stock'

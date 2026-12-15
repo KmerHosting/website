@@ -17,6 +17,9 @@ pub struct Config {
     pub web_dist: PathBuf,
     /// `PLATFORM_STATUS_URL`; `off` never asks (the site is then always open).
     pub platform_status_url: Option<String>,
+    /// `LIVE_CATALOG_URL`, read every 10 minutes; `off` never asks (the pages then keep the
+    /// prices and availability of the build).
+    pub live_catalog_url: Option<String>,
 }
 
 impl Config {
@@ -44,10 +47,16 @@ impl Config {
             Some(url) => Some(url),
             None => Some(DEFAULT_PLATFORM_STATUS_URL.into()),
         };
+        let live_catalog_url = match value("LIVE_CATALOG_URL") {
+            Some(url) if url.eq_ignore_ascii_case("off") => None,
+            Some(url) => Some(url),
+            None => Some(crate::live::DEFAULT_LIVE_CATALOG_URL.into()),
+        };
         Ok(Self {
             addr: SocketAddr::new(host, port),
             web_dist,
             platform_status_url,
+            live_catalog_url,
         })
     }
 }
@@ -65,17 +74,23 @@ mod tests {
             config.platform_status_url.as_deref(),
             Some(DEFAULT_PLATFORM_STATUS_URL)
         );
+        assert_eq!(
+            config.live_catalog_url.as_deref(),
+            Some(crate::live::DEFAULT_LIVE_CATALOG_URL)
+        );
 
         let config = Config::from_lookup(|name| match name {
             "HOST" => Some("127.0.0.1".into()),
             "PORT" => Some("3000".into()),
             "WEB_DIST" => Some("/opt/site/web/dist".into()),
             "PLATFORM_STATUS_URL" => Some("off".into()),
+            "LIVE_CATALOG_URL" => Some("OFF".into()),
             _ => None,
         })
         .unwrap();
         assert_eq!(config.addr.to_string(), "127.0.0.1:3000");
         assert_eq!(config.platform_status_url, None);
+        assert_eq!(config.live_catalog_url, None);
 
         assert!(Config::from_lookup(|name| (name == "PORT").then(|| "x".into())).is_err());
     }

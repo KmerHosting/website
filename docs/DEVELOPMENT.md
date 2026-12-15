@@ -50,7 +50,7 @@ Other pages, one module each in `web/src/pages/`:
 
 Behaviors worth knowing:
 
-- Prices come from a static catalog and are refreshed from the live public dashboard catalog when the pages are rendered (at build, then every 10 minutes in production).
+- Prices come from a static catalog and are refreshed from the live public dashboard catalog: when the pages are rendered, then every 10 minutes by the Rust server.
 - A maintenance switch, controlled from the administrator console, makes the site answer with a real 503 maintenance screen.
 - A language suggestion, from the visitor's country (Cloudflare `CF-IPCountry`), until they pick a language or close it.
 - Referral links (`?ref=CODE&sub=name`) are remembered for 60 days in the `kh_ref` and `kh_ref_sub` cookies.
@@ -93,7 +93,9 @@ Carbon: `@carbon/styles` supplies the CSS, and `web/src/carbon/` holds Solid ver
 Data sources:
 
 - Static catalog: `web/src/lib/catalog.ts` is the base for products and prices.
-- Live catalog: `web/src/lib/live-catalog.ts` fetches the public dashboard catalog (a Supabase Edge Function) when the pages are rendered. Live prices replace static ones only when they are finite, positive and for a known plan; on any failure the static catalog is used unchanged.
+- Live catalog: `web/src/lib/live-catalog.ts` fetches the public dashboard catalog (a Supabase Edge Function) when the pages are rendered. Live prices replace static ones only when they are finite, positive and for a known plan; on any failure the static catalog is used unchanged. The Rust server (`server/src/live.rs`) reads the same catalog every 10 minutes and keeps the last good answer:
+  - Availability: the renderer writes the pages for each combination of Free Hosting and Free VPS open or closed (both open is the base set; the others hold only the files that differ, under `_pages/_status/<set>/`), and the server serves the set that matches the catalog.
+  - Prices: `GET /api/live-catalog` lists every live price by key. Each plan carries its key (`liveKey`), and the pricing islands and the compare page show a price that changed since the build (`web/src/lib/live-prices.ts`, `web/src/behaviors/live-prices.ts`). The structured data and `llms.txt` keep the prices of the build until the next one; `pagesCurrent` in `/api/live-catalog` says whether they are still the live ones.
 - Platform status: the server reads the dashboard platform status (also a Supabase Edge Function) to drive the maintenance screen, keeps the answer 20 seconds and refreshes it in the background. If it cannot be read, the site stays open.
 - In the browser: the application forms, product waitlist, newsletter and promo banner call Supabase Edge Functions at `NEXT_PUBLIC_SUPABASE_URL`, all from `web/src/api.ts`.
 
@@ -112,7 +114,7 @@ cd web && bun install && bun run build && cd ..
 cd server && WEB_DIST=../web/dist cargo run
 ```
 
-The server starts on http://localhost:5555. `WEB_DIST` defaults to `web/dist`, which is right when the server starts from the repository root. For an offline build with the static prices, use `KH_LIVE_CATALOG=0 bun run build`. To render the pages again with fresh live prices without rebuilding the bundle, run `bun run render` (after one `bun run build`); any change to the source needs `bun run build`.
+The server starts on http://localhost:5555. `WEB_DIST` defaults to `web/dist`, which is right when the server starts from the repository root. For an offline build with the static prices, use `KH_LIVE_CATALOG=0 bun run build`. To render the pages again without rebuilding the bundle, run `bun run render` (after one `bun run build`); any change to the source needs `bun run build`.
 
 For a production binary:
 
@@ -131,6 +133,7 @@ All variables are optional; the site runs with defaults. `.env.example` lists th
 | `PORT` | server | Port (default `5555`). |
 | `WEB_DIST` | server, renderer | The build of `web/` (default `web/dist`). |
 | `PLATFORM_STATUS_URL` | server | Overrides the platform status endpoint (local tests of maintenance mode); `off` never asks. |
+| `LIVE_CATALOG_URL` | server | Overrides the live catalog read every 10 minutes; `off` never asks (the pages keep what the build rendered). |
 | `RUST_LOG` | server | Log filter (default `info`). |
 | `NEXT_PUBLIC_SUPABASE_URL` | web build | Base URL of the Supabase project used by the browser for the application forms, product waitlist and promo banner. |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | web build | Public Cloudflare Turnstile site key for the application forms. |
@@ -145,12 +148,12 @@ In `web/`:
 | Command | What it does |
 | --- | --- |
 | `bun run build` | Browser bundle, renderer, then every page in every language (`web/scripts/build.ts`). |
-| `bun run render` | Render the pages again with the current renderer (used every 10 minutes in production for live prices). |
+| `bun run render` | Render the pages again with the current renderer and a fresh read of the live catalog. |
 | `bun run typecheck` | Run `tsc --noEmit`. |
 | `bun run audit:carbon` | Source guardrails for Carbon usage (`web/scripts/audit-carbon.ts`). |
 | `bun run audit:catalog` | Check catalog consistency, for example pricing categories and coming-soon items. |
 | `bun run test:i18n` | Check that public pages have translations for every supported locale. |
-| `bun run test:live-catalog` | Check that live catalog values are applied only when valid. |
+| `bun run test:live-catalog` | Check that live catalog values are applied only when valid, and the live price keys. |
 | `bun run test:islands` | Check that every island is registered for hydration and never loaded in the browser bundle by mistake. |
 | `bun run check:live-catalog` | Fetch the live catalog and check that it parses (needs the network). |
 | `bun run check` | All of the above that run offline, then the build. |
@@ -177,7 +180,6 @@ Workflows in `.github/workflows`, all on `ubuntu-24.04` except the deployment:
 Production runs the Rust server as the systemd service `kmerhosting.com.service` on port 5555, as the Next.js site did. The files are in `deploy/`:
 
 - `deploy/kmerhosting.com-deploy` (installed as `/usr/local/sbin/kmerhosting.com-deploy`) starts `kmerhosting.com-auto-deploy.service`, which runs `deploy/auto-deploy.sh`: it builds the commit checked out in `/opt/kmerhosting.com` into its own release directory under `/var/lib/kmerhosting.com/releases/`, switches `/var/lib/kmerhosting.com/current` to it, restarts the server and writes `/var/lib/kmerhosting.com/deployed-sha` once `/api/health` answers. The running site keeps serving the previous release while a new one builds.
-- `deploy/systemd/kmerhosting.com-render.timer` renders the pages again every 10 minutes with live prices.
 
 `deploy.yml` drives this over SSH, as before. It no longer runs on every published release: switching production from the Next.js site is the owner's call, after which the `release: published` trigger can be added back.
 

@@ -144,7 +144,7 @@ jobs:
 
       - name: Start the server
         run: |
-          PORT=5555 HOST=127.0.0.1 PLATFORM_STATUS_URL=off WEB_DIST=web/dist \
+          PORT=5555 HOST=127.0.0.1 PLATFORM_STATUS_URL=off LIVE_CATALOG_URL=off WEB_DIST=web/dist \
             server/target/debug/kmerhosting-website > server.log 2>&1 &
           for _ in $(seq 1 30); do
             curl -fsS --max-time 1 http://127.0.0.1:5555/api/health >/dev/null && exit 0

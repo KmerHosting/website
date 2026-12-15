@@ -1,6 +1,7 @@
 // Pricing sections of a service page (island): one section per pricing group, with a billing
 // term switcher where the group has terms. Same output as components/catalog-pricing-sections.tsx.
-import { createSignal, For, Show } from 'solid-js'
+import { createSignal, For, onMount, Show } from 'solid-js'
+import { createStore } from 'solid-js/store'
 import { Button, Column, ContentSwitcher, Grid, Layer, Link, Tag } from '@/carbon'
 import { Checkmark, Launch } from '@/carbon/icons'
 import type { PricingGroup } from '@/lib/catalog'
@@ -10,6 +11,7 @@ import type { OrderCopy } from '@/lib/order-i18n'
 import { orderLink } from '@/lib/order-links'
 import { BrevoChatButton } from '@/components/brevo-chat'
 import { PricingCard } from '@/components/pricing-card'
+import { fetchLivePrices, priceChanges } from '@/lib/live-prices'
 
 export type CatalogPricingCopy = { openServicePortal: string; talkSupport: string; billedFor: string; save: string }
 
@@ -120,8 +122,19 @@ function PricingGroupSection(props: { slug: string; group: PricingGroup; first: 
 }
 
 export function CatalogPricingSections(props: CatalogPricingProps) {
+  // Rendered with the prices of the build; a price changed since then is shown once the live
+  // list arrives.
+  const [pricing, setPricing] = createStore(props.pricing)
+  onMount(() => {
+    void fetchLivePrices().then((prices) => {
+      if (!prices) return
+      for (const change of priceChanges(pricing, prices)) {
+        setPricing(change.group, 'plans', change.plan, { price: change.price, priceValue: change.priceValue })
+      }
+    })
+  })
   return (
-    <For each={props.pricing}>
+    <For each={pricing}>
       {(group, index) => <PricingGroupSection slug={props.slug} group={group} first={index() === 0} locale={props.locale} copy={props.copy} order={props.order} />}
     </For>
   )

@@ -20,6 +20,8 @@ Environment=PORT=5555
 Environment=WEB_DIST=/var/lib/kmerhosting.com/current/web/dist
 Environment=RUST_LOG=info
 # Optional: PLATFORM_STATUS_URL=... (default: the dashboard-platform-status Edge Function).
+# Optional: LIVE_CATALOG_URL=... (default: the dashboard-public-catalog Edge Function, read every
+# 10 minutes for live prices and availability).
 EnvironmentFile=-/etc/kmerhosting.com/website.env
 Restart=always
 RestartSec=2

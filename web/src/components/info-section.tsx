@@ -1,8 +1,11 @@
 import { For } from 'solid-js'
 import { Column, Grid, Layer, StructuredListBody, StructuredListCell, StructuredListRow, StructuredListWrapper } from '@/carbon'
 
+/** A name, a description, and optional attributes of the description (compare: live prices). */
+export type InfoRow = [string, string] | [string, string, Record<string, string>]
+
 /** A titled block of name/description rows, shared by the trust, careers and compare pages. */
-export function InfoSection(props: { id: string; title: string; intro?: string; rows: Array<[string, string]>; alt?: boolean }) {
+export function InfoSection(props: { id: string; title: string; intro?: string; rows: Array<InfoRow>; alt?: boolean }) {
   return (
     <section class={props.alt ? 'section products-section' : 'section'} aria-labelledby={props.id}>
       <Grid>
@@ -14,10 +17,10 @@ export function InfoSection(props: { id: string; title: string; intro?: string; 
           <Layer>
             <StructuredListWrapper aria-label={props.title}>
               <StructuredListBody>
-                <For each={props.rows}>{([name, description]) => (
+                <For each={props.rows}>{([name, description, attributes]) => (
                   <StructuredListRow>
                     <StructuredListCell><strong>{name}</strong></StructuredListCell>
-                    <StructuredListCell><p>{description}</p></StructuredListCell>
+                    <StructuredListCell>{attributes ? <p {...attributes}>{description}</p> : <p>{description}</p>}</StructuredListCell>
                   </StructuredListRow>
                 )}</For>
               </StructuredListBody>

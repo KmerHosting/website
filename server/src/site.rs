@@ -1,9 +1,13 @@
 //! The built website (web/dist): static files, and the pages and data files that the Solid build
 //! prerendered in every language (`_pages/<locale>/<path>.html`, `_pages/_data/*`).
 //!
-//! `_pages` is a symlink that the renderer swaps in one rename when it writes a new set (live
-//! prices), so files are read from disk on each request and the parsed language suggestion data
-//! is kept only as long as the symlink points to the same set.
+//! The pages are rendered for each availability of Free Hosting and Free VPS (see `live.rs`): the
+//! base set has both open, and `_pages/_status/<set>/` holds only the files that differ for another
+//! combination. A file of a set is read from there when it has one, else from the base set.
+//!
+//! `_pages` is a symlink that the renderer swaps in one rename when it writes a new build, so
+//! files are read from disk on each request and the parsed language suggestion data is kept only
+//! as long as the symlink points to the same build.
 
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
@@ -52,31 +56,50 @@ impl Site {
         self.root.join("_pages")
     }
 
-    /// The HTML of a page (`/` or `/services/x`, without locale) in a language, if the site has it.
-    pub async fn page(&self, locale: &str, path: &str) -> Option<String> {
-        let relative = page_file(path)?;
-        let file = self.pages().join(locale).join(relative);
-        tokio::fs::read_to_string(file).await.ok()
+    /// A file of a set (`None`: the base set): its own copy when the set has one, else the base.
+    async fn read(&self, set: Option<&str>, relative: &Path) -> Option<Vec<u8>> {
+        if let Some(set) = set
+            && let Ok(bytes) =
+                tokio::fs::read(self.pages().join("_status").join(set).join(relative)).await
+        {
+            return Some(bytes);
+        }
+        tokio::fs::read(self.pages().join(relative)).await.ok()
     }
 
-    pub async fn special(&self, locale: &str, special: Special) -> Option<String> {
-        let file = self.pages().join(locale).join(special.file());
-        match tokio::fs::read_to_string(&file).await {
-            Ok(html) => Some(html),
-            Err(_) if locale != locale::DEFAULT => {
-                tokio::fs::read_to_string(self.pages().join(locale::DEFAULT).join(special.file()))
-                    .await
-                    .ok()
-            }
-            Err(_) => None,
+    async fn read_string(&self, set: Option<&str>, relative: &Path) -> Option<String> {
+        String::from_utf8(self.read(set, relative).await?).ok()
+    }
+
+    /// The HTML of a page (`/` or `/services/x`, without locale) in a language, if the site has it.
+    pub async fn page(&self, set: Option<&str>, locale: &str, path: &str) -> Option<String> {
+        let relative = page_file(path)?;
+        self.read_string(set, &Path::new(locale).join(relative))
+            .await
+    }
+
+    pub async fn special(
+        &self,
+        set: Option<&str>,
+        locale: &str,
+        special: Special,
+    ) -> Option<String> {
+        if let Some(html) = self
+            .read_string(set, &Path::new(locale).join(special.file()))
+            .await
+        {
+            return Some(html);
         }
+        if locale == locale::DEFAULT {
+            return None;
+        }
+        self.read_string(set, &Path::new(locale::DEFAULT).join(special.file()))
+            .await
     }
 
     /// A data file written by the renderer (`sitemap.xml`, `llms.txt`, `catalog-offers.json`...).
-    pub async fn data(&self, name: &str) -> Option<Vec<u8>> {
-        tokio::fs::read(self.pages().join("_data").join(name))
-            .await
-            .ok()
+    pub async fn data(&self, set: Option<&str>, name: &str) -> Option<Vec<u8>> {
+        self.read(set, &Path::new("_data").join(name)).await
     }
 
     pub async fn suggestions(&self) -> Option<Arc<Suggestions>> {
@@ -92,7 +115,7 @@ impl Site {
         {
             return Some(data.clone());
         }
-        let bytes = self.data("language-suggestion.json").await?;
+        let bytes = self.data(None, "language-suggestion.json").await?;
         let data = match serde_json::from_slice::<Suggestions>(&bytes) {
             Ok(data) => Arc::new(data),
             Err(error) => {

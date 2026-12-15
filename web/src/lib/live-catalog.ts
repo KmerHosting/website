@@ -103,6 +103,33 @@ function sharedNameMap(payload: unknown): Map<string, string> {
   return map
 }
 
+/**
+ * Key of a plan's price in the live catalog, as the Rust server lists them in /api/live-catalog
+ * (server/src/live.rs): `shared:<code>`, `shared-name:<plan name>`, `email:<id>`, `lxc:<code>`.
+ */
+export function liveKeyFor(slug: string, planName: string): string | undefined {
+  if (slug === 'reseller-hosting-directadmin') return resellerCodes[planName] ? `shared:${resellerCodes[planName]}` : undefined
+  if (slug === 'email-hosting') return emailIds[planName] ? `email:${emailIds[planName]}` : undefined
+  if (slug === 'lxc-vps-hosting') return lxcCodes[planName] ? `lxc:${lxcCodes[planName]}` : undefined
+  if (sharedSlugs.has(slug)) return `shared-name:${planName}`
+  return undefined
+}
+
+/** Every valid live price by key (the same map the Rust server builds); null for an unusable payload. */
+export function livePriceMap(payload: unknown): Record<string, number> | null {
+  const live = parseLiveCatalog(payload)
+  if (!live) return null
+  const prices: Record<string, number> = {}
+  for (const [code, price] of live.sharedPrices) prices[`shared:${code}`] = price
+  for (const [name, code] of sharedNameMap(payload)) {
+    const price = live.sharedPrices.get(code)
+    if (price !== undefined) prices[`shared-name:${name}`] = price
+  }
+  for (const [id, price] of live.emailPrices) prices[`email:${id}`] = price
+  for (const [code, price] of live.lxcPrices) prices[`lxc:${code}`] = price
+  return Object.fromEntries(Object.entries(prices).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)))
+}
+
 function livePrice(live: LiveCatalog, names: Map<string, string>, slug: string, plan: PricingPlan): number | null {
   let value: number | undefined
   if (slug === 'reseller-hosting-directadmin') value = live.sharedPrices.get(resellerCodes[plan.name] ?? '')
@@ -110,6 +137,39 @@ function livePrice(live: LiveCatalog, names: Map<string, string>, slug: string, 
   else if (slug === 'lxc-vps-hosting') value = live.lxcPrices.get(lxcCodes[plan.name] ?? '')
   else if (sharedSlugs.has(slug)) value = live.sharedPrices.get(names.get(plan.name) ?? '')
   return positive(value)
+}
+
+/** The catalog with the live price key on every plan that has one. */
+export function withLiveKeys(items: CatalogItem[]): CatalogItem[] {
+  return items.map((item) => {
+    if (!item.pricing || !pricedSlugs.has(item.slug)) return item
+    return {
+      ...item,
+      pricing: item.pricing.map((group) => ({
+        ...group,
+        plans: group.plans.map((plan) => {
+          const liveKey = liveKeyFor(item.slug, plan.name)
+          return liveKey ? { ...plan, liveKey } : plan
+        }),
+      })),
+    }
+  })
+}
+
+/**
+ * The payload with Free Hosting and Free VPS set open or closed: the renderer uses it to write one
+ * set of pages for each availability, and the Rust server serves the set that matches the live
+ * catalog. A missing payload becomes one that only carries the two flags.
+ */
+export function withAvailability(payload: unknown, freeOpen: boolean, freeVpsOpen: boolean): unknown {
+  const base: Record<string, unknown> = isRecord(payload) && payload.currency === 'USD' ? payload : { currency: 'USD' }
+  const shared = Array.isArray(base.sharedHosting) ? base.sharedHosting.filter((plan) => !(isRecord(plan) && plan.code === 'free-da')) : []
+  const lxc = Array.isArray(base.lxc) ? base.lxc.filter((plan) => !(isRecord(plan) && plan.code === 'free')) : []
+  return {
+    ...base,
+    sharedHosting: [...shared, { code: 'free-da', open: freeOpen }],
+    lxc: [...lxc, { code: 'free', open: freeVpsOpen }],
+  }
 }
 
 /** Pure: apply a raw live payload to a service list without mutating it. Never throws. */
@@ -147,7 +207,8 @@ export function applyLivePayload(base: CatalogItem[], payload: unknown): Catalog
   }
 }
 
-async function fetchPayload(): Promise<unknown> {
+/** The raw live catalog, or null when it cannot be read. */
+export async function fetchLivePayload(): Promise<unknown> {
   try {
     const response = await fetch(LIVE_CATALOG_URL, {
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
@@ -162,16 +223,17 @@ async function fetchPayload(): Promise<unknown> {
 
 /** Static catalog with live prices and Free Hosting / Free VPS availability. Never throws. */
 export async function getLiveServices(): Promise<CatalogItem[]> {
-  const payload = await fetchPayload()
+  const payload = await fetchLivePayload()
   return payload ? applyLivePayload(services, payload) : services
 }
 
 // Pages render synchronously at build time: scripts/prerender.ts fetches the live catalog once
-// (as Next.js did with fetch revalidate 600) and stores it here before rendering.
-let current: CatalogItem[] = services
+// and stores it here before rendering each set of pages. Every plan carries its live price key,
+// so the islands can follow price changes (lib/live-prices.ts).
+let current: CatalogItem[] = withLiveKeys(services)
 
 export function setLiveServices(items: CatalogItem[]) {
-  current = items
+  current = withLiveKeys(items)
 }
 
 /** The catalog the pages render with: live when the prerender could read it, static otherwise. */

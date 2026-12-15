@@ -5,6 +5,7 @@ pub mod app;
 pub mod config;
 pub mod dates;
 pub mod error;
+pub mod live;
 pub mod locale;
 pub mod platform;
 pub mod site;
@@ -14,22 +15,26 @@ use std::sync::Arc;
 use app::AppState;
 use config::Config;
 use error::Error;
+use live::LiveCatalog;
 use platform::{PlatformState, PlatformStatus};
 use site::Site;
 
 pub fn state(config: &Config) -> Result<Arc<AppState>, Error> {
+    let client = reqwest::Client::builder()
+        .user_agent(concat!("kmerhosting-website/", env!("CARGO_PKG_VERSION")))
+        .build()?;
     let status = match &config.platform_status_url {
-        Some(url) => {
-            let client = reqwest::Client::builder()
-                .user_agent(concat!("kmerhosting-website/", env!("CARGO_PKG_VERSION")))
-                .build()?;
-            PlatformStatus::remote(client, url.clone())
-        }
+        Some(url) => PlatformStatus::remote(client.clone(), url.clone()),
         None => PlatformStatus::fixed(PlatformState::default()),
+    };
+    let live = match &config.live_catalog_url {
+        Some(url) => LiveCatalog::remote(client, url.clone()),
+        None => LiveCatalog::fixed(None),
     };
     Ok(Arc::new(AppState {
         site: Site::new(&config.web_dist),
         status,
+        live,
     }))
 }
 
@@ -39,6 +44,7 @@ pub async fn run() -> Result<(), Error> {
         tracing::warn!(dist = %config.web_dist.display(), "no prerendered pages yet: run `bun run build` in web/");
     }
     let state = state(&config)?;
+    state.live.spawn_refresh();
     let listener = tokio::net::TcpListener::bind(config.addr).await?;
     tracing::info!(addr = %config.addr, dist = %config.web_dist.display(), "kmerhosting.com listening");
     axum::serve(listener, app::router(state))

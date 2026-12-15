@@ -1,5 +1,5 @@
 # Test copy of the website (website-test.kmerhosting.com). See DEPLOY-TEST.md.
-# Separate unit, port and folder: it never touches kmerhosting.com.service or its render timer.
+# Separate unit, port and folder: it never touches kmerhosting.com.service.
 [Unit]
 Description=kmerhosting.com website, test copy (website-test.kmerhosting.com)
 After=network-online.target
