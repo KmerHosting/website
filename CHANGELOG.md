@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.61.6](https://github.com/KmerHosting/website-rust/compare/v1.61.5...v1.61.6) (2026-12-18)
+
+
+### Bug Fixes
+
+* **catalog:** describe the three-share Free VPS request flow ([#24](https://github.com/KmerHosting/website-rust/issues/24)) ([8e6ba44](https://github.com/KmerHosting/website-rust/commit/8e6ba445cc2caaed10a620573cddabe075a43bc0))
+
 ## [1.61.5](https://github.com/KmerHosting/website-rust/compare/v1.61.4...v1.61.5) (2026-12-18)
 
 
