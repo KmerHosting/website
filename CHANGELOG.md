@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.61.2](https://github.com/KmerHosting/website-rust/compare/v1.61.1...v1.61.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* redirect /zh, /zh-CN and /zh-SG to /zh-Hans ([#11](https://github.com/KmerHosting/website-rust/issues/11)) ([627a5d6](https://github.com/KmerHosting/website-rust/commit/627a5d6d0299cde81c670030d8954038e14d9bcb))
+
 ## [1.61.1](https://github.com/KmerHosting/website-rust/compare/v1.61.0...v1.61.1) (2026-12-15)
 
 
