@@ -415,7 +415,7 @@ export const services: CatalogItem[] = [
     audience: 'People launching a small personal website or learning project.',
     externalUrl: 'https://dash.kmerhosting.com/shared-hosting/',
     pricing: [freeHostingPricing],
-    featureGroups: [{ title: 'Included', items: ['50 MB storage', '500 MB monthly traffic', '1 website', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts'] }, { title: 'Good to know', items: ['One Free Hosting service per KmerHosting account', 'No payment, credit card or KmerHosting credit needed', 'Free while you’re active: open the control panel from KmerHosting at least once every 20 days'] }],
+    featureGroups: [{ title: 'Included', items: ['50 MB storage', '500 MB monthly traffic', '1 website', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts'] }, { title: 'Good to know', items: ['One Free Hosting service per KmerHosting account', 'No payment, credit card or KmerHosting credit needed', 'Free while you’re active: open the control panel from KmerHosting at least once every 20 days', 'Upgrade anytime to a paid plan of the same control panel, right from the dashboard, and keep your site'] }],
   },
   {
     slug: 'php-hosting', name: 'PHP Hosting',
