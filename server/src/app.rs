@@ -490,6 +490,12 @@ async fn fill_language_suggestion(state: &AppState, visit: &Visit<'_>, html: &mu
 /// locale as it was written.
 fn configured_redirect(path: &str) -> Option<(StatusCode, String)> {
     let permanent = StatusCode::PERMANENT_REDIRECT;
+    // Simplified Chinese lives under /zh-Hans: send the usual short codes there.
+    let first = path.trim_start_matches('/').split('/').next().unwrap_or_default();
+    if matches!(first.to_ascii_lowercase().as_str(), "zh" | "zh-cn" | "zh-sg") {
+        let rest = &path[1 + first.len()..];
+        return Some((permanent, format!("/zh-Hans{rest}")));
+    }
     if let Some(rest) = locale::strip_prefix(path)
         && rest != "/"
     {
@@ -704,6 +710,13 @@ impl Cookies {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn short_chinese_codes_go_to_zh_hans() {
+        assert_eq!(configured_redirect("/zh").map(|r| r.1), Some("/zh-Hans".into()));
+        assert_eq!(configured_redirect("/zh-CN/services/free-vps").map(|r| r.1), Some("/zh-Hans/services/free-vps".into()));
+        assert_eq!(configured_redirect("/zh-Hans"), None);
+    }
 
     #[test]
     fn redirects_of_next_config() {
