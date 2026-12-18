@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.61.3](https://github.com/KmerHosting/website-rust/compare/v1.61.2...v1.61.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **catalog:** Free VPS can be upgraded; two shares required ([46cab51](https://github.com/KmerHosting/website-rust/commit/46cab51ffc054a12382181b3e1ea616e77d511e5))
+* **catalog:** Free VPS can be upgraded; two shares required ([e661d7f](https://github.com/KmerHosting/website-rust/commit/e661d7fa7b6abf2265aaa6937f875b3384ae0d77)), closes [#14](https://github.com/KmerHosting/website-rust/issues/14)
+
 ## [1.61.2](https://github.com/KmerHosting/website-rust/compare/v1.61.1...v1.61.2) (2026-12-18)
 
 
