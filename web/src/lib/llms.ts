@@ -1,3 +1,4 @@
+import { SUPPORTED_LOCALES } from '@kmerhosting/i18n'
 import type { CatalogItem, PricingPlan } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { faqGroups } from '@/lib/faq-content'
@@ -145,10 +146,16 @@ The hosted MCP server uses user-scoped OAuth and Streamable HTTP and works with 
 
 KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting; this is a target, not an automatic credit guarantee. Service credits apply only when stated in the relevant order or written agreement. Support is not advertised as 24/7.
 
+## VPS Hosting (LXC) and Free VPS
+
+- VPS Hosting (LXC) is deployed and managed at [lxc.kmerhosting.com](https://lxc.kmerhosting.com) with the same KmerHosting account. Each server runs on Host77 (Germany, Europe, recommended) or Host173 (France, Europe); the customer picks the host when ordering. Servers share the public IPv4 of their host, with one TCP port for SSH, the same port number on UDP and extra ports on paid plans. Docs: [VPS Hosting (LXC)](${site}/docs/services/lxc-vps).
+- Free VPS is available on request: one per account, no payment or card. The customer shares the Free VPS link in two different places (groups or social posts), uploads a screenshot of each share, and the KmerHosting team reviews the request before the server is created. It stays free when renewed for free each month, and it can be upgraded to a paid plan while keeping the same server, data and SSH port. Docs: [Free VPS](${site}/docs/services/free-vps).
+- Free Shared Hosting can be upgraded in place to a paid plan of the same panel (DirectAdmin). Docs: [Free Shared Hosting](${site}/docs/services/free-hosting).
+
 ## Infrastructure and providers
 
 - [Infrastructure](${site}/infrastructure)
-- Most KmerHosting services host customer data in Europe; VPS Hosting (LXC) servers are in Frankfurt. Data location can vary by product and provider.
+- Most KmerHosting services host customer data in Europe; VPS Hosting (LXC) runs on two servers in Europe: Host77 (Germany, recommended) and Host173 (France). Data location can vary by product and provider.
 - Domain services use DomainNameAPI, owned by Atak Domain. Atak Domain is the ICANN-accredited registrar (IANA 1601); KmerHosting is not presented as the accredited registrar.
 - Selected backend services use Supabase infrastructure. SOC 2 Type II references belong to Supabase and its audited scope; KmerHosting is not presented as the holder of Supabase's certification.
 - Customers keep their rights over personal data under the [Privacy Policy](${site}/privacy), including access, correction and deletion where applicable.
@@ -196,7 +203,7 @@ The live dashboard and website prices are authoritative if a PDF differs.
 - [Trademark Guidelines](${site}/trademark-guidelines)
 - [Third-party notices](${site}/third-party-notices)`
 
-const languagesNote = `The site is available in 20 languages. English pages have no prefix (for example ${site}/pricing); other languages use a prefix such as ${site}/fr/pricing, and each page lists its language versions with hreflang. Prefer the unprefixed English URLs when citing. Technical terms and product names stay in English in every language.`
+const languagesNote = `The site is available in ${SUPPORTED_LOCALES.length} languages. English pages have no prefix (for example ${site}/pricing); other languages use a prefix such as ${site}/fr/pricing, and each page lists its language versions with hreflang. Prefer the unprefixed English URLs when citing. Technical terms and product names stay in English in every language.`
 
 export function buildLlmsTxt(items: CatalogItem[]) {
   return `${intro(items)}
