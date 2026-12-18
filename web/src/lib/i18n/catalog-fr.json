@@ -14,7 +14,7 @@
 "One Free VPS per KmerHosting account": "Un VPS gratuit par compte KmerHosting",
 "Free while you’re active: renew it for free from the dashboard in the last 7 days of each month": "Gratuit tant que vous êtes actif : renouvelez-le gratuitement depuis le tableau de bord pendant les 7 derniers jours de chaque mois",
 "If it is not renewed, the server stops and is deleted 7 days later": "S’il n’est pas renouvelé, le serveur s’arrête et est supprimé 7 jours plus tard",
-"A Free VPS cannot be upgraded: order a paid VPS Hosting (LXC) plan for more resources": "Un VPS gratuit ne peut pas être mis à niveau : commandez une offre VPS Hosting (LXC) payante pour plus de ressources",
+"Upgrade to a paid VPS Hosting (LXC) plan anytime from the dashboard and keep your server": "Passez à une offre VPS Hosting (LXC) payante à tout moment depuis le tableau de bord et gardez votre serveur",
 "Register and manage domains with DNS controls, transfers and renewals.": "Enregistrez et gérez vos domaines avec le DNS, les transferts et les renouvellements.",
 "Secure your digital identity with straightforward domain registration, DNS management, transfers and renewal support.": "Sécurisez votre identité numérique avec un enregistrement de domaine simple, la gestion DNS, les transferts et l’aide au renouvellement.",
 "Provider-backed domain pricing": "Tarifs des domaines fournis par le registraire",
@@ -484,7 +484,7 @@
 "Private nameservers on Pro, Agency and Unlimited": "Serveurs de noms privés sur Pro, Agency et Unlimited",
 "Weekly JetBackup backups on Launch and Scale; daily on Pro, Agency and Unlimited": "Sauvegardes JetBackup hebdomadaires sur Launch et Scale, quotidiennes sur Pro, Agency et Unlimited",
 "One free first-year .com registration on annual Launch and Scale; .com, .net or .org on annual Pro, Agency and Unlimited": "Un .com offert la première année sur Launch et Scale en annuel ; .com, .net ou .org sur Pro, Agency et Unlimited en annuel",
-"Request-based: share KmerHosting in a group or with a friend, upload a screenshot, and our team creates your VPS after review": "Sur demande : partagez KmerHosting dans un groupe ou avec un ami, envoyez une capture d’écran, et notre équipe crée votre VPS après vérification",
+"Request-based: share KmerHosting in two different groups or social posts, upload a screenshot of each, and our team creates your VPS after review": "Sur demande : partagez KmerHosting dans deux groupes ou publications différents, envoyez une capture d’écran de chacun, et notre équipe crée votre VPS après vérification",
 "Choose your server: host77 (recommended) or host173": "Choisissez votre serveur : host77 (recommandé) ou host173",
 "Choose your server (host77 or host173) when you order": "Choisissez votre serveur (host77 ou host173) à la commande",
 "Shared IPv4 per server with reserved ports and shared IPv6": "IPv4 partagée par serveur avec ports réservés et IPv6 partagée"
