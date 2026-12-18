@@ -1,6 +1,6 @@
 [package]
 name = "kmerhosting-website"
-version = "1.61.3"
+version = "1.61.4"
 edition = "2024"
 publish = false
 description = "kmerhosting.com: the public website of KmerHosting, served by Rust"
