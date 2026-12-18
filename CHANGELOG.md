@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.61.5](https://github.com/KmerHosting/website-rust/compare/v1.61.4...v1.61.5) (2026-12-18)
+
+
+### Bug Fixes
+
+* current VPS hosts, language count and Free VPS flow in llms.txt ([#21](https://github.com/KmerHosting/website-rust/issues/21)) ([c5c5f68](https://github.com/KmerHosting/website-rust/commit/c5c5f689615db718a2ff2fafc376e0de7bc791c4))
+
 ## [1.61.4](https://github.com/KmerHosting/website-rust/compare/v1.61.3...v1.61.4) (2026-12-18)
 
 
