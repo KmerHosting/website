@@ -21,6 +21,31 @@
   backdrop-filter: blur(1.25rem) saturate(1.5);
 }
 
+// Attention pulse: border and glow only, text and buttons stay readable. 1 cycle per second,
+// 5 cycles (WCAG 2.3.1: under 3 flashes per second). Added and removed by the behavior.
+@keyframes kh-lang-blink {
+  0%, 100% {
+    box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 18%), 0 0 0 0 transparent;
+    outline-color: transparent;
+  }
+
+  50% {
+    box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 18%), 0 0 0.75rem 0.25rem var(--cds-focus);
+    outline-color: var(--cds-focus);
+  }
+}
+
+.language-suggestion--attention {
+  outline: 2px solid transparent;
+  animation: kh-lang-blink 1s ease-in-out 5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-suggestion--attention {
+    animation: none;
+  }
+}
+
 .language-suggestion__intro {
   grid-column: 1;
   align-self: center;
