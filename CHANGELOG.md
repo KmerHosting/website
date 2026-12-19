@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.62.0](https://github.com/KmerHosting/website-rust/compare/v1.61.6...v1.62.0) (2026-12-19)
+
+
+### Features
+
+* add Traditional Chinese (zh-Hant) for Taiwan, Hong Kong and Macau ([#27](https://github.com/KmerHosting/website-rust/issues/27)) ([8444e77](https://github.com/KmerHosting/website-rust/commit/8444e775137b07c834796e5d9cf47e328ccd1b90))
+
+
+### Bug Fixes
+
+* blink the language suggestion card for 5 seconds after it appears ([#26](https://github.com/KmerHosting/website-rust/issues/26)) ([4adeb26](https://github.com/KmerHosting/website-rust/commit/4adeb265440e02a4bf39e927d5202c5b6bef145f))
+
 ## [1.61.6](https://github.com/KmerHosting/website-rust/compare/v1.61.5...v1.61.6) (2026-12-18)
 
 
