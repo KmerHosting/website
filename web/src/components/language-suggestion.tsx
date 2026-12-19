@@ -4,7 +4,7 @@
 // puts them together in the <kh-slot data-slot="language-suggestion"> of each page.
 // behaviors/language-suggestion.ts handles the clicks.
 import { For } from 'solid-js'
-import { COMMON_MESSAGES, isRtl, LOCALES, type KmerLocale } from '@kmerhosting/i18n'
+import { COMMON_MESSAGES, isRtl, LOCALES, type KmerLocale } from '@/lib/locales'
 import { IconButton } from '@/carbon'
 import { Close } from '@/carbon/icons'
 import { LanguageFlag } from '@/components/language-flag'

@@ -1,4 +1,4 @@
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { applyOverlay, type Overlay } from './i18n-overlay'
 import referralTranslations from './i18n/referral.json'
 

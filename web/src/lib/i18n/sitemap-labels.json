@@ -69,6 +69,13 @@
     "services": "服务",
     "subtitle": "从一处浏览 KmerHosting 的主要页面、服务和资源。"
   },
+  "zh-Hant": {
+    "eyebrow": "導航",
+    "title": "網站地圖",
+    "main": "主要頁面",
+    "services": "服務",
+    "subtitle": "從一處瀏覽 KmerHosting 的主要頁面、服務和資源。"
+  },
   "ja": {
     "eyebrow": "ナビゲーション",
     "title": "サイトマップ",

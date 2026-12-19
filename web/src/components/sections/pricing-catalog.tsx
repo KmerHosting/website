@@ -1,6 +1,6 @@
 // Server side of the pricing catalog: picks the groups from the live catalog (read once per
 // render), localizes them and resolves order links and demos, then renders the island.
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import type { CatalogItem, PricingCategory } from '@/lib/catalog'
 import { isCatalogUnavailable } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'

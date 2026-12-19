@@ -1,4 +1,4 @@
-import { SUPPORTED_LOCALES, type KmerLocale } from '@kmerhosting/i18n'
+import { SUPPORTED_LOCALES, type KmerLocale } from '@/lib/locales'
 
 // Languages to suggest from the visitor's country (Cloudflare CF-IPCountry). Only a suggestion:
 // the page language still comes from the address, the kh_locale cookie or the browser.
@@ -10,7 +10,7 @@ export const byCountry: Record<string, readonly string[]> = {
   ES: ['es'], MX: ['es'], AR: ['es'], CO: ['es'], CL: ['es'], PE: ['es'], VE: ['es'], EC: ['es'], GT: ['es'], BO: ['es'], DO: ['es'], UY: ['es'], PY: ['es'], CR: ['es'], PA: ['es'], SV: ['es'], HN: ['es'], NI: ['es'], CU: ['es'], GQ: ['es'],
   PT: ['pt'], BR: ['pt'], AO: ['pt'], MZ: ['pt'], CV: ['pt'],
   DE: ['de'], AT: ['de'], LI: ['de'],
-  CN: ['zh-Hans'], SG: ['zh-Hans'],
+  CN: ['zh-Hans'], SG: ['zh-Hans'], TW: ['zh-Hant'], HK: ['zh-Hant'], MO: ['zh-Hant'],
   SA: ['ar'], AE: ['ar'], EG: ['ar'], MA: ['ar', 'fr'], DZ: ['ar', 'fr'], TN: ['ar', 'fr'], QA: ['ar'], KW: ['ar'], JO: ['ar'], LB: ['ar', 'fr'], IQ: ['ar'], OM: ['ar'], BH: ['ar'], LY: ['ar'], SD: ['ar'], YE: ['ar'], SY: ['ar'],
   ID: ['id'], JP: ['ja'], RU: ['ru'], BY: ['ru'], KZ: ['ru'], KG: ['ru'], IT: ['it'], SM: ['it'], KR: ['ko'], TR: ['tr'], VN: ['vi'], NL: ['nl'], SR: ['nl'], PL: ['pl'],
 }
@@ -32,6 +32,7 @@ const intro: Record<string, string> & { en: string } = {
   pt: 'Este site também está disponível em:',
   de: 'Diese Website gibt es auch auf:',
   'zh-Hans': '本网站还提供以下语言版本：',
+  'zh-Hant': '本網站還提供以下語言版本：',
   ar: 'هذا الموقع متاح أيضًا بهذه اللغات:',
   hi: 'यह साइट इन भाषाओं में भी उपलब्ध है:',
   bn: 'এই সাইটটি এই ভাষাগুলিতেও পাওয়া যায়:',

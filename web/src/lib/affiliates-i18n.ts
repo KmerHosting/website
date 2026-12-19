@@ -1,6 +1,6 @@
 import { applyOverlay } from '@/lib/i18n-overlay'
 import { pageOverlay } from '@/lib/page-overlay'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 
 // kmerhosting.com/affiliates and /affiliates/apply: the Affiliate program for promoters
 // (bloggers, YouTubers, communities, comparison sites). Customer referrals live in

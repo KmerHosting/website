@@ -1,6 +1,6 @@
 // Server-side wrappers of the islands used by several pages: each one resolves the copy for the
 // page's language and renders the island with it. Only the server imports this file.
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { island } from '@/island'
 import { DomainSearch } from '@/components/domain-search'
 import { StackRails } from '@/components/stack-rails'

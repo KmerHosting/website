@@ -50,7 +50,7 @@ Status: **ported** (same behaviour), **partial** (same purpose, a documented dif
 | Feature | Rust / Solid location | Status | Notes |
 | --- | --- | --- | --- |
 | Locale prefix `/<locale>/...` rewritten to the page (case-insensitive, as Next.js matched it) | `server/src/locale.rs` `strip_prefix`, `app.rs` `route` | ported | `/FR/pricing` shows the page in the browser's language, as before. |
-| Locale of unprefixed URLs: `kh_locale` cookie, then `Accept-Language`, then English | `locale.rs` `resolve` (port of `resolveLocale`/`normalizeLocale` of `@kmerhosting/i18n` 0.4.0) | ported | Same quirks: quality values ignored, `zh`/`zh-CN`/`zh-SG` -> `zh-Hans`. |
+| Locale of unprefixed URLs: `kh_locale` cookie, then `Accept-Language`, then English | `locale.rs` `resolve` (port of `resolveLocale`/`normalizeLocale` of `@kmerhosting/i18n` 0.4.0) | ported | Same quirks: quality values ignored, `zh`/`zh-CN`/`zh-SG`/`zh-Hans` -> `zh-Hans`; `zh-TW`/`zh-HK`/`zh-MO`/`zh-Hant` (and `zh-Hant-*`) -> `zh-Hant` (Traditional Chinese, added in #7; the language list lives in `web/src/lib/locales.ts` because `@kmerhosting/i18n` is archived at 0.4.0). |
 | `/` redirected (307) to the browser's language when no `kh_locale` and `Accept-Language` not English | `app.rs` `proxy_redirect` | ported | Location `/fr?…` (Next.js normalised `/${locale}/` to `/fr`; same here). |
 | Trailing slash removed (308) | `app.rs` `handle` | ported | |
 | Redirects of `next.config.mjs` (docs, roadmap, login, products, cart, checkout, old service slugs) | `app.rs` `configured_redirect` | ported | Case-insensitive, query kept, locale kept as written. |

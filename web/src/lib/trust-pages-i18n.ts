@@ -1,6 +1,6 @@
 import { applyOverlay } from '@/lib/i18n-overlay'
 import { pageOverlay } from '@/lib/page-overlay'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 
 // kmerhosting.com/security, /careers, /compare and the product updates on /changelog.
 // English and French are written; other locales use English, like the Partners page.

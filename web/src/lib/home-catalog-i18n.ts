@@ -1,4 +1,4 @@
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { translateCatalogText } from '@/lib/catalog-i18n'
 
 const descriptions: Partial<Record<KmerLocale, Record<string, string>>> = {
@@ -76,6 +76,20 @@ const descriptions: Partial<Record<KmerLocale, Record<string, string>>> = {
     'nodejs-hosting': 'cPanel Node.js 托管，支持 npm、CloudLinux Node.js Selector、SSH、Git 和明确的应用数量限制。',
     'python-hosting': 'cPanel Python 托管，支持 Python CLI、pip、CloudLinux Python Selector、SSH 和 Git。',
     'laravel-hosting': 'cPanel Laravel 托管，预装 Laravel，支持 Composer CLI、PHP 选择、SSH、Git 和 cron。',
+  }, 'zh-Hant': {
+    'free-vps': "一臺免費的 LXC VPS，帶 root 許可權、1 vCPU、256 MB RAM 和 3 GB 磁碟。",
+    'domain-registration': '註冊並管理域名，支援 DNS、轉移和續費。',
+    'email-hosting': '專業郵箱，支援 Roundcube、IMAP/SMTP、過濾和備份。',
+    'lxc-vps-hosting': '基於 AMD EPYC 的 VPS Hosting (LXC)，配備 DDR4 RAM、root 許可權、snapshot 和 NVMe SSD 儲存。',
+    'kvm-vps-hosting': '完全隔離、資源獨享的 KVM 虛擬機器目前缺貨。',
+    'shared-hosting-directadmin': 'DirectAdmin 託管，提供 NVMe、LiteSpeed、免費 SSL、備份和開發執行環境。',
+    'shared-hosting-cpanel': 'cPanel 託管，提供 NVMe、LiteSpeed、免費 SSL、備份和開發執行環境。',
+    'free-hosting': '保持活躍即可免費使用的共享託管，使用 DirectAdmin，並提供 50 MB 初始配額。',
+    'php-hosting': 'PHP 託管，可選 DirectAdmin 或 cPanel，支援 PHP 版本選擇、資料庫和應用工具。',
+    'wordpress-hosting': 'WordPress 託管，支援預安裝、安裝工具以及 DirectAdmin 或 cPanel。',
+    'nodejs-hosting': 'cPanel Node.js 託管，支援 npm、CloudLinux Node.js Selector、SSH、Git 和明確的應用數量限制。',
+    'python-hosting': 'cPanel Python 託管，支援 Python CLI、pip、CloudLinux Python Selector、SSH 和 Git。',
+    'laravel-hosting': 'cPanel Laravel 託管，預裝 Laravel，支援 Composer CLI、PHP 選擇、SSH、Git 和 cron。',
   },
   ar: {
     'free-vps': "VPS LXC مجاني مع صلاحية root و1 vCPU و256 MB RAM وقرص بسعة 3 GB.",

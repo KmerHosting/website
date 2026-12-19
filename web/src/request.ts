@@ -1,4 +1,4 @@
-import { normalizeLocale, type KmerLocale } from '@kmerhosting/i18n'
+import { normalizeLocale, type KmerLocale } from '@/lib/locales'
 
 // What a Next.js page read from the request headers (x-kh-locale, x-kh-pathname set by proxy.ts).
 // Pages are rendered one at a time and synchronously, so the renderer sets it before each page

@@ -1,4 +1,4 @@
-import { normalizeLocale, SUPPORTED_LOCALES } from '@kmerhosting/i18n'
+import { normalizeLocale, SUPPORTED_LOCALES } from '@/lib/locales'
 import type { Metadata } from '@/seo/metadata'
 import { request } from '@/request'
 
@@ -12,7 +12,7 @@ const localeSet = new Set<string>(SUPPORTED_LOCALES)
 
 // Open Graph wants language_TERRITORY. Each site locale maps to the territory its copy is written for.
 const ogLocales: Record<string, string> = {
-  en: 'en_US', fr: 'fr_FR', es: 'es_ES', pt: 'pt_PT', de: 'de_DE', 'zh-Hans': 'zh_CN', ar: 'ar_AR', hi: 'hi_IN',
+  en: 'en_US', fr: 'fr_FR', es: 'es_ES', pt: 'pt_PT', de: 'de_DE', 'zh-Hans': 'zh_CN', 'zh-Hant': 'zh_TW', ar: 'ar_AR', hi: 'hi_IN',
   bn: 'bn_IN', id: 'id_ID', ja: 'ja_JP', ru: 'ru_RU', it: 'it_IT', ko: 'ko_KR', tr: 'tr_TR', vi: 'vi_VN',
   ur: 'ur_PK', nl: 'nl_NL', pl: 'pl_PL', fa: 'fa_IR',
   ta: 'ta_IN', te: 'te_IN', mr: 'mr_IN', gu: 'gu_IN', pa: 'pa_IN',

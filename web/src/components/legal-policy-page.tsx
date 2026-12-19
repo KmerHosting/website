@@ -7,7 +7,7 @@ import {
   Grid,
   Link,
 } from '@/carbon'
-import { COMMON_MESSAGES } from '@kmerhosting/i18n'
+import { COMMON_MESSAGES } from '@/lib/locales'
 import { legalUiCopy } from '@/lib/public-pages-i18n'
 import legalFrench from '@/lib/i18n/legal-fr.json'
 import { legalByLocale } from '@/lib/i18n/legal'

@@ -1,4 +1,4 @@
-import { SUPPORTED_LOCALES } from '@kmerhosting/i18n'
+import { SUPPORTED_LOCALES } from '@/lib/locales'
 import type { CatalogItem, PricingPlan } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { faqGroups } from '@/lib/faq-content'

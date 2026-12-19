@@ -2,7 +2,7 @@
 // and panel demos are resolved on the server (sections/pricing-catalog.tsx) and passed in.
 import { createSignal, For, onMount, Show } from 'solid-js'
 import { createStore } from 'solid-js/store'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { Button, Column, ContentSwitcher, Grid, Layer, Link, Tag } from '@/carbon'
 import { Checkmark, Help, View } from '@/carbon/icons'
 import type { CatalogStatus, PricingCategory, PricingGroup } from '@/lib/catalog'
@@ -53,7 +53,7 @@ export function pricingHref(href: string, locale: KmerLocale) {
 }
 
 const monthly: Partial<Record<KmerLocale, string>> = {
-  fr: '/mois', es: '/mes', pt: '/mês', de: '/Monat', 'zh-Hans': '/月', ar: '/شهر', hi: '/माह', pa: '/ਮਹੀਨਾ', gu: '/મહિને', mr: '/महिना', te: '/నెల', ta: '/மாதம்', bn: '/মাস', id: '/bulan', ja: '/月', ru: '/мес.', it: '/mese', ko: '/월', tr: '/ay', vi: '/tháng', ur: '/ماہ', nl: '/maand', pl: '/mies.', fa: '/ماه',
+  fr: '/mois', es: '/mes', pt: '/mês', de: '/Monat', 'zh-Hans': '/月', 'zh-Hant': '/月', ar: '/شهر', hi: '/माह', pa: '/ਮਹੀਨਾ', gu: '/મહિને', mr: '/महिना', te: '/నెల', ta: '/மாதம்', bn: '/মাস', id: '/bulan', ja: '/月', ru: '/мес.', it: '/mese', ko: '/월', tr: '/ay', vi: '/tháng', ur: '/ماہ', nl: '/maand', pl: '/mies.', fa: '/ماه',
 }
 
 export function localizedCadence(cadence: string, locale: KmerLocale) {

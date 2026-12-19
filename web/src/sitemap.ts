@@ -1,7 +1,7 @@
 // Entries of /sitemap.xml (app/sitemap.ts of the Next.js site): every page in every language,
 // with its language versions. scripts/prerender.ts dates each entry with the last commit that
 // touched its source files and writes the XML.
-import { SUPPORTED_LOCALES } from '@kmerhosting/i18n'
+import { SUPPORTED_LOCALES } from '@/lib/locales'
 import { services } from '@/lib/catalog'
 import { canonicalLandingFor, serviceLandings } from '@/lib/service-landing'
 import { getCatalogStatus } from '@/lib/catalog-availability'

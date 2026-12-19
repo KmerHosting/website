@@ -1,5 +1,5 @@
 // Public pages localization checks (copy of the Next.js scripts/test-public-pages-i18n.ts).
-import { SUPPORTED_LOCALES } from '@kmerhosting/i18n'
+import { SUPPORTED_LOCALES } from '../src/lib/locales'
 import { publicPagesCopy, roadmapAriaCopy, supportRows } from '../src/lib/public-pages-i18n'
 
 function expect(condition: unknown, message: string): asserts condition {

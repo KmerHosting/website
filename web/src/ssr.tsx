@@ -1,7 +1,7 @@
 // Server entry, used at build time by scripts/prerender.ts: renders one page of the site, in one
 // language, to a complete HTML document.
 import { generateHydrationScript, NoHydration, renderToString } from 'solid-js/web'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { Body, bodyAttributes, htmlAttributes, rootMetadata } from '@/document'
 import { resetIslands } from '@/island'
 import { resolvePage } from '@/routes'

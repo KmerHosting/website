@@ -1,5 +1,5 @@
 import { For, type JSX } from 'solid-js'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid } from '@/carbon'
 import { homeCopy, type HomeCopy } from '@/lib/home-i18n'
 

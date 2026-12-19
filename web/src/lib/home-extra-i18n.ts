@@ -1,4 +1,4 @@
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 
 export type HomeExtraCopy = {
   needHelp: string
@@ -83,6 +83,17 @@ const copies: Record<KmerLocale, HomeExtraCopy> = {
       { question: '在哪里管理我的服务和续费？', answer: '在 KmerHosting 控制面板中：订单、账户余额、发票、续费、自动续费和 API 密钥都集中在一处。您可以从这里打开 cPanel 或 DirectAdmin、VPS Hosting (LXC)、邮箱以及域名设置。' },
     ],
     readyTitle: '准备开始了吗？', readyText: '选择一项服务，或立即创建账户，准备好后随时下单。', chooseService: '选择服务', register: '注册',
+  }, 'zh-Hant': {
+    needHelp: '需要幫助？', commonQuestions: '常見問題。', faqIntro: '不知道該選哪項服務？我們可以協助選擇、遷移和配置。',
+    faq: [
+      { question: '我可以用 KmerHosting 做什麼？', answer: '在共享主機（DirectAdmin 或 cPanel）上託管網站和應用，用 LXC VPS 執行自己的 Linux 伺服器，註冊域名，建立專業郵箱，並透過經銷商主機開展自己的主機業務。所有服務都在一個 KmerHosting 賬戶中訂購和管理。' },
+      { question: '我應該選擇哪種服務？', answer: '大多數網站適合共享主機：根據技術棧選擇 WordPress、PHP、Node.js、Python 或 Laravel 主機。需要 root 許可權和完全控制時選擇 LXC VPS，需要自有域名郵箱時選擇郵件託管，想為自己的客戶提供主機時選擇經銷商主機。' },
+      { question: '如何支付服務費用？', answer: '價格以美元計。您可以透過銀行卡（Visa、Mastercard）、PayPal 或 Mobile Money 為 KmerHosting 賬戶充值，最低 5 美元。訂單和續費從餘額中支付，每筆付款都會在控制面板中生成發票和收據。' },
+      { question: '是否有免費域名或長期付費折扣？', answer: '共享主機的付費年付方案包含一個首年免費域名，可在下單時或之後在控制面板中領取。共享主機沒有長期付費折扣：按 1、3、6 或 12 個月付款，每月價格都相同。分銷主機則提供折扣：3 個月 5%，6 個月 10%，12 個月 15%。' },
+      { question: '可以退款嗎？', answer: '新的共享主機訂閱享有 30 天退款保證，具體條件見退款政策。如果某項服務付款失敗，金額會直接退回您的賬戶餘額。' },
+      { question: '在哪裡管理我的服務和續費？', answer: '在 KmerHosting 控制面板中：訂單、賬戶餘額、發票、續費、自動續費和 API 金鑰都集中在一處。您可以從這裡開啟 cPanel 或 DirectAdmin、VPS Hosting (LXC)、郵箱以及域名設定。' },
+    ],
+    readyTitle: '準備開始了嗎？', readyText: '選擇一項服務，或立即建立賬戶，準備好後隨時下單。', chooseService: '選擇服務', register: '註冊',
   },
   ar: {
     needHelp: 'هل تحتاج إلى مساعدة؟', commonQuestions: 'أسئلة شائعة.', faqIntro: 'هل تحتاج إلى مساعدة في اختيار خدمة؟ يمكننا مساعدتك في الاختيار والترحيل والإعداد.',

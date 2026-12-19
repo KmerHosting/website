@@ -3,7 +3,7 @@
 import { pageOverlay } from '@/lib/page-overlay'
 import { Accordion, AccordionItem, Column, Grid, Link, Theme } from '@/carbon'
 import { LogoGithub, LogoLinkedin, LogoSlack, LogoX, LogoYoutube } from '@/carbon/icons'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { For } from 'solid-js'
 import { catalogStatusLabel, services as serviceCatalog } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'

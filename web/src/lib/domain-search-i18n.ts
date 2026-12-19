@@ -1,4 +1,4 @@
-import { normalizeLocale } from '@kmerhosting/i18n'
+import { normalizeLocale } from '@/lib/locales'
 import { applyOverlay, type Overlay } from './i18n-overlay'
 import domainSearchTranslations from './i18n/domain-search.json'
 

@@ -1,7 +1,7 @@
 // The language suggestion card is printed by the Rust server (it depends on the visitor's
 // country). Choosing a language or closing the card hides it for good, with the same cookies as
 // components/language-suggestion.tsx of the Next.js site.
-import { localeCookie, normalizeLocale } from '@kmerhosting/i18n'
+import { localeCookie, normalizeLocale } from '@/lib/locales'
 
 const LANGUAGE_HINT_COOKIE = 'kh_lang_hint'
 

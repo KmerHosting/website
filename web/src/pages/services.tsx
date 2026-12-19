@@ -1,6 +1,6 @@
 import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
 import { liveServices } from '@/lib/live-catalog'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'

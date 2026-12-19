@@ -1,6 +1,6 @@
 // A dotted world map with a numbered marker per region, and the same regions listed underneath.
 // Static: hovering a place lights its marker through behaviors/datacenter-map.ts.
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { For } from 'solid-js'
 import { Column, Grid, Tile } from '@/carbon'
 import { homeCopy, type HomeCopy } from '@/lib/home-i18n'

@@ -51,6 +51,19 @@
     "cancel": "取消",
     "close": "关闭"
   },
+  "zh-Hant": {
+    "button.pricing": "下載價格表 (PDF)",
+    "button.partners": "下載合作伙伴計劃指南 (PDF)",
+    "button.guide": "下載使用者指南 (PDF)",
+    "name.pricing": "2026 價格表",
+    "name.partners": "合作伙伴計劃指南",
+    "name.guide": "使用者指南",
+    "chooseLanguage": "選擇語言",
+    "pages": "{count} 頁",
+    "megabytes": "{size} MB",
+    "cancel": "取消",
+    "close": "關閉"
+  },
   "ar": {
     "button.pricing": "تنزيل قائمة الأسعار (PDF)",
     "button.partners": "تنزيل دليل برنامج الشركاء (PDF)",
