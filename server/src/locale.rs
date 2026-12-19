@@ -2,8 +2,8 @@
 //! `@kmerhosting/i18n` (v0.4.0), and of the locale prefix rules of proxy.ts and next.config.mjs.
 
 pub const SUPPORTED: [&str; 26] = [
-    "en", "fr", "es", "pt", "de", "zh-Hans", "zh-Hant", "ar", "hi", "bn", "id", "ja", "ru", "it", "ko", "tr",
-    "vi", "ur", "nl", "pl", "fa", "ta", "te", "mr", "gu", "pa",
+    "en", "fr", "es", "pt", "de", "zh-Hans", "zh-Hant", "ar", "hi", "bn", "id", "ja", "ru", "it",
+    "ko", "tr", "vi", "ur", "nl", "pl", "fa", "ta", "te", "mr", "gu", "pa",
 ];
 
 pub const DEFAULT: &str = "en";
