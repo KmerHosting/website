@@ -14,9 +14,30 @@ function remember() {
   document.cookie = `${LANGUAGE_HINT_COOKIE}=dismissed; Path=/; Max-Age=15552000; SameSite=Lax; Secure${domain ? `; Domain=${domain}` : ''}`
 }
 
+const ATTENTION_CLASS = 'language-suggestion--attention'
+
+// Pulse the card border and glow for 5 seconds (5 cycles of 1 s, see language-suggestion.scss),
+// then leave it still. Hover, focus or click stops it at once. No pulse with reduced motion.
+function startAttention(card: HTMLElement) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  const stop = () => {
+    card.classList.remove(ATTENTION_CLASS)
+    card.removeEventListener('animationend', stop)
+    card.removeEventListener('pointerenter', stop)
+    card.removeEventListener('focusin', stop)
+    card.removeEventListener('pointerdown', stop)
+  }
+  card.addEventListener('animationend', stop)
+  card.addEventListener('pointerenter', stop)
+  card.addEventListener('focusin', stop)
+  card.addEventListener('pointerdown', stop)
+  requestAnimationFrame(() => card.classList.add(ATTENTION_CLASS))
+}
+
 export function installLanguageSuggestion() {
   const card = document.querySelector<HTMLElement>('.language-suggestion')
   if (!card) return
+  startAttention(card)
   card.addEventListener('click', (event) => {
     const target = event.target instanceof Element ? event.target : null
     const option = target?.closest<HTMLAnchorElement>('.language-suggestion__option')
