@@ -4,6 +4,7 @@ import l_es from './es.json'
 import l_pt from './pt.json'
 import l_de from './de.json'
 import l_zh_Hans from './zh-Hans.json'
+import l_zh_Hant from './zh-Hant.json'
 import l_ar from './ar.json'
 import l_hi from './hi.json'
 import l_bn from './bn.json'
@@ -29,6 +30,7 @@ export const legalByLocale: Record<string, Record<string, unknown>> = {
   'pt': l_pt,
   'de': l_de,
   'zh-Hans': l_zh_Hans,
+  'zh-Hant': l_zh_Hant,
   'ar': l_ar,
   'hi': l_hi,
   'bn': l_bn,

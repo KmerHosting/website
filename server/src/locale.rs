@@ -1,8 +1,8 @@
 //! Languages of the site: a port of `normalizeLocale` and `resolveLocale` from
 //! `@kmerhosting/i18n` (v0.4.0), and of the locale prefix rules of proxy.ts and next.config.mjs.
 
-pub const SUPPORTED: [&str; 25] = [
-    "en", "fr", "es", "pt", "de", "zh-Hans", "ar", "hi", "bn", "id", "ja", "ru", "it", "ko", "tr",
+pub const SUPPORTED: [&str; 26] = [
+    "en", "fr", "es", "pt", "de", "zh-Hans", "zh-Hant", "ar", "hi", "bn", "id", "ja", "ru", "it", "ko", "tr",
     "vi", "ur", "nl", "pl", "fa", "ta", "te", "mr", "gu", "pa",
 ];
 
@@ -20,7 +20,16 @@ pub fn normalize(value: &str) -> Option<&'static str> {
         return Some(locale);
     }
     let lower = raw.to_lowercase();
-    if matches!(lower.as_str(), "zh" | "zh-cn" | "zh-sg") {
+    if matches!(lower.as_str(), "zh-tw" | "zh-hk" | "zh-mo" | "zh-hant")
+        || lower.starts_with("zh-hant-")
+        || lower.starts_with("zh_hant")
+    {
+        return Some("zh-Hant");
+    }
+    if matches!(lower.as_str(), "zh" | "zh-cn" | "zh-sg" | "zh-hans")
+        || lower.starts_with("zh-hans-")
+        || lower.starts_with("zh_hans")
+    {
         return Some("zh-Hans");
     }
     let language = lower.split(['-', '_']).next().unwrap_or_default();
@@ -98,8 +107,16 @@ mod tests {
         assert_eq!(normalize("zh-CN"), Some("zh-Hans"));
         assert_eq!(normalize("zh"), Some("zh-Hans"));
         assert_eq!(normalize("zh-Hans"), Some("zh-Hans"));
-        assert_eq!(normalize("zh-hans"), None);
-        assert_eq!(normalize("ZH-TW"), None);
+        assert_eq!(normalize("zh-hans"), Some("zh-Hans"));
+        assert_eq!(normalize("zh-Hans-CN"), Some("zh-Hans"));
+        assert_eq!(normalize("zh-TW"), Some("zh-Hant"));
+        assert_eq!(normalize("zh-HK"), Some("zh-Hant"));
+        assert_eq!(normalize("zh-MO"), Some("zh-Hant"));
+        assert_eq!(normalize("ZH-TW"), Some("zh-Hant"));
+        assert_eq!(normalize("zh-Hant"), Some("zh-Hant"));
+        assert_eq!(normalize("zh-Hant-HK"), Some("zh-Hant"));
+        assert_eq!(normalize("zh_Hant_TW"), Some("zh-Hant"));
+        assert_eq!(normalize("zh-SG"), Some("zh-Hans"));
         assert_eq!(normalize("*"), None);
         assert_eq!(normalize(""), None);
         assert_eq!(normalize("xx"), None);
@@ -115,6 +132,14 @@ mod tests {
     }
 
     #[test]
+    fn resolves_chinese_variants_from_accept_language() {
+        assert_eq!(resolve(None, Some("zh-TW,zh;q=0.9,en;q=0.8")), "zh-Hant");
+        assert_eq!(resolve(None, Some("zh-HK")), "zh-Hant");
+        assert_eq!(resolve(None, Some("zh-CN,zh;q=0.9")), "zh-Hans");
+        assert_eq!(resolve(Some("zh-Hant"), Some("fr")), "zh-Hant");
+    }
+
+    #[test]
     fn locale_prefixes() {
         assert_eq!(exact_prefix("/fr/pricing"), Some("fr"));
         assert_eq!(exact_prefix("/fr"), Some("fr"));
@@ -123,6 +148,8 @@ mod tests {
         assert_eq!(exact_prefix("/"), None);
         assert_eq!(strip_prefix("/FR/pricing"), Some("/pricing"));
         assert_eq!(strip_prefix("/zh-hans"), Some("/"));
+        assert_eq!(strip_prefix("/zh-hant/pricing"), Some("/pricing"));
+        assert_eq!(exact_prefix("/zh-Hant/pricing"), Some("zh-Hant"));
         assert_eq!(strip_prefix("/fr/"), Some("/"));
         assert_eq!(strip_prefix("/pricing"), None);
         assert_eq!(bare_path("/fr/services/x"), "/services/x");

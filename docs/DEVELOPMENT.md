@@ -58,7 +58,7 @@ Behaviors worth knowing:
 
 ## Internationalization
 
-Supported locales (25): `en`, `fr`, `es`, `pt`, `de`, `zh-Hans`, `ar`, `hi`, `bn`, `id`, `ja`, `ru`, `it`, `ko`, `tr`, `vi`, `ur`, `nl`, `pl`, `fa`, `ta`, `te`, `mr`, `gu`, `pa`. Arabic (`ar`), Persian (`fa`) and Urdu (`ur`) are right-to-left; pages in these languages carry `dir="rtl"`.
+Supported locales (26): `en`, `fr`, `es`, `pt`, `de`, `zh-Hans`, `zh-Hant`, `ar`, `hi`, `bn`, `id`, `ja`, `ru`, `it`, `ko`, `tr`, `vi`, `ur`, `nl`, `pl`, `fa`, `ta`, `te`, `mr`, `gu`, `pa`. Arabic (`ar`), Persian (`fa`) and Urdu (`ur`) are right-to-left; pages in these languages carry `dir="rtl"`.
 
 Locale resolution (`server/src/locale.rs`, a port of `proxy.ts`): a locale prefix in the URL (`/fr/pricing`), otherwise the `kh_locale` cookie, then the browser `Accept-Language`, falling back to English. Unprefixed URLs show the page in that language; a visitor whose browser asks for another language is sent from `/` to that language's home page, while requests without `Accept-Language` (search engine crawlers) stay on the English home page, the canonical and `x-default` address. The locale list, `normalizeLocale` and `isRtl` come from the shared `@kmerhosting/i18n` package (tagged release of the KmerHosting/i18n repo, see `web/package.json`); the server has a Rust copy of `normalizeLocale` and `resolveLocale`, tested against the same cases.
 

@@ -1,4 +1,4 @@
-import { normalizeLocale, type KmerLocale } from '@kmerhosting/i18n'
+import { normalizeLocale, type KmerLocale } from '@/lib/locales'
 
 /** Path without its locale prefix ("/fr/pricing" → "/pricing"). */
 export function stripLocale(pathname: string) {

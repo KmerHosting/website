@@ -1,6 +1,6 @@
 // Home page body above the payment and trust strips (components/sections/cloud-landing*.tsx).
 import { For, Show } from 'solid-js'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { Button, Column, Grid, Link, Tag, Tile } from '@/carbon'
 import { Catalog, Certificate, DataBase, Email, ServerProxy, Terminal, Wikis } from '@/carbon/icons'
 import type { IconComponent } from '@/carbon/icon'

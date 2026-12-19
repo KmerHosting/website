@@ -1,4 +1,4 @@
-import { LOCALES, normalizeLocale } from '@kmerhosting/i18n'
+import { LOCALES, normalizeLocale } from '@/lib/locales'
 type HelpCopy={question:string; intro:string; topics:string; resources:string; resourcesIntro:string}
 const rows:Record<keyof HelpCopy,string[]>={
  question:['What do you need to do?','Que voulez-vous faire ?','¿Qué necesitas hacer?','O que precisa de fazer?','Was möchten Sie tun?','您需要做什么？','ماذا تريد أن تفعل؟','आपको क्या करना है?','আপনি কী করতে চান?','Apa yang ingin Anda lakukan?','何をしますか？','Что вы хотите сделать?','Cosa vuoi fare?','무엇을 하시겠어요?','Ne yapmak istiyorsunuz?','Bạn cần làm gì?','آپ کیا کرنا چاہتے ہیں؟','Wat wilt u doen?','Co chcesz zrobić?','چه کاری می‌خواهید انجام دهید؟'],

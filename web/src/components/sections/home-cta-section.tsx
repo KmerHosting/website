@@ -1,4 +1,4 @@
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { Button, Column, Grid } from '@/carbon'
 import { Catalog, UserFollow } from '@/carbon/icons'
 import type { HomeExtraCopy } from '@/lib/home-extra-i18n'

@@ -498,6 +498,13 @@ fn configured_redirect(path: &str) -> Option<(StatusCode, String)> {
         .unwrap_or_default();
     if matches!(
         first.to_ascii_lowercase().as_str(),
+        "zh-tw" | "zh-hk" | "zh-mo"
+    ) {
+        let rest = &path[1 + first.len()..];
+        return Some((permanent, format!("/zh-Hant{rest}")));
+    }
+    if matches!(
+        first.to_ascii_lowercase().as_str(),
         "zh" | "zh-cn" | "zh-sg"
     ) {
         let rest = &path[1 + first.len()..];
@@ -729,6 +736,19 @@ mod tests {
             Some("/zh-Hans/services/free-vps".into())
         );
         assert_eq!(configured_redirect("/zh-Hans"), None);
+    }
+
+    #[test]
+    fn taiwan_hong_kong_macau_codes_go_to_zh_hant() {
+        assert_eq!(
+            configured_redirect("/zh-TW").map(|r| r.1),
+            Some("/zh-Hant".into())
+        );
+        assert_eq!(
+            configured_redirect("/zh-HK/services/free-vps").map(|r| r.1),
+            Some("/zh-Hant/services/free-vps".into())
+        );
+        assert_eq!(configured_redirect("/zh-Hant"), None);
     }
 
     #[test]

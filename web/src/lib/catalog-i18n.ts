@@ -1,10 +1,11 @@
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import type { CatalogItem } from '@/lib/catalog'
 import catalogFr from '@/lib/i18n/catalog-fr.json'
 import catalog_es from '@/lib/i18n/catalog/es.json'
 import catalog_pt from '@/lib/i18n/catalog/pt.json'
 import catalog_de from '@/lib/i18n/catalog/de.json'
 import catalog_zh_Hans from '@/lib/i18n/catalog/zh-Hans.json'
+import catalog_zh_Hant from '@/lib/i18n/catalog/zh-Hant.json'
 import catalog_ar from '@/lib/i18n/catalog/ar.json'
 import catalog_hi from '@/lib/i18n/catalog/hi.json'
 import catalog_bn from '@/lib/i18n/catalog/bn.json'
@@ -90,7 +91,7 @@ const otherLocales: Partial<Record<KmerLocale, CatalogFile>> = {
   'es': catalog_es,
   'pt': catalog_pt,
   'de': catalog_de,
-  'zh-Hans': catalog_zh_Hans,
+  'zh-Hans': catalog_zh_Hans, 'zh-Hant': catalog_zh_Hant,
   'ar': catalog_ar,
   'hi': catalog_hi,
   'bn': catalog_bn,

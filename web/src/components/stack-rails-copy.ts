@@ -1,5 +1,5 @@
 // Stack rails copy, resolved on the server so the island gets only the strings for its language.
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 
 // What each technology is good at, shown on hover or keyboard focus.
 const strengths: Record<string, { en: string; fr: string }> = {

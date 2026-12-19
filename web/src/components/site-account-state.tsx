@@ -3,7 +3,7 @@
 // from cookies: any cookie scoped to .kmerhosting.com is readable by other subdomains.
 import { Button } from '@/carbon'
 import { User } from '@/carbon/icons'
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { createMemo, createSignal, onCleanup, onMount, Show } from 'solid-js'
 
 const dashUrl = 'https://dash.kmerhosting.com'
@@ -20,7 +20,7 @@ const signInLabels: Record<KmerLocale, string> = {
   es: 'Iniciar sesión',
   pt: 'Iniciar sessão',
   de: 'Anmelden',
-  'zh-Hans': '登录',
+  'zh-Hans': '登录', 'zh-Hant': '登入',
   ar: 'تسجيل الدخول',
   hi: 'साइन इन', pa: 'ਸਾਈਨ ਇਨ', gu: 'સાઇન ઇન', mr: 'साइन इन', te: 'సైన్ ఇన్', ta: 'உள்நுழை',
   bn: 'সাইন ইন',

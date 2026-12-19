@@ -53,6 +53,15 @@
     "navEmail": "邮箱",
     "navShared": "虚拟主机"
   },
+  "zh-Hant": {
+    "navVps": "VPS",
+    "navDedicated": "獨立伺服器",
+    "navReseller": "經銷商主機",
+    "navDatabase": "資料庫託管",
+    "navDomains": "域名",
+    "navEmail": "郵箱",
+    "navShared": "虛擬主機"
+  },
   "ar": {
     "navVps": "VPS",
     "navDedicated": "خوادم مخصصة",

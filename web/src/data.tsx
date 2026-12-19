@@ -1,7 +1,7 @@
 // Files the build writes next to the pages for the Rust server: the API catalog, llms.txt,
 // llms-full.txt and what the language suggestion card needs.
 import { NoHydration, renderToString } from 'solid-js/web'
-import { SUPPORTED_LOCALES, type KmerLocale } from '@kmerhosting/i18n'
+import { SUPPORTED_LOCALES, type KmerLocale } from '@/lib/locales'
 import { services } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { buildLlmsFullTxt, buildLlmsTxt } from '@/lib/llms'

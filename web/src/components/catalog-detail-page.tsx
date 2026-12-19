@@ -18,7 +18,7 @@ import { CatalogPricing, DomainSearchBox, WaitlistForm } from '@/components/sect
 import { PanelDemoSection } from '@/components/panel-demo-section'
 import { PaymentMethodsStrip } from '@/components/payment-methods-strip'
 import { homeCopy } from '@/lib/home-i18n'
-import { COMMON_MESSAGES, normalizeLocale, type KmerLocale } from '@kmerhosting/i18n'
+import { COMMON_MESSAGES, normalizeLocale, type KmerLocale } from '@/lib/locales'
 import { TrustStandardsStrip } from '@/components/trust-standards-strip'
 import { catalogUiCopy } from '@/lib/catalog-ui-i18n'
 import { homeCatalogDescription } from '@/lib/home-catalog-i18n'

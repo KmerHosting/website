@@ -1,4 +1,4 @@
-import type { KmerLocale } from '@kmerhosting/i18n'
+import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid } from '@/carbon'
 import { homeCopy, type HomeCopy } from '@/lib/home-i18n'
 
@@ -31,7 +31,7 @@ const securePaymentIntro: Record<KmerLocale, string> = {
   es: 'Paga desde cualquier país, en cualquier moneda.',
   pt: 'Pague a partir de qualquer país, em qualquer moeda.',
   de: 'Bezahlen Sie aus jedem Land, in jeder Währung.',
-  'zh-Hans': '可从任何国家、以任何货币付款。',
+  'zh-Hans': '可从任何国家、以任何货币付款。', 'zh-Hant': '可從任何國家、以任何貨幣付款。',
   ar: 'ادفع من أي بلد وبأي عملة.',
   hi: 'किसी भी देश से, किसी भी मुद्रा में भुगतान करें।', pa: 'ਕਿਸੇ ਵੀ ਦੇਸ਼ ਤੋਂ, ਕਿਸੇ ਵੀ ਮੁਦਰਾ ਵਿੱਚ ਭੁਗਤਾਨ ਕਰੋ.', gu: 'કોઈપણ દેશમાંથી, કોઈપણ ચલણમાં ચુકવણી કરો.', mr: 'कोणत्याही देशातून, कोणत्याही चलनात पेमेंट करा.', te: 'ఏ దేశం నుంచైనా, ఏ కరెన్సీలోనైనా చెల్లించండి.', ta: 'எந்த நாட்டிலிருந்தும், எந்த நாணயத்திலும் கட்டணம் செலுத்துங்கள்.',
   bn: 'যেকোনো দেশ থেকে, যেকোনো মুদ্রায় পেমেন্ট করুন।',

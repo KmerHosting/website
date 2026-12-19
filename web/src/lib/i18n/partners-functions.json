@@ -27,6 +27,13 @@
     ],
     "success": "谢谢。您的参考编号是 {reference}。确认邮件已发送到您的邮箱。"
   },
+  "zh-Hant": {
+    "consent": [
+      "提交此表單即表示您同意 KmerHosting 透過郵件、電話或 WhatsApp 就與 KmerHosting 的合作機會與您聯絡。如需瞭解 KmerHosting 如何處理和保護您的個人資訊，請參閱我們的",
+      "。"
+    ],
+    "success": "謝謝。您的參考編號是 {reference}。確認郵件已傳送到您的郵箱。"
+  },
   "ar": {
     "consent": [
       "بإرسال هذا النموذج، توافق على أن تتواصل معك KmerHosting عبر البريد الإلكتروني أو الهاتف أو WhatsApp بشأن فرص الشراكة مع KmerHosting. لمعرفة كيف تعالج KmerHosting بياناتك الشخصية وتحميها، راجع ",

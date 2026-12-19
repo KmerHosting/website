@@ -39,6 +39,16 @@
     "stillText": "我们的团队通过邮件和在线聊天解答账户和服务相关问题。",
     "contactSupport": "联系支持"
   },
+  "zh-Hant": {
+    "searchLabel": "搜尋問題",
+    "searchPlaceholder": "搜尋問題，例如退款、cPanel、續費",
+    "categories": "主題",
+    "noResults": "沒有與搜尋匹配的問題。",
+    "clearSearch": "清除搜尋",
+    "stillTitle": "還有其他問題？",
+    "stillText": "我們的團隊透過郵件和線上聊天解答賬戶和服務相關問題。",
+    "contactSupport": "聯絡支援"
+  },
   "ar": {
     "searchLabel": "البحث في الأسئلة",
     "searchPlaceholder": "ابحث في الأسئلة، مثل الاسترداد أو cPanel أو التجديد",

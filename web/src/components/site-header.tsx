@@ -3,7 +3,7 @@
 // components/site-header.tsx of the Next.js site.
 import { buttonClass, uid } from '@/carbon'
 import { Application, Asleep, Checkmark, Close, Currency, DataBase, Document, Email, Light, Menu, Partnership, ServerProxy, Terminal, Wikis } from '@/carbon/icons'
-import { isRtl, LOCALES, localeCookie, type CommonMessages, type KmerLocale } from '@kmerhosting/i18n'
+import { isRtl, LOCALES, localeCookie, type CommonMessages, type KmerLocale } from '@/lib/locales'
 import { createSignal, For, onCleanup, onMount, Show } from 'solid-js'
 import { Portal } from 'solid-js/web'
 import { theme, toggleTheme } from '@/behaviors/theme'

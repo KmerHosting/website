@@ -18,7 +18,7 @@ import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
-import { SUPPORTED_LOCALES } from '@kmerhosting/i18n'
+import { SUPPORTED_LOCALES } from '../src/lib/locales'
 
 const root = resolve(import.meta.dir, '..')
 const repo = resolve(root, '..')
