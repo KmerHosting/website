@@ -9,11 +9,11 @@ Wants=network-online.target
 Type=simple
 User=www-data
 Group=www-data
-WorkingDirectory=/opt/kmerhosting-test/website-rust
+WorkingDirectory=/opt/kmerhosting-test/website
 ExecStart=/opt/kmerhosting-test/bin/kmerhosting-website
 Environment=HOST=127.0.0.1
 Environment=PORT=15555
-Environment=WEB_DIST=/opt/kmerhosting-test/website-rust/web/dist
+Environment=WEB_DIST=/opt/kmerhosting-test/website/web/dist
 Environment=RUST_LOG=info
 Restart=on-failure
 RestartSec=2
@@ -21,7 +21,7 @@ NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=strict
 ProtectHome=true
-ReadOnlyPaths=/opt/kmerhosting-test/website-rust
+ReadOnlyPaths=/opt/kmerhosting-test/website
 
 [Install]
 WantedBy=multi-user.target
