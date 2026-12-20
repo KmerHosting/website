@@ -33,7 +33,7 @@ search engines.
 ## Build
 
 ```sh
-git clone https://github.com/KmerHosting/website-rust /opt/kmerhosting-test/website-rust
+git clone https://github.com/KmerHosting/website /opt/kmerhosting-test/website-rust
 cd /opt/kmerhosting-test/website-rust/web
 bun install --frozen-lockfile
 NEXT_PUBLIC_SUPABASE_URL=https://website-test.kmerhosting.com/supabase bun run build

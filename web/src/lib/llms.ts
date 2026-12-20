@@ -128,8 +128,8 @@ For current prices and availability, prefer the live service pages and [Pricing]
 - [Errors, retries and request IDs](${site}/docs/api/errors)
 - [Versioning and deprecation](${site}/docs/developer/versioning) and the [developer changelog](${site}/docs/developer/changelog)
 - [SDKs](${site}/docs/developer/sdk): TypeScript, Python, PHP and Java ([catalog](https://github.com/KmerHosting/sdk))
-- [CLI](${site}/docs/developer/cli) ([repository](https://github.com/KmerHosting/cli-rust))
-- [MCP server](${site}/docs/developer/mcp): hosted at https://mcp.kmerhosting.com/mcp ([repository](https://github.com/KmerHosting/mcp-rust))
+- [CLI](${site}/docs/developer/cli) ([repository](https://github.com/KmerHosting/cli))
+- [MCP server](${site}/docs/developer/mcp): hosted at https://mcp.kmerhosting.com/mcp ([repository](https://github.com/KmerHosting/mcp))
 - [Public domain availability API](${site}/docs/developer/domain-search-api): check domain names without an account or API key
 - [Developer integrations](${site}/integrations)
 

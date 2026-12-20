@@ -1,89 +1,89 @@
 # Changelog
 
-## [1.62.0](https://github.com/KmerHosting/website-rust/compare/v1.61.6...v1.62.0) (2026-12-19)
+## [1.62.0](https://github.com/KmerHosting/website/compare/v1.61.6...v1.62.0) (2026-12-19)
 
 
 ### Features
 
-* add Traditional Chinese (zh-Hant) for Taiwan, Hong Kong and Macau ([#27](https://github.com/KmerHosting/website-rust/issues/27)) ([8444e77](https://github.com/KmerHosting/website-rust/commit/8444e775137b07c834796e5d9cf47e328ccd1b90))
+* add Traditional Chinese (zh-Hant) for Taiwan, Hong Kong and Macau ([#27](https://github.com/KmerHosting/website/issues/27)) ([8444e77](https://github.com/KmerHosting/website/commit/8444e775137b07c834796e5d9cf47e328ccd1b90))
 
 
 ### Bug Fixes
 
-* blink the language suggestion card for 5 seconds after it appears ([#26](https://github.com/KmerHosting/website-rust/issues/26)) ([4adeb26](https://github.com/KmerHosting/website-rust/commit/4adeb265440e02a4bf39e927d5202c5b6bef145f))
+* blink the language suggestion card for 5 seconds after it appears ([#26](https://github.com/KmerHosting/website/issues/26)) ([4adeb26](https://github.com/KmerHosting/website/commit/4adeb265440e02a4bf39e927d5202c5b6bef145f))
 
-## [1.61.6](https://github.com/KmerHosting/website-rust/compare/v1.61.5...v1.61.6) (2026-12-18)
-
-
-### Bug Fixes
-
-* **catalog:** describe the three-share Free VPS request flow ([#24](https://github.com/KmerHosting/website-rust/issues/24)) ([8e6ba44](https://github.com/KmerHosting/website-rust/commit/8e6ba445cc2caaed10a620573cddabe075a43bc0))
-
-## [1.61.5](https://github.com/KmerHosting/website-rust/compare/v1.61.4...v1.61.5) (2026-12-18)
+## [1.61.6](https://github.com/KmerHosting/website/compare/v1.61.5...v1.61.6) (2026-12-18)
 
 
 ### Bug Fixes
 
-* current VPS hosts, language count and Free VPS flow in llms.txt ([#21](https://github.com/KmerHosting/website-rust/issues/21)) ([c5c5f68](https://github.com/KmerHosting/website-rust/commit/c5c5f689615db718a2ff2fafc376e0de7bc791c4))
+* **catalog:** describe the three-share Free VPS request flow ([#24](https://github.com/KmerHosting/website/issues/24)) ([8e6ba44](https://github.com/KmerHosting/website/commit/8e6ba445cc2caaed10a620573cddabe075a43bc0))
 
-## [1.61.4](https://github.com/KmerHosting/website-rust/compare/v1.61.3...v1.61.4) (2026-12-18)
-
-
-### Bug Fixes
-
-* **catalog:** translate Free VPS share item and add Free Hosting upgrade item ([3967a16](https://github.com/KmerHosting/website-rust/commit/3967a160ebbbd5c8696d705704e919984ae85a37))
-* **catalog:** translate Free VPS share item and add Free Hosting upgrade item ([13430af](https://github.com/KmerHosting/website-rust/commit/13430af0a7cb4aa3960089d705e37a14f702add6))
-
-## [1.61.3](https://github.com/KmerHosting/website-rust/compare/v1.61.2...v1.61.3) (2026-12-18)
+## [1.61.5](https://github.com/KmerHosting/website/compare/v1.61.4...v1.61.5) (2026-12-18)
 
 
 ### Bug Fixes
 
-* **catalog:** Free VPS can be upgraded; two shares required ([46cab51](https://github.com/KmerHosting/website-rust/commit/46cab51ffc054a12382181b3e1ea616e77d511e5))
-* **catalog:** Free VPS can be upgraded; two shares required ([e661d7f](https://github.com/KmerHosting/website-rust/commit/e661d7fa7b6abf2265aaa6937f875b3384ae0d77)), closes [#14](https://github.com/KmerHosting/website-rust/issues/14)
+* current VPS hosts, language count and Free VPS flow in llms.txt ([#21](https://github.com/KmerHosting/website/issues/21)) ([c5c5f68](https://github.com/KmerHosting/website/commit/c5c5f689615db718a2ff2fafc376e0de7bc791c4))
 
-## [1.61.2](https://github.com/KmerHosting/website-rust/compare/v1.61.1...v1.61.2) (2026-12-18)
-
-
-### Bug Fixes
-
-* redirect /zh, /zh-CN and /zh-SG to /zh-Hans ([#11](https://github.com/KmerHosting/website-rust/issues/11)) ([627a5d6](https://github.com/KmerHosting/website-rust/commit/627a5d6d0299cde81c670030d8954038e14d9bcb))
-
-## [1.61.1](https://github.com/KmerHosting/website-rust/compare/v1.61.0...v1.61.1) (2026-12-15)
+## [1.61.4](https://github.com/KmerHosting/website/compare/v1.61.3...v1.61.4) (2026-12-18)
 
 
 ### Bug Fixes
 
-* **integrations:** link the Rust MCP, CLI and API repositories ([3681ef7](https://github.com/KmerHosting/website-rust/commit/3681ef7b6430f0b6ef042e6517fe937e591a3067))
+* **catalog:** translate Free VPS share item and add Free Hosting upgrade item ([3967a16](https://github.com/KmerHosting/website/commit/3967a160ebbbd5c8696d705704e919984ae85a37))
+* **catalog:** translate Free VPS share item and add Free Hosting upgrade item ([13430af](https://github.com/KmerHosting/website/commit/13430af0a7cb4aa3960089d705e37a14f702add6))
 
-## [1.61.0](https://github.com/KmerHosting/website-rust/compare/v1.60.1...v1.61.0) (2026-12-15)
+## [1.61.3](https://github.com/KmerHosting/website/compare/v1.61.2...v1.61.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **catalog:** Free VPS can be upgraded; two shares required ([46cab51](https://github.com/KmerHosting/website/commit/46cab51ffc054a12382181b3e1ea616e77d511e5))
+* **catalog:** Free VPS can be upgraded; two shares required ([e661d7f](https://github.com/KmerHosting/website/commit/e661d7fa7b6abf2265aaa6937f875b3384ae0d77)), closes [#14](https://github.com/KmerHosting/website/issues/14)
+
+## [1.61.2](https://github.com/KmerHosting/website/compare/v1.61.1...v1.61.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* redirect /zh, /zh-CN and /zh-SG to /zh-Hans ([#11](https://github.com/KmerHosting/website/issues/11)) ([627a5d6](https://github.com/KmerHosting/website/commit/627a5d6d0299cde81c670030d8954038e14d9bcb))
+
+## [1.61.1](https://github.com/KmerHosting/website/compare/v1.61.0...v1.61.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **integrations:** link the Rust MCP, CLI and API repositories ([3681ef7](https://github.com/KmerHosting/website/commit/3681ef7b6430f0b6ef042e6517fe937e591a3067))
+
+## [1.61.0](https://github.com/KmerHosting/website/compare/v1.60.1...v1.61.0) (2026-12-15)
 
 
 ### Features
 
-* **deploy:** static release builds from GitHub, installed without a compiler ([9cbd83f](https://github.com/KmerHosting/website-rust/commit/9cbd83facc579f4563881015e569f1c33ddb6fb2))
+* **deploy:** static release builds from GitHub, installed without a compiler ([9cbd83f](https://github.com/KmerHosting/website/commit/9cbd83facc579f4563881015e569f1c33ddb6fb2))
 
-## [1.60.1](https://github.com/KmerHosting/website-rust/compare/v1.60.0...v1.60.1) (2026-12-15)
+## [1.60.1](https://github.com/KmerHosting/website/compare/v1.60.0...v1.60.1) (2026-12-15)
 
 
 ### Bug Fixes
 
-* **ui:** readable disabled buttons, icon fields, lighter auth screens ([5ef3552](https://github.com/KmerHosting/website-rust/commit/5ef355212d4a1896096a235c0c29b6ced57ebe25))
+* **ui:** readable disabled buttons, icon fields, lighter auth screens ([5ef3552](https://github.com/KmerHosting/website/commit/5ef355212d4a1896096a235c0c29b6ced57ebe25))
 
-## [1.60.0](https://github.com/KmerHosting/website-rust/compare/v1.59.0...v1.60.0) (2026-12-15)
-
-
-### Features
-
-* read live prices and availability in the Rust server every 10 minutes ([616420c](https://github.com/KmerHosting/website-rust/commit/616420c061ab4e6dbefcc9bbcfc553d04ecd68f8))
-
-## [1.59.0](https://github.com/KmerHosting/website-rust/compare/v1.58.0...v1.59.0) (2026-12-15)
+## [1.60.0](https://github.com/KmerHosting/website/compare/v1.59.0...v1.60.0) (2026-12-15)
 
 
 ### Features
 
-* **server:** serve the website with Rust ([7c11ee1](https://github.com/KmerHosting/website-rust/commit/7c11ee17f43b2e24e6de0c2d46819a813eff7d5a))
-* **web:** port the pages and components to SolidJS ([003cd90](https://github.com/KmerHosting/website-rust/commit/003cd90a86b9ecfbc8efbafa96ee554020ecadd3))
+* read live prices and availability in the Rust server every 10 minutes ([616420c](https://github.com/KmerHosting/website/commit/616420c061ab4e6dbefcc9bbcfc553d04ecd68f8))
+
+## [1.59.0](https://github.com/KmerHosting/website/compare/v1.58.0...v1.59.0) (2026-12-15)
+
+
+### Features
+
+* **server:** serve the website with Rust ([7c11ee1](https://github.com/KmerHosting/website/commit/7c11ee17f43b2e24e6de0c2d46819a813eff7d5a))
+* **web:** port the pages and components to SolidJS ([003cd90](https://github.com/KmerHosting/website/commit/003cd90a86b9ecfbc8efbafa96ee554020ecadd3))
 
 ## [1.58.0](https://github.com/KmerHosting/website/compare/v1.57.0...v1.58.0) (2026-12-13)
 

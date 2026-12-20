@@ -5,7 +5,7 @@ edition = "2024"
 publish = false
 description = "kmerhosting.com: the public website of KmerHosting, served by Rust"
 license = "AGPL-3.0-only"
-repository = "https://github.com/KmerHosting/website-rust"
+repository = "https://github.com/KmerHosting/website"
 
 [lib]
 name = "website"

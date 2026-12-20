@@ -108,8 +108,8 @@ Data sources:
 ## Getting started
 
 ```bash
-git clone https://github.com/KmerHosting/website-rust.git
-cd website-rust
+git clone https://github.com/KmerHosting/website.git
+cd website
 cd web && bun install && bun run build && cd ..
 cd server && WEB_DIST=../web/dist cargo run
 ```
