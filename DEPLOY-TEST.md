@@ -15,7 +15,7 @@ search engines.
 
 | What | Where |
 | --- | --- |
-| Checkout and pages | `/opt/kmerhosting-test/website-rust` (pages in `web/dist`) |
+| Checkout and pages | `/opt/kmerhosting-test/website` (pages in `web/dist`) |
 | Binary | `/opt/kmerhosting-test/bin/kmerhosting-website` |
 | Unit | `kmerhosting-website-test.service` ([deploy/test/](deploy/test/kmerhosting-website-test.service)) |
 | Port | `127.0.0.1:15555`; check it is free with `ss -ltn` |
@@ -33,8 +33,8 @@ search engines.
 ## Build
 
 ```sh
-git clone https://github.com/KmerHosting/website /opt/kmerhosting-test/website-rust
-cd /opt/kmerhosting-test/website-rust/web
+git clone https://github.com/KmerHosting/website /opt/kmerhosting-test/website
+cd /opt/kmerhosting-test/website/web
 bun install --frozen-lockfile
 NEXT_PUBLIC_SUPABASE_URL=https://website-test.kmerhosting.com/supabase bun run build
 cd ../server
@@ -64,7 +64,7 @@ curl -fsS https://website-test.kmerhosting.com/robots.txt   # Disallow: /
 ## Update
 
 ```sh
-cd /opt/kmerhosting-test/website-rust && git pull --ff-only
+cd /opt/kmerhosting-test/website && git pull --ff-only
 # then the Build section again, and:
 systemctl restart kmerhosting-website-test
 ```

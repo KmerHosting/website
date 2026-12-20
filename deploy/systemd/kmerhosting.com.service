@@ -1,27 +1,19 @@
-# kmerhosting.com: the Rust server (replaces the `next start` unit of the Next.js site, same name,
-# same port). Installed as /etc/systemd/system/kmerhosting.com.service.
-#
-# /var/lib/kmerhosting.com/current is the release that auto-deploy.sh built and switched to.
-# Set User/Group to the account that ran the Next.js unit.
-
+# kmerhosting.com website. /var/lib/kmerhosting.com/current is the live release (release-deploy.sh, link mode).
 [Unit]
-Description=kmerhosting.com website (Rust)
+Description=kmerhosting.com website
 After=network-online.target
 Wants=network-online.target
 
 [Service]
 Type=simple
-User=kmerhosting
-Group=kmerhosting
+User=kh-website
+Group=kh-website
 WorkingDirectory=/var/lib/kmerhosting.com/current
 ExecStart=/var/lib/kmerhosting.com/current/bin/kmerhosting-website
 Environment=HOST=127.0.0.1
-Environment=PORT=5555
+Environment=PORT=25555
 Environment=WEB_DIST=/var/lib/kmerhosting.com/current/web/dist
 Environment=RUST_LOG=info
-# Optional: PLATFORM_STATUS_URL=... (default: the dashboard-platform-status Edge Function).
-# Optional: LIVE_CATALOG_URL=... (default: the dashboard-public-catalog Edge Function, read every
-# 10 minutes for live prices and availability).
 EnvironmentFile=-/etc/kmerhosting.com/website.env
 Restart=always
 RestartSec=2
