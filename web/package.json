@@ -23,7 +23,7 @@
     "@carbon/styles": "1.121.0",
     "@fontsource-variable/google-sans-flex": "^5.3.5",
     "@fontsource-variable/roboto-mono": "^5.3.1",
-    "@kmerhosting/i18n": "https://codeload.github.com/KmerHosting/i18n/tar.gz/refs/tags/v0.4.0",
+    "@kmerhosting/i18n": "https://codeload.github.com/KmerHosting/i18n-legacy/tar.gz/refs/tags/v0.4.0",
     "flag-icons": "7.8.0",
     "solid-js": "~1.9.12"
   },

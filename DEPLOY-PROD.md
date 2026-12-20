@@ -45,7 +45,7 @@ defaults):
 
 ```sh
 cd "$(mktemp -d)"
-base=https://github.com/KmerHosting/website-rust/releases/latest/download   # or .../releases/download/<tag>
+base=https://github.com/KmerHosting/website/releases/latest/download   # or .../releases/download/<tag>
 curl -fsSLO "$base/kmerhosting-website-x86_64-linux.tar.gz" && curl -fsSLO "$base/kmerhosting-website-x86_64-linux.tar.gz.sha256"
 sha256sum -c kmerhosting-website-x86_64-linux.tar.gz.sha256
 tag=$(tar -xzOf kmerhosting-website-x86_64-linux.tar.gz ./VERSION); rel=/var/lib/kmerhosting.com-rust/releases/$tag
@@ -58,7 +58,7 @@ echo "$tag" > /var/lib/kmerhosting.com-rust/releases/.deployed-tag
 
 ```sh
 # On host77:
-git clone https://github.com/KmerHosting/website-rust && cd website-rust
+git clone https://github.com/KmerHosting/website && cd website
 (cd web && bun install --frozen-lockfile && bun run build)       # reaches Supabase for the live catalog
 (cd server && cargo build --release --locked)
 sha=$(git rev-parse --short=12 HEAD); stage=$(mktemp -d)/$sha
