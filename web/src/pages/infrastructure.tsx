@@ -56,7 +56,7 @@ const en: InfrastructureCopy = {
   locationTitle: 'Data location',
   location: [
     ['Europe', 'Most customer data is hosted in Europe.'],
-    ['EU (Frankfurt)', 'LXC VPS servers.'],
+    ['France, Europe', 'LXC VPS servers.'],
   ],
   partnersTitle: 'Partners',
   partnersIntro: 'Certifications listed here belong to the partner, not to KmerHosting.',
@@ -82,7 +82,7 @@ const fr: InfrastructureCopy = {
   locationTitle: 'Emplacement des données',
   location: [
     ['Europe', 'La plupart des données clients sont hébergées en Europe.'],
-    ['UE (Francfort)', 'Serveurs VPS LXC.'],
+    ['France, Europe', 'Serveurs VPS LXC.'],
   ],
   partnersTitle: 'Partenaires',
   partnersIntro: 'Les certifications citées ici appartiennent au partenaire, pas à KmerHosting.',
