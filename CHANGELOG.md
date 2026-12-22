@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.63.4](https://github.com/KmerHosting/website/compare/v1.63.3...v1.63.4) (2026-12-22)
+
+
+### Bug Fixes
+
+* **web:** say VPS (LXC) servers are in France, Europe, in every language ([#49](https://github.com/KmerHosting/website/issues/49)) ([2adb65e](https://github.com/KmerHosting/website/commit/2adb65e1554f4c67c246ec643f5a6f42a5ef3011)), closes [#48](https://github.com/KmerHosting/website/issues/48)
+
 ## [1.63.3](https://github.com/KmerHosting/website/compare/v1.63.2...v1.63.3) (2026-12-22)
 
 
