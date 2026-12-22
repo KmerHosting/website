@@ -4,7 +4,7 @@
 // time zone (behaviors/status.ts).
 import { Headset, Home, Renew } from '@/carbon/icons'
 import { StatusMeta, StatusScreen } from '@/components/status-screen'
-import { httpStatusMessage } from '@/lib/http-status'
+import { httpStatusPhrase } from '@/lib/http-status'
 import { statusCopy } from '@/lib/status-copy'
 
 function localizedHref(href: string, locale: string) {
@@ -17,7 +17,7 @@ export function SiteStatusScreen(props: { kind: 'notFound' | 'error' | 'maintena
   const support = { label: copy.support, href: 'mailto:support@kmerhosting.com', kind: 'tertiary' as const, icon: Headset }
 
   if (props.kind === 'notFound') {
-    return <StatusScreen code="404" title={httpStatusMessage(404)} text={copy.notFoundBody} actions={[home, support]} />
+    return <StatusScreen code="404" title={httpStatusPhrase(404)} text={copy.notFoundBody} actions={[home, support]} />
   }
   if (props.kind === 'maintenance') {
     return (
@@ -25,7 +25,7 @@ export function SiteStatusScreen(props: { kind: 'notFound' | 'error' | 'maintena
         fullPage
         logo={<img src="/brand/logo-blue-transparent.png" alt="KmerHosting" width={40} height={40} />}
         code="503"
-        title={httpStatusMessage(503)}
+        title={httpStatusPhrase(503)}
         text={<kh-slot data-slot="maintenance-reason">{copy.maintenanceBody}</kh-slot>}
         meta={<StatusMeta expectedEndTemplate={copy.maintenanceBack}><kh-slot data-slot="maintenance-end">{copy.maintenanceSoon}</kh-slot></StatusMeta>}
         actions={[
@@ -38,7 +38,7 @@ export function SiteStatusScreen(props: { kind: 'notFound' | 'error' | 'maintena
   return (
     <StatusScreen
       code="500"
-      title={httpStatusMessage(500)}
+      title={httpStatusPhrase(500)}
       text={copy.errorBody}
       actions={[{ label: copy.retry, action: 'reload', icon: Renew }, { ...home, kind: 'tertiary' }]}
     />
