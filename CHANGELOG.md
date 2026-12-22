@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.63.3](https://github.com/KmerHosting/website/compare/v1.63.2...v1.63.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **web:** update the Free VPS share message ([#46](https://github.com/KmerHosting/website/issues/46)) ([030b9a2](https://github.com/KmerHosting/website/commit/030b9a2a156d5d639f292ee04e56066fc7656023))
+
 ## [1.63.2](https://github.com/KmerHosting/website/compare/v1.63.1...v1.63.2) (2026-12-22)
 
 
