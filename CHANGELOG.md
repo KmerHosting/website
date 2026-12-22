@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.63.1](https://github.com/KmerHosting/website/compare/v1.63.0...v1.63.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **web:** readable home hero in the light theme ([#40](https://github.com/KmerHosting/website/issues/40)) ([3b4d832](https://github.com/KmerHosting/website/commit/3b4d832bee7d3afae72059e4c98d1424d053f263)), closes [#39](https://github.com/KmerHosting/website/issues/39)
+
 ## [1.63.0](https://github.com/KmerHosting/website/compare/v1.62.1...v1.63.0) (2026-12-22)
 
 
