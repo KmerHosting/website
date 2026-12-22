@@ -160,7 +160,7 @@ if (landing.includes('ArrowRight') || landing.includes('service-tile__arrow') ||
   violations.push('Service cards must not render arrow affordances.')
 }
 requireText(landing, "src: '/service-logos/laravel.svg'", 'Technology-specific service cards must expose their brand logo assets.')
-requireText(landing, '<StackRailsSection locale={locale} />', 'Homepage must show the language and framework rails.')
+requireText(landing, '<HeroServices locale={locale}', 'Homepage must show the main services and their entry prices under the hero.')
 requireText(read('src/components/stack-rails.tsx'), 'prefers-reduced-motion: reduce', 'Stack rails must respect reduced-motion preferences.')
 requireText(read('src/behaviors/scroll-effects.ts'), 'prefers-reduced-motion: reduce', 'Scroll reveal must respect reduced-motion preferences.')
 requireText(datacenterLocations, 'class="datacenter-locations__regions"', 'Datacenter section must list every region at once.')
