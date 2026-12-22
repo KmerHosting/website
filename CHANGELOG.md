@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.63.2](https://github.com/KmerHosting/website/compare/v1.63.1...v1.63.2) (2026-12-22)
+
+
+### Bug Fixes
+
+* reload open tabs after an update ([#43](https://github.com/KmerHosting/website/issues/43)) ([25358fe](https://github.com/KmerHosting/website/commit/25358fe1ac4b863bd336b27a0204259a27325be2)), closes [#42](https://github.com/KmerHosting/website/issues/42)
+
 ## [1.63.1](https://github.com/KmerHosting/website/compare/v1.63.0...v1.63.1) (2026-12-22)
 
 
