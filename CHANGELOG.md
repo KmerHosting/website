@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.63.0](https://github.com/KmerHosting/website/compare/v1.62.1...v1.63.0) (2026-12-22)
+
+
+### Features
+
+* **web:** show the main services and prices under the home hero ([#37](https://github.com/KmerHosting/website/issues/37)) ([8f2baa7](https://github.com/KmerHosting/website/commit/8f2baa7554250ac8e8843213ceb21d1e83722cf7)), closes [#36](https://github.com/KmerHosting/website/issues/36)
+
 ## [1.62.1](https://github.com/KmerHosting/website/compare/v1.62.0...v1.62.1) (2026-12-22)
 
 
