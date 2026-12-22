@@ -234,12 +234,14 @@ $ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
   overflow: hidden;
   pointer-events: none;
 
-  // The screens keep their own dark colours and fade into the surface at every edge.
+  // The screens fade into the surface at every edge, and more behind the title and the search
+  // bar so the text stays readable.
   &::after {
     position: absolute;
     inset: 0;
     background:
       linear-gradient(180deg, var(--cds-background) 0%, transparent 18%, transparent 78%, var(--cds-background) 100%),
+      radial-gradient(50% 60% at 50% 50%, color-mix(in srgb, var(--cds-background) 94%, transparent) 0%, color-mix(in srgb, var(--cds-background) 86%, transparent) 60%, color-mix(in srgb, var(--cds-background) 60%, transparent) 100%),
       linear-gradient(90deg, var(--cds-background) 0%, transparent 10%, transparent 90%, var(--cds-background) 100%);
     content: '';
   }
@@ -373,8 +375,6 @@ $ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
   block-size: 4.5rem;
 }
 
-.stack-rails__rail:nth-child(2) .page-loading__rail-tile.cds--skeleton__placeholder { border-radius: 50%; }
-
 .page-loading__rail-name.cds--skeleton__placeholder {
   inline-size: 3.5rem;
   block-size: 1.125rem;
@@ -410,8 +410,6 @@ $ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
 
   .domain-search--hero .domain-search__row > .cds--tag { justify-self: end; }
 
-  // The language and framework rails are a desktop extra.
-  .stack-rails,
   .page-loading .page-loading__strip { display: none; }
 }
 

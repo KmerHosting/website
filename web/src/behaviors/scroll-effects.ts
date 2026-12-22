@@ -5,7 +5,6 @@
 
 const REVEAL_SELECTOR = [
   'main section:not([data-kh-own]) .cds--css-grid > *',
-  'main .stack-rails',
   'main [data-reveal]',
 ].join(', ')
 

@@ -3,8 +3,6 @@
 import type { KmerLocale } from '@/lib/locales'
 import { island } from '@/island'
 import { DomainSearch } from '@/components/domain-search'
-import { StackRails } from '@/components/stack-rails'
-import { stackRailsCopy } from '@/components/stack-rails-copy'
 import { domainSearchCopy } from '@/lib/domain-search-i18n'
 import { plainCopy } from '@/lib/plain-copy'
 import { CatalogPricingSections } from '@/components/catalog-pricing-sections'
@@ -24,7 +22,6 @@ import { affiliatesCopy } from '@/lib/affiliates-i18n'
 import { partnersCopy } from '@/lib/partners-i18n'
 
 const DomainSearchIsland = island('DomainSearch', DomainSearch)
-const StackRailsIsland = island('StackRails', StackRails)
 
 export function DomainSearchBox(props: { locale: KmerLocale; hero?: boolean }) {
   return <DomainSearchIsland locale={props.locale} copy={plainCopy(domainSearchCopy(props.locale))} hero={props.hero} />
@@ -37,10 +34,6 @@ export function HeroDomainSearch(props: { locale: KmerLocale }) {
       <DomainSearchBox hero locale={props.locale} />
     </div>
   )
-}
-
-export function StackRailsSection(props: { locale: KmerLocale }) {
-  return <StackRailsIsland copy={stackRailsCopy(props.locale)} />
 }
 
 const CatalogPricingIsland = island('CatalogPricingSections', CatalogPricingSections)

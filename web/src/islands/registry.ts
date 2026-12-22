@@ -9,7 +9,6 @@ export const islands: Record<string, Loader> = {
   PromoBanner: () => import('@/components/promo-banner').then((m) => m.PromoBanner),
   NewsletterSignup: () => import('@/components/newsletter-signup').then((m) => m.NewsletterSignup),
   DomainSearch: () => import('@/components/domain-search').then((m) => m.DomainSearch),
-  StackRails: () => import('@/components/stack-rails').then((m) => m.StackRails),
   PricingCatalog: () => import('@/components/pricing-catalog').then((m) => m.PricingCatalog),
   CatalogPricingSections: () => import('@/components/catalog-pricing-sections').then((m) => m.CatalogPricingSections),
   ProductWaitlistForm: () => import('@/components/product-waitlist-form').then((m) => m.ProductWaitlistForm),

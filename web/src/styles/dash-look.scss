@@ -160,7 +160,7 @@
 .page-main .home-hero__title {
   max-inline-size: 44rem;
   margin: 0;
-  color: var(--cds-text-on-color);
+  color: var(--cds-text-primary);
   font-size: clamp(1.75rem, 3.2vw, 2.5rem);
   font-weight: 600;
   line-height: 1.15;
@@ -169,7 +169,7 @@
 .page-main .home-hero__lead {
   max-inline-size: 36rem;
   margin: 0 0 spacing.$spacing-04;
-  color: var(--cds-text-on-color);
+  color: var(--cds-text-primary);
   font-size: 1rem;
 }
 
