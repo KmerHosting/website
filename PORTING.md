@@ -113,7 +113,7 @@ All pages are rendered in the 25 languages, with the same `<title>`, description
 | `promo-banner.tsx`, `newsletter-signup.tsx`, `product-waitlist-form.tsx` | same names (islands) | ported | Supabase calls moved to `web/src/api.ts`. |
 | `domain-search.tsx`, `hero-domain-search.tsx`, `domain-api-tutorial.tsx` | `components/domain-search.tsx`, `domain-api-tutorial.tsx` | ported | |
 | `catalog-pricing-sections.tsx`, `pricing-card.tsx`, `sections/home-pricing-*` | `components/catalog-pricing-sections.tsx`, `pricing-card.tsx`, `pricing-catalog.tsx`, `sections/pricing-catalog.tsx` | ported | |
-| `stack-rails.tsx` | same name (island) + `stack-rails-copy.ts` | ported | Rail labels localised at render time. |
+| `stack-rails.tsx` | none | removed | Replaced on the home page by the service cards of `components/sections/hero-services.tsx`. |
 | `affiliate-application-form.tsx`, `partner-application-form.tsx`, `turnstile.tsx` | same names + `application-form-shared.ts` | ported | Same fields, validation, Turnstile and Edge Function calls. |
 | `invoice-verification.tsx`, `faq-explorer.tsx`, `manual-download.tsx`, `integrations-client.tsx` | same names | ported | Manual download dialog keeps the Carbon `ComposedModal` markup, focus return and Escape. |
 | `language-suggestion.tsx`, `language-flag.tsx` | same names, filled by the server | ported | |
