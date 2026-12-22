@@ -13,6 +13,9 @@ import { installLanguageSuggestion } from '@/behaviors/language-suggestion'
 import { installStatusScreens } from '@/behaviors/status'
 import { installDatacenterMap } from '@/behaviors/datacenter-map'
 import { installLivePrices } from '@/behaviors/live-prices'
+import { installStaleReload } from '@/lib/stale-reload'
+
+installStaleReload()
 
 async function hydrateIslands() {
   const elements = Array.from(document.querySelectorAll<HTMLElement>('kh-island'))
