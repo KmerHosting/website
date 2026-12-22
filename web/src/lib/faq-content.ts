@@ -30,7 +30,7 @@ export const faqGroups = [
     title: 'VPS',
     description: 'Linux servers with root access.',
     items: [
-      ['What is an LXC VPS?', 'A lightweight Linux server with full root and SSH access, AMD EPYC CPUs, NVMe-backed storage, snapshots and a browser terminal. Plans start at $1.00 a month and servers are hosted in the EU (Frankfurt). You deploy and manage them from lxc.kmerhosting.com with your KmerHosting account.'],
+      ['What is an LXC VPS?', 'A lightweight Linux server with full root and SSH access, AMD EPYC CPUs, NVMe-backed storage, snapshots and a browser terminal. Plans start at $1.00 a month and servers are hosted in France, Europe. You deploy and manage them from lxc.kmerhosting.com with your KmerHosting account.'],
       ['What is the difference between VPS Hosting (LXC) and VPS Hosting (KVM)?', 'LXC uses lightweight Linux containers that start fast and cost less, which suits most web apps, bots and APIs. KVM provides full virtual-machine isolation with your own kernel; it is currently out of stock and existing KVM services remain manageable from the dashboard.'],
     ],
   },
@@ -71,7 +71,7 @@ export const faqGroups = [
       ['Where can I check service status?', 'Use status.kmerhosting.com for current platform status and incident information.'],
       ['Are support response times guaranteed?', 'KmerHosting does not advertise one universal 24/7 human-response promise or guaranteed first-response time for every service. Any contractual support target must appear in the applicable order or service-specific agreement.'],
       ['What SLA applies to my service?', 'KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting. Scheduled maintenance and issues outside our control are not counted, and service credits apply only when your order or a written agreement says so. The SLA page has the details.'],
-      ['Where is my data hosted?', 'Most KmerHosting services host customer data in Europe; LXC VPS servers are in Frankfurt. Data location can still vary by product and provider, as described on the Infrastructure page.'],
+      ['Where is my data hosted?', 'Most KmerHosting services host customer data in Europe; LXC VPS servers are in France, Europe. Data location can still vary by product and provider, as described on the Infrastructure page.'],
       ['Is KmerHosting affiliated with KamerHosting?', 'No. KmerHosting is an independent hosting provider and its official website is kmerhosting.com. It is not affiliated with KamerHosting.'],
       ['Is KmerHosting SOC 2 Type II certified?', 'KmerHosting does not present itself as the holder of Supabase’s SOC 2 Type II certification. Selected KmerHosting backend services use Supabase infrastructure, and the certification statement shown on the site belongs to Supabase’s audited scope.'],
     ],

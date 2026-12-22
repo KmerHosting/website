@@ -73,7 +73,7 @@ const en: AboutPageCopy = {
   services: [
     { title: 'Shared Hosting', description: 'DirectAdmin or cPanel, with WordPress, PHP, Node.js, Python and Laravel plans.', href: '/services/shared-hosting-cpanel' },
     { title: 'Reseller Hosting', description: 'White-label DirectAdmin accounts for your own clients.', href: '/services/reseller-hosting-directadmin' },
-    { title: 'VPS Hosting (LXC)', description: 'Linux servers with root access, hosted in the EU (Frankfurt).', href: '/services/lxc-vps-hosting' },
+    { title: 'VPS Hosting (LXC)', description: 'Linux servers with root access, hosted in France, Europe.', href: '/services/lxc-vps-hosting' },
     { title: 'Domains', description: 'Register, transfer and manage domain names and DNS.', href: '/services/domain-registration' },
     { title: 'Email Hosting', description: 'Professional mailboxes on your own domain.', href: '/services/email-hosting' },
   ],
@@ -100,7 +100,7 @@ const fr: AboutPageCopy = {
   services: [
     { title: 'Hébergement mutualisé', description: 'DirectAdmin ou cPanel, avec des offres WordPress, PHP, Node.js, Python et Laravel.', href: '/services/shared-hosting-cpanel' },
     { title: 'Hébergement revendeur', description: 'Comptes DirectAdmin en marque blanche pour vos propres clients.', href: '/services/reseller-hosting-directadmin' },
-    { title: 'VPS Hosting (LXC)', description: 'Serveurs Linux avec accès root, hébergés dans l’UE (Francfort).', href: '/services/lxc-vps-hosting' },
+    { title: 'VPS Hosting (LXC)', description: 'Serveurs Linux avec accès root, hébergés en France, en Europe.', href: '/services/lxc-vps-hosting' },
     { title: 'Domaines', description: 'Enregistrez, transférez et gérez vos noms de domaine et votre DNS.', href: '/services/domain-registration' },
     { title: 'Hébergement e-mail', description: 'Boîtes e-mail professionnelles sur votre propre domaine.', href: '/services/email-hosting' },
   ],
