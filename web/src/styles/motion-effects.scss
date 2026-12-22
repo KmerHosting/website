@@ -113,73 +113,7 @@ html.kh-nav-hidden .kh-scroll-progress { inset-block-start: var(--kh-promo-offse
   transform: none;
 }
 
-// ---- Language and framework rails --------------------------------------------------
-.stack-rails {
-  overflow: hidden;
-  background: var(--cds-background);
-  border-block: 1px solid var(--cds-border-subtle-01);
-}
-
-.stack-rails__rail {
-  overflow: hidden;
-
-  & + & { border-block-start: 1px solid var(--cds-border-subtle-01); }
-}
-
-.stack-rails__track {
-  display: flex;
-  inline-size: max-content;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  will-change: transform;
-}
-
-.stack-rails__item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: spacing.$spacing-04;
-  min-inline-size: clamp(8.5rem, 12vw, 11rem);
-  padding: spacing.$spacing-07 spacing.$spacing-05;
-  border-inline-end: 1px solid var(--cds-border-subtle-01);
-
-  .stack-rails__name {
-    @include type.type-style('body-compact-01');
-    color: var(--cds-text-secondary);
-    transition: color motion.$duration-fast-02 motion.motion(standard, productive);
-  }
-
-  &:hover .stack-rails__name { color: var(--cds-text-primary); }
-}
-
-.stack-rails__tile {
-  display: grid;
-  place-items: center;
-  inline-size: 4.5rem;
-  block-size: 4.5rem;
-  border-radius: 1.25rem;
-  background: var(--cds-layer-01);
-  transition:
-    transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1),
-    background-color motion.$duration-fast-02 motion.motion(standard, productive);
-}
-
-.stack-rails__logo {
-  display: block;
-  inline-size: 2.5rem;
-  block-size: 2.5rem;
-  object-fit: contain;
-}
-
-.stack-rails__rail:nth-child(2) .stack-rails__tile { border-radius: 50%; }
-
-.stack-rails__item:hover .stack-rails__tile {
-  background: var(--cds-layer-hover-01);
-}
-
-:root[data-carbon-theme='g90'] .stack-rails__logo--mono,
-:root[data-carbon-theme='g100'] .stack-rails__logo--mono,
+// ---- Data center brand logos ---------------------------------------------------------
 :root[data-carbon-theme='g90'] .datacenter-locations__brands img,
 :root[data-carbon-theme='g100'] .datacenter-locations__brands img {
   filter: invert(1);
@@ -208,43 +142,10 @@ html.kh-nav-hidden .kh-scroll-progress { inset-block-start: var(--kh-promo-offse
 
   .site-header.cds--header,
   .kh-scroll-progress,
-  .stack-rails__tile,
   .service-tile,
   .service-tile__logo { transition: none; }
 
   html.kh-nav-hidden .site-header.cds--header { transform: none; }
-
-  .stack-rails__track {
-    flex-wrap: wrap;
-    justify-content: center;
-    inline-size: auto;
-  }
-}
-
-// ---- Language tooltip -----------------------------------------------------------------------
-.stack-rails__item { cursor: default; outline-offset: -2px; }
-
-.stack-rails__tip {
-  position: fixed;
-  z-index: 9000;
-  display: grid;
-  gap: spacing.$spacing-02;
-  max-inline-size: 16rem;
-  padding: spacing.$spacing-04 spacing.$spacing-05;
-  border-radius: 0.625rem;
-  background: var(--cds-background-inverse);
-  color: var(--cds-text-inverse);
-  pointer-events: none;
-  transform: translate(-50%, calc(-100% - #{spacing.$spacing-03}));
-  animation: kh-tip-in motion.$duration-fast-02 motion.motion(entrance, productive) both;
-
-  strong { @include type.type-style('heading-compact-01'); }
-  span { @include type.type-style('body-compact-01'); }
-}
-
-@keyframes kh-tip-in {
-  from { opacity: 0; translate: 0 4px; }
-  to { opacity: 1; translate: 0 0; }
 }
 
 // ---- Footer arrival --------------------------------------------------------------------------
@@ -271,7 +172,6 @@ html.kh-nav-hidden .kh-scroll-progress { inset-block-start: var(--kh-promo-offse
 
 @media (prefers-reduced-motion: reduce) {
   .site-footer__mark { transform: none; }
-  .stack-rails__tip { animation: none; }
 }
 
 // Social links and copyright under the newsletter form.
