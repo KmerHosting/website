@@ -1,4 +1,4 @@
-// Official HTTP reason phrases, shown, with the numeric code, as the title of the status screens. They are the
+// Official HTTP reason phrases, shown as the title of the status screens. They are the
 // standard wording of the protocol, so they are not translated; the explanatory line under
 // the title is.
 export const HTTP_STATUS_MESSAGES: Record<number, string> = {
@@ -15,7 +15,13 @@ export const HTTP_STATUS_MESSAGES: Record<number, string> = {
   504: 'Gateway Timeout',
 }
 
-// Title of a status screen: the numeric code and the official phrase, for example "404 Not Found".
+// Title of a status screen, for example "Not Found". The screen already draws the number in large
+// digits behind the message, so it is not repeated.
+export function httpStatusPhrase(status: number): string {
+  return HTTP_STATUS_MESSAGES[status] ?? String(status)
+}
+
+// Browser tab title: the numeric code and the phrase, for example "404 Not Found".
 export function httpStatusMessage(status: number): string {
   const phrase = HTTP_STATUS_MESSAGES[status]
   return phrase ? `${status} ${phrase}` : String(status)
