@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.62.1](https://github.com/KmerHosting/website/compare/v1.62.0...v1.62.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **web:** show only the phrase in error page titles ([#34](https://github.com/KmerHosting/website/issues/34)) ([0ccde3b](https://github.com/KmerHosting/website/commit/0ccde3b15ec24d9ccfd29874d8a00bb9f1e99ba0)), closes [#33](https://github.com/KmerHosting/website/issues/33)
+
 ## [1.62.0](https://github.com/KmerHosting/website/compare/v1.61.6...v1.62.0) (2026-12-19)
 
 
