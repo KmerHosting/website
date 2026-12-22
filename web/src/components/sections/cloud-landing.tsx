@@ -13,7 +13,8 @@ import type { HomeExtraCopy } from '@/lib/home-extra-i18n'
 import { DatacenterLocations } from '@/components/datacenter-locations'
 import { HeroBackdrop } from '@/components/hero-backdrop'
 import { ProductShot } from '@/components/product-shot'
-import { HeroDomainSearch, StackRailsSection } from '@/components/sections/islands'
+import { HeroDomainSearch } from '@/components/sections/islands'
+import { HeroServices } from '@/components/sections/hero-services'
 import { PricingCatalogSection } from '@/components/sections/pricing-catalog'
 import { HomeFaqSection } from '@/components/sections/home-faq-section'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
@@ -91,7 +92,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
         </div>
       </section>
 
-      <StackRailsSection locale={locale} />
+      <HeroServices locale={locale} label={copy.servicesTitle} />
 
       <DatacenterLocations copy={copy} locale={locale} />
 

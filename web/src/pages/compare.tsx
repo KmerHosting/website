@@ -4,30 +4,12 @@ import { Button, Column, Grid } from '@/carbon'
 import { InfoSection, type InfoRow } from '@/components/info-section'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { liveServices } from '@/lib/live-catalog'
-import type { CatalogItem } from '@/lib/catalog'
+import { liveFrom, lowestPrice } from '@/lib/starting-price'
 import { compareCopy } from '@/lib/trust-pages-i18n'
 
 export function meta(): Metadata {
   const copy = compareCopy(requestLocale())
   return localizedMetadata({ title: copy.metaTitle, description: copy.metaDescription, robots: { index: true, follow: true } })
-}
-
-function lowestPrice(item?: CatalogItem) {
-  const values = item?.pricing?.flatMap((group) => group.plans.map((plan) => plan.priceValue)).filter((value): value is number => typeof value === 'number' && value > 0) ?? []
-  return values.length ? Math.min(...values) : null
-}
-
-/**
- * The plans behind a "from" price, as JSON `[[key, price], ...]` (key null for a plan without a
- * live price), so
- * behaviors/live-prices.ts can show a lower or higher starting price from the live catalog.
- */
-function liveFrom(item: CatalogItem | undefined, price: number): Record<string, string> {
-  const plans = item?.pricing?.flatMap((group) => group.plans).filter((plan) => typeof plan.priceValue === 'number' && plan.priceValue > 0) ?? []
-  return {
-    'data-kh-live-from': JSON.stringify(plans.map((plan) => [plan.liveKey ?? null, plan.priceValue])),
-    'data-kh-live-price': price.toFixed(2),
-  }
 }
 
 export default function ComparePage() {
