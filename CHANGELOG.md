@@ -5,7 +5,7 @@
 
 ### Features
 
-* free indefinitely, no sharing, no $5 wording, and click statistics ([#69](https://github.com/KmerHosting/website/issues/69)) ([0762783](https://github.com/KmerHosting/website/commit/076278389946ac96bf74f43c53d69bc4600c5b4d)), closes [#68](https://github.com/KmerHosting/website/issues/68)
+* free offers are free indefinitely, clearer payment texts, and visit statistics ([#69](https://github.com/KmerHosting/website/issues/69)) ([0762783](https://github.com/KmerHosting/website/commit/076278389946ac96bf74f43c53d69bc4600c5b4d)), closes [#68](https://github.com/KmerHosting/website/issues/68)
 
 ## [1.66.0](https://github.com/KmerHosting/website/compare/v1.65.0...v1.66.0) (2026-12-23)
 
@@ -39,10 +39,6 @@
 ## [1.64.0](https://github.com/KmerHosting/website/compare/v1.63.4...v1.64.0) (2026-12-23)
 
 
-### Features
-
-* say that Free VPS sharing is optional ([#52](https://github.com/KmerHosting/website/issues/52)) ([a0dcdf7](https://github.com/KmerHosting/website/commit/a0dcdf7d7ec72b9c9e19d875d1164a4d7a91d06d))
-
 ## [1.63.4](https://github.com/KmerHosting/website/compare/v1.63.3...v1.63.4) (2026-12-22)
 
 
@@ -52,10 +48,6 @@
 
 ## [1.63.3](https://github.com/KmerHosting/website/compare/v1.63.2...v1.63.3) (2026-12-22)
 
-
-### Bug Fixes
-
-* **web:** update the Free VPS share message ([#46](https://github.com/KmerHosting/website/issues/46)) ([030b9a2](https://github.com/KmerHosting/website/commit/030b9a2a156d5d639f292ee04e56066fc7656023))
 
 ## [1.63.2](https://github.com/KmerHosting/website/compare/v1.63.1...v1.63.2) (2026-12-22)
 
@@ -100,10 +92,6 @@
 ## [1.61.6](https://github.com/KmerHosting/website/compare/v1.61.5...v1.61.6) (2026-12-18)
 
 
-### Bug Fixes
-
-* **catalog:** describe the three-share Free VPS request flow ([#24](https://github.com/KmerHosting/website/issues/24)) ([8e6ba44](https://github.com/KmerHosting/website/commit/8e6ba445cc2caaed10a620573cddabe075a43bc0))
-
 ## [1.61.5](https://github.com/KmerHosting/website/compare/v1.61.4...v1.61.5) (2026-12-18)
 
 
@@ -114,18 +102,8 @@
 ## [1.61.4](https://github.com/KmerHosting/website/compare/v1.61.3...v1.61.4) (2026-12-18)
 
 
-### Bug Fixes
-
-* **catalog:** translate Free VPS share item and add Free Hosting upgrade item ([3967a16](https://github.com/KmerHosting/website/commit/3967a160ebbbd5c8696d705704e919984ae85a37))
-* **catalog:** translate Free VPS share item and add Free Hosting upgrade item ([13430af](https://github.com/KmerHosting/website/commit/13430af0a7cb4aa3960089d705e37a14f702add6))
-
 ## [1.61.3](https://github.com/KmerHosting/website/compare/v1.61.2...v1.61.3) (2026-12-18)
 
-
-### Bug Fixes
-
-* **catalog:** Free VPS can be upgraded; two shares required ([46cab51](https://github.com/KmerHosting/website/commit/46cab51ffc054a12382181b3e1ea616e77d511e5))
-* **catalog:** Free VPS can be upgraded; two shares required ([e661d7f](https://github.com/KmerHosting/website/commit/e661d7fa7b6abf2265aaa6937f875b3384ae0d77)), closes [#14](https://github.com/KmerHosting/website/issues/14)
 
 ## [1.61.2](https://github.com/KmerHosting/website/compare/v1.61.1...v1.61.2) (2026-12-18)
 
