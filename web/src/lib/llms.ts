@@ -148,14 +148,14 @@ KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller
 
 ## VPS Hosting (LXC) and Free VPS
 
-- VPS Hosting (LXC) is deployed and managed at [lxc.kmerhosting.com](https://lxc.kmerhosting.com) with the same KmerHosting account. Each server runs on Host77 (France, Europe, recommended) or Host173 (France, Europe); the customer picks the host when ordering. Servers share the public IPv4 of their host, with one TCP port for SSH, the same port number on UDP and extra ports on paid plans. Docs: [VPS Hosting (LXC)](${site}/docs/services/lxc-vps).
+- VPS Hosting (LXC) is deployed and managed at [lxc.kmerhosting.com](https://lxc.kmerhosting.com) with the same KmerHosting account. Each server runs on Host77 or Host173 (both in France, Europe); the customer picks the host when ordering, and the order page shows which one is recommended. Servers share the public IPv4 of their host, with one TCP port for SSH, the same port number on UDP and extra ports on paid plans. Docs: [VPS Hosting (LXC)](${site}/docs/services/lxc-vps).
 - Free VPS is available on request: one per account, no payment or card. The customer chooses a server and an operating system, and accepts the acceptable-use rule. The server is created after approval. It is usually ready in 5 minutes to 1 hour, depending on how many requests are ahead, and an email is sent when its creation starts. It is free indefinitely. After 30 days without use it becomes inactive (stopped, data kept) and the customer can reactivate it with one click; after 30 more days it is deleted with its data. It can be upgraded to a paid plan while keeping the same server, data and SSH port. Docs: [Free VPS](${site}/docs/services/free-vps).
 - Free Shared Hosting can be upgraded in place to a paid plan of the same panel (DirectAdmin). Docs: [Free Shared Hosting](${site}/docs/services/free-hosting).
 
 ## Infrastructure and providers
 
 - [Infrastructure](${site}/infrastructure)
-- Most KmerHosting services host customer data in Europe; VPS Hosting (LXC) runs on two servers in Europe: Host77 (France, recommended) and Host173 (France). Data location can vary by product and provider.
+- Most KmerHosting services host customer data in Europe; VPS Hosting (LXC) runs on two servers in Europe: Host77 and Host173, both in France. Data location can vary by product and provider.
 - Domain services use DomainNameAPI, owned by Atak Domain. Atak Domain is the ICANN-accredited registrar (IANA 1601); KmerHosting is not presented as the accredited registrar.
 - Selected backend services use Supabase infrastructure. SOC 2 Type II references belong to Supabase and its audited scope; KmerHosting is not presented as the holder of Supabase's certification.
 - Customers keep their rights over personal data under the [Privacy Policy](${site}/privacy), including access, correction and deletion where applicable.
