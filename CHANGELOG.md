@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.64.2](https://github.com/KmerHosting/website/compare/v1.64.1...v1.64.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* share one copy of the platform status ([#60](https://github.com/KmerHosting/website/issues/60)) ([f3e0a30](https://github.com/KmerHosting/website/commit/f3e0a30333fddd7be8619f5fd73c7c455f5cece9))
+
 ## [1.64.1](https://github.com/KmerHosting/website/compare/v1.64.0...v1.64.1) (2026-12-23)
 
 
