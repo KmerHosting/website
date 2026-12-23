@@ -1,16 +1,20 @@
 //! Maintenance switch set from the administrator console (lib/platform-status.ts and the status
-//! cache of proxy.ts). The answer is kept for 20 seconds so a page view never waits on it more than
+//! cache of proxy.ts). The answer is kept for 90 seconds so a page view never waits on it more than
 //! once in that window; a stale answer is served at once and refreshed in the background. If the
-//! status cannot be read the website stays open.
+//! status cannot be read the website stays open and asks again after 20 seconds.
+//!
+//! The dashboard and the VPS portal read the same copy at `/api/platform-status`, so the Edge
+//! Function answers this server only, not every open tab (its calls filled the log quota).
 
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::time::{Duration, Instant};
 
-use serde_json::Value;
+use serde_json::{Value, json};
 use tokio::sync::Mutex;
 
-const TTL: Duration = Duration::from_secs(20);
+const TTL: Duration = Duration::from_secs(90);
+const RETRY: Duration = Duration::from_secs(20);
 const TIMEOUT: Duration = Duration::from_millis(1500);
 
 #[derive(Clone, Debug, Default, PartialEq, Eq)]
@@ -27,9 +31,23 @@ pub struct PlatformStatus {
 
 struct Inner {
     source: Source,
-    cache: std::sync::Mutex<Option<(PlatformState, Instant)>>,
+    cache: std::sync::Mutex<Option<Cached>>,
     first_read: Mutex<()>,
     refreshing: AtomicBool,
+}
+
+#[derive(Clone)]
+struct Cached {
+    /// What the status function answered; `None` when it could not be read.
+    payload: Option<Value>,
+    at: Instant,
+}
+
+impl Cached {
+    fn stale(&self) -> bool {
+        let ttl = if self.payload.is_some() { TTL } else { RETRY };
+        self.at.elapsed() > ttl
+    }
 }
 
 enum Source {
@@ -72,25 +90,39 @@ impl PlatformStatus {
         if let Source::Fixed(state) = &self.inner.source {
             return state.lock().unwrap_or_else(|e| e.into_inner()).clone();
         }
-        if let Some((state, at)) = self.cached() {
-            if at.elapsed() > TTL && !self.inner.refreshing.swap(true, Ordering::AcqRel) {
+        self.payload().await.as_ref().map(parse).unwrap_or_default()
+    }
+
+    /// The whole public answer (every platform and the catalog labels), or `None` when it cannot
+    /// be read.
+    pub async fn payload(&self) -> Option<Value> {
+        if let Source::Fixed(state) = &self.inner.source {
+            let state = state.lock().unwrap_or_else(|e| e.into_inner()).clone();
+            return Some(json!({"targets": {"website": {
+                "maintenance": state.maintenance,
+                "reason": state.reason,
+                "expectedEnd": state.expected_end,
+            }}}));
+        }
+        if let Some(cached) = self.cached() {
+            if cached.stale() && !self.inner.refreshing.swap(true, Ordering::AcqRel) {
                 let status = self.clone();
                 tokio::spawn(async move {
                     status.refresh().await;
                     status.inner.refreshing.store(false, Ordering::Release);
                 });
             }
-            return state;
+            return cached.payload;
         }
         // First read: concurrent requests wait on the same fetch.
         let _guard = self.inner.first_read.lock().await;
-        if let Some((state, _)) = self.cached() {
-            return state;
+        if let Some(cached) = self.cached() {
+            return cached.payload;
         }
         self.refresh().await
     }
 
-    fn cached(&self) -> Option<(PlatformState, Instant)> {
+    fn cached(&self) -> Option<Cached> {
         self.inner
             .cache
             .lock()
@@ -98,33 +130,32 @@ impl PlatformStatus {
             .clone()
     }
 
-    async fn refresh(&self) -> PlatformState {
-        let state = match &self.inner.source {
+    async fn refresh(&self) -> Option<Value> {
+        let payload = match &self.inner.source {
             Source::Remote { client, url } => fetch(client, url).await,
-            Source::Fixed(state) => state.lock().unwrap_or_else(|e| e.into_inner()).clone(),
+            Source::Fixed(_) => None,
         };
-        *self.inner.cache.lock().unwrap_or_else(|e| e.into_inner()) =
-            Some((state.clone(), Instant::now()));
-        state
+        *self.inner.cache.lock().unwrap_or_else(|e| e.into_inner()) = Some(Cached {
+            payload: payload.clone(),
+            at: Instant::now(),
+        });
+        payload
     }
 }
 
-async fn fetch(client: &reqwest::Client, url: &str) -> PlatformState {
+async fn fetch(client: &reqwest::Client, url: &str) -> Option<Value> {
     let response = match client.get(url).timeout(TIMEOUT).send().await {
         Ok(response) if response.status().is_success() => response,
         Ok(response) => {
             tracing::warn!(status = %response.status(), "platform status not readable, site stays open");
-            return PlatformState::default();
+            return None;
         }
         Err(error) => {
             tracing::warn!(%error, "platform status not readable, site stays open");
-            return PlatformState::default();
+            return None;
         }
     };
-    match response.json::<Value>().await {
-        Ok(payload) => parse(&payload),
-        Err(_) => PlatformState::default(),
-    }
+    response.json::<Value>().await.ok()
 }
 
 /// `fetchPlatformState('website')`: only `targets.website` counts, and only when its
@@ -164,7 +195,6 @@ fn truthy(value: Option<&Value>) -> bool {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use serde_json::json;
 
     #[test]
     fn parses_the_website_target() {
