@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.65.0](https://github.com/KmerHosting/website/compare/v1.64.2...v1.65.0) (2026-12-23)
+
+
+### Features
+
+* loading bar and support pop-up on the status screens ([#63](https://github.com/KmerHosting/website/issues/63)) ([6dba9df](https://github.com/KmerHosting/website/commit/6dba9df5a5cd542e4cc42c30da1851e633a28266)), closes [#62](https://github.com/KmerHosting/website/issues/62)
+
 ## [1.64.2](https://github.com/KmerHosting/website/compare/v1.64.1...v1.64.2) (2026-12-23)
 
 
