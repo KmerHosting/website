@@ -2,12 +2,13 @@
 // The maintenance screen is a template: the Rust server fills in the reason and the expected
 // end that the administrator set (slots below), and the browser prints the end in the visitor's
 // time zone (behaviors/status.ts).
-import { Home, Renew } from '@/carbon/icons'
+import { Home, Launch, Renew } from '@/carbon/icons'
 import { StatusMeta, StatusScreen } from '@/components/status-screen'
 import { StatusSupport } from '@/components/status-support'
 import { StatusTools } from '@/components/status-tools'
 import { island } from '@/island'
 import { httpStatusPhrase } from '@/lib/http-status'
+import { STATUS_PAGE_URL, statusSupportCopy } from '@/lib/status-support'
 import { statusCopy } from '@/lib/status-copy'
 
 const StatusSupportIsland = island('StatusSupport', StatusSupport)
@@ -31,6 +32,7 @@ export function SiteStatusScreen(props: { kind: 'notFound' | 'error' | 'maintena
         fullPage
         loading
         tools={<StatusToolsIsland home={home.href} homeLabel={copy.home} locale={props.locale} />}
+        statusLink={<a class="kh-status__status-link" href={STATUS_PAGE_URL} target="_blank" rel="noopener noreferrer">{statusSupportCopy(props.locale).status}<Launch size={16} aria-hidden="true" /></a>}
         support={support()}
         logo={<img src="/brand/logo-blue-transparent.png" alt="KmerHosting" width={40} height={40} />}
         code="503"
