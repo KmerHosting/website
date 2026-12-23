@@ -124,7 +124,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
                             <p>{service.shortDescription}</p>
                           </div>
                           <Show when={isUnavailable(service.status)}>
-                            <Tag type={service.status === 'out-of-stock' ? 'red' : 'blue'} size="sm">{statusLabel(service.status, copy)}</Tag>
+                            <Tag class="kh-dot" type={service.status === 'out-of-stock' ? 'red' : 'blue'} size="sm">{statusLabel(service.status, copy)}</Tag>
                           </Show>
                         </Tile>
                       </Link>

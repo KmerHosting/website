@@ -83,7 +83,7 @@ function PriceGroup(props: { entry: PricingEntry; compact: boolean; locale: Kmer
         </div>
         <Show
           when={!isUnavailable(status())}
-          fallback={<Tag type={status() === 'out-of-stock' ? 'red' : 'blue'}>{statusLabel(status(), props.copy)}</Tag>}
+          fallback={<Tag class="kh-dot" type={status() === 'out-of-stock' ? 'red' : 'blue'}>{statusLabel(status(), props.copy)}</Tag>}
         >
           <div class="price-group__actions">
             <Show when={props.entry.demo}>

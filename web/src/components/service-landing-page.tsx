@@ -5,7 +5,7 @@ import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata } from '@/lib/seo-metadata'
 import { catalogItemStructuredData } from '@/lib/structured-data'
 import { type KmerLocale } from '@/lib/locales'
-import { Column, Grid, Link, Tile } from '@/carbon'
+import { Column, Grid, Link, Tag, Tile } from '@/carbon'
 import { CatalogDetailPage } from '@/components/catalog-detail-page'
 import { findLiveCatalogItem } from '@/lib/live-catalog'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'
@@ -111,7 +111,7 @@ export function ServiceLandingPage(props: { path: string }) {
                         <h2>{homeCatalogName(locale, item.slug, item.name)}</h2>
                         <p>{homeCatalogDescription(locale, item.slug, item.shortDescription)}</p>
                       </div>
-                      {status === 'coming-soon' || status === 'out-of-stock' ? <span class="services-index__status">{status === 'coming-soon' ? 'Coming soon' : 'Out of stock'}</span> : null}
+                      {status === 'coming-soon' || status === 'out-of-stock' ? <Tag class="kh-dot" type={status === 'out-of-stock' ? 'red' : 'blue'}>{status === 'coming-soon' ? 'Coming soon' : 'Out of stock'}</Tag> : null}
                     </Tile>
                   </Link>
                 )
