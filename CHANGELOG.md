@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.64.1](https://github.com/KmerHosting/website/compare/v1.64.0...v1.64.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* restore the notification bar colours ([#54](https://github.com/KmerHosting/website/issues/54)) ([c83f4fe](https://github.com/KmerHosting/website/commit/c83f4fe01ef640ed6aa1446ae94d16256e28490a))
+* show service states as a dot and simplify the Free VPS text ([#58](https://github.com/KmerHosting/website/issues/58)) ([3ef8508](https://github.com/KmerHosting/website/commit/3ef8508adba3624930d53ad78227e9655a425390))
+
 ## [1.64.0](https://github.com/KmerHosting/website/compare/v1.63.4...v1.64.0) (2026-12-23)
 
 
