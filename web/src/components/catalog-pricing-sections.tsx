@@ -50,7 +50,7 @@ function PricingGroupSection(props: { slug: string; group: PricingGroup; first: 
                 </Show>
               }
             >
-              <Tag type={group().status === 'out-of-stock' ? 'red' : 'blue'}>{catalogStatusLabel(group().status) ?? ''}</Tag>
+              <Tag class="kh-dot" type={group().status === 'out-of-stock' ? 'red' : 'blue'}>{catalogStatusLabel(group().status) ?? ''}</Tag>
             </Show>
           </div>
           <Show when={note() || group().noteLink}>

@@ -159,10 +159,10 @@ export function DomainSearch(props: DomainSearchProps) {
   }
 
   const statusTag = (result: SearchResult) => (
-    <Switch fallback={<Tag type="outline" size="md">{copy().unknown}</Tag>}>
-      <Match when={result.registrar.status === 'available'}><Tag type="green" size="md">{copy().available}</Tag></Match>
-      <Match when={result.registrar.status === 'unavailable'}><Tag type="gray" size="md">{copy().taken}</Tag></Match>
-      <Match when={result.registrar.status === 'unsupported'}><Tag type="outline" size="md">{copy().unsupported}</Tag></Match>
+    <Switch fallback={<Tag class="kh-dot" type="outline" size="md">{copy().unknown}</Tag>}>
+      <Match when={result.registrar.status === 'available'}><Tag class="kh-dot" type="green" size="md">{copy().available}</Tag></Match>
+      <Match when={result.registrar.status === 'unavailable'}><Tag class="kh-dot" type="gray" size="md">{copy().taken}</Tag></Match>
+      <Match when={result.registrar.status === 'unsupported'}><Tag class="kh-dot" type="outline" size="md">{copy().unsupported}</Tag></Match>
     </Switch>
   )
 

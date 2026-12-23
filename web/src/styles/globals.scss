@@ -1034,11 +1034,6 @@ body {
   color: var(--cds-text-secondary);
 }
 
-.services-index__status {
-  @include type.type-style('label-01');
-  color: var(--cds-text-secondary);
-}
-
 @include breakpoint.breakpoint-down(lg) {
   .services-index__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

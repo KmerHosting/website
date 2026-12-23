@@ -1,7 +1,7 @@
 import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
 import type { KmerLocale } from '@/lib/locales'
-import { Column, Grid, Link, Tile } from '@/carbon'
+import { Column, Grid, Link, Tag, Tile } from '@/carbon'
 import { liveServices } from '@/lib/live-catalog'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'
 import { getCatalogStatus } from '@/lib/catalog-availability'
@@ -58,7 +58,7 @@ export default function ServicesPage() {
                         <h3>{homeCatalogName(locale, item.slug, item.name)}</h3>
                         <p>{homeCatalogDescription(locale, item.slug, item.shortDescription)}</p>
                       </div>
-                      {statusText ? <span class="services-index__status">{statusText}</span> : null}
+                      {statusText ? <Tag class="kh-dot" type={status === 'out-of-stock' ? 'red' : 'blue'}>{statusText}</Tag> : null}
                     </Tile>
                   </Link>
                 )
