@@ -18,6 +18,7 @@ use tower::ServiceExt;
 use tower_http::compression::CompressionLayer;
 use tower_http::services::ServeFile;
 
+use crate::clicks::{self, Clicks};
 use crate::dates;
 use crate::live::{self, LiveCatalog};
 use crate::locale;
@@ -28,6 +29,7 @@ pub struct AppState {
     pub site: Site,
     pub status: PlatformStatus,
     pub live: LiveCatalog,
+    pub clicks: Clicks,
 }
 
 impl AppState {
@@ -242,6 +244,38 @@ async fn platform_status(state: &AppState) -> Response {
     response
 }
 
+/// One visit or link click of a page (web/src/behaviors/clicks.ts). Always 204: the page does not
+/// need to know what is kept.
+async fn clicks(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
+    if request.method() != Method::POST {
+        let mut response = StatusCode::METHOD_NOT_ALLOWED.into_response();
+        response
+            .headers_mut()
+            .insert(ALLOW, HeaderValue::from_static("POST"));
+        return response;
+    }
+    let done = StatusCode::NO_CONTENT.into_response();
+    // Browsers say when another site sends the request.
+    if header(visit.headers, "sec-fetch-site").is_some_and(|site| site != "same-origin") {
+        return done;
+    }
+    let Ok(body) = axum::body::to_bytes(request.into_body(), clicks::MAX_BODY).await else {
+        return done;
+    };
+    if let Ok(sent) = serde_json::from_slice::<clicks::Sent>(&body) {
+        let forwarded = header(visit.headers, "x-forwarded-for").and_then(|v| v.split(',').next());
+        state.clicks.record(
+            sent,
+            header(visit.headers, "cf-connecting-ip")
+                .or(forwarded)
+                .unwrap_or_default(),
+            header(visit.headers, "cf-ipcountry").unwrap_or_default(),
+            header(visit.headers, "user-agent").unwrap_or_default(),
+        );
+    }
+    done
+}
+
 /// After the locale rewrite: route handlers, metadata routes, static files, then pages.
 async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
     let inner = locale::strip_prefix(visit.path).unwrap_or(visit.path);
@@ -268,6 +302,10 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
             return response;
         }
         return live_catalog(state).await;
+    }
+
+    if inner == "/api/clicks" {
+        return clicks(state, visit, request).await;
     }
 
     if inner == "/api/platform-status" {

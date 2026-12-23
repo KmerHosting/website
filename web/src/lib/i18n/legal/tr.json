@@ -25,6 +25,7 @@
           "Faturalar, ödeme durumu, para birimi, vergi bilgileri, iadeler ve ödeme sağlayıcısı referansları gibi faturalama ve işlem bilgileri. Ödeme kartı bilgileri ödeme sağlayıcısı tarafından işlenmelidir ve destek mesajlarında istenmez.",
           "Mesajlar, ekler, destek talepleri, sohbet kayıtları ve yardım isterken sağlamayı seçtiğiniz bilgiler dahil destek ve iletişim bilgileri.",
           "IP adresi, tarayıcı, cihaz, işletim sistemi, ziyaret edilen sayfalar, yönlendiren sayfa (referrer), zaman damgaları, güvenlik olayları ve hizmet günlükleri dahil teknik ve kullanım bilgileri.",
+          "Web sitemizdeki sayfa görüntülemelerini ve bağlantı tıklamalarını da kaydederiz: saat, sayfa, bağlantı, geldiğiniz site, IP adresiniz, ülkeniz ve cihaz türü. IP adresleri 90 gün saklanır; sonrasında yalnızca günlük toplamlar kalır.",
           "Dil tercihleri ve web sitesi özellikleri ile analitik tarafından kullanılan teknik tanımlayıcılar dahil çerez ve tarayıcı depolama bilgileri."
         ]
       },

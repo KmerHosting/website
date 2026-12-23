@@ -6,6 +6,7 @@ import { installTheme } from '@/behaviors/theme'
 import { installCarbonBehaviors } from '@/behaviors/carbon'
 import { installSwitcherThumbs } from '@/behaviors/switcher-thumbs'
 import { installRefLinks } from '@/behaviors/ref-links'
+import { installClicks } from '@/behaviors/clicks'
 import { installBrevo } from '@/behaviors/brevo'
 import { installConnectionStatus } from '@/behaviors/connection-status'
 import { installScrollEffects } from '@/behaviors/scroll-effects'
@@ -34,6 +35,7 @@ async function hydrateIslands() {
 
 installCarbonBehaviors()
 installRefLinks()
+installClicks()
 installBrevo()
 installLanguageSuggestion()
 installStatusScreens()

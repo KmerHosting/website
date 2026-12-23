@@ -1,6 +1,6 @@
 import type { PolicySection } from '@/components/legal-policy-page'
 
-export const legalEffectiveDate = 'September 20, 2026'
+export const legalEffectiveDate = 'December 24, 2026'
 export const termsEffectiveDate = 'October 13, 2026'
 
 export const privacySections: PolicySection[] = [
@@ -23,6 +23,7 @@ export const privacySections: PolicySection[] = [
       'Billing and transaction information, such as invoices, payment status, currency, tax information, refunds, and payment-provider references. Payment card details should be handled by the payment provider and are not requested in support messages.',
       'Support and communications information, including messages, attachments, tickets, chat transcripts, and information you choose to provide when asking for help.',
       'Technical and usage information, including IP address, browser, device, operating system, pages visited, referrer, timestamps, security events, and service logs.',
+      'We also record page views and link clicks on our website: the time, the page, the link, the site you came from, your IP address, country and device type. IP addresses are kept for 90 days; after that, only daily totals remain.',
       'Cookie and browser-storage information, including language preferences and technical identifiers used by website features and analytics.',
     ],
   },

@@ -25,6 +25,7 @@
           "Informasi penagihan dan transaksi, seperti faktur, status pembayaran, mata uang, informasi pajak, pengembalian dana, dan referensi penyedia pembayaran. Detail kartu pembayaran harus ditangani oleh penyedia pembayaran dan tidak diminta dalam pesan dukungan.",
           "Informasi dukungan dan komunikasi, termasuk pesan, lampiran, tiket, transkrip obrolan, dan informasi yang Anda pilih untuk diberikan saat meminta bantuan.",
           "Informasi teknis dan penggunaan, termasuk alamat IP, peramban, perangkat, sistem operasi, halaman yang dikunjungi, perujuk, stempel waktu, peristiwa keamanan, dan log layanan.",
+          "Kami juga mencatat tampilan halaman dan klik tautan di situs web kami: waktu, halaman, tautan, situs asal Anda, alamat IP, negara, dan jenis perangkat. Alamat IP disimpan selama 90 hari; setelah itu hanya total harian yang tersisa.",
           "Informasi cookie dan penyimpanan peramban, termasuk preferensi bahasa dan pengenal teknis yang digunakan oleh fitur situs web dan analitik."
         ]
       },

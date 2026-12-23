@@ -25,6 +25,7 @@
           "Thông tin thanh toán và giao dịch, chẳng hạn như hóa đơn, trạng thái thanh toán, đơn vị tiền tệ, thông tin thuế, hoàn tiền và mã tham chiếu của nhà cung cấp thanh toán. Thông tin thẻ thanh toán nên được nhà cung cấp thanh toán xử lý và không được yêu cầu trong tin nhắn hỗ trợ.",
           "Thông tin hỗ trợ và liên lạc, bao gồm tin nhắn, tệp đính kèm, phiếu hỗ trợ, bản ghi trò chuyện và thông tin bạn chọn cung cấp khi yêu cầu trợ giúp.",
           "Thông tin kỹ thuật và sử dụng, bao gồm địa chỉ IP, trình duyệt, thiết bị, hệ điều hành, các trang đã truy cập, trang giới thiệu (referrer), dấu thời gian, sự kiện bảo mật và nhật ký dịch vụ.",
+          "Chúng tôi cũng ghi lại lượt xem trang và lượt nhấp liên kết trên trang web: thời gian, trang, liên kết, trang bạn đến từ đó, địa chỉ IP, quốc gia và loại thiết bị. Địa chỉ IP được lưu 90 ngày; sau đó chỉ còn tổng số theo ngày.",
           "Thông tin về cookie và bộ nhớ trình duyệt, bao gồm tùy chọn ngôn ngữ và các mã định danh kỹ thuật được các tính năng của trang web và công cụ phân tích sử dụng."
         ]
       },
