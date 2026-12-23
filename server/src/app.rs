@@ -224,6 +224,24 @@ fn proxy_redirect(
     None
 }
 
+/// The maintenance switch and catalog labels, for the dashboard and the VPS portal (any origin may
+/// read it: the answer is public). 503 when the status cannot be read; both apps then stay open.
+async fn platform_status(state: &AppState) -> Response {
+    let (status, body) = match state.status.payload().await {
+        Some(payload) => (StatusCode::OK, payload.to_string()),
+        None => (
+            StatusCode::SERVICE_UNAVAILABLE,
+            r#"{"error":{"code":"status_unavailable","message":"Unable to read the platform status."}}"#.to_string(),
+        ),
+    };
+    let mut response = reply(status, Body::from(body), "application/json", "no-store");
+    response.headers_mut().insert(
+        "access-control-allow-origin",
+        axum::http::HeaderValue::from_static("*"),
+    );
+    response
+}
+
 /// After the locale rewrite: route handlers, metadata routes, static files, then pages.
 async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
     let inner = locale::strip_prefix(visit.path).unwrap_or(visit.path);
@@ -250,6 +268,13 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
             return response;
         }
         return live_catalog(state).await;
+    }
+
+    if inner == "/api/platform-status" {
+        if let Some(response) = get_only(&method) {
+            return response;
+        }
+        return platform_status(state).await;
     }
 
     let data = match inner {

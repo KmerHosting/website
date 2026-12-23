@@ -169,6 +169,14 @@ async fn api_routes() {
     let (response, _) = get(&f.app, "/fr/api/health").await;
     assert_eq!(response.status(), StatusCode::OK);
 
+    // The dashboard and the VPS portal read the maintenance switch from another origin.
+    let (response, body) = get(&f.app, "/api/platform-status").await;
+    assert_eq!(response.status(), StatusCode::OK);
+    assert_eq!(header(&response, "access-control-allow-origin"), "*");
+    assert_eq!(header(&response, "cache-control"), "no-store");
+    let payload: serde_json::Value = serde_json::from_str(&body).unwrap();
+    assert_eq!(payload["targets"]["website"]["maintenance"], false);
+
     let (_, body) = get(&f.app, "/api/v1").await;
     assert_eq!(
         body,
