@@ -6,6 +6,8 @@ type Loader = () => Promise<Component<any>>
 
 export const islands: Record<string, Loader> = {
   SiteHeader: () => import('@/components/site-header').then((m) => m.SiteHeader),
+  StatusSupport: () => import('@/components/status-support').then((m) => m.StatusSupport),
+  StatusTools: () => import('@/components/status-tools').then((m) => m.StatusTools),
   PromoBanner: () => import('@/components/promo-banner').then((m) => m.PromoBanner),
   NewsletterSignup: () => import('@/components/newsletter-signup').then((m) => m.NewsletterSignup),
   DomainSearch: () => import('@/components/domain-search').then((m) => m.DomainSearch),

@@ -106,6 +106,10 @@ import Help16 from '@carbon/icons/es/help/16.js'
 import Help20 from '@carbon/icons/es/help/20.js'
 import Help24 from '@carbon/icons/es/help/24.js'
 import Help32 from '@carbon/icons/es/help/32.js'
+import Phone16 from '@carbon/icons/es/phone/16.js'
+import Phone20 from '@carbon/icons/es/phone/20.js'
+import Phone24 from '@carbon/icons/es/phone/24.js'
+import Phone32 from '@carbon/icons/es/phone/32.js'
 import Home16 from '@carbon/icons/es/home/16.js'
 import Home20 from '@carbon/icons/es/home/20.js'
 import Home24 from '@carbon/icons/es/home/24.js'
@@ -288,3 +292,4 @@ export const Certificate = /* @__PURE__ */ createIcon({ 16: Certificate16, 20: C
 export const Code = /* @__PURE__ */ createIcon({ 16: Code16, 20: Code20, 24: Code24, 32: Code32 })
 export const DataCenter = /* @__PURE__ */ createIcon({ 16: DataCenter16, 20: DataCenter20, 24: DataCenter24, 32: DataCenter32 })
 export const Tools = /* @__PURE__ */ createIcon({ 16: Tools16, 20: Tools20, 24: Tools24, 32: Tools32 })
+export const Phone = /* @__PURE__ */ createIcon({ 16: Phone16, 20: Phone20, 24: Phone24, 32: Phone32 })

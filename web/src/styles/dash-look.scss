@@ -613,11 +613,12 @@ a.cds--btn--tertiary:is(:hover, :active) {
 .compact-links__item:hover { background: var(--cds-layer-hover-01); }
 
 // ---- Card links never underline, not even while clicking (Carbon's link :active rule adds one) ----
-:is(.services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile),
-:is(.services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile):is(:hover, :focus, :active, :visited) {
+// Any link wrapping a card is covered by the :has() selectors, so a new card needs no entry here.
+:is(a:has(> .cds--tile), a:has(> * > .cds--tile), .services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile),
+:is(a:has(> .cds--tile), a:has(> * > .cds--tile), .services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile):is(:hover, :focus, :active, :visited) {
   text-decoration: none !important;
 }
-:is(.services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile) * {
+:is(a:has(> .cds--tile), a:has(> * > .cds--tile), .services-index__link, .service-card-link, .pricing-card-link, .compact-links__item, .trust-standards__item, .cds--tile--clickable, a.cds--tile) * {
   text-decoration: none !important;
 }
 
