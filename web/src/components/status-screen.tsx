@@ -25,6 +25,8 @@ type StatusScreenProps = {
   loading?: boolean
   /** Buttons in the top corner (503). */
   tools?: JSX.Element
+  /** Link to status.kmerhosting.com in the opposite corner (503). */
+  statusLink?: JSX.Element
   /** Last button of the row: opens the support pop-up. */
   support?: JSX.Element
   children?: JSX.Element
@@ -36,6 +38,7 @@ export function StatusScreen(props: StatusScreenProps) {
       <div class="kh-status__glow" aria-hidden="true" />
       <Show when={props.code}><p class="kh-status__code" aria-hidden="true">{props.code}</p></Show>
       <Show when={props.tools}><div class="kh-status__tools">{props.tools}</div></Show>
+      {props.statusLink}
       <div class="kh-status__body">
         <Show when={props.logo}><div class="kh-status__logo">{props.logo}</div></Show>
         <h1 id="kh-status-title" class={props.loading ? 'cds--visually-hidden' : 'kh-status__title'}>{props.title}</h1>
