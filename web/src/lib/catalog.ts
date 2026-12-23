@@ -371,7 +371,7 @@ export const services: CatalogItem[] = [
     audience: 'Developers and learners who want a small Linux server to try ideas, run a bot or practise.',
     externalUrl: 'https://lxc.kmerhosting.com/dashboard/free-vps',
     pricing: [freeVpsPricing],
-    featureGroups: [{ title: 'Included', items: ['1 vCPU', '256 MB RAM', '3 GB disk', '3 GB traffic per month', '200 Mbit/s network port', 'Root access', 'No snapshots'] }, { title: 'Good to know', items: ['One Free VPS per KmerHosting account', 'Available on request, after approval', 'Your VPS is usually ready in 5 minutes to 1 hour', 'Choose your server: host77 (recommended) or host173', 'No payment, credit card or KmerHosting credit needed', 'Free indefinitely', 'It becomes inactive after 30 days without use. You can reactivate it with one click', 'If it stays inactive for 30 more days, it is deleted with its data', 'Upgrade to a paid VPS Hosting (LXC) plan anytime from the dashboard and keep your server'] }],
+    featureGroups: [{ title: 'Included', items: ['1 vCPU', '256 MB RAM', '3 GB disk', '3 GB traffic per month', '200 Mbit/s network port', 'Root access', 'No snapshots'] }, { title: 'Good to know', items: ['One Free VPS per KmerHosting account', 'Available on request, after approval', 'Your VPS is usually ready in 5 minutes to 1 hour', 'Choose your server (host77 or host173) when you order', 'No payment, credit card or KmerHosting credit needed', 'Free indefinitely', 'It becomes inactive after 30 days without use. You can reactivate it with one click', 'If it stays inactive for 30 more days, it is deleted with its data', 'Upgrade to a paid VPS Hosting (LXC) plan anytime from the dashboard and keep your server'] }],
   },
   {
     slug: 'kvm-vps-hosting', name: 'VPS Hosting (KVM)',
