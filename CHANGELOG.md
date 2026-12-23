@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.64.0](https://github.com/KmerHosting/website/compare/v1.63.4...v1.64.0) (2026-12-23)
+
+
+### Features
+
+* say that Free VPS sharing is optional ([#52](https://github.com/KmerHosting/website/issues/52)) ([a0dcdf7](https://github.com/KmerHosting/website/commit/a0dcdf7d7ec72b9c9e19d875d1164a4d7a91d06d))
+
 ## [1.63.4](https://github.com/KmerHosting/website/compare/v1.63.3...v1.63.4) (2026-12-22)
 
 
