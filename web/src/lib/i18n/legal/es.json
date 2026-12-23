@@ -25,6 +25,7 @@
           "Información de facturación y transacciones, como facturas, estado del pago, moneda, información fiscal, reembolsos y referencias del proveedor de pagos. Los datos de la tarjeta de pago deben ser gestionados por el proveedor de pagos y no se solicitan en los mensajes de soporte.",
           "Información de soporte y comunicaciones, incluidos mensajes, archivos adjuntos, tickets, transcripciones de chat y la información que decida proporcionar al solicitar ayuda.",
           "Información técnica y de uso, incluidos la dirección IP, el navegador, el dispositivo, el sistema operativo, las páginas visitadas, el referente, las marcas de tiempo, los eventos de seguridad y los registros del servicio.",
+          "También registramos las páginas vistas y los clics en enlaces de nuestro sitio web: la hora, la página, el enlace, el sitio del que vienes, tu dirección IP, tu país y el tipo de dispositivo. Las direcciones IP se conservan 90 días; después solo quedan totales diarios.",
           "Información de cookies y almacenamiento del navegador, incluidas las preferencias de idioma y los identificadores técnicos utilizados por las funciones del sitio web y por el análisis."
         ]
       },

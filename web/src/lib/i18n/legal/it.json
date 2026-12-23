@@ -25,6 +25,7 @@
           "Informazioni di fatturazione e sulle transazioni, come fatture, stato dei pagamenti, valuta, informazioni fiscali, rimborsi e riferimenti del fornitore di pagamenti. I dati della carta di pagamento devono essere gestiti dal fornitore di pagamenti e non vengono richiesti nei messaggi di assistenza.",
           "Informazioni di assistenza e comunicazione, inclusi messaggi, allegati, ticket, trascrizioni di chat e informazioni che scegli di fornire quando richiedi aiuto.",
           "Informazioni tecniche e di utilizzo, inclusi indirizzo IP, browser, dispositivo, sistema operativo, pagine visitate, referrer, marcature temporali, eventi di sicurezza e log dei servizi.",
+          "Registriamo anche le pagine viste e i clic sui link del nostro sito: l’ora, la pagina, il link, il sito di provenienza, il tuo indirizzo IP, il paese e il tipo di dispositivo. Gli indirizzi IP sono conservati per 90 giorni; dopo restano solo totali giornalieri.",
           "Informazioni su cookie e archiviazione del browser, incluse preferenze di lingua e identificativi tecnici utilizzati dalle funzioni del sito web e dall'analisi."
         ]
       },

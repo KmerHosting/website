@@ -24,6 +24,7 @@
           "Informations de facturation et de transaction, comme les factures, l’état des paiements, la devise, les informations fiscales, les remboursements et les références des prestataires de paiement. Les données de carte bancaire sont traitées par le prestataire de paiement et ne sont jamais demandées dans les messages au support.",
           "Informations de support et de communication, y compris les messages, pièces jointes, tickets, transcriptions de chat et informations que vous choisissez de fournir en demandant de l’aide.",
           "Informations techniques et d’utilisation, y compris l’adresse IP, le navigateur, l’appareil, le système d’exploitation, les pages consultées, le référent, les horodatages, les événements de sécurité et les journaux des services.",
+          "Nous enregistrons aussi les pages vues et les clics sur les liens de notre site : l’heure, la page, le lien, le site d’où vous venez, votre adresse IP, votre pays et le type d’appareil. Les adresses IP sont conservées 90 jours ; ensuite, seuls des totaux quotidiens subsistent.",
           "Informations liées aux cookies et au stockage du navigateur, y compris les préférences de langue et les identifiants techniques utilisés par les fonctions du site et les outils de mesure d’audience."
         ]
       },

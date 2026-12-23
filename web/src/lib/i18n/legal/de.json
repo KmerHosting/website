@@ -25,6 +25,7 @@
           "Abrechnungs- und Transaktionsdaten, etwa Rechnungen, Zahlungsstatus, Währung, steuerliche Angaben, Rückerstattungen und Referenzen des Zahlungsdienstleisters. Zahlungskartendaten sollten vom Zahlungsdienstleister verarbeitet werden und werden in Support-Nachrichten nicht angefordert.",
           "Support- und Kommunikationsdaten, einschließlich Nachrichten, Anhängen, Tickets, Chat-Protokollen und Informationen, die Sie bei einer Hilfeanfrage freiwillig angeben.",
           "Technische und Nutzungsdaten, einschließlich IP-Adresse, Browser, Gerät, Betriebssystem, besuchter Seiten, Referrer, Zeitstempel, Sicherheitsereignisse und Dienstprotokolle.",
+          "Wir erfassen außerdem Seitenaufrufe und Linkklicks auf unserer Website: Uhrzeit, Seite, Link, die Website, von der Sie kommen, Ihre IP-Adresse, Ihr Land und den Gerätetyp. IP-Adressen werden 90 Tage gespeichert; danach bleiben nur Tagessummen.",
           "Cookie- und Browser-Speicherdaten, einschließlich Spracheinstellungen und technischer Kennungen, die von Website-Funktionen und der Analyse verwendet werden."
         ]
       },

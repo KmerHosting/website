@@ -2,6 +2,7 @@
 //! behaviour of the Next.js site (proxy.ts, next.config.mjs, app/api) in front of them.
 
 pub mod app;
+pub mod clicks;
 pub mod config;
 pub mod dates;
 pub mod error;
@@ -13,6 +14,7 @@ pub mod site;
 use std::sync::Arc;
 
 use app::AppState;
+use clicks::Clicks;
 use config::Config;
 use error::Error;
 use live::LiveCatalog;
@@ -28,13 +30,18 @@ pub fn state(config: &Config) -> Result<Arc<AppState>, Error> {
         None => PlatformStatus::fixed(PlatformState::default()),
     };
     let live = match &config.live_catalog_url {
-        Some(url) => LiveCatalog::remote(client, url.clone()),
+        Some(url) => LiveCatalog::remote(client.clone(), url.clone()),
         None => LiveCatalog::fixed(None),
+    };
+    let clicks = match &config.clicks_ingest_secret {
+        Some(secret) => Clicks::remote(client, config.clicks_ingest_url.clone(), secret.clone()),
+        None => Clicks::off(),
     };
     Ok(Arc::new(AppState {
         site: Site::new(&config.web_dist),
         status,
         live,
+        clicks,
     }))
 }
 
@@ -45,11 +52,15 @@ pub async fn run() -> Result<(), Error> {
     }
     let state = state(&config)?;
     state.live.spawn_refresh();
+    state.clicks.spawn_flush();
+    let clicks = state.clicks.clone();
     let listener = tokio::net::TcpListener::bind(config.addr).await?;
     tracing::info!(addr = %config.addr, dist = %config.web_dist.display(), "kmerhosting.com listening");
     axum::serve(listener, app::router(state))
         .with_graceful_shutdown(shutdown())
         .await?;
+    // The clicks of the last minute.
+    clicks.flush().await;
     Ok(())
 }
 

@@ -25,6 +25,7 @@
           "Dane rozliczeniowe i transakcyjne, takie jak faktury, status płatności, waluta, dane podatkowe, zwroty i referencje dostawcy płatności. Dane karty płatniczej powinny być obsługiwane przez dostawcę płatności i nie są wymagane w wiadomościach do wsparcia.",
           "Dane dotyczące wsparcia i komunikacji, w tym wiadomości, załączniki, zgłoszenia, zapisy czatu oraz informacje, które dobrowolnie podajesz, prosząc o pomoc.",
           "Dane techniczne i dotyczące użytkowania, w tym adres IP, przeglądarka, urządzenie, system operacyjny, odwiedzone strony, strona odsyłająca (referrer), znaczniki czasu, zdarzenia bezpieczeństwa i dzienniki usług.",
+          "Rejestrujemy też odsłony stron i kliknięcia linków w naszej witrynie: czas, stronę, link, witrynę, z której przychodzisz, adres IP, kraj i typ urządzenia. Adresy IP przechowujemy przez 90 dni; potem pozostają tylko sumy dzienne.",
           "Dane dotyczące plików cookie i pamięci przeglądarki, w tym preferencje językowe i identyfikatory techniczne używane przez funkcje strony i analitykę."
         ]
       },

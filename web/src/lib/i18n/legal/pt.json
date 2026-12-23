@@ -25,6 +25,7 @@
           "Informações de faturação e de transações, como faturas, estado do pagamento, moeda, informações fiscais, reembolsos e referências do prestador de pagamentos. Os dados do cartão de pagamento devem ser tratados pelo prestador de pagamentos e não são solicitados em mensagens de suporte.",
           "Informações de suporte e de comunicações, incluindo mensagens, anexos, tickets, transcrições de chat e as informações que decida fornecer ao pedir ajuda.",
           "Informações técnicas e de utilização, incluindo endereço IP, navegador, dispositivo, sistema operativo, páginas visitadas, referenciador, carimbos de data/hora, eventos de segurança e registos do serviço.",
+          "Também registamos as páginas vistas e os cliques em ligações no nosso site: a hora, a página, a ligação, o site de onde veio, o seu endereço IP, o país e o tipo de dispositivo. Os endereços IP são guardados durante 90 dias; depois disso, só ficam totais diários.",
           "Informações de cookies e de armazenamento do navegador, incluindo preferências de idioma e identificadores técnicos utilizados pelas funcionalidades do sítio web e pela análise."
         ]
       },

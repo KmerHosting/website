@@ -25,6 +25,7 @@
           "Facturatie- en transactiegegevens, zoals facturen, betalingsstatus, valuta, belastinggegevens, terugbetalingen en referenties van betalingsproviders. Betaalkaartgegevens dienen door de betalingsprovider te worden verwerkt en worden niet gevraagd in ondersteuningsberichten.",
           "Ondersteunings- en communicatiegegevens, waaronder berichten, bijlagen, tickets, chattranscripties en gegevens die u zelf verstrekt wanneer u om hulp vraagt.",
           "Technische en gebruiksgegevens, waaronder IP-adres, browser, apparaat, besturingssysteem, bezochte pagina's, verwijzende pagina (referrer), tijdstempels, beveiligingsgebeurtenissen en dienstlogboeken.",
+          "We registreren ook paginaweergaven en klikken op links op onze website: het tijdstip, de pagina, de link, de site waar u vandaan komt, uw IP-adres, land en apparaattype. IP-adressen worden 90 dagen bewaard; daarna blijven alleen dagtotalen over.",
           "Cookie- en browseropslaggegevens, waaronder taalvoorkeuren en technische identificatoren die worden gebruikt door websitefuncties en analyses."
         ]
       },

@@ -30,6 +30,8 @@ The server reads only these variables. None is secret.
 | `RUST_LOG` | `info` | new |
 | `PLATFORM_STATUS_URL` | optional, defaults to the `dashboard-platform-status` function | new, optional |
 | `LIVE_CATALOG_URL` | optional, defaults to the `dashboard-public-catalog` function | new, optional |
+| `CLICKS_INGEST_SECRET` | secret of the `site-clicks-ingest` function (`SITE_CLICKS_SECRET` there); without it no click is recorded | new, optional |
+| `CLICKS_INGEST_URL` | optional, defaults to the `site-clicks-ingest` function | new, optional |
 
 Build time: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_TURNSTILE_SITE_KEY` keep their names and
 default to the production values, so the production build sets neither. Every other variable of

@@ -121,7 +121,7 @@ const databasePricing: PricingGroup = {
 const freeVpsPricing: PricingGroup = {
   eyebrow: 'Free VPS',
   title: 'Free VPS (LXC)',
-  note: 'Free while you’re active.',
+  note: 'Free indefinitely.',
   externalUrl: 'https://lxc.kmerhosting.com/dashboard/free-vps',
   plans: [
     { name: 'Free VPS', price: '$0.00', priceValue: 0, cadence: '/month', description: 'A small LXC server with root access. No credit card or payment needed.', features: ['1 vCPU', '256 MB RAM', '3 GB disk', '3 GB traffic per month', '200 Mbit/s network port', 'No snapshots', 'Root access', 'One Free VPS per account'] },
@@ -207,7 +207,7 @@ const cpanelSharedPricing: PricingGroup = {
 const freeHostingPricing: PricingGroup = {
   eyebrow: 'Free Hosting',
   title: 'Free shared hosting',
-  note: 'Free while you’re active.',
+  note: 'Free indefinitely.',
   noteLink: { label: 'Learn about the inactivity rules', href: 'https://kmerhosting.com/docs/services/free-hosting#inactivity-lifecycle' },
   externalUrl: 'https://dash.kmerhosting.com/shared-hosting/',
   plans: [
@@ -366,12 +366,12 @@ export const services: CatalogItem[] = [
     slug: 'free-vps', name: 'Free VPS',
     pricingCategory: 'Hosting',
     shortDescription: 'A free LXC VPS with root access, 1 vCPU, 256 MB RAM and 3 GB disk.',
-    description: 'The free plan of VPS Hosting (LXC): a small Linux server with root access, 1 vCPU, 256 MB RAM, 3 GB disk and 3 GB of monthly traffic. It stays free while you’re active: renew it for free from the dashboard each month.',
-    benefits: ['LXC virtualization with root access', '1 vCPU, 256 MB RAM and 3 GB disk', 'Free while you’re active'],
+    description: 'The free plan of VPS Hosting (LXC): a small Linux server with root access, 1 vCPU, 256 MB RAM, 3 GB disk and 3 GB of monthly traffic. Free indefinitely.',
+    benefits: ['LXC virtualization with root access', '1 vCPU, 256 MB RAM and 3 GB disk', 'Free indefinitely'],
     audience: 'Developers and learners who want a small Linux server to try ideas, run a bot or practise.',
     externalUrl: 'https://lxc.kmerhosting.com/dashboard/free-vps',
     pricing: [freeVpsPricing],
-    featureGroups: [{ title: 'Included', items: ['1 vCPU', '256 MB RAM', '3 GB disk', '3 GB traffic per month', '200 Mbit/s network port', 'Root access', 'No snapshots'] }, { title: 'Good to know', items: ['One Free VPS per KmerHosting account', 'Sharing is optional: if you want to help us, you can share our link in up to 3 groups', 'Your VPS is usually ready in 5 minutes to 1 hour', 'Choose your server: host77 (recommended) or host173', 'No payment, credit card or KmerHosting credit needed', 'Free while you’re active: renew it for free from the dashboard in the last 7 days of each month', 'If it is not renewed, the server stops and is deleted 7 days later', 'Upgrade to a paid VPS Hosting (LXC) plan anytime from the dashboard and keep your server'] }],
+    featureGroups: [{ title: 'Included', items: ['1 vCPU', '256 MB RAM', '3 GB disk', '3 GB traffic per month', '200 Mbit/s network port', 'Root access', 'No snapshots'] }, { title: 'Good to know', items: ['One Free VPS per KmerHosting account', 'Available on request, after approval', 'Your VPS is usually ready in 5 minutes to 1 hour', 'Choose your server: host77 (recommended) or host173', 'No payment, credit card or KmerHosting credit needed', 'Free indefinitely', 'It becomes inactive after 30 days without use. You can reactivate it with one click', 'If it stays inactive for 30 more days, it is deleted with its data', 'Upgrade to a paid VPS Hosting (LXC) plan anytime from the dashboard and keep your server'] }],
   },
   {
     slug: 'kvm-vps-hosting', name: 'VPS Hosting (KVM)',
@@ -410,12 +410,12 @@ export const services: CatalogItem[] = [
     slug: 'free-hosting', name: 'Free Hosting',
     pricingCategory: 'Hosting',
     shortDescription: 'Free DirectAdmin hosting with a 50 MB starter quota.',
-    description: 'Start one small website for free with DirectAdmin, a KmerHosting subdomain, two professional email accounts, 50 MB of storage and 500 MB of monthly traffic. It stays free while you’re active.',
-    benefits: ['DirectAdmin control panel', '50 MB storage and 500 MB monthly traffic', 'Free while you’re active'],
+    description: 'Start one small website for free with DirectAdmin, a KmerHosting subdomain, two professional email accounts, 50 MB of storage and 500 MB of monthly traffic. Free indefinitely.',
+    benefits: ['DirectAdmin control panel', '50 MB storage and 500 MB monthly traffic', 'Free indefinitely'],
     audience: 'People launching a small personal website or learning project.',
     externalUrl: 'https://dash.kmerhosting.com/shared-hosting/',
     pricing: [freeHostingPricing],
-    featureGroups: [{ title: 'Included', items: ['50 MB storage', '500 MB monthly traffic', '1 website', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts'] }, { title: 'Good to know', items: ['One Free Hosting service per KmerHosting account', 'No payment, credit card or KmerHosting credit needed', 'Free while you’re active: open the control panel from KmerHosting at least once every 20 days', 'Upgrade anytime to a paid plan of the same control panel, right from the dashboard, and keep your site'] }],
+    featureGroups: [{ title: 'Included', items: ['50 MB storage', '500 MB monthly traffic', '1 website', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts'] }, { title: 'Good to know', items: ['One Free Hosting service per KmerHosting account', 'No payment, credit card or KmerHosting credit needed', 'Free indefinitely', 'Open the control panel from KmerHosting at least once every 30 days to keep it active', 'It becomes inactive after 30 days without use. You can reactivate it with one click', 'If it stays inactive for 30 more days, it is deleted with its data', 'Upgrade anytime to a paid plan of the same control panel, right from the dashboard, and keep your site'] }],
   },
   {
     slug: 'php-hosting', name: 'PHP Hosting',

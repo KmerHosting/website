@@ -6,10 +6,11 @@ use std::sync::Arc;
 
 use axum::Router;
 use axum::body::Body;
-use axum::http::{Request, Response, StatusCode};
+use axum::http::{Method, Request, Response, StatusCode};
 use http_body_util::BodyExt;
 use tower::ServiceExt;
 use website::app::{AppState, router};
+use website::clicks::Clicks;
 use website::live::{self, LiveCatalog};
 use website::platform::{PlatformState, PlatformStatus};
 use website::site::Site;
@@ -26,6 +27,7 @@ struct Fixture {
     _dir: tempfile::TempDir,
     status: PlatformStatus,
     live: LiveCatalog,
+    clicks: Clicks,
     app: Router,
 }
 
@@ -120,15 +122,22 @@ fn fixture() -> Fixture {
 
     let status = PlatformStatus::fixed(PlatformState::default());
     let live = LiveCatalog::fixed(None);
+    let clicks = Clicks::remote(
+        reqwest::Client::new(),
+        "http://127.0.0.1:9/".into(),
+        "secret".into(),
+    );
     let state = Arc::new(AppState {
         site: Site::new(root),
         status: status.clone(),
         live: live.clone(),
+        clicks: clicks.clone(),
     });
     Fixture {
         _dir: dir,
         status,
         live,
+        clicks,
         app: router(state),
     }
 }
@@ -571,6 +580,7 @@ async fn maintenance_without_a_build_sends_the_plain_page() {
             expected_end: None,
         }),
         live: LiveCatalog::fixed(None),
+        clicks: Clicks::off(),
     });
     let app = router(state);
     let (response, body) = get(&app, "/pricing").await;
@@ -679,4 +689,39 @@ async fn live_catalog_endpoint() {
     )
     .await;
     assert_eq!(response.status(), StatusCode::METHOD_NOT_ALLOWED);
+}
+
+#[tokio::test]
+async fn clicks_are_kept_with_the_address_given_by_cloudflare() {
+    let f = fixture();
+    let post = |site: &'static str, method: Method| {
+        Request::builder()
+            .method(method)
+            .uri("/api/clicks")
+            .header("sec-fetch-site", site)
+            .header("cf-connecting-ip", "2001:db8::7")
+            .header("cf-ipcountry", "CM")
+            .header("user-agent", "Mozilla/5.0 (Windows NT 10.0) Chrome/143.0")
+            .body(Body::from(
+                r#"{"kind":"click","page":"/fr/pricing","target":"https://dash.kmerhosting.com/login","label":"Login","referrer":"https://www.google.com/"}"#,
+            ))
+            .unwrap()
+    };
+    let answer = f.app.clone().oneshot(post("same-origin", Method::POST));
+    assert_eq!(answer.await.unwrap().status(), StatusCode::NO_CONTENT);
+    let answer = f.app.clone().oneshot(post("cross-site", Method::POST));
+    assert_eq!(answer.await.unwrap().status(), StatusCode::NO_CONTENT);
+    let answer = f.app.clone().oneshot(post("same-origin", Method::GET));
+    assert_eq!(
+        answer.await.unwrap().status(),
+        StatusCode::METHOD_NOT_ALLOWED
+    );
+    let kept = f.clicks.waiting();
+    assert_eq!(kept.len(), 1);
+    assert_eq!(kept[0].page, "/pricing");
+    assert_eq!(kept[0].source, "Google");
+    assert_eq!(
+        (kept[0].ip.as_str(), kept[0].country.as_str()),
+        ("2001:db8::7", "CM")
+    );
 }
