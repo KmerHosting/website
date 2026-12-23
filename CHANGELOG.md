@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.67.0](https://github.com/KmerHosting/website/compare/v1.66.0...v1.67.0) (2026-12-23)
+
+
+### Features
+
+* free indefinitely, no sharing, no $5 wording, and click statistics ([#69](https://github.com/KmerHosting/website/issues/69)) ([0762783](https://github.com/KmerHosting/website/commit/076278389946ac96bf74f43c53d69bc4600c5b4d)), closes [#68](https://github.com/KmerHosting/website/issues/68)
+
 ## [1.66.0](https://github.com/KmerHosting/website/compare/v1.65.0...v1.66.0) (2026-12-23)
 
 
