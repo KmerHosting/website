@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.66.0](https://github.com/KmerHosting/website/compare/v1.65.0...v1.66.0) (2026-12-23)
+
+
+### Features
+
+* link to the status page on the 503 screen ([#66](https://github.com/KmerHosting/website/issues/66)) ([1c48c58](https://github.com/KmerHosting/website/commit/1c48c58cb872f268c38e833d5e9bf43f20da475c)), closes [#65](https://github.com/KmerHosting/website/issues/65)
+
 ## [1.65.0](https://github.com/KmerHosting/website/compare/v1.64.2...v1.65.0) (2026-12-23)
 
 
