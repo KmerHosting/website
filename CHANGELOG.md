@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.67.1](https://github.com/KmerHosting/website/compare/v1.67.0...v1.67.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* describe Free Hosting as free indefinitely on the home page ([#72](https://github.com/KmerHosting/website/issues/72)) ([f8980d6](https://github.com/KmerHosting/website/commit/f8980d6f0fc1c2e5673377f4fc40101aa897fad9)), closes [#71](https://github.com/KmerHosting/website/issues/71)
+
 ## [1.67.0](https://github.com/KmerHosting/website/compare/v1.66.0...v1.67.0) (2026-12-23)
 
 
