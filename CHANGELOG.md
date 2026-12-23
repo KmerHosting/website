@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.67.2](https://github.com/KmerHosting/website/compare/v1.67.1...v1.67.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* do not name a recommended server in fixed texts ([#75](https://github.com/KmerHosting/website/issues/75)) ([feba62c](https://github.com/KmerHosting/website/commit/feba62c8800922e4f2ae327560bb90067ccfaeeb)), closes [#74](https://github.com/KmerHosting/website/issues/74)
+
 ## [1.67.1](https://github.com/KmerHosting/website/compare/v1.67.0...v1.67.1) (2026-12-23)
 
 
