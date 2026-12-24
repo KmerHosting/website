@@ -1,0 +1,11 @@
+[Unit]
+Description=Announce new and changed KmerHosting pages to search engines
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+DynamicUser=yes
+StateDirectory=kmerhosting-indexnow
+ExecStart=/usr/bin/python3 /usr/local/lib/kmerhosting/indexnow.py
+TimeoutStartSec=180
