@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Bảo trì, sao lưu và trách nhiệm đối với dữ liệu",
         "paragraphs": [
-          "Dịch vụ có thể không khả dụng hoặc bị suy giảm do bảo trì, nâng cấp, sự cố mạng, lỗi nhà cung cấp, lạm dụng, tấn công hoặc các hoàn cảnh nằm ngoài khả năng kiểm soát hợp lý. Chúng tôi sẽ nỗ lực hợp lý để khôi phục các dịch vụ bị ảnh hưởng, nhưng một trang danh mục không phải là cam kết về thời gian hoạt động trừ khi có cam kết mức độ dịch vụ riêng được áp dụng.",
+          "Dịch vụ có thể không khả dụng hoặc bị suy giảm do bảo trì, nâng cấp, sự cố mạng, lỗi nhà cung cấp, lạm dụng, tấn công hoặc các hoàn cảnh nằm ngoài khả năng kiểm soát hợp lý. Chúng tôi sẽ nỗ lực hợp lý để khôi phục các dịch vụ bị ảnh hưởng, nhưng một trang danh mục không phải là cam kết về thời gian hoạt động trừ khi có cam kết mức độ dịch vụ riêng được áp dụng. Mục tiêu sẵn sàng của các dịch vụ trả phí và tín dụng dịch vụ được mô tả trên trang SLA (kmerhosting.com/sla).",
           "Bạn chịu trách nhiệm duy trì các bản sao lưu độc lập, cập nhật cho nội dung và cấu hình của mình, trừ khi gói dịch vụ bằng văn bản quy định rõ nghĩa vụ sao lưu. Tính năng sao lưu không phải là lời hứa rằng mọi tệp hoặc điểm khôi phục sẽ luôn khả dụng."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. Chính sách này bao gồm những gì",
         "paragraphs": [
           "Chính sách hoàn tiền này giải thích cách KmerHosting xử lý các khoản thanh toán dịch vụ không thành công, việc khôi phục tín dụng tài khoản, yêu cầu hoàn tiền, việc hủy dịch vụ và các khoản chi trả bên ngoài. Chính sách này áp dụng cùng với đơn hàng, mô tả dịch vụ, quy tắc của nhà đăng ký hoặc nhà cung cấp, yêu cầu của nhà cung cấp thanh toán và mọi quyền bắt buộc của người tiêu dùng áp dụng tại nơi bạn ở.",
-          "KmerHosting cung cấp bảo đảm hoàn tiền trong 30 ngày cho các gói đăng ký Shared Hosting mới đủ điều kiện, bao gồm các gói tiêu chuẩn hoặc tập trung vào ứng dụng của DirectAdmin và cPanel, tùy thuộc vào các yêu cầu và trường hợp loại trừ dưới đây. Email Hosting, VPS, tên miền, lưu trữ đại lý, máy chủ chuyên dụng, giấy phép, tiện ích bổ sung và dịch vụ tùy chỉnh không được bao gồm trừ khi đơn hàng áp dụng nêu rõ khác."
+          "KmerHosting cung cấp bảo đảm hoàn tiền trong 30 ngày cho các gói đăng ký Shared Hosting mới đủ điều kiện, bao gồm các gói tiêu chuẩn hoặc tập trung vào ứng dụng của DirectAdmin và cPanel, tùy thuộc vào các yêu cầu và trường hợp loại trừ dưới đây. Email Hosting, tên miền, lưu trữ đại lý, máy chủ chuyên dụng, giấy phép, tiện ích bổ sung và dịch vụ tùy chỉnh không được bao gồm trừ khi đơn hàng áp dụng nêu rõ khác. VPS Hosting (LXC) trả phí đầu tiên của một tài khoản có quy định 72 giờ riêng, được mô tả ở mục 3. Gia hạn và các VPS khác không được bao gồm."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Khi nào có thể áp dụng hoàn tiền bổ sung",
         "paragraphs": [
           "Đối với gói đăng ký Shared Hosting mới đủ điều kiện, bạn có thể yêu cầu hoàn tiền trong vòng 30 ngày theo lịch kể từ khi dịch vụ được kích hoạt lần đầu theo bảo đảm hoàn tiền 30 ngày. Yêu cầu phải được chủ tài khoản gửi đến billing@kmerhosting.com trước khi hết thời hạn 30 ngày. Việc cung cấp, cấu hình bình thường và sử dụng thông thường tài khoản lưu trữ đủ điều kiện để đánh giá tự nó không hủy bảo đảm 30 ngày này.",
-          "Chúng tôi cũng có thể phê duyệt hoàn tiền toàn bộ hoặc một phần, tín dụng tài khoản, thay thế hoặc biện pháp khắc phục phù hợp khác khi một dịch vụ đủ điều kiện không được cung cấp như đã thỏa thuận, một khoản thanh toán trùng lặp được xác nhận, một bảo đảm dịch vụ được quảng cáo khác được áp dụng hoặc một quyền bắt buộc của người tiêu dùng yêu cầu biện pháp khắc phục. Tính đủ điều kiện được đánh giá theo dịch vụ, kỳ thanh toán, mức sử dụng, nguyên nhân của vấn đề và các điều khoản áp dụng."
+          "Chúng tôi cũng có thể phê duyệt hoàn tiền toàn bộ hoặc một phần, tín dụng tài khoản, thay thế hoặc biện pháp khắc phục phù hợp khác khi một dịch vụ đủ điều kiện không được cung cấp như đã thỏa thuận, một khoản thanh toán trùng lặp được xác nhận, một bảo đảm dịch vụ được quảng cáo khác được áp dụng hoặc một quyền bắt buộc của người tiêu dùng yêu cầu biện pháp khắc phục. Tính đủ điều kiện được đánh giá theo dịch vụ, kỳ thanh toán, mức sử dụng, nguyên nhân của vấn đề và các điều khoản áp dụng.",
+          "VPS Hosting (LXC): đối với VPS trả phí đầu tiên của tài khoản, bạn có thể yêu cầu hoàn tiền trong vòng 72 giờ sau khi thanh toán, tại mục Hóa đơn và biên lai trong bảng điều khiển. Khoản hoàn là số tiền bạn thực trả sau giảm giá, được trả lại dưới dạng tín dụng tài khoản KmerHosting. Khoản này không bao giờ được chi trả vào thẻ, tài khoản ngân hàng hoặc Mobile Money, vì vậy mục 6 và 7 không áp dụng. Sau khi được chấp thuận, máy chủ sẽ bị dừng rồi xóa cùng dữ liệu.",
+          "Khoản hoàn tiền VPS này chỉ áp dụng một lần cho mỗi tài khoản. Nâng cấp từ VPS miễn phí lên gói trả phí được tính là VPS trả phí đầu tiên. Gia hạn và các VPS tiếp theo không được bao gồm. Không áp dụng khi vi phạm Điều khoản hoặc khi máy chủ đã dùng hơn 100 GB lưu lượng."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Dịch vụ và khoản phí có thể bị loại trừ",
         "bullets": [
           "Phí đăng ký, gia hạn, chuyển nhượng, bảo mật thông tin, phí cơ quan đăng ký tên miền và các khoản phí khác của bên thứ ba sau khi đã gửi hoặc kích hoạt, trừ khi quy tắc của cơ quan đăng ký hoặc pháp luật bắt buộc quy định khác.",
-          "Dịch vụ tên miền, máy chủ chuyên dụng, giấy phép, tiện ích bổ sung, phí thiết lập, công việc di chuyển, công việc tùy chỉnh và các dịch vụ khác không được nêu rõ là đủ điều kiện hưởng bảo đảm hoàn tiền 30 ngày.",
+          "Dịch vụ tên miền, máy chủ chuyên dụng, giấy phép, tiện ích bổ sung, phí thiết lập, công việc di chuyển, công việc tùy chỉnh và các dịch vụ khác không được nêu rõ là đủ điều kiện hưởng bảo đảm hoàn tiền 30 ngày. VPS trả phí đầu tiên theo quy định 72 giờ ở mục 3.",
           "Các dịch vụ tiêu hao không phải lưu trữ, các khoản phí tính theo mức sử dụng hoặc công việc đã được giao khi các điều khoản áp dụng không quy định quyền hoàn tiền. Trường hợp loại trừ này không làm mất bảo đảm 30 ngày chỉ vì một tài khoản lưu trữ mới đủ điều kiện đã được cung cấp hoặc sử dụng bình thường để đánh giá.",
           "Công việc tùy chỉnh, thiết lập, di chuyển, tư vấn, công việc gấp hoặc công việc khác đã được thực hiện.",
           "Các khoản phí thanh toán trực tiếp cho nhà cung cấp bên ngoài hoặc các khoản phí chịu sự điều chỉnh của chính sách hoàn tiền của nhà cung cấp đó.",

@@ -207,7 +207,7 @@
         "id": "maintenance",
         "title": "10. Maintenance, sauvegardes et responsabilité des données",
         "paragraphs": [
-          "Les services peuvent être indisponibles ou dégradés en raison de maintenances, mises à jour, incidents réseau, défaillances de prestataires, abus, attaques ou circonstances échappant à un contrôle raisonnable. Nous faisons des efforts raisonnables pour rétablir les services concernés, mais une page du catalogue n’est pas une garantie de disponibilité, sauf engagement de niveau de service distinct.",
+          "Les services peuvent être indisponibles ou dégradés en raison de maintenances, mises à jour, incidents réseau, défaillances de prestataires, abus, attaques ou circonstances échappant à un contrôle raisonnable. Nous faisons des efforts raisonnables pour rétablir les services concernés, mais une page du catalogue n’est pas une garantie de disponibilité, sauf engagement de niveau de service distinct. L’objectif de disponibilité des services payants et les crédits de service sont décrits sur la page SLA (kmerhosting.com/sla).",
           "Vous êtes responsable de conserver des sauvegardes indépendantes et à jour de vos contenus et configurations, sauf si une offre écrite prévoit expressément une obligation de sauvegarde. Une fonction de sauvegarde ne garantit pas que chaque fichier ou point de restauration sera toujours disponible."
         ]
       },
@@ -468,7 +468,7 @@
         "title": "1. Ce que couvre cette politique",
         "paragraphs": [
           "Cette politique de remboursement explique comment KmerHosting traite les paiements de services échoués, les restitutions de crédit sur le compte, les demandes de remboursement, les résiliations et les versements externes. Elle s’applique avec la commande concernée, la description du service, les règles des registraires ou prestataires, les exigences des prestataires de paiement et tout droit impératif des consommateurs applicable dans votre pays.",
-          "KmerHosting propose une garantie satisfait ou remboursé de 30 jours pour les nouveaux abonnements d’hébergement mutualisé éligibles, y compris les offres DirectAdmin et cPanel standard ou dédiées à une application, sous réserve des conditions et exclusions ci-dessous. L’hébergement e-mail, les VPS, les domaines, l’hébergement revendeur, les serveurs dédiés, les licences, les options et les services sur mesure ne sont pas couverts, sauf mention expresse contraire dans la commande."
+          "KmerHosting propose une garantie satisfait ou remboursé de 30 jours pour les nouveaux abonnements d’hébergement mutualisé éligibles, y compris les offres DirectAdmin et cPanel standard ou dédiées à une application, sous réserve des conditions et exclusions ci-dessous. L’hébergement e-mail, les domaines, l’hébergement revendeur, les serveurs dédiés, les licences, les options et les services sur mesure ne sont pas couverts, sauf mention expresse contraire dans la commande. Le premier VPS Hosting (LXC) payant d’un compte a sa propre règle de 72 heures, décrite à la section 3. Les renouvellements et les autres VPS ne sont pas couverts."
         ]
       },
       {
@@ -484,7 +484,9 @@
         "title": "3. Quand un remboursement supplémentaire peut s’appliquer",
         "paragraphs": [
           "Pour un nouvel abonnement d’hébergement mutualisé éligible, vous pouvez demander un remboursement dans les 30 jours calendaires suivant l’activation initiale du service, au titre de la garantie satisfait ou remboursé de 30 jours. La demande doit être envoyée par le titulaire du compte à billing@kmerhosting.com avant la fin de ce délai. La mise en service normale, la configuration et l’utilisation ordinaire d’un compte d’hébergement éligible à des fins d’essai n’annulent pas à elles seules cette garantie.",
-          "Nous pouvons aussi accorder un remboursement total ou partiel, un crédit sur le compte, un remplacement ou une autre solution appropriée lorsqu’un service concerné n’a pas été fourni comme convenu, qu’un double paiement est confirmé, qu’une autre garantie annoncée s’applique ou qu’un droit impératif des consommateurs l’exige. L’éligibilité est évaluée selon le service, la période de facturation, l’utilisation, la cause du problème et les conditions applicables."
+          "Nous pouvons aussi accorder un remboursement total ou partiel, un crédit sur le compte, un remplacement ou une autre solution appropriée lorsqu’un service concerné n’a pas été fourni comme convenu, qu’un double paiement est confirmé, qu’une autre garantie annoncée s’applique ou qu’un droit impératif des consommateurs l’exige. L’éligibilité est évaluée selon le service, la période de facturation, l’utilisation, la cause du problème et les conditions applicables.",
+          "VPS Hosting (LXC) : pour le premier VPS payant de votre compte, vous pouvez demander un remboursement dans les 72 heures suivant le paiement, depuis Factures et reçus dans le tableau de bord. Le montant remboursé est celui réellement payé, après remises, rendu en crédit sur votre compte KmerHosting. Il n’est jamais versé sur une carte, un compte bancaire ou un compte Mobile Money : les sections 6 et 7 ne s’y appliquent donc pas. Après acceptation, le serveur est arrêté, puis supprimé avec ses données.",
+          "Ce remboursement VPS est possible une seule fois par compte. Le passage du VPS gratuit à une offre payante compte comme le premier VPS payant. Les renouvellements et les VPS suivants ne sont pas concernés. Il n’est pas possible en cas de non-respect des Conditions ou si le serveur a utilisé plus de 100 Go de trafic."
         ]
       },
       {
@@ -492,7 +494,7 @@
         "title": "4. Services et frais pouvant être exclus",
         "bullets": [
           "Les frais d’enregistrement, de renouvellement, de transfert, de confidentialité et de registre des domaines, et les autres frais de tiers après envoi ou activation, sauf si une règle du registre ou la loi impérative en dispose autrement.",
-          "Les services de domaine, serveurs dédiés, licences, options, frais d’installation, travaux de migration, travaux sur mesure et autres services qui ne sont pas expressément indiqués comme éligibles à la garantie de 30 jours.",
+          "Les services de domaine, serveurs dédiés, licences, options, frais d’installation, travaux de migration, travaux sur mesure et autres services qui ne sont pas expressément indiqués comme éligibles à la garantie de 30 jours. Le premier VPS payant suit la règle de 72 heures de la section 3.",
           "Les services consommables hors hébergement, les frais à l’usage ou les travaux déjà réalisés lorsque les conditions applicables ne prévoient pas de droit au remboursement. Cette exclusion ne supprime pas la garantie de 30 jours au seul motif qu’un nouveau compte d’hébergement éligible a été mis en service ou utilisé normalement pour un essai.",
           "Les travaux sur mesure, d’installation, de migration, de conseil, urgents ou autres déjà effectués.",
           "Les montants payés directement à un prestataire externe ou relevant de la politique de remboursement de ce prestataire.",

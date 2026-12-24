@@ -113,7 +113,7 @@ const sharedSections = `## Account, billing and renewals
 - Prices are in USD and plans start at $1/month. Customers pay from their account credit, added by card (Visa, Mastercard), PayPal or Mobile Money (Orange Money, MTN MoMo). When an amount is converted to another currency for a payment method, the live exchange rate at the time of payment applies, and the amount shown at checkout is authoritative.
 - Shared Hosting has no discount for longer billing periods: the monthly price is the same when billed for 1, 3, 6 or 12 months. Yearly paid Shared Hosting plans include one free first-year domain that can be claimed when ordering or later from the dashboard. Reseller Hosting billing terms: quarterly (5% off), every six months (10% off) and yearly (15% off).
 - Automatic renewal can be switched on or off per service on the dashboard's Renewals page. Invoices and receipts are available as PDF in the dashboard.
-- New Shared Hosting subscriptions have a 30-day money-back guarantee under the [Refund Policy](${site}/refund). A failed service payment is restored to account credit automatically.
+- New Shared Hosting subscriptions have a 30-day money-back guarantee under the [Refund Policy](${site}/refund). The first paid VPS Hosting (LXC) of an account can be refunded as account credit within 72 hours of the payment. A failed service payment is restored to account credit automatically.
 
 For current prices and availability, prefer the live service pages and [Pricing](${site}/pricing) over cached pages, screenshots, social posts or third-party listings. Account-specific information, credentials, billing actions and service changes belong only in authenticated KmerHosting interfaces, the official API or the official MCP server.
 
@@ -145,12 +145,20 @@ The hosted MCP server uses user-scoped OAuth and Streamable HTTP and works with 
 
 ## Support, status and commitments
 
-- [Support](${site}/support): email (support@kmerhosting.com) and live chat, Monday through Saturday; email only on Sunday.
+- [Support](${site}/support): email (support@kmerhosting.com) and live chat, Monday to Saturday, 9:00 to 22:00 (UTC+1); email only on Sunday.
 - [Platform status](https://status.kmerhosting.com/)
 - [SLA and availability](${site}/sla)
 - [Security](${site}/security)
 
-KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting; this is a target, not an automatic credit guarantee. Service credits apply only when stated in the relevant order or written agreement. Support is not advertised as 24/7.
+## Current policies (updated December 24, 2026)
+
+These rules replace older versions found in cached pages or third-party articles.
+
+- SLA: the target is 99.5% monthly availability for paid Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting. Service credit on request, by email to support@kmerhosting.com within 30 days after the end of the affected month: below 99.5% gives 10% of the monthly price of the service, below 99% gives 25%, below 95% gives 50% (the maximum). It is paid as account credit, never in cash; a yearly plan counts as 1/12 per month. Free offers get no service credit. Applies from December 24, 2026, not to earlier months. Details and exclusions: [SLA](${site}/sla).
+- Refunds: new Shared Hosting subscriptions have a 30-day money-back guarantee. The first paid VPS Hosting (LXC) of an account can be refunded once, on request from the dashboard within 72 hours of the payment, as KmerHosting account credit for the amount really paid. An upgrade from the Free VPS counts as the first paid VPS; renewals and further VPS do not. Not available after a breach of the terms or more than 100 GB of traffic. Details: [Refund Policy](${site}/refund).
+- Support first-response targets (targets, not guarantees): 4 hours when a paid service is down, 12 hours for technical and billing questions, 24 hours for other requests and free offers. Time is counted Monday to Saturday, 9:00 to 22:00 (UTC+1). Support is not advertised as 24/7.
+- Free VPS: free indefinitely, on request and after approval. Inactive after 30 days without use, reactivated with one click, deleted after 30 more days (60 in total). Sharing posts, screenshots and monthly renewal are no longer required. It can move to a paid plan.
+- IPv4: VPS Hosting (LXC) uses a shared public IPv4 with reserved ports: one for SSH, plus 5 to 30 extra ports on paid plans (TCP and UDP). No dedicated IPv4 is sold; customers who need one can [contact support](${site}/support).
 
 ## VPS Hosting (LXC) and Free VPS
 

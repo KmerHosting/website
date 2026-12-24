@@ -19,6 +19,8 @@ import { PanelDemoSection } from '@/components/panel-demo-section'
 import { PaymentMethodsStrip } from '@/components/payment-methods-strip'
 import { homeCopy } from '@/lib/home-i18n'
 import { COMMON_MESSAGES, normalizeLocale, type KmerLocale } from '@/lib/locales'
+import { VpsPortsSection } from '@/components/vps-ports-section'
+import { commitmentsCopy } from '@/lib/commitments-i18n'
 import { TrustStandardsStrip } from '@/components/trust-standards-strip'
 import { catalogUiCopy } from '@/lib/catalog-ui-i18n'
 import { homeCatalogDescription } from '@/lib/home-catalog-i18n'
@@ -90,6 +92,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
               <DomainSearchBox locale={stripLocale} />
             ) : null}
             <p class="catalog-detail__subtitle" itemProp="description">{item.description}</p>
+            {props.item.slug === 'free-vps' ? <p class="legal-policy-page__date">{commitmentsCopy(stripLocale).updated}</p> : null}
             <div class="hero__actions">
               {isComingSoon || isOutOfStock ? (
                 <Button href="/support" renderIcon={Help}>{copy.availabilitySupport}</Button>
@@ -151,6 +154,8 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
       </section>
 
       <CatalogPricing item={item} locale={props.locale ?? 'en'} />
+
+      {props.item.slug === 'lxc-vps-hosting' ? <VpsPortsSection locale={stripLocale} localePrefix={localePrefix} /> : null}
 
       {item.serviceNote ? (
         <section class="section catalog-detail__service-note" aria-label={copy.serviceNote}>

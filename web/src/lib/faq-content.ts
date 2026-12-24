@@ -32,6 +32,7 @@ export const faqGroups = [
     items: [
       ['What is an LXC VPS?', 'A lightweight Linux server with full root and SSH access, AMD EPYC CPUs, NVMe-backed storage, snapshots and a browser terminal. Plans start at $1.00 a month and servers are hosted in France, Europe. You deploy and manage them from lxc.kmerhosting.com with your KmerHosting account.'],
       ['What is the difference between VPS Hosting (LXC) and VPS Hosting (KVM)?', 'LXC uses lightweight Linux containers that start fast and cost less, which suits most web apps, bots and APIs. KVM provides full virtual-machine isolation with your own kernel; it is currently out of stock and existing KVM services remain manageable from the dashboard.'],
+      ['Does my VPS have its own IPv4 address?', 'VPS Hosting (LXC) uses a public IPv4 shared with other servers, with ports reserved for your VPS. Every VPS has one port for SSH, and paid plans add 5 to 30 extra ports. Your websites stay reachable on ports 80 and 443 through your domain. Need a dedicated IPv4? Contact us.'],
     ],
   },
   {
@@ -52,7 +53,7 @@ export const faqGroups = [
       ['Can I turn off automatic renewal?', 'Yes. The Renewals page of the dashboard shows every renewal date and lets you switch automatic renewal on or off per service. Without automatic renewal, the service is not charged for the next period and ends when the paid period expires unless you renew it.'],
       ['Do prices increase at renewal?', 'Current Shared Hosting plans renew at the same price; there is no introductory price that jumps at renewal. Any special or legacy price shown on an existing service stays governed by that service record.'],
       ['Where are my invoices and receipts?', 'In the dashboard under Invoices and receipts. Every top-up and service payment has a document you can download as a PDF.'],
-      ['Can I get a refund?', 'New Shared Hosting subscriptions come with a 30-day money-back guarantee; normal setup and evaluation use do not cancel it. If a service payment fails, the amount goes straight back to your account credit. The Refund Policy lists the eligible services, the exclusions and how external refunds are paid.'],
+      ['Can I get a refund?', 'New Shared Hosting subscriptions come with a 30-day money-back guarantee; normal setup and evaluation use do not cancel it. The first paid VPS Hosting (LXC) of an account can also be refunded, as account credit, if you ask within 72 hours of the payment. If a service payment fails, the amount goes straight back to your account credit. The Refund Policy lists the eligible services, the exclusions and how external refunds are paid.'],
     ],
   },
   {
@@ -69,8 +70,8 @@ export const faqGroups = [
     items: [
       ['How can I get help?', 'Our team answers by email at support@kmerhosting.com and by live chat, Monday through Saturday. The Help Center and the documentation cover most tasks step by step. Never send passwords, card details or API keys in a message.'],
       ['Where can I check service status?', 'Use status.kmerhosting.com for current platform status and incident information.'],
-      ['Are support response times guaranteed?', 'KmerHosting does not advertise one universal 24/7 human-response promise or guaranteed first-response time for every service. Any contractual support target must appear in the applicable order or service-specific agreement.'],
-      ['What SLA applies to my service?', 'KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting. Scheduled maintenance and issues outside our control are not counted, and service credits apply only when your order or a written agreement says so. The SLA page has the details.'],
+      ['Are support response times guaranteed?', 'No, they are targets. We aim for a first reply within 4 hours when a paid service is down, 12 hours for technical and billing questions, and 24 hours for other requests and free offers. Time is counted during support hours: Monday to Saturday, 9:00 to 22:00 (UTC+1).'],
+      ['What SLA applies to my service?', 'We target 99.5% monthly availability for paid Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting. If a paid service is below the target, you can ask for a credit of 10% to 50% of its monthly price within 30 days after the end of the month. Scheduled maintenance and issues outside our control are not counted. The SLA page has the details.'],
       ['Where is my data hosted?', 'Most KmerHosting services host customer data in Europe; LXC VPS servers are in France, Europe. Data location can still vary by product and provider, as described on the Infrastructure page.'],
       ['Is KmerHosting affiliated with KamerHosting?', 'No. KmerHosting is an independent hosting provider and its official website is kmerhosting.com. It is not affiliated with KamerHosting.'],
       ['Is KmerHosting SOC 2 Type II certified?', 'KmerHosting does not present itself as the holder of Supabase’s SOC 2 Type II certification. Selected KmerHosting backend services use Supabase infrastructure, and the certification statement shown on the site belongs to Supabase’s audited scope.'],

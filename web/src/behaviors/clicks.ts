@@ -26,7 +26,11 @@ function currentVisit(): { visit: Visit; isNew: boolean } {
   return { visit, isNew: true }
 }
 
-/** The address of a link without its query: "/pricing" here, "https://dash…/login" elsewhere. */
+/**
+ * The address of a link without its query: "/pricing" here, "https://dash…/login" elsewhere.
+ * A link of this site with a topic ("/fr/support?topic=dedicated-ipv4") keeps it, without the
+ * language, as a full address: the server drops the query of a plain path.
+ */
 export function linkTarget(href: string, base: string): string | null {
   let url: URL
   try {
@@ -36,7 +40,10 @@ export function linkTarget(href: string, base: string): string | null {
   }
   if (url.protocol === 'mailto:' || url.protocol === 'tel:') return url.protocol + url.pathname
   if (url.protocol !== 'https:' && url.protocol !== 'http:') return null
-  return url.origin === new URL(base).origin ? url.pathname : url.origin + url.pathname
+  if (url.origin !== new URL(base).origin) return url.origin + url.pathname
+  const topic = url.searchParams.get('topic')
+  if (!topic || !/^[a-z0-9-]{1,40}$/.test(topic)) return url.pathname
+  return `${url.origin}${url.pathname.replace(/^\/[a-z]{2}(-[A-Za-z]{4})?(?=\/)/, '')}?topic=${topic}`
 }
 
 export function installClicks() {

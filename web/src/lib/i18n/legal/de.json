@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Wartung, Backups und Datenverantwortung",
         "paragraphs": [
-          "Dienste können aufgrund von Wartung, Upgrades, Netzwerkereignissen, Anbieterausfällen, Missbrauch, Angriffen oder Umständen außerhalb unserer angemessenen Kontrolle nicht verfügbar oder beeinträchtigt sein. Wir bemühen uns angemessen, betroffene Dienste wiederherzustellen, doch ist eine Katalogseite keine Verfügbarkeitsgarantie, sofern nicht eine gesonderte Service-Level-Zusage gilt.",
+          "Dienste können aufgrund von Wartung, Upgrades, Netzwerkereignissen, Anbieterausfällen, Missbrauch, Angriffen oder Umständen außerhalb unserer angemessenen Kontrolle nicht verfügbar oder beeinträchtigt sein. Wir bemühen uns angemessen, betroffene Dienste wiederherzustellen, doch ist eine Katalogseite keine Verfügbarkeitsgarantie, sofern nicht eine gesonderte Service-Level-Zusage gilt. Das Verfügbarkeitsziel für kostenpflichtige Dienste und die Servicegutschriften sind auf der SLA-Seite (kmerhosting.com/sla) beschrieben.",
           "Sie sind dafür verantwortlich, unabhängige, aktuelle Backups Ihrer Inhalte und Konfigurationen zu führen, sofern ein schriftlicher Dienst-Tarif nicht ausdrücklich eine Backup-Pflicht vorsieht. Eine Backup-Funktion ist kein Versprechen, dass jede Datei oder jeder Wiederherstellungspunkt stets verfügbar sein wird."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. Was diese Richtlinie abdeckt",
         "paragraphs": [
           "Diese Rückerstattungsrichtlinie erläutert, wie KmerHosting mit fehlgeschlagenen Dienstzahlungen, Wiedergutschriften auf das Kontoguthaben, Rückerstattungsanfragen, Kündigungen und externen Auszahlungen umgeht. Sie gilt zusammen mit der jeweiligen Bestellung, der Dienstbeschreibung, den Regeln des Registrars oder Anbieters, den Anforderungen des Zahlungsdienstleisters und etwaigen zwingenden Verbraucherrechten an Ihrem Standort.",
-          "KmerHosting bietet eine 30-tägige Geld-zurück-Garantie für berechtigte neue Shared-Hosting-Abonnements, einschließlich standardmäßiger oder anwendungsorientierter DirectAdmin- und cPanel-Tarife, vorbehaltlich der nachstehenden Voraussetzungen und Ausschlüsse. E-Mail-Hosting, VPS, Domains, Reseller-Hosting, dedizierte Server, Lizenzen, Add-ons und individuelle Dienste sind nicht abgedeckt, es sei denn, die anwendbare Bestellung sieht dies ausdrücklich vor."
+          "KmerHosting bietet eine 30-tägige Geld-zurück-Garantie für berechtigte neue Shared-Hosting-Abonnements, einschließlich standardmäßiger oder anwendungsorientierter DirectAdmin- und cPanel-Tarife, vorbehaltlich der nachstehenden Voraussetzungen und Ausschlüsse. E-Mail-Hosting, Domains, Reseller-Hosting, dedizierte Server, Lizenzen, Add-ons und individuelle Dienste sind nicht abgedeckt, es sei denn, die anwendbare Bestellung sieht dies ausdrücklich vor. Für den ersten kostenpflichtigen VPS Hosting (LXC) eines Kontos gilt eine eigene 72-Stunden-Regel, die in Abschnitt 3 beschrieben ist. Verlängerungen und andere VPS sind nicht abgedeckt."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Wann eine zusätzliche Rückerstattung in Betracht kommt",
         "paragraphs": [
           "Für ein berechtigtes neues Shared-Hosting-Abonnement können Sie innerhalb von 30 Kalendertagen nach der erstmaligen Dienstaktivierung im Rahmen der 30-tägigen Geld-zurück-Garantie eine Rückerstattung beantragen. Der Antrag muss vom Kontoinhaber vor Ablauf der 30-Tage-Frist an billing@kmerhosting.com gesendet werden. Die normale Bereitstellung, Konfiguration und gewöhnliche Nutzung eines berechtigten Hosting-Kontos zu Testzwecken heben diese 30-Tage-Garantie für sich genommen nicht auf.",
-          "Wir können außerdem eine vollständige oder teilweise Rückerstattung, ein Kontoguthaben, einen Ersatz oder eine andere angemessene Abhilfe genehmigen, wenn ein qualifizierender Dienst nicht wie vereinbart erbracht wurde, eine doppelte Zahlung bestätigt wird, eine andere beworbene Dienstgarantie gilt oder ein zwingendes Verbraucherrecht eine Abhilfe verlangt. Die Berechtigung wird nach Dienst, Abrechnungszeitraum, Nutzung, Ursache des Problems und den anwendbaren Bedingungen beurteilt."
+          "Wir können außerdem eine vollständige oder teilweise Rückerstattung, ein Kontoguthaben, einen Ersatz oder eine andere angemessene Abhilfe genehmigen, wenn ein qualifizierender Dienst nicht wie vereinbart erbracht wurde, eine doppelte Zahlung bestätigt wird, eine andere beworbene Dienstgarantie gilt oder ein zwingendes Verbraucherrecht eine Abhilfe verlangt. Die Berechtigung wird nach Dienst, Abrechnungszeitraum, Nutzung, Ursache des Problems und den anwendbaren Bedingungen beurteilt.",
+          "VPS Hosting (LXC): Für den ersten kostenpflichtigen VPS Ihres Kontos können Sie innerhalb von 72 Stunden nach der Zahlung eine Erstattung anfordern, und zwar im Dashboard unter Rechnungen und Belege. Erstattet wird der tatsächlich gezahlte Betrag nach Rabatten als Guthaben auf Ihrem KmerHosting-Konto. Er wird nie auf eine Karte, ein Bankkonto oder Mobile Money ausgezahlt; die Abschnitte 6 und 7 gelten dafür daher nicht. Nach der Genehmigung wird der Server gestoppt und danach mit seinen Daten gelöscht.",
+          "Diese VPS-Erstattung gibt es einmal pro Konto. Ein Wechsel vom kostenlosen VPS zu einem kostenpflichtigen Tarif zählt als erster kostenpflichtiger VPS. Verlängerungen und weitere VPS sind nicht abgedeckt. Sie ist ausgeschlossen, wenn gegen die Nutzungsbedingungen verstoßen wurde oder der Server mehr als 100 GB Traffic verbraucht hat."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Dienste und Entgelte, die ausgeschlossen sein können",
         "bullets": [
           "Domainregistrierung, -verlängerung, -übertragung, Privacy-Dienste, Registry- und andere Gebühren Dritter nach Übermittlung oder Aktivierung, es sei denn, eine Registry-Regel oder zwingendes Recht sieht etwas anderes vor.",
-          "Domain-Dienste, dedizierte Server, Lizenzen, Add-ons, Einrichtungsgebühren, Migrationsarbeiten, individuelle Arbeiten und andere Dienste, die nicht ausdrücklich als für die 30-tägige Geld-zurück-Garantie berechtigt bezeichnet sind.",
+          "Domain-Dienste, dedizierte Server, Lizenzen, Add-ons, Einrichtungsgebühren, Migrationsarbeiten, individuelle Arbeiten und andere Dienste, die nicht ausdrücklich als für die 30-tägige Geld-zurück-Garantie berechtigt bezeichnet sind. Für den ersten kostenpflichtigen VPS gilt die 72-Stunden-Regel aus Abschnitt 3.",
           "Verbrauchsgüter-Dienste außerhalb des Hostings, nutzungsabhängige Entgelte oder bereits erbrachte Arbeiten, wenn die anwendbaren Bedingungen kein Rückerstattungsrecht vorsehen. Dieser Ausschluss hebt die 30-Tage-Garantie nicht schon deshalb auf, weil ein berechtigtes neues Hosting-Konto bereitgestellt oder zu Testzwecken normal genutzt wurde.",
           "Individuelle Arbeiten, Einrichtung, Migration, Beratung, beschleunigte Arbeiten oder andere bereits ausgeführte Arbeiten.",
           "Entgelte, die direkt an einen externen Anbieter gezahlt wurden, oder Entgelte, die der Rückerstattungsrichtlinie dieses Anbieters unterliegen.",

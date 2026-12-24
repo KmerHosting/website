@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Konserwacja, kopie zapasowe i odpowiedzialność za dane",
         "paragraphs": [
-          "Usługi mogą być niedostępne lub działać z pogorszoną jakością z powodu konserwacji, aktualizacji, zdarzeń sieciowych, awarii dostawców, nadużyć, ataków lub okoliczności pozostających poza rozsądną kontrolą. Dołożymy rozsądnych starań, aby przywrócić dotknięte usługi, ale strona katalogu nie jest gwarancją czasu dostępności, chyba że obowiązuje odrębne zobowiązanie dotyczące poziomu usług.",
+          "Usługi mogą być niedostępne lub działać z pogorszoną jakością z powodu konserwacji, aktualizacji, zdarzeń sieciowych, awarii dostawców, nadużyć, ataków lub okoliczności pozostających poza rozsądną kontrolą. Dołożymy rozsądnych starań, aby przywrócić dotknięte usługi, ale strona katalogu nie jest gwarancją czasu dostępności, chyba że obowiązuje odrębne zobowiązanie dotyczące poziomu usług. Cel dostępności płatnych usług i rekompensaty opisano na stronie SLA (kmerhosting.com/sla).",
           "Odpowiadasz za utrzymywanie niezależnych, aktualnych kopii zapasowych swoich treści i konfiguracji, chyba że pisemny plan usług wyraźnie przewiduje obowiązek wykonywania kopii zapasowych. Funkcja kopii zapasowej nie jest obietnicą, że każdy plik lub punkt przywracania będzie zawsze dostępny."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. Czego dotyczy ta polityka",
         "paragraphs": [
           "Niniejsza Polityka zwrotów wyjaśnia, jak KmerHosting postępuje w przypadku nieudanych płatności za usługi, przywracania salda konta, wniosków o zwrot, anulowań i wypłat zewnętrznych. Obowiązuje łącznie z odpowiednim zamówieniem, opisem usługi, zasadami rejestratora lub dostawcy, wymogami dostawcy płatności oraz wszelkimi obowiązkowymi prawami konsumenta obowiązującymi w Twojej lokalizacji.",
-          "KmerHosting oferuje 30-dniową gwarancję zwrotu pieniędzy dla kwalifikujących się nowych subskrypcji Shared Hosting, w tym standardowych lub zorientowanych na aplikacje planów DirectAdmin i cPanel, z zastrzeżeniem poniższych wymogów i wyłączeń. Email Hosting, VPS, domeny, hosting dla resellerów, serwery dedykowane, licencje, dodatki i usługi niestandardowe nie są objęte gwarancją, chyba że odpowiednie zamówienie wyraźnie stanowi inaczej."
+          "KmerHosting oferuje 30-dniową gwarancję zwrotu pieniędzy dla kwalifikujących się nowych subskrypcji Shared Hosting, w tym standardowych lub zorientowanych na aplikacje planów DirectAdmin i cPanel, z zastrzeżeniem poniższych wymogów i wyłączeń. Email Hosting, domeny, hosting dla resellerów, serwery dedykowane, licencje, dodatki i usługi niestandardowe nie są objęte gwarancją, chyba że odpowiednie zamówienie wyraźnie stanowi inaczej. Pierwszy płatny VPS Hosting (LXC) na koncie ma osobną zasadę 72 godzin, opisaną w sekcji 3. Odnowienia i inne VPS nie są objęte."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Kiedy może przysługiwać dodatkowy zwrot",
         "paragraphs": [
           "W przypadku kwalifikującej się nowej subskrypcji Shared Hosting możesz zażądać zwrotu w ciągu 30 dni kalendarzowych od pierwszej aktywacji usługi w ramach 30-dniowej gwarancji zwrotu pieniędzy. Wniosek musi zostać złożony przez posiadacza konta na adres billing@kmerhosting.com przed upływem 30-dniowego okresu. Normalny provisioning, konfiguracja i zwykłe użytkowanie kwalifikującego się konta hostingowego w celach próbnych same w sobie nie unieważniają tej 30-dniowej gwarancji.",
-          "Możemy również zatwierdzić pełny lub częściowy zwrot, saldo konta, wymianę lub inne odpowiednie rozwiązanie, gdy kwalifikująca się usługa nie została dostarczona zgodnie z umową, potwierdzono podwójną płatność, ma zastosowanie inna reklamowana gwarancja usługi lub obowiązkowe prawo konsumenta wymaga środka zaradczego. Kwalifikowalność jest oceniana według usługi, okresu rozliczeniowego, użycia, przyczyny problemu i obowiązujących warunków."
+          "Możemy również zatwierdzić pełny lub częściowy zwrot, saldo konta, wymianę lub inne odpowiednie rozwiązanie, gdy kwalifikująca się usługa nie została dostarczona zgodnie z umową, potwierdzono podwójną płatność, ma zastosowanie inna reklamowana gwarancja usługi lub obowiązkowe prawo konsumenta wymaga środka zaradczego. Kwalifikowalność jest oceniana według usługi, okresu rozliczeniowego, użycia, przyczyny problemu i obowiązujących warunków.",
+          "VPS Hosting (LXC): za pierwszy płatny VPS na Twoim koncie możesz poprosić o zwrot w ciągu 72 godzin od płatności, w sekcji Faktury i potwierdzenia w panelu. Zwracana jest kwota faktycznie zapłacona, po rabatach, jako środki na koncie KmerHosting. Nigdy nie jest wypłacana na kartę, konto bankowe ani Mobile Money, dlatego sekcje 6 i 7 nie mają zastosowania. Po zatwierdzeniu serwer jest zatrzymywany, a następnie usuwany wraz z danymi.",
+          "Ten zwrot za VPS przysługuje raz na konto. Przejście z bezpłatnego VPS na płatny plan liczy się jako pierwszy płatny VPS. Odnowienia i kolejne VPS nie są objęte. Zwrot nie przysługuje w razie naruszenia Regulaminu lub gdy serwer zużył ponad 100 GB transferu."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Usługi i opłaty, które mogą być wyłączone",
         "bullets": [
           "Opłaty za rejestrację, odnowienie, transfer domeny, prywatność, opłaty rejestru i inne opłaty osób trzecich po złożeniu lub aktywacji, z wyjątkiem sytuacji, gdy reguła rejestru lub obowiązkowe prawo stanowi inaczej.",
-          "Usługi domenowe, serwery dedykowane, licencje, dodatki, opłaty instalacyjne, prace migracyjne, prace niestandardowe i inne usługi, które nie zostały wyraźnie określone jako kwalifikujące się do 30-dniowej gwarancji zwrotu pieniędzy.",
+          "Usługi domenowe, serwery dedykowane, licencje, dodatki, opłaty instalacyjne, prace migracyjne, prace niestandardowe i inne usługi, które nie zostały wyraźnie określone jako kwalifikujące się do 30-dniowej gwarancji zwrotu pieniędzy. Pierwszego płatnego VPS dotyczy zasada 72 godzin z sekcji 3.",
           "Usługi zużywalne niebędące hostingiem, opłaty zależne od zużycia lub prace już wykonane, gdy obowiązujące warunki nie przewidują prawa do zwrotu. To wyłączenie nie znosi 30-dniowej gwarancji wyłącznie dlatego, że kwalifikujące się nowe konto hostingowe zostało przygotowane (provisioning) lub normalnie użyte w celach próbnych.",
           "Prace niestandardowe, instalacja, migracja, doradztwo, prace przyspieszone lub inne prace, które zostały już wykonane.",
           "Opłaty wniesione bezpośrednio do zewnętrznego dostawcy lub opłaty podlegające polityce zwrotów tego dostawcy.",

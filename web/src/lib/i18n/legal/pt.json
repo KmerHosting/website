@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Manutenção, cópias de segurança e responsabilidade pelos dados",
         "paragraphs": [
-          "Os serviços podem estar indisponíveis ou degradados devido a manutenção, atualizações, eventos de rede, falhas de prestadores, abusos, ataques ou circunstâncias fora de um controlo razoável. Envidaremos esforços razoáveis para restabelecer os serviços afetados, mas uma página de catálogo não é uma garantia de disponibilidade, salvo se se aplicar um compromisso de nível de serviço separado.",
+          "Os serviços podem estar indisponíveis ou degradados devido a manutenção, atualizações, eventos de rede, falhas de prestadores, abusos, ataques ou circunstâncias fora de um controlo razoável. Envidaremos esforços razoáveis para restabelecer os serviços afetados, mas uma página de catálogo não é uma garantia de disponibilidade, salvo se se aplicar um compromisso de nível de serviço separado. O objetivo de disponibilidade dos serviços pagos e os créditos de serviço são descritos na página do SLA (kmerhosting.com/sla).",
           "É responsável por manter cópias de segurança independentes e atualizadas do seu conteúdo e das suas configurações, salvo se um plano de serviço escrito previr expressamente uma obrigação de cópia de segurança. Uma funcionalidade de cópia de segurança não é uma promessa de que todos os ficheiros ou pontos de restauro estarão sempre disponíveis."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. O que esta política abrange",
         "paragraphs": [
           "Esta Política de Reembolso explica como a KmerHosting trata os pagamentos de serviços falhados, as restituições de crédito de conta, os pedidos de reembolso, os cancelamentos e os pagamentos externos. Aplica-se em conjunto com a encomenda em causa, a descrição do serviço, as regras do registrador ou prestador, os requisitos do prestador de pagamentos e quaisquer direitos imperativos do consumidor aplicáveis na sua localização.",
-          "A KmerHosting oferece uma garantia de devolução do dinheiro de 30 dias para novas subscrições elegíveis de Shared Hosting, incluindo planos padrão ou orientados para aplicações DirectAdmin e cPanel, sujeita aos requisitos e exclusões abaixo. O Email Hosting, os VPS, os domínios, o alojamento para revendedores, os servidores dedicados, as licenças, os extras e os serviços personalizados não estão abrangidos, salvo se a encomenda aplicável o indicar expressamente."
+          "A KmerHosting oferece uma garantia de devolução do dinheiro de 30 dias para novas subscrições elegíveis de Shared Hosting, incluindo planos padrão ou orientados para aplicações DirectAdmin e cPanel, sujeita aos requisitos e exclusões abaixo. O Email Hosting, os domínios, o alojamento para revendedores, os servidores dedicados, as licenças, os extras e os serviços personalizados não estão abrangidos, salvo se a encomenda aplicável o indicar expressamente. O primeiro VPS Hosting (LXC) pago de uma conta tem a sua própria regra de 72 horas, descrita na secção 3. As renovações e os outros VPS não estão abrangidos."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Quando pode aplicar-se um reembolso adicional",
         "paragraphs": [
           "Para uma nova subscrição elegível de Shared Hosting, pode solicitar um reembolso nos 30 dias de calendário seguintes à ativação inicial do serviço, ao abrigo da garantia de devolução do dinheiro de 30 dias. O pedido deve ser submetido pelo titular da conta para billing@kmerhosting.com antes de terminar o prazo de 30 dias. O aprovisionamento normal, a configuração e a utilização ordinária de uma conta de alojamento elegível para avaliação não cancelam, por si só, esta garantia de 30 dias.",
-          "Podemos também aprovar um reembolso total ou parcial, um crédito de conta, uma substituição ou outra solução adequada quando um serviço qualificado não tenha sido prestado conforme acordado, seja confirmado um pagamento duplicado, se aplique outra garantia de serviço anunciada ou um direito imperativo do consumidor exija uma solução. A elegibilidade é avaliada de acordo com o serviço, o período de faturação, a utilização, a causa do problema e os termos aplicáveis."
+          "Podemos também aprovar um reembolso total ou parcial, um crédito de conta, uma substituição ou outra solução adequada quando um serviço qualificado não tenha sido prestado conforme acordado, seja confirmado um pagamento duplicado, se aplique outra garantia de serviço anunciada ou um direito imperativo do consumidor exija uma solução. A elegibilidade é avaliada de acordo com o serviço, o período de faturação, a utilização, a causa do problema e os termos aplicáveis.",
+          "VPS Hosting (LXC): para o primeiro VPS pago da sua conta, pode pedir um reembolso nas 72 horas após o pagamento, em Faturas e recibos no painel. É devolvido o valor realmente pago, após descontos, em crédito na sua conta KmerHosting. Nunca é pago para um cartão, conta bancária ou Mobile Money, pelo que as secções 6 e 7 não se aplicam. Após a aprovação, o servidor é parado e depois eliminado com os seus dados.",
+          "Este reembolso de VPS está disponível uma vez por conta. A passagem do VPS gratuito para um plano pago conta como o primeiro VPS pago. As renovações e os VPS seguintes não estão abrangidos. Não está disponível em caso de violação dos Termos ou se o servidor tiver usado mais de 100 GB de tráfego."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Serviços e encargos que podem ser excluídos",
         "bullets": [
           "O registo, a renovação, a transferência, a privacidade, as taxas de registo e outras taxas de terceiros relativas a domínios após a submissão ou ativação, salvo quando uma regra do registo ou a lei imperativa dispuser de outra forma.",
-          "Os serviços de domínios, servidores dedicados, licenças, extras, taxas de configuração, trabalhos de migração, trabalhos personalizados e outros serviços não expressamente identificados como elegíveis para a garantia de devolução do dinheiro de 30 dias.",
+          "Os serviços de domínios, servidores dedicados, licenças, extras, taxas de configuração, trabalhos de migração, trabalhos personalizados e outros serviços não expressamente identificados como elegíveis para a garantia de devolução do dinheiro de 30 dias. O primeiro VPS pago segue a regra de 72 horas da secção 3.",
           "Os serviços consumíveis que não sejam de alojamento, os encargos baseados na utilização ou o trabalho já entregue quando os termos aplicáveis não preveem um direito de reembolso. Esta exclusão não elimina a garantia de 30 dias pelo simples facto de uma nova conta de alojamento elegível ter sido aprovisionada ou utilizada normalmente para avaliação.",
           "Os trabalhos personalizados, a configuração, a migração, a consultoria, os trabalhos urgentes ou outros trabalhos já realizados.",
           "Os encargos pagos diretamente a um prestador externo ou os encargos regidos pela política de reembolso desse prestador.",

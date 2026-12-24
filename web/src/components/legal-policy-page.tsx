@@ -24,6 +24,8 @@ type LegalPolicyPageProps = {
   title: string
   description: string
   effectiveDate: string
+  /** "Last updated: …" in the language of the page. */
+  updated?: string
   sections: PolicySection[]
   contactEmail?: string
   /** Key of the French version in lib/i18n/legal-fr.json. */
@@ -65,6 +67,7 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
             <h1 id="policy-title" class="catalog-detail__title">{title}</h1>
             <p class="catalog-detail__subtitle">{description}</p>
             <p class="legal-policy-page__date">{copy.effective}: {effectiveDate}</p>
+            {props.updated ? <p class="legal-policy-page__date">{props.updated}</p> : null}
             {englishNote ? <p class="legal-policy-page__note" lang={locale}>{englishNote}</p> : null}
           </Column>
         </Grid>

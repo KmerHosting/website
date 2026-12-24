@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Manutenzione, backup e responsabilità sui dati",
         "paragraphs": [
-          "I servizi possono non essere disponibili o essere degradati a causa di manutenzione, aggiornamenti, eventi di rete, guasti dei fornitori, abusi, attacchi o circostanze al di fuori del ragionevole controllo. Faremo ragionevoli sforzi per ripristinare i servizi interessati, ma una pagina di catalogo non è una garanzia di uptime a meno che non si applichi un impegno separato sul livello di servizio.",
+          "I servizi possono non essere disponibili o essere degradati a causa di manutenzione, aggiornamenti, eventi di rete, guasti dei fornitori, abusi, attacchi o circostanze al di fuori del ragionevole controllo. Faremo ragionevoli sforzi per ripristinare i servizi interessati, ma una pagina di catalogo non è una garanzia di uptime a meno che non si applichi un impegno separato sul livello di servizio. L’obiettivo di disponibilità dei servizi a pagamento e i crediti di servizio sono descritti nella pagina SLA (kmerhosting.com/sla).",
           "Sei responsabile di mantenere backup indipendenti e aggiornati dei tuoi contenuti e delle tue configurazioni, salvo che un piano di servizio scritto preveda espressamente un obbligo di backup. Una funzione di backup non è una promessa che ogni file o punto di ripristino sarà sempre disponibile."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. Cosa copre questa politica",
         "paragraphs": [
           "La presente Politica di rimborso spiega come KmerHosting gestisce i pagamenti di servizi non riusciti, i ripristini del credito dell'account, le richieste di rimborso, le cancellazioni e i pagamenti esterni. Si applica insieme all'ordine pertinente, alla descrizione del servizio, alle regole del registrar o del fornitore, ai requisiti del fornitore di pagamenti e a eventuali diritti inderogabili dei consumatori applicabili nella tua località.",
-          "KmerHosting offre una garanzia di rimborso di 30 giorni per i nuovi abbonamenti idonei a Shared Hosting, inclusi i piani standard o orientati alle applicazioni DirectAdmin e cPanel, nel rispetto dei requisiti e delle esclusioni di seguito indicati. Email Hosting, VPS, domini, reseller hosting, server dedicati, licenze, componenti aggiuntivi e servizi personalizzati non sono coperti, salvo che l'ordine applicabile stabilisca espressamente diversamente."
+          "KmerHosting offre una garanzia di rimborso di 30 giorni per i nuovi abbonamenti idonei a Shared Hosting, inclusi i piani standard o orientati alle applicazioni DirectAdmin e cPanel, nel rispetto dei requisiti e delle esclusioni di seguito indicati. Email Hosting, domini, reseller hosting, server dedicati, licenze, componenti aggiuntivi e servizi personalizzati non sono coperti, salvo che l'ordine applicabile stabilisca espressamente diversamente. Il primo VPS Hosting (LXC) a pagamento di un account ha una propria regola di 72 ore, descritta nella sezione 3. I rinnovi e gli altri VPS non sono coperti."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Quando può applicarsi un ulteriore rimborso",
         "paragraphs": [
           "Per un nuovo abbonamento idoneo a Shared Hosting, puoi richiedere un rimborso entro 30 giorni di calendario dalla prima attivazione del servizio ai sensi della garanzia di rimborso di 30 giorni. La richiesta deve essere inviata dal titolare dell'account a billing@kmerhosting.com prima della scadenza del periodo di 30 giorni. Il normale provisioning, la configurazione e l'uso ordinario di un account di hosting idoneo a fini di valutazione non annullano di per sé questa garanzia di 30 giorni.",
-          "Possiamo inoltre approvare un rimborso totale o parziale, un credito sull'account, una sostituzione o un altro rimedio appropriato quando un servizio idoneo non è stato fornito come concordato, è confermato un pagamento duplicato, si applica un'altra garanzia di servizio pubblicizzata o un diritto inderogabile del consumatore richiede un rimedio. L'idoneità è valutata in base al servizio, al periodo di fatturazione, all'utilizzo, alla causa del problema e ai termini applicabili."
+          "Possiamo inoltre approvare un rimborso totale o parziale, un credito sull'account, una sostituzione o un altro rimedio appropriato quando un servizio idoneo non è stato fornito come concordato, è confermato un pagamento duplicato, si applica un'altra garanzia di servizio pubblicizzata o un diritto inderogabile del consumatore richiede un rimedio. L'idoneità è valutata in base al servizio, al periodo di fatturazione, all'utilizzo, alla causa del problema e ai termini applicabili.",
+          "VPS Hosting (LXC): per il primo VPS a pagamento del tuo account puoi chiedere un rimborso entro 72 ore dal pagamento, da Fatture e ricevute nella dashboard. Viene restituito l’importo realmente pagato, al netto degli sconti, come credito sul tuo account KmerHosting. Non viene mai versato su una carta, un conto bancario o Mobile Money, quindi le sezioni 6 e 7 non si applicano. Dopo l’approvazione, il server viene fermato e poi eliminato con i suoi dati.",
+          "Questo rimborso VPS è disponibile una sola volta per account. Il passaggio dal VPS gratuito a un piano a pagamento conta come primo VPS a pagamento. I rinnovi e i VPS successivi non sono inclusi. Non è disponibile in caso di violazione dei Termini o se il server ha usato più di 100 GB di traffico."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Servizi e addebiti che possono essere esclusi",
         "bullets": [
           "Registrazione, rinnovo, trasferimento, privacy dei domini, tariffe del registro e altre tariffe di terzi dopo l'invio o l'attivazione, salvo che una regola del registro o la legge inderogabile disponga diversamente.",
-          "Servizi di dominio, server dedicati, licenze, componenti aggiuntivi, costi di configurazione, lavori di migrazione, lavori personalizzati e altri servizi non espressamente indicati come idonei alla garanzia di rimborso di 30 giorni.",
+          "Servizi di dominio, server dedicati, licenze, componenti aggiuntivi, costi di configurazione, lavori di migrazione, lavori personalizzati e altri servizi non espressamente indicati come idonei alla garanzia di rimborso di 30 giorni. Il primo VPS a pagamento segue la regola di 72 ore della sezione 3.",
           "Servizi di consumo non di hosting, addebiti basati sull'utilizzo o lavoro già consegnato quando i termini applicabili non prevedono un diritto al rimborso. Questa esclusione non elimina la garanzia di 30 giorni solo perché un nuovo account di hosting idoneo è stato predisposto o utilizzato normalmente a fini di valutazione.",
           "Lavori personalizzati, configurazione, migrazione, consulenza, lavori urgenti o altri lavori già eseguiti.",
           "Addebiti pagati direttamente a un fornitore esterno o addebiti regolati dalla politica di rimborso di tale fornitore.",

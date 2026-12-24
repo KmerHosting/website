@@ -3,6 +3,8 @@ import { requestLocale } from '@/request'
 import type { Metadata } from '@/seo/metadata'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { publicPagesCopy, supportRows } from '@/lib/public-pages-i18n'
+import { commitmentsCopy } from '@/lib/commitments-i18n'
+import { InfoSection } from '@/components/info-section'
 import { BrevoChatButton } from '@/components/brevo-chat'
 import {
   Button,
@@ -35,6 +37,7 @@ export default function SupportPage() {
   const locale = requestLocale()
   const shell = siteShellCopy(locale)
   const copy = publicPagesCopy(locale)
+  const commitments = commitmentsCopy(locale)
   const { supportScope, requestChecklist } = supportRows(locale)
   return (
     <main id="main-content" class="page-main">
@@ -44,6 +47,7 @@ export default function SupportPage() {
             
             <h1 id="support-title" class="catalog-detail__title">{copy.supportTitle}</h1>
             <p class="catalog-detail__subtitle">{copy.supportIntro}</p>
+            <p class="legal-policy-page__date">{commitments.updated}</p>
             <div class="hero__actions">
               <Button href="mailto:support@kmerhosting.com">{copy.emailSupport}</Button>
               <BrevoChatButton label={copy.liveChat} kind="secondary" />
@@ -85,7 +89,15 @@ export default function SupportPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="support-scope-title">
+      <InfoSection
+        id="response-targets"
+        title={commitments.support.title}
+        intro={commitments.support.intro}
+        rows={commitments.support.rows.map(([request, target]): [string, string] => [request, target])}
+        alt
+      />
+
+      <section class="section" aria-labelledby="support-scope-title">
         <Grid>
           <Column sm={4} md={4} lg={5}>
             <h2 id="support-scope-title" class="section__title">{copy.routeRequest}</h2>

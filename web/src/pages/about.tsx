@@ -88,7 +88,7 @@ const en: AboutPageCopy = {
   addressLabel: 'Postal address',
   emailLabel: 'Email',
   supportLabel: 'Support',
-  supportValue: 'Email and live chat, Monday to Saturday',
+  supportValue: 'Email and live chat, Monday to Saturday, 9:00 to 22:00 (UTC+1)',
   contactSupport: 'Contact support',
 }
 
@@ -115,7 +115,7 @@ const fr: AboutPageCopy = {
   addressLabel: 'Adresse postale',
   emailLabel: 'E-mail',
   supportLabel: 'Support',
-  supportValue: 'E-mail et chat en direct, du lundi au samedi',
+  supportValue: 'E-mail et chat en direct, du lundi au samedi, 9 h à 22 h (UTC+1)',
   contactSupport: 'Contacter le support',
 }
 

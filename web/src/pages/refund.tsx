@@ -1,6 +1,8 @@
 import type { Metadata } from '@/seo/metadata'
 import type { PolicySection } from '@/components/legal-policy-page'
 import { LegalPolicyPage } from '@/components/legal-policy-page'
+import { commitmentsCopy } from '@/lib/commitments-i18n'
+import { requestLocale } from '@/request'
 import { legalEffectiveDate } from '@/lib/legal-policies'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
@@ -22,7 +24,7 @@ const refundSections: PolicySection[] = [
     title: '1. What this policy covers',
     paragraphs: [
       `This Refund Policy explains how KmerHosting handles failed service payments, account-credit restorations, refund requests, cancellations, and external payouts. It applies together with the relevant order, service description, registrar or provider rules, payment-provider requirements, and any mandatory consumer rights that apply in your location.`,
-      `KmerHosting offers a 30-day money-back guarantee for eligible new Shared Hosting subscriptions, including DirectAdmin and cPanel standard or application-focused plans, subject to the requirements and exclusions below. Email Hosting, VPS, domains, reseller hosting, dedicated servers, licenses, add-ons and custom services are not covered unless the applicable order expressly states otherwise.`,
+      `KmerHosting offers a 30-day money-back guarantee for eligible new Shared Hosting subscriptions, including DirectAdmin and cPanel standard or application-focused plans, subject to the requirements and exclusions below. Email Hosting, domains, reseller hosting, dedicated servers, licenses, add-ons and custom services are not covered unless the applicable order expressly states otherwise. The first paid VPS Hosting (LXC) of an account has its own 72-hour rule, described in section 3. Renewals and other VPS are not covered.`,
     ],
   },
   {
@@ -39,6 +41,8 @@ const refundSections: PolicySection[] = [
     paragraphs: [
       `For an eligible new Shared Hosting subscription, you may request a refund within 30 calendar days after the initial service activation under the 30-day money-back guarantee. The request must be submitted by the account holder to billing@kmerhosting.com before the 30-day period expires. Normal provisioning, configuration and ordinary use of an eligible hosting account for evaluation do not by themselves cancel this 30-day guarantee.`,
       `We may also approve a full or partial refund, account credit, replacement, or another appropriate remedy when a qualifying service was not delivered as agreed, a duplicate payment is confirmed, another advertised service guarantee applies, or a mandatory consumer right requires a remedy. Eligibility is assessed according to the service, billing period, usage, cause of the issue, and applicable terms.`,
+      `VPS Hosting (LXC): for the first paid VPS of your account, you may request a refund within 72 hours of the payment, from Invoices and receipts in the dashboard. The refund is the amount you really paid, after discounts, returned as KmerHosting account credit. It is never paid to a card, a bank account or Mobile Money, so sections 6 and 7 do not apply to it. After approval, the server is stopped and then deleted with its data.`,
+      `This VPS refund is available once per account. An upgrade from the Free VPS to a paid plan counts as the first paid VPS. Renewals and further VPS are not included. It is not available after a breach of the Terms or when the server has used more than 100 GB of traffic.`,
     ],
   },
   {
@@ -46,7 +50,7 @@ const refundSections: PolicySection[] = [
     title: '4. Services and charges that may be excluded',
     bullets: [
       'Domain registration, renewal, transfer, privacy, registry, and other third-party fees after submission or activation, except where a registry rule or mandatory law provides otherwise.',
-      'Domain services, dedicated servers, licenses, add-ons, setup fees, migration work, custom work, and other services not expressly identified as eligible for the 30-day money-back guarantee.',
+      'Domain services, dedicated servers, licenses, add-ons, setup fees, migration work, custom work, and other services not expressly identified as eligible for the 30-day money-back guarantee. The first paid VPS follows the 72-hour rule in section 3.',
       'Non-hosting consumable services, usage-based charges, or work already delivered where the applicable terms do not provide a refund right. This exclusion does not remove the 30-day guarantee merely because an eligible new hosting account was provisioned or used normally for evaluation.',
       'Custom work, setup, migration, consulting, expedited work, or other work that has already been performed.',
       'Charges paid directly to an external provider or charges controlled by that provider’s refund policy.',
@@ -100,6 +104,7 @@ export default function RefundPage() {
       title="Refund Policy"
       description="Automatic account-credit refunds, eligibility rules, and supported external refund methods."
       effectiveDate={legalEffectiveDate}
+      updated={commitmentsCopy(requestLocale()).updated}
       sections={refundSections}
       contactEmail="billing@kmerhosting.com"
     />

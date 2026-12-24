@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Onderhoud, back-ups en gegevensverantwoordelijkheid",
         "paragraphs": [
-          "Diensten kunnen niet beschikbaar of verminderd zijn vanwege onderhoud, upgrades, netwerkgebeurtenissen, storingen bij providers, misbruik, aanvallen of omstandigheden buiten redelijke controle. Wij doen redelijke inspanningen om getroffen diensten te herstellen, maar een cataloguspagina is geen uptimegarantie, tenzij een afzonderlijke service-levelverbintenis van toepassing is.",
+          "Diensten kunnen niet beschikbaar of verminderd zijn vanwege onderhoud, upgrades, netwerkgebeurtenissen, storingen bij providers, misbruik, aanvallen of omstandigheden buiten redelijke controle. Wij doen redelijke inspanningen om getroffen diensten te herstellen, maar een cataloguspagina is geen uptimegarantie, tenzij een afzonderlijke service-levelverbintenis van toepassing is. Het beschikbaarheidsdoel voor betaalde diensten en de servicetegoeden staan beschreven op de SLA-pagina (kmerhosting.com/sla).",
           "U bent verantwoordelijk voor het bijhouden van onafhankelijke, actuele back-ups van uw inhoud en configuraties, tenzij een schriftelijk dienstpakket uitdrukkelijk een back-upverplichting biedt. Een back-upfunctie is geen belofte dat elk bestand of elk herstelpunt altijd beschikbaar zal zijn."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. Wat dit beleid omvat",
         "paragraphs": [
           "Dit Terugbetalingsbeleid legt uit hoe KmerHosting omgaat met mislukte dienstbetalingen, herstel van accounttegoed, terugbetalingsverzoeken, annuleringen en externe uitbetalingen. Het geldt samen met de betreffende bestelling, dienstomschrijving, regels van registrar of provider, vereisten van betalingsproviders en eventuele dwingende consumentenrechten die op uw locatie van toepassing zijn.",
-          "KmerHosting biedt een 30 dagen geld-terug-garantie voor in aanmerking komende nieuwe Shared Hosting-abonnementen, waaronder standaard- of applicatiegerichte DirectAdmin- en cPanel-pakketten, onder voorbehoud van de onderstaande vereisten en uitsluitingen. Email Hosting, VPS, domeinen, resellerhosting, dedicated servers, licenties, add-ons en maatwerkdiensten vallen er niet onder, tenzij de toepasselijke bestelling uitdrukkelijk anders vermeldt."
+          "KmerHosting biedt een 30 dagen geld-terug-garantie voor in aanmerking komende nieuwe Shared Hosting-abonnementen, waaronder standaard- of applicatiegerichte DirectAdmin- en cPanel-pakketten, onder voorbehoud van de onderstaande vereisten en uitsluitingen. Email Hosting, domeinen, resellerhosting, dedicated servers, licenties, add-ons en maatwerkdiensten vallen er niet onder, tenzij de toepasselijke bestelling uitdrukkelijk anders vermeldt. Voor de eerste betaalde VPS Hosting (LXC) van een account geldt een eigen regel van 72 uur, beschreven in sectie 3. Verlengingen en andere VPS’en vallen er niet onder."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Wanneer een aanvullende terugbetaling kan gelden",
         "paragraphs": [
           "Voor een in aanmerking komend nieuw Shared Hosting-abonnement kunt u binnen 30 kalenderdagen na de eerste activering van de dienst een terugbetaling aanvragen onder de 30 dagen geld-terug-garantie. Het verzoek moet door de accounthouder worden ingediend bij billing@kmerhosting.com voordat de termijn van 30 dagen verloopt. Normale provisioning, configuratie en gewoon gebruik van een in aanmerking komend hostingaccount ter evaluatie annuleren deze 30-dagengarantie op zichzelf niet.",
-          "Wij kunnen ook een volledige of gedeeltelijke terugbetaling, accounttegoed, vervanging of een andere passende oplossing goedkeuren wanneer een kwalificerende dienst niet is geleverd zoals overeengekomen, een dubbele betaling is bevestigd, een andere geadverteerde dienstgarantie van toepassing is of een dwingend consumentenrecht een oplossing vereist. De geschiktheid wordt beoordeeld op basis van de dienst, de factureringsperiode, het gebruik, de oorzaak van het probleem en de toepasselijke voorwaarden."
+          "Wij kunnen ook een volledige of gedeeltelijke terugbetaling, accounttegoed, vervanging of een andere passende oplossing goedkeuren wanneer een kwalificerende dienst niet is geleverd zoals overeengekomen, een dubbele betaling is bevestigd, een andere geadverteerde dienstgarantie van toepassing is of een dwingend consumentenrecht een oplossing vereist. De geschiktheid wordt beoordeeld op basis van de dienst, de factureringsperiode, het gebruik, de oorzaak van het probleem en de toepasselijke voorwaarden.",
+          "VPS Hosting (LXC): voor de eerste betaalde VPS van uw account kunt u binnen 72 uur na de betaling een terugbetaling aanvragen via Facturen en ontvangstbewijzen in het dashboard. U krijgt het werkelijk betaalde bedrag terug, na kortingen, als tegoed op uw KmerHosting-account. Het wordt nooit uitbetaald op een kaart, bankrekening of Mobile Money; de secties 6 en 7 zijn daarom niet van toepassing. Na goedkeuring wordt de server gestopt en daarna met zijn gegevens verwijderd.",
+          "Deze VPS-terugbetaling is één keer per account beschikbaar. Een overstap van de gratis VPS naar een betaald pakket telt als de eerste betaalde VPS. Verlengingen en volgende VPS’en vallen er niet onder. Ze is niet beschikbaar bij schending van de Voorwaarden of als de server meer dan 100 GB verkeer heeft gebruikt."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Diensten en kosten die kunnen worden uitgesloten",
         "bullets": [
           "Kosten voor domeinregistratie, verlenging, overdracht, privacy, registry en andere kosten van derden na indiening of activering, behalve wanneer een registryregel of dwingend recht anders bepaalt.",
-          "Domeindiensten, dedicated servers, licenties, add-ons, installatiekosten, migratiewerk, maatwerk en andere diensten die niet uitdrukkelijk als in aanmerking komend voor de 30 dagen geld-terug-garantie zijn aangemerkt.",
+          "Domeindiensten, dedicated servers, licenties, add-ons, installatiekosten, migratiewerk, maatwerk en andere diensten die niet uitdrukkelijk als in aanmerking komend voor de 30 dagen geld-terug-garantie zijn aangemerkt. Voor de eerste betaalde VPS geldt de regel van 72 uur uit sectie 3.",
           "Niet-hosting verbruiksdiensten, gebruiksafhankelijke kosten of reeds geleverd werk waarvoor de toepasselijke voorwaarden geen recht op terugbetaling bieden. Deze uitsluiting heft de 30-dagengarantie niet op louter omdat een in aanmerking komend nieuw hostingaccount is geprovisioned of normaal ter evaluatie is gebruikt.",
           "Maatwerk, installatie, migratie, advies, spoedwerk of ander werk dat reeds is uitgevoerd.",
           "Kosten die rechtstreeks aan een externe provider zijn betaald of kosten die onder het terugbetalingsbeleid van die provider vallen.",
