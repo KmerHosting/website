@@ -5,6 +5,7 @@ import { islands } from '@/islands/registry'
 import { installTheme } from '@/behaviors/theme'
 import { installCarbonBehaviors } from '@/behaviors/carbon'
 import { installSwitcherThumbs } from '@/behaviors/switcher-thumbs'
+import { installAgentTools } from '@/behaviors/agent-tools'
 import { installRefLinks } from '@/behaviors/ref-links'
 import { installClicks } from '@/behaviors/clicks'
 import { installBrevo } from '@/behaviors/brevo'
@@ -35,6 +36,7 @@ async function hydrateIslands() {
 
 installCarbonBehaviors()
 installRefLinks()
+installAgentTools()
 installClicks()
 installBrevo()
 installLanguageSuggestion()

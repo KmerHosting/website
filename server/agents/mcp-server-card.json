@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.kmerhosting/mcp",
+  "version": "0.7.0",
+  "title": "KmerHosting",
+  "description": "Manage KmerHosting VPS, shared hosting, domains and email with the customer's permission.",
+  "websiteUrl": "https://kmerhosting.com/docs/developer/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kmerhosting.com/mcp"
+    }
+  ]
+}

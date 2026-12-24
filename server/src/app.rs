@@ -18,10 +18,12 @@ use tower::ServiceExt;
 use tower_http::compression::CompressionLayer;
 use tower_http::services::ServeFile;
 
+use crate::agents;
 use crate::clicks::{self, Clicks};
 use crate::dates;
 use crate::live::{self, LiveCatalog};
 use crate::locale;
+use crate::markdown;
 use crate::platform::PlatformStatus;
 use crate::site::{Site, Special, escape_html, fill_slot};
 
@@ -302,6 +304,21 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
             .unwrap_or_else(|| reply(StatusCode::OK, body, content_type, cache));
     }
 
+    if let Some((body, content_type)) = agents::file(visit.path) {
+        return get_only(&method).unwrap_or_else(|| {
+            let mut response = reply(
+                StatusCode::OK,
+                Body::from(body),
+                content_type,
+                "public, max-age=3600",
+            );
+            response
+                .headers_mut()
+                .insert("access-control-allow-origin", HeaderValue::from_static("*"));
+            response
+        });
+    }
+
     if inner == "/api/live-catalog" {
         if let Some(response) = get_only(&method) {
             return response;
@@ -485,8 +502,27 @@ async fn html_response(
     mut html: String,
     status: StatusCode,
 ) -> Response {
-    fill_language_suggestion(state, visit, &mut html).await;
-    reply(status, Body::from(html), HTML, PAGE_CACHE)
+    let text = markdown::wanted(header(visit.headers, "accept"))
+        .then(|| markdown::from_page(&html))
+        .flatten();
+    let mut response = match text {
+        Some(text) => reply(
+            status,
+            Body::from(text),
+            "text/markdown; charset=utf-8",
+            PAGE_CACHE,
+        ),
+        None => {
+            fill_language_suggestion(state, visit, &mut html).await;
+            reply(status, Body::from(html), HTML, PAGE_CACHE)
+        }
+    };
+    // The same address has two forms.
+    response
+        .headers_mut()
+        .append("vary", HeaderValue::from_static("accept"));
+    response.headers_mut().insert("link", agents::LINK);
+    response
 }
 
 async fn status_page(
