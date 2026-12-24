@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.72.0](https://github.com/KmerHosting/website/compare/v1.71.0...v1.72.0) (2026-12-24)
+
+
+### Features
+
+* add a VPS benchmark page and link the blog at its new address ([#90](https://github.com/KmerHosting/website/issues/90)) ([16b30ca](https://github.com/KmerHosting/website/commit/16b30ca05c546f1ba28f0c5bd17e680b19e3cbb0)), closes [#89](https://github.com/KmerHosting/website/issues/89)
+
 ## [1.71.0](https://github.com/KmerHosting/website/compare/v1.70.0...v1.71.0) (2026-12-24)
 
 
