@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.69.0](https://github.com/KmerHosting/website/compare/v1.68.0...v1.69.0) (2026-12-24)
+
+
+### Features
+
+* Markdown pages and discovery files for AI agents ([#81](https://github.com/KmerHosting/website/issues/81)) ([5f28e15](https://github.com/KmerHosting/website/commit/5f28e1512698af782ae50e73da28e3bf970fc9b0))
+
 ## [1.68.0](https://github.com/KmerHosting/website/compare/v1.67.2...v1.68.0) (2026-12-24)
 
 
