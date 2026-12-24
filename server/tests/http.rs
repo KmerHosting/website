@@ -224,7 +224,7 @@ async fn metadata_routes() {
     assert_eq!(header(&response, "content-type"), "text/plain");
     assert_eq!(
         body,
-        "# Search engines and AI assistants are welcome on every public page.\nUser-Agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\nDisallow: /*/maintenance\n\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\n"
+        "# Search engines and AI assistants are welcome on every public page.\nUser-Agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\nDisallow: /*/maintenance\n\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\nSitemap: https://kmerhosting.com/blog/sitemap.xml\n"
     );
     let (response, body) = get(&f.app, "/6852945ef6ce8786b8b47d3bfcc71900.txt").await;
     assert_eq!(response.status(), StatusCode::OK);
@@ -267,6 +267,8 @@ async fn redirects() {
         ("/en/pricing/?a=1", 308, "/en/pricing?a=1"),
         ("/api/health/", 308, "/api/health"),
         ("/fr/docs/x", 308, "/docs/x"),
+        ("/fr/blog", 308, "/blog"),
+        ("/fr/blog/articles/x", 308, "/blog/articles/x"),
         ("/ROADMAP", 308, "/services"),
         ("/FR/roadmap", 308, "/FR/services"),
         ("/roadmap?a=1", 308, "/services?a=1"),

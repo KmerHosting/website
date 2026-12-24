@@ -49,6 +49,7 @@ export function sitemapEntries(): SitemapEntry[] {
     page('/security', 'monthly', 0.7),
     page('/careers', 'monthly', 0.4),
     page('/compare', 'weekly', 0.8),
+    page('/benchmarks', 'monthly', 0.8, ['web/src/lib/benchmarks.ts', 'web/src/lib/i18n/benchmarks.json']),
     page('/infrastructure', 'monthly', 0.8),
     page('/sla', 'monthly', 0.8),
     page('/legal', 'yearly', 0.6),

@@ -1,5 +1,6 @@
 import { For } from 'solid-js'
 import { requestLocale } from '@/request'
+import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
 import sitemapLabels from '@/lib/i18n/sitemap-labels.json'
 import type { Metadata } from '@/seo/metadata'
@@ -95,10 +96,11 @@ export default function SitemapPage() {
       }
 
   const resourcePages = [
+    [benchmarksCopy(locale).title, '/benchmarks'],
     [shell.documentation, '/docs'],
     [shell.dash, 'https://dash.kmerhosting.com'],
     [shell.systemStatus, 'https://status.kmerhosting.com'],
-    [shell.blog, 'https://blog.kmerhosting.com'],
+    [shell.blog, 'https://kmerhosting.com/blog'],
     [shell.forum, 'https://forum.kmerhosting.com'],
   ] as const
 
