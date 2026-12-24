@@ -39,7 +39,17 @@ pub fn from_page(html: &str) -> Option<String> {
     let body = body
         .trim()
         .replace("](/", &format!("]({SITE}/"))
-        .replace("\\$", "$");
+        .replace("\\$", "$")
+        // A clickable card keeps its line breaks as codes: put it on one line, one card per paragraph.
+        .replace("&#10;", " ")
+        .replace(")[", ")\n\n[")
+        .lines()
+        .map(|line| match line.starts_with('[') {
+            true => line.split_whitespace().collect::<Vec<_>>().join(" "),
+            false => line.trim_end().to_string(),
+        })
+        .collect::<Vec<_>>()
+        .join("\n");
     (!body.is_empty())
         .then(|| format!("{body}\n\n---\n\nAll pages for AI assistants: {SITE}/llms.txt\n"))
 }
@@ -67,5 +77,10 @@ mod tests {
             assert!(!text.contains(gone), "{gone}");
         }
         assert_eq!(from_page("<p>No main part</p>"), None);
+        let cards =
+            r#"<main><a href="/a"><h3>.com</h3><p>Good</p></a><a href="/b"><p>Two</p></a></main>"#;
+        let text = from_page(cards).unwrap();
+        assert!(!text.contains("&#10;"), "{text}");
+        assert!(text.contains("](https://kmerhosting.com/a)\n\n["), "{text}");
     }
 }
