@@ -18,7 +18,7 @@ const policies = [
   { title: 'Privacy', description: 'How KmerHosting collects, uses, protects and retains personal information.', href: '/privacy' },
   { title: 'Terms', description: 'The rules that apply when you use KmerHosting websites, accounts and services.', href: '/terms' },
   { title: 'Refund', description: 'Automatic account-credit restoration for failed service payments, the 30-day Shared Hosting guarantee, and external refund options.', href: '/refund' },
-  { title: 'SLA & Availability', description: 'The default service-level position, maintenance rules and when a service-specific uptime commitment applies.', href: '/sla' },
+  { title: 'SLA & Availability', description: 'The 99.5% monthly availability target, maintenance rules and service credits.', href: '/sla' },
   { title: 'Cookies', description: 'The essential cookies and browser storage used to operate this website.', href: '/cookies' },
   { title: 'AI Usage', description: 'Safeguards and responsibilities for KmerHosting AI-assisted features.', href: '/ai-usage' },
   { title: 'Trademark Guidelines', description: 'How third parties may use the KmerHosting name, logo and related brand assets.', href: '/trademark-guidelines' },

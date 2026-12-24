@@ -1,7 +1,7 @@
 import type { PolicySection } from '@/components/legal-policy-page'
 
 export const legalEffectiveDate = 'December 24, 2026'
-export const termsEffectiveDate = 'October 13, 2026'
+export const termsEffectiveDate = 'December 24, 2026'
 
 export const privacySections: PolicySection[] = [
   {
@@ -158,7 +158,7 @@ export const termsSections: PolicySection[] = [
   {
     id: 'maintenance',
     title: '10. Maintenance, backups, and data responsibility',
-    paragraphs: [`Services may be unavailable or degraded because of maintenance, upgrades, network events, provider failures, abuse, attacks, or circumstances outside reasonable control. We will use reasonable efforts to restore affected services, but a catalog page is not an uptime guarantee unless a separate service-level commitment applies.`, `You are responsible for maintaining independent, current backups of your content and configurations unless a written service plan expressly provides a backup obligation. A backup feature is not a promise that every file or restoration point will always be available.`],
+    paragraphs: [`Services may be unavailable or degraded because of maintenance, upgrades, network events, provider failures, abuse, attacks, or circumstances outside reasonable control. We will use reasonable efforts to restore affected services, but a catalog page is not an uptime guarantee unless a separate service-level commitment applies. The availability target for paid services and the service credits are described on the SLA page (kmerhosting.com/sla).`, `You are responsible for maintaining independent, current backups of your content and configurations unless a written service plan expressly provides a backup obligation. A backup feature is not a promise that every file or restoration point will always be available.`],
   },
   {
     id: 'third-parties',

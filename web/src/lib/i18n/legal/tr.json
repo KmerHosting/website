@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Bakım, yedeklemeler ve veri sorumluluğu",
         "paragraphs": [
-          "Hizmetler bakım, yükseltmeler, ağ olayları, sağlayıcı arızaları, kötüye kullanım, saldırılar veya makul kontrolün dışındaki durumlar nedeniyle kullanılamayabilir veya performansı düşebilir. Etkilenen hizmetleri geri yüklemek için makul çaba göstereceğiz; ancak ayrı bir hizmet seviyesi taahhüdü geçerli olmadıkça, bir katalog sayfası kesintisiz çalışma süresi garantisi değildir.",
+          "Hizmetler bakım, yükseltmeler, ağ olayları, sağlayıcı arızaları, kötüye kullanım, saldırılar veya makul kontrolün dışındaki durumlar nedeniyle kullanılamayabilir veya performansı düşebilir. Etkilenen hizmetleri geri yüklemek için makul çaba göstereceğiz; ancak ayrı bir hizmet seviyesi taahhüdü geçerli olmadıkça, bir katalog sayfası kesintisiz çalışma süresi garantisi değildir. Ücretli hizmetlerin erişilebilirlik hedefi ve hizmet kredileri SLA sayfasında (kmerhosting.com/sla) açıklanır.",
           "Yazılı bir hizmet planı açıkça bir yedekleme yükümlülüğü sağlamadıkça, içeriğinizin ve yapılandırmalarınızın bağımsız ve güncel yedeklerini tutmaktan siz sorumlusunuz. Bir yedekleme özelliği, her dosyanın veya geri yükleme noktasının her zaman kullanılabilir olacağı anlamına gelmez."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. Bu politika neleri kapsar",
         "paragraphs": [
           "Bu İade Politikası, KmerHosting'in başarısız hizmet ödemelerini, hesap kredisi geri yüklemelerini, iade taleplerini, iptalleri ve harici ödemeleri nasıl ele aldığını açıklar. İlgili sipariş, hizmet açıklaması, kayıt kuruluşu veya sağlayıcı kuralları, ödeme sağlayıcısı gereklilikleri ve bulunduğunuz yerde geçerli olan zorunlu tüketici haklarıyla birlikte uygulanır.",
-          "KmerHosting, DirectAdmin ve cPanel standart veya uygulama odaklı planlar dahil olmak üzere uygun yeni Paylaşımlı Barındırma abonelikleri için, aşağıdaki gereklilikler ve istisnalar saklı kalmak üzere 30 günlük para iade garantisi sunar. E-posta Barındırma, VPS, alan adları, bayi barındırma, ayrılmış sunucular, lisanslar, eklentiler ve özel hizmetler, geçerli sipariş açıkça aksini belirtmedikçe kapsam dışındadır."
+          "KmerHosting, DirectAdmin ve cPanel standart veya uygulama odaklı planlar dahil olmak üzere uygun yeni Paylaşımlı Barındırma abonelikleri için, aşağıdaki gereklilikler ve istisnalar saklı kalmak üzere 30 günlük para iade garantisi sunar. E-posta Barındırma, alan adları, bayi barındırma, ayrılmış sunucular, lisanslar, eklentiler ve özel hizmetler, geçerli sipariş açıkça aksini belirtmedikçe kapsam dışındadır. Bir hesabın ilk ücretli VPS Hosting (LXC) hizmeti için 3. bölümde açıklanan ayrı bir 72 saat kuralı vardır. Yenilemeler ve diğer VPS’ler kapsam dışındadır."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Ek bir iade ne zaman uygulanabilir",
         "paragraphs": [
           "Uygun bir yeni Paylaşımlı Barındırma aboneliği için, 30 günlük para iade garantisi kapsamında ilk hizmet etkinleştirmesinden sonraki 30 takvim günü içinde iade talep edebilirsiniz. Talep, 30 günlük süre dolmadan önce hesap sahibi tarafından billing@kmerhosting.com adresine gönderilmelidir. Uygun bir barındırma hesabının değerlendirme amacıyla normal hazırlanması, yapılandırılması ve olağan kullanımı, bu 30 günlük garantiyi tek başına iptal etmez.",
-          "Ayrıca, nitelikli bir hizmetin kararlaştırıldığı şekilde teslim edilmemesi, mükerrer bir ödemenin doğrulanması, ilan edilen başka bir hizmet garantisinin uygulanması veya zorunlu bir tüketici hakkının bir çözüm gerektirmesi durumunda tam veya kısmi iade, hesap kredisi, değişim ya da başka uygun bir çözümü onaylayabiliriz. Uygunluk; hizmete, faturalama dönemine, kullanıma, sorunun nedenine ve geçerli şartlara göre değerlendirilir."
+          "Ayrıca, nitelikli bir hizmetin kararlaştırıldığı şekilde teslim edilmemesi, mükerrer bir ödemenin doğrulanması, ilan edilen başka bir hizmet garantisinin uygulanması veya zorunlu bir tüketici hakkının bir çözüm gerektirmesi durumunda tam veya kısmi iade, hesap kredisi, değişim ya da başka uygun bir çözümü onaylayabiliriz. Uygunluk; hizmete, faturalama dönemine, kullanıma, sorunun nedenine ve geçerli şartlara göre değerlendirilir.",
+          "VPS Hosting (LXC): Hesabınızın ilk ücretli VPS’i için ödemeden sonraki 72 saat içinde, paneldeki Faturalar ve makbuzlar bölümünden iade isteyebilirsiniz. İndirimlerden sonra gerçekten ödediğiniz tutar KmerHosting hesap kredisi olarak iade edilir. Bu tutar hiçbir zaman karta, banka hesabına veya Mobile Money’ye ödenmez; bu nedenle 6. ve 7. bölümler uygulanmaz. Onaydan sonra sunucu durdurulur, ardından verileriyle birlikte silinir.",
+          "Bu VPS iadesi hesap başına bir kez kullanılabilir. Ücretsiz VPS’ten ücretli plana geçiş, ilk ücretli VPS sayılır. Yenilemeler ve sonraki VPS’ler dahil değildir. Koşulların ihlali durumunda veya sunucu 100 GB’tan fazla trafik kullandıysa geçerli değildir."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Hariç tutulabilecek hizmetler ve ücretler",
         "bullets": [
           "Bir sicil kuralı veya zorunlu hukuk aksini öngörmedikçe, gönderim veya etkinleştirmeden sonra alan adı kaydı, yenileme, transfer, gizlilik, sicil ve diğer üçüncü taraf ücretleri.",
-          "30 günlük para iade garantisi için uygun olduğu açıkça belirtilmeyen alan adı hizmetleri, ayrılmış sunucular, lisanslar, eklentiler, kurulum ücretleri, taşıma çalışmaları, özel çalışmalar ve diğer hizmetler.",
+          "30 günlük para iade garantisi için uygun olduğu açıkça belirtilmeyen alan adı hizmetleri, ayrılmış sunucular, lisanslar, eklentiler, kurulum ücretleri, taşıma çalışmaları, özel çalışmalar ve diğer hizmetler. İlk ücretli VPS, 3. bölümdeki 72 saat kuralına tabidir.",
           "Geçerli şartların iade hakkı sağlamadığı barındırma dışı tüketilebilir hizmetler, kullanıma dayalı ücretler veya halihazırda teslim edilmiş işler. Bu istisna, uygun yeni bir barındırma hesabının yalnızca hazırlanmış veya değerlendirme amacıyla normal şekilde kullanılmış olması nedeniyle 30 günlük garantiyi ortadan kaldırmaz.",
           "Özel çalışmalar, kurulum, taşıma, danışmanlık, hızlandırılmış işler veya halihazırda gerçekleştirilmiş diğer işler.",
           "Doğrudan harici bir sağlayıcıya ödenen ücretler veya o sağlayıcının iade politikası tarafından kontrol edilen ücretler.",

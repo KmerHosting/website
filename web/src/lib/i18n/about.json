@@ -26,7 +26,7 @@
     "addressLabel": "Dirección postal",
     "emailLabel": "Correo electrónico",
     "supportLabel": "Soporte",
-    "supportValue": "Correo y chat en vivo, de lunes a sábado",
+    "supportValue": "Correo y chat en vivo, de lunes a sábado, de 9:00 a 22:00 (UTC+1)",
     "contactSupport": "Contactar con soporte"
   },
   "pt": {
@@ -56,7 +56,7 @@
     "addressLabel": "Morada postal",
     "emailLabel": "Email",
     "supportLabel": "Suporte",
-    "supportValue": "Email e chat ao vivo, de segunda a sábado",
+    "supportValue": "Email e chat ao vivo, de segunda a sábado, das 9:00 às 22:00 (UTC+1)",
     "contactSupport": "Contactar o suporte"
   },
   "de": {
@@ -86,7 +86,7 @@
     "addressLabel": "Postanschrift",
     "emailLabel": "E-Mail",
     "supportLabel": "Support",
-    "supportValue": "E-Mail und Live-Chat, Montag bis Samstag",
+    "supportValue": "E-Mail und Live-Chat, Montag bis Samstag, 9:00 bis 22:00 Uhr (UTC+1)",
     "contactSupport": "Support kontaktieren"
   },
   "zh-Hans": {
@@ -116,7 +116,7 @@
     "addressLabel": "邮寄地址",
     "emailLabel": "邮箱",
     "supportLabel": "支持",
-    "supportValue": "邮件和在线聊天，周一至周六",
+    "supportValue": "邮件和在线聊天，周一至周六，9:00 至 22:00 (UTC+1)",
     "contactSupport": "联系支持"
   },
   "zh-Hant": {
@@ -146,7 +146,7 @@
     "addressLabel": "郵寄地址",
     "emailLabel": "郵箱",
     "supportLabel": "支援",
-    "supportValue": "郵件和線上聊天，週一至週六",
+    "supportValue": "郵件和線上聊天，週一至週六，9:00 至 22:00 (UTC+1)",
     "contactSupport": "聯絡支援"
   },
   "ar": {
@@ -176,7 +176,7 @@
     "addressLabel": "العنوان البريدي",
     "emailLabel": "البريد الإلكتروني",
     "supportLabel": "الدعم",
-    "supportValue": "البريد الإلكتروني والدردشة المباشرة، من الاثنين إلى السبت",
+    "supportValue": "البريد الإلكتروني والدردشة المباشرة، من الاثنين إلى السبت، من 9:00 إلى 22:00 (UTC+1)",
     "contactSupport": "التواصل مع الدعم"
   },
   "hi": {
@@ -206,7 +206,7 @@
     "addressLabel": "डाक पता",
     "emailLabel": "ईमेल",
     "supportLabel": "सहायता",
-    "supportValue": "ईमेल और लाइव चैट, सोमवार से शनिवार",
+    "supportValue": "ईमेल और लाइव चैट, सोमवार से शनिवार, 9:00 से 22:00 (UTC+1)",
     "contactSupport": "सहायता से संपर्क करें"
   },
   "bn": {
@@ -236,7 +236,7 @@
     "addressLabel": "ডাক ঠিকানা",
     "emailLabel": "ইমেল",
     "supportLabel": "সহায়তা",
-    "supportValue": "ইমেল ও লাইভ চ্যাট, সোমবার থেকে শনিবার",
+    "supportValue": "ইমেল ও লাইভ চ্যাট, সোমবার থেকে শনিবার, 9:00 থেকে 22:00 (UTC+1)",
     "contactSupport": "সহায়তায় যোগাযোগ করুন"
   },
   "id": {
@@ -266,7 +266,7 @@
     "addressLabel": "Alamat pos",
     "emailLabel": "Email",
     "supportLabel": "Dukungan",
-    "supportValue": "Email dan live chat, Senin hingga Sabtu",
+    "supportValue": "Email dan live chat, Senin hingga Sabtu, 9:00 hingga 22:00 (UTC+1)",
     "contactSupport": "Hubungi dukungan"
   },
   "ja": {
@@ -296,7 +296,7 @@
     "addressLabel": "郵送先住所",
     "emailLabel": "メール",
     "supportLabel": "サポート",
-    "supportValue": "メールとライブチャット（月曜〜土曜）",
+    "supportValue": "メールとライブチャット（月曜〜土曜）、9:00〜22:00 (UTC+1)",
     "contactSupport": "サポートに連絡"
   },
   "ru": {
@@ -326,7 +326,7 @@
     "addressLabel": "Почтовый адрес",
     "emailLabel": "Эл. почта",
     "supportLabel": "Поддержка",
-    "supportValue": "Почта и онлайн-чат, с понедельника по субботу",
+    "supportValue": "Почта и онлайн-чат, с понедельника по субботу, с 9:00 до 22:00 (UTC+1)",
     "contactSupport": "Связаться с поддержкой"
   },
   "it": {
@@ -356,7 +356,7 @@
     "addressLabel": "Indirizzo postale",
     "emailLabel": "Email",
     "supportLabel": "Assistenza",
-    "supportValue": "Email e live chat, dal lunedì al sabato",
+    "supportValue": "Email e live chat, dal lunedì al sabato, dalle 9:00 alle 22:00 (UTC+1)",
     "contactSupport": "Contatta l’assistenza"
   },
   "ko": {
@@ -386,7 +386,7 @@
     "addressLabel": "우편 주소",
     "emailLabel": "이메일",
     "supportLabel": "지원",
-    "supportValue": "이메일 및 실시간 채팅, 월요일~토요일",
+    "supportValue": "이메일 및 실시간 채팅, 월요일~토요일, 9:00~22:00 (UTC+1)",
     "contactSupport": "지원팀에 문의"
   },
   "tr": {
@@ -416,7 +416,7 @@
     "addressLabel": "Posta adresi",
     "emailLabel": "E-posta",
     "supportLabel": "Destek",
-    "supportValue": "E-posta ve canlı sohbet, pazartesiden cumartesiye",
+    "supportValue": "E-posta ve canlı sohbet, pazartesiden cumartesiye, 9:00-22:00 (UTC+1)",
     "contactSupport": "Destekle iletişime geçin"
   },
   "vi": {
@@ -446,7 +446,7 @@
     "addressLabel": "Địa chỉ bưu chính",
     "emailLabel": "Email",
     "supportLabel": "Hỗ trợ",
-    "supportValue": "Email và chat trực tuyến, từ thứ Hai đến thứ Bảy",
+    "supportValue": "Email và chat trực tuyến, từ thứ Hai đến thứ Bảy, 9:00 đến 22:00 (UTC+1)",
     "contactSupport": "Liên hệ hỗ trợ"
   },
   "ur": {
@@ -476,7 +476,7 @@
     "addressLabel": "ڈاک کا پتہ",
     "emailLabel": "ای میل",
     "supportLabel": "سپورٹ",
-    "supportValue": "ای میل اور لائیو چیٹ، پیر سے ہفتہ",
+    "supportValue": "ای میل اور لائیو چیٹ، پیر سے ہفتہ، 9:00 سے 22:00 (UTC+1)",
     "contactSupport": "سپورٹ سے رابطہ کریں"
   },
   "nl": {
@@ -506,7 +506,7 @@
     "addressLabel": "Postadres",
     "emailLabel": "E-mail",
     "supportLabel": "Support",
-    "supportValue": "E-mail en livechat, maandag tot en met zaterdag",
+    "supportValue": "E-mail en livechat, maandag tot en met zaterdag, 9:00 tot 22:00 uur (UTC+1)",
     "contactSupport": "Contact opnemen met support"
   },
   "pl": {
@@ -536,7 +536,7 @@
     "addressLabel": "Adres pocztowy",
     "emailLabel": "E-mail",
     "supportLabel": "Wsparcie",
-    "supportValue": "E-mail i czat na żywo, od poniedziałku do soboty",
+    "supportValue": "E-mail i czat na żywo, od poniedziałku do soboty, 9:00–22:00 (UTC+1)",
     "contactSupport": "Skontaktuj się ze wsparciem"
   },
   "fa": {
@@ -566,7 +566,7 @@
     "addressLabel": "نشانی پستی",
     "emailLabel": "ایمیل",
     "supportLabel": "پشتیبانی",
-    "supportValue": "ایمیل و گفت‌وگوی زنده، دوشنبه تا شنبه",
+    "supportValue": "ایمیل و گفت‌وگوی زنده، دوشنبه تا شنبه، ۹:۰۰ تا ۲۲:۰۰ (UTC+1)",
     "contactSupport": "تماس با پشتیبانی"
   },
   "ta": {
@@ -596,7 +596,7 @@
     "addressLabel": "அஞ்சல் முகவரி",
     "emailLabel": "மின்னஞ்சல்",
     "supportLabel": "ஆதரவு",
-    "supportValue": "மின்னஞ்சல் மற்றும் நேரலை அரட்டை, திங்கள் முதல் சனி வரை",
+    "supportValue": "மின்னஞ்சல் மற்றும் நேரலை அரட்டை, திங்கள் முதல் சனி வரை, 9:00 முதல் 22:00 வரை (UTC+1)",
     "contactSupport": "ஆதரவைத் தொடர்பு கொள்ளுங்கள்"
   },
   "te": {
@@ -626,7 +626,7 @@
     "addressLabel": "తపాలా చిరునామా",
     "emailLabel": "ఈమెయిల్",
     "supportLabel": "సహాయం",
-    "supportValue": "ఈమెయిల్, లైవ్ చాట్, సోమవారం నుంచి శనివారం వరకు",
+    "supportValue": "ఈమెయిల్, లైవ్ చాట్, సోమవారం నుంచి శనివారం వరకు, 9:00 నుంచి 22:00 (UTC+1)",
     "contactSupport": "సహాయ బృందాన్ని సంప్రదించండి"
   },
   "mr": {
@@ -656,7 +656,7 @@
     "addressLabel": "टपाल पत्ता",
     "emailLabel": "ईमेल",
     "supportLabel": "सपोर्ट",
-    "supportValue": "ईमेल आणि लाइव्ह चॅट, सोमवार ते शनिवार",
+    "supportValue": "ईमेल आणि लाइव्ह चॅट, सोमवार ते शनिवार, 9:00 ते 22:00 (UTC+1)",
     "contactSupport": "सपोर्टशी संपर्क साधा"
   },
   "gu": {
@@ -686,7 +686,7 @@
     "addressLabel": "ટપાલ સરનામું",
     "emailLabel": "ઇમેઇલ",
     "supportLabel": "સપોર્ટ",
-    "supportValue": "ઇમેઇલ અને લાઇવ ચેટ, સોમવારથી શનિવાર",
+    "supportValue": "ઇમેઇલ અને લાઇવ ચેટ, સોમવારથી શનિવાર, 9:00 થી 22:00 (UTC+1)",
     "contactSupport": "સપોર્ટનો સંપર્ક કરો"
   },
   "pa": {
@@ -716,7 +716,7 @@
     "addressLabel": "ਡਾਕ ਪਤਾ",
     "emailLabel": "ਈਮੇਲ",
     "supportLabel": "ਸਹਾਇਤਾ",
-    "supportValue": "ਈਮੇਲ ਅਤੇ ਲਾਈਵ ਚੈਟ, ਸੋਮਵਾਰ ਤੋਂ ਸ਼ਨੀਵਾਰ",
+    "supportValue": "ਈਮੇਲ ਅਤੇ ਲਾਈਵ ਚੈਟ, ਸੋਮਵਾਰ ਤੋਂ ਸ਼ਨੀਵਾਰ, 9:00 ਤੋਂ 22:00 (UTC+1)",
     "contactSupport": "ਸਹਾਇਤਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ"
   }
 }

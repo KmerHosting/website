@@ -46,3 +46,13 @@ section[aria-labelledby='about-support-title'] .section__title {
 section[aria-labelledby='about-support-title'] .section .cds--structured-list-row .cds--structured-list-td {
   padding-block: spacing.$spacing-04;
 }
+
+// SLA: the rules under the service credit table.
+.commitment-rules {
+  margin-block-start: spacing.$spacing-07;
+}
+
+// Cells with only a number or a plan name read as left-to-right: keep them under their header.
+[dir='rtl'] .commitment-table .cds--structured-list-td {
+  text-align: right;
+}

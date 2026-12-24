@@ -1,0 +1,782 @@
+{
+  "en": {
+    "updated": "Last updated: December 24, 2026",
+    "support": {
+      "title": "First response targets",
+      "intro": "These are targets, not guarantees. Time is counted during support hours: Monday to Saturday, 9:00 to 22:00 (UTC+1). A message received outside these hours counts from the next opening. On Sundays, support is by email only and the time is not counted.",
+      "rows": [
+        [
+          "Paid service down",
+          "4 hours"
+        ],
+        [
+          "Technical and billing questions",
+          "12 hours"
+        ],
+        [
+          "Other requests and free offers",
+          "24 hours"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Ports on the shared IPv4",
+      "intro": "Servers share one public IPv4 address. Every VPS has one reserved port for SSH, and paid plans add extra ports, open on TCP and UDP.",
+      "plan": "Plan",
+      "extraPorts": "Extra ports",
+      "none": "None (SSH port only)",
+      "docs": "How the network works",
+      "dedicated": "Need a dedicated IPv4? Contact us"
+    }
+  },
+  "fr": {
+    "updated": "Dernière mise à jour : 24 décembre 2026",
+    "support": {
+      "title": "Délais de première réponse visés",
+      "intro": "Ce sont des objectifs, pas des garanties. Le temps est compté pendant les heures de support : du lundi au samedi, de 9 h à 22 h (UTC+1). Un message reçu en dehors de ces heures compte à partir de l’ouverture suivante. Le dimanche, le support répond uniquement par e-mail et le temps n’est pas compté.",
+      "rows": [
+        [
+          "Service payant en panne",
+          "4 heures"
+        ],
+        [
+          "Questions techniques et facturation",
+          "12 heures"
+        ],
+        [
+          "Autres demandes et offres gratuites",
+          "24 heures"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Ports sur l’IPv4 partagée",
+      "intro": "Les serveurs partagent une adresse IPv4 publique. Chaque VPS a un port réservé pour SSH, et les offres payantes ajoutent des ports ouverts en TCP et UDP.",
+      "plan": "Offre",
+      "extraPorts": "Ports supplémentaires",
+      "none": "Aucun (port SSH uniquement)",
+      "docs": "Comment fonctionne le réseau",
+      "dedicated": "Besoin d’une IPv4 dédiée ? Contactez-nous"
+    }
+  },
+  "es": {
+    "updated": "Última actualización: 24 de diciembre de 2026",
+    "support": {
+      "title": "Objetivos de primera respuesta",
+      "intro": "Son objetivos, no garantías. El tiempo se cuenta durante el horario de soporte: de lunes a sábado, de 9:00 a 22:00 (UTC+1). Un mensaje recibido fuera de ese horario cuenta desde la siguiente apertura. Los domingos solo atendemos por correo y el tiempo no se cuenta.",
+      "rows": [
+        [
+          "Servicio de pago caído",
+          "4 horas"
+        ],
+        [
+          "Consultas técnicas y de facturación",
+          "12 horas"
+        ],
+        [
+          "Otras solicitudes y ofertas gratuitas",
+          "24 horas"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Puertos en la IPv4 compartida",
+      "intro": "Los servidores comparten una dirección IPv4 pública. Cada VPS tiene un puerto reservado para SSH, y los planes de pago añaden puertos abiertos en TCP y UDP.",
+      "plan": "Plan",
+      "extraPorts": "Puertos adicionales",
+      "none": "Ninguno (solo el puerto SSH)",
+      "docs": "Cómo funciona la red",
+      "dedicated": "¿Necesitas una IPv4 dedicada? Contáctanos"
+    }
+  },
+  "pt": {
+    "updated": "Última atualização: 24 de dezembro de 2026",
+    "support": {
+      "title": "Objetivos de primeira resposta",
+      "intro": "São objetivos, não garantias. O tempo é contado durante o horário de suporte: de segunda a sábado, das 9:00 às 22:00 (UTC+1). Uma mensagem recebida fora deste horário conta a partir da abertura seguinte. Aos domingos, o suporte responde apenas por email e o tempo não é contado.",
+      "rows": [
+        [
+          "Serviço pago em baixo",
+          "4 horas"
+        ],
+        [
+          "Questões técnicas e de faturação",
+          "12 horas"
+        ],
+        [
+          "Outros pedidos e ofertas gratuitas",
+          "24 horas"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Portas no IPv4 partilhado",
+      "intro": "Os servidores partilham um endereço IPv4 público. Cada VPS tem uma porta reservada para SSH, e os planos pagos acrescentam portas abertas em TCP e UDP.",
+      "plan": "Plano",
+      "extraPorts": "Portas adicionais",
+      "none": "Nenhuma (apenas a porta SSH)",
+      "docs": "Como funciona a rede",
+      "dedicated": "Precisa de um IPv4 dedicado? Contacte-nos"
+    }
+  },
+  "de": {
+    "updated": "Zuletzt aktualisiert: 24. Dezember 2026",
+    "support": {
+      "title": "Ziele für die erste Antwort",
+      "intro": "Das sind Ziele, keine Garantien. Die Zeit zählt während der Supportzeiten: Montag bis Samstag, 9:00 bis 22:00 Uhr (UTC+1). Eine Nachricht außerhalb dieser Zeiten zählt ab der nächsten Öffnung. Sonntags antworten wir nur per E-Mail, und die Zeit wird nicht gezählt.",
+      "rows": [
+        [
+          "Kostenpflichtiger Dienst ausgefallen",
+          "4 Stunden"
+        ],
+        [
+          "Technik und Abrechnung",
+          "12 Stunden"
+        ],
+        [
+          "Andere Anfragen und kostenlose Angebote",
+          "24 Stunden"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Ports auf der geteilten IPv4",
+      "intro": "Die Server teilen sich eine öffentliche IPv4-Adresse. Jeder VPS hat einen reservierten Port für SSH, kostenpflichtige Tarife bieten weitere Ports, offen für TCP und UDP.",
+      "plan": "Tarif",
+      "extraPorts": "Zusätzliche Ports",
+      "none": "Keine (nur SSH-Port)",
+      "docs": "So funktioniert das Netzwerk",
+      "dedicated": "Sie brauchen eine dedizierte IPv4? Kontaktieren Sie uns"
+    }
+  },
+  "zh-Hans": {
+    "updated": "最后更新：2026年12月24日",
+    "support": {
+      "title": "首次回复目标时间",
+      "intro": "这些是目标，并非保证。时间按支持时段计算：周一至周六 9:00 至 22:00 (UTC+1)。在此时段之外收到的消息，从下一次开始服务时起算。周日仅通过邮件提供支持，不计入时间。",
+      "rows": [
+        [
+          "付费服务中断",
+          "4 小时"
+        ],
+        [
+          "技术和账单问题",
+          "12 小时"
+        ],
+        [
+          "其他请求和免费服务",
+          "24 小时"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "共享 IPv4 上的端口",
+      "intro": "服务器共用一个公网 IPv4 地址。每台 VPS 有一个保留的 SSH 端口，付费套餐另外提供同时开放 TCP 和 UDP 的端口。",
+      "plan": "套餐",
+      "extraPorts": "额外端口",
+      "none": "无（仅 SSH 端口）",
+      "docs": "网络的工作方式",
+      "dedicated": "需要独立 IPv4？请联系我们"
+    }
+  },
+  "zh-Hant": {
+    "updated": "最後更新：2026年12月24日",
+    "support": {
+      "title": "首次回覆目標時間",
+      "intro": "這些是目標，並非保證。時間按支援時段計算：週一至週六 9:00 至 22:00 (UTC+1)。在此時段之外收到的訊息，從下一次開始服務時起算。週日僅透過郵件提供支援，不計入時間。",
+      "rows": [
+        [
+          "付費服務中斷",
+          "4 小時"
+        ],
+        [
+          "技術和帳單問題",
+          "12 小時"
+        ],
+        [
+          "其他請求和免費服務",
+          "24 小時"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "共享 IPv4 上的連接埠",
+      "intro": "伺服器共用一個公網 IPv4 位址。每台 VPS 有一個保留的 SSH 連接埠，付費方案另外提供同時開放 TCP 和 UDP 的連接埠。",
+      "plan": "方案",
+      "extraPorts": "額外連接埠",
+      "none": "無（僅 SSH 連接埠）",
+      "docs": "網路的運作方式",
+      "dedicated": "需要獨立 IPv4？請聯絡我們"
+    }
+  },
+  "ar": {
+    "updated": "آخر تحديث: 24 ديسمبر 2026",
+    "support": {
+      "title": "أهداف الرد الأول",
+      "intro": "هذه أهداف وليست ضمانات. ويُحسب الوقت خلال ساعات الدعم: من الاثنين إلى السبت، من 9:00 إلى 22:00 (UTC+1). والرسالة التي تصل خارج هذه الساعات تُحسب من بداية الدوام التالي. وفي أيام الأحد يكون الدعم عبر البريد الإلكتروني فقط ولا يُحسب الوقت.",
+      "rows": [
+        [
+          "توقف خدمة مدفوعة",
+          "4 ساعات"
+        ],
+        [
+          "المسائل التقنية والفوترة",
+          "12 ساعة"
+        ],
+        [
+          "الطلبات الأخرى والعروض المجانية",
+          "24 ساعة"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "المنافذ على عنوان IPv4 المشترك",
+      "intro": "تتشارك الخوادم عنوان IPv4 عامًا واحدًا. لكل VPS منفذ محجوز لـ SSH، وتضيف الخطط المدفوعة منافذ مفتوحة على TCP وUDP.",
+      "plan": "الخطة",
+      "extraPorts": "المنافذ الإضافية",
+      "none": "لا يوجد (منفذ SSH فقط)",
+      "docs": "كيف تعمل الشبكة",
+      "dedicated": "هل تحتاج إلى IPv4 مخصص؟ تواصل معنا"
+    }
+  },
+  "hi": {
+    "updated": "अंतिम अपडेट: 24 दिसंबर 2026",
+    "support": {
+      "title": "पहले जवाब के लक्ष्य",
+      "intro": "ये लक्ष्य हैं, गारंटी नहीं। समय सहायता के घंटों में गिना जाता है: सोमवार से शनिवार, 9:00 से 22:00 (UTC+1)। इन घंटों के बाहर मिला संदेश अगली बार सहायता खुलने से गिना जाता है। रविवार को सहायता केवल ईमेल से मिलती है और समय नहीं गिना जाता।",
+      "rows": [
+        [
+          "सशुल्क सेवा बंद है",
+          "4 घंटे"
+        ],
+        [
+          "तकनीकी और बिलिंग प्रश्न",
+          "12 घंटे"
+        ],
+        [
+          "अन्य अनुरोध और मुफ़्त सेवाएँ",
+          "24 घंटे"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "साझा IPv4 पर पोर्ट",
+      "intro": "सर्वर एक सार्वजनिक IPv4 पता साझा करते हैं। हर VPS का SSH के लिए एक आरक्षित पोर्ट होता है, और सशुल्क प्लान में TCP और UDP पर खुले अतिरिक्त पोर्ट मिलते हैं।",
+      "plan": "प्लान",
+      "extraPorts": "अतिरिक्त पोर्ट",
+      "none": "कोई नहीं (केवल SSH पोर्ट)",
+      "docs": "नेटवर्क कैसे काम करता है",
+      "dedicated": "अलग IPv4 चाहिए? हमसे संपर्क करें"
+    }
+  },
+  "bn": {
+    "updated": "সর্বশেষ হালনাগাদ: 24 ডিসেম্বর 2026",
+    "support": {
+      "title": "প্রথম উত্তরের লক্ষ্য সময়",
+      "intro": "এগুলো লক্ষ্য, গ্যারান্টি নয়। সময় গণনা হয় সাপোর্টের সময়ে: সোমবার থেকে শনিবার, 9:00 থেকে 22:00 (UTC+1)। এই সময়ের বাইরে পাওয়া বার্তা পরবর্তী খোলার সময় থেকে গণনা হয়। রবিবার শুধু ইমেলে সাপোর্ট দেওয়া হয় এবং সময় গণনা হয় না।",
+      "rows": [
+        [
+          "পেইড সেবা বন্ধ",
+          "4 ঘণ্টা"
+        ],
+        [
+          "কারিগরি ও বিলিং প্রশ্ন",
+          "12 ঘণ্টা"
+        ],
+        [
+          "অন্যান্য অনুরোধ ও ফ্রি সেবা",
+          "24 ঘণ্টা"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "শেয়ার্ড IPv4-এ পোর্ট",
+      "intro": "সার্ভারগুলো একটি পাবলিক IPv4 ঠিকানা শেয়ার করে। প্রতিটি VPS-এ SSH-এর জন্য একটি সংরক্ষিত পোর্ট আছে, আর পেইড প্ল্যানে TCP ও UDP-তে খোলা অতিরিক্ত পোর্ট থাকে।",
+      "plan": "প্ল্যান",
+      "extraPorts": "অতিরিক্ত পোর্ট",
+      "none": "নেই (শুধু SSH পোর্ট)",
+      "docs": "নেটওয়ার্ক কীভাবে কাজ করে",
+      "dedicated": "ডেডিকেটেড IPv4 দরকার? আমাদের সঙ্গে যোগাযোগ করুন"
+    }
+  },
+  "id": {
+    "updated": "Terakhir diperbarui: 24 Desember 2026",
+    "support": {
+      "title": "Target respons pertama",
+      "intro": "Ini adalah target, bukan jaminan. Waktu dihitung selama jam dukungan: Senin hingga Sabtu, 9:00 hingga 22:00 (UTC+1). Pesan yang diterima di luar jam ini dihitung sejak jam buka berikutnya. Pada hari Minggu dukungan hanya melalui email dan waktunya tidak dihitung.",
+      "rows": [
+        [
+          "Layanan berbayar mati",
+          "4 jam"
+        ],
+        [
+          "Pertanyaan teknis dan penagihan",
+          "12 jam"
+        ],
+        [
+          "Permintaan lain dan layanan gratis",
+          "24 jam"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Port pada IPv4 bersama",
+      "intro": "Server berbagi satu alamat IPv4 publik. Setiap VPS memiliki satu port khusus untuk SSH, dan paket berbayar menambah port yang terbuka di TCP dan UDP.",
+      "plan": "Paket",
+      "extraPorts": "Port tambahan",
+      "none": "Tidak ada (hanya port SSH)",
+      "docs": "Cara kerja jaringan",
+      "dedicated": "Butuh IPv4 khusus? Hubungi kami"
+    }
+  },
+  "ja": {
+    "updated": "最終更新：2026年12月24日",
+    "support": {
+      "title": "初回返信の目標時間",
+      "intro": "これらは目標であり、保証ではありません。時間はサポート時間内で計算します：月曜〜土曜 9:00〜22:00 (UTC+1)。時間外に届いたメッセージは、次の受付開始時刻から計算します。日曜はメールのみの対応で、時間には含みません。",
+      "rows": [
+        [
+          "有料サービスの停止",
+          "4 時間"
+        ],
+        [
+          "技術・請求に関するお問い合わせ",
+          "12 時間"
+        ],
+        [
+          "その他のお問い合わせと無料プラン",
+          "24 時間"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "共有 IPv4 のポート",
+      "intro": "サーバーは 1 つのパブリック IPv4 アドレスを共有します。各 VPS には SSH 用の専用ポートがあり、有料プランでは TCP と UDP で開放された追加ポートが付きます。",
+      "plan": "プラン",
+      "extraPorts": "追加ポート",
+      "none": "なし（SSH ポートのみ）",
+      "docs": "ネットワークの仕組み",
+      "dedicated": "専用 IPv4 が必要ですか？お問い合わせください"
+    }
+  },
+  "ru": {
+    "updated": "Обновлено: 24 декабря 2026 г.",
+    "support": {
+      "title": "Целевое время первого ответа",
+      "intro": "Это цели, а не гарантии. Время считается в часы работы поддержки: с понедельника по субботу, с 9:00 до 22:00 (UTC+1). Для сообщений, полученных в другое время, отсчёт начинается с ближайшего открытия. По воскресеньям поддержка отвечает только по почте, и это время не учитывается.",
+      "rows": [
+        [
+          "Платная услуга не работает",
+          "4 часа"
+        ],
+        [
+          "Технические вопросы и оплата",
+          "12 часов"
+        ],
+        [
+          "Другие запросы и бесплатные предложения",
+          "24 часа"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Порты на общем IPv4",
+      "intro": "Серверы используют один общий публичный адрес IPv4. У каждого VPS есть закреплённый порт для SSH, а платные тарифы добавляют порты, открытые для TCP и UDP.",
+      "plan": "Тариф",
+      "extraPorts": "Дополнительные порты",
+      "none": "Нет (только порт SSH)",
+      "docs": "Как устроена сеть",
+      "dedicated": "Нужен выделенный IPv4? Свяжитесь с нами"
+    }
+  },
+  "it": {
+    "updated": "Ultimo aggiornamento: 24 dicembre 2026",
+    "support": {
+      "title": "Obiettivi di prima risposta",
+      "intro": "Sono obiettivi, non garanzie. Il tempo si conta durante l’orario di supporto: dal lunedì al sabato, dalle 9:00 alle 22:00 (UTC+1). Un messaggio ricevuto fuori orario conta dall’apertura successiva. La domenica rispondiamo solo via email e il tempo non viene contato.",
+      "rows": [
+        [
+          "Servizio a pagamento non disponibile",
+          "4 ore"
+        ],
+        [
+          "Questioni tecniche e fatturazione",
+          "12 ore"
+        ],
+        [
+          "Altre richieste e offerte gratuite",
+          "24 ore"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Porte sull’IPv4 condiviso",
+      "intro": "I server condividono un indirizzo IPv4 pubblico. Ogni VPS ha una porta riservata per SSH e i piani a pagamento aggiungono porte aperte in TCP e UDP.",
+      "plan": "Piano",
+      "extraPorts": "Porte aggiuntive",
+      "none": "Nessuna (solo la porta SSH)",
+      "docs": "Come funziona la rete",
+      "dedicated": "Ti serve un IPv4 dedicato? Contattaci"
+    }
+  },
+  "ko": {
+    "updated": "최종 업데이트: 2026년 12월 24일",
+    "support": {
+      "title": "첫 응답 목표 시간",
+      "intro": "이는 보장이 아닌 목표입니다. 시간은 지원 시간 중에 계산합니다: 월요일~토요일 9:00~22:00 (UTC+1). 이 시간 외에 받은 메시지는 다음 지원 시작 시각부터 계산합니다. 일요일에는 이메일로만 지원하며 시간에 포함하지 않습니다.",
+      "rows": [
+        [
+          "유료 서비스 중단",
+          "4시간"
+        ],
+        [
+          "기술 및 결제 문의",
+          "12시간"
+        ],
+        [
+          "기타 요청 및 무료 서비스",
+          "24시간"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "공유 IPv4의 포트",
+      "intro": "서버들은 하나의 공인 IPv4 주소를 공유합니다. 모든 VPS에는 SSH용 예약 포트가 하나 있으며, 유료 플랜은 TCP와 UDP로 열린 추가 포트를 제공합니다.",
+      "plan": "플랜",
+      "extraPorts": "추가 포트",
+      "none": "없음 (SSH 포트만)",
+      "docs": "네트워크 작동 방식",
+      "dedicated": "전용 IPv4가 필요하신가요? 문의해 주세요"
+    }
+  },
+  "tr": {
+    "updated": "Son güncelleme: 24 Aralık 2026",
+    "support": {
+      "title": "İlk yanıt hedefleri",
+      "intro": "Bunlar hedeftir, garanti değildir. Süre destek saatlerinde sayılır: pazartesiden cumartesiye 9:00-22:00 (UTC+1). Bu saatler dışında gelen bir mesaj, bir sonraki açılıştan itibaren sayılır. Pazar günleri destek yalnızca e-posta ile verilir ve süre sayılmaz.",
+      "rows": [
+        [
+          "Ücretli hizmet çalışmıyor",
+          "4 saat"
+        ],
+        [
+          "Teknik ve faturalama soruları",
+          "12 saat"
+        ],
+        [
+          "Diğer talepler ve ücretsiz hizmetler",
+          "24 saat"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Paylaşılan IPv4 üzerindeki portlar",
+      "intro": "Sunucular tek bir genel IPv4 adresini paylaşır. Her VPS’in SSH için ayrılmış bir portu vardır; ücretli planlar TCP ve UDP’ye açık ek portlar sunar.",
+      "plan": "Plan",
+      "extraPorts": "Ek portlar",
+      "none": "Yok (yalnızca SSH portu)",
+      "docs": "Ağ nasıl çalışır",
+      "dedicated": "Özel bir IPv4 mü gerekiyor? Bize ulaşın"
+    }
+  },
+  "vi": {
+    "updated": "Cập nhật lần cuối: 24 tháng 12 2026",
+    "support": {
+      "title": "Mục tiêu phản hồi đầu tiên",
+      "intro": "Đây là mục tiêu, không phải bảo đảm. Thời gian được tính trong giờ hỗ trợ: thứ Hai đến thứ Bảy, 9:00 đến 22:00 (UTC+1). Tin nhắn nhận ngoài giờ này được tính từ lần mở cửa tiếp theo. Chủ nhật chỉ hỗ trợ qua email và thời gian không được tính.",
+      "rows": [
+        [
+          "Dịch vụ trả phí ngừng hoạt động",
+          "4 giờ"
+        ],
+        [
+          "Câu hỏi kỹ thuật và thanh toán",
+          "12 giờ"
+        ],
+        [
+          "Yêu cầu khác và dịch vụ miễn phí",
+          "24 giờ"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Cổng trên IPv4 dùng chung",
+      "intro": "Các máy chủ dùng chung một địa chỉ IPv4 công cộng. Mỗi VPS có một cổng dành riêng cho SSH, và các gói trả phí có thêm cổng mở trên TCP và UDP.",
+      "plan": "Gói",
+      "extraPorts": "Cổng bổ sung",
+      "none": "Không có (chỉ cổng SSH)",
+      "docs": "Cách mạng hoạt động",
+      "dedicated": "Cần IPv4 riêng? Liên hệ với chúng tôi"
+    }
+  },
+  "ur": {
+    "updated": "آخری تازہ کاری: 24 دسمبر، 2026",
+    "support": {
+      "title": "پہلے جواب کے اہداف",
+      "intro": "یہ اہداف ہیں، ضمانت نہیں۔ وقت سپورٹ کے اوقات میں گنا جاتا ہے: پیر سے ہفتہ، 9:00 سے 22:00 (UTC+1)۔ ان اوقات سے باہر ملنے والا پیغام اگلی بار سپورٹ کھلنے سے شمار ہوتا ہے۔ اتوار کو سپورٹ صرف ای میل سے ملتی ہے اور وقت شمار نہیں ہوتا۔",
+      "rows": [
+        [
+          "بامعاوضہ سروس بند ہے",
+          "4 گھنٹے"
+        ],
+        [
+          "تکنیکی اور بلنگ سوالات",
+          "12 گھنٹے"
+        ],
+        [
+          "دیگر درخواستیں اور مفت سروسز",
+          "24 گھنٹے"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "مشترکہ IPv4 پر پورٹس",
+      "intro": "سرورز ایک پبلک IPv4 ایڈریس مشترکہ طور پر استعمال کرتے ہیں۔ ہر VPS کی SSH کے لیے ایک مخصوص پورٹ ہے، اور بامعاوضہ پلانز میں TCP اور UDP پر کھلی اضافی پورٹس ملتی ہیں۔",
+      "plan": "پلان",
+      "extraPorts": "اضافی پورٹس",
+      "none": "کوئی نہیں (صرف SSH پورٹ)",
+      "docs": "نیٹ ورک کیسے کام کرتا ہے",
+      "dedicated": "مخصوص IPv4 چاہیے؟ ہم سے رابطہ کریں"
+    }
+  },
+  "nl": {
+    "updated": "Laatst bijgewerkt: 24 december 2026",
+    "support": {
+      "title": "Streeftijden voor de eerste reactie",
+      "intro": "Dit zijn streeftijden, geen garanties. De tijd telt tijdens de supporturen: maandag tot en met zaterdag, 9:00 tot 22:00 uur (UTC+1). Een bericht buiten deze uren telt vanaf de volgende opening. Op zondag is er alleen support per e-mail en telt de tijd niet mee.",
+      "rows": [
+        [
+          "Betaalde dienst ligt plat",
+          "4 uur"
+        ],
+        [
+          "Technische vragen en facturatie",
+          "12 uur"
+        ],
+        [
+          "Andere verzoeken en gratis aanbod",
+          "24 uur"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Poorten op het gedeelde IPv4-adres",
+      "intro": "Servers delen één openbaar IPv4-adres. Elke VPS heeft een gereserveerde poort voor SSH, en betaalde pakketten voegen poorten toe die openstaan voor TCP en UDP.",
+      "plan": "Pakket",
+      "extraPorts": "Extra poorten",
+      "none": "Geen (alleen de SSH-poort)",
+      "docs": "Hoe het netwerk werkt",
+      "dedicated": "Een eigen IPv4-adres nodig? Neem contact op"
+    }
+  },
+  "pl": {
+    "updated": "Ostatnia aktualizacja: 24 grudnia 2026",
+    "support": {
+      "title": "Docelowy czas pierwszej odpowiedzi",
+      "intro": "To cele, nie gwarancje. Czas liczymy w godzinach pracy wsparcia: od poniedziałku do soboty, 9:00–22:00 (UTC+1). Wiadomość otrzymana poza tymi godzinami liczy się od następnego otwarcia. W niedziele wsparcie działa tylko przez e-mail, a czas nie jest liczony.",
+      "rows": [
+        [
+          "Płatna usługa nie działa",
+          "4 godziny"
+        ],
+        [
+          "Pytania techniczne i rozliczenia",
+          "12 godzin"
+        ],
+        [
+          "Inne zgłoszenia i oferty bezpłatne",
+          "24 godziny"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "Porty na współdzielonym IPv4",
+      "intro": "Serwery współdzielą jeden publiczny adres IPv4. Każdy VPS ma zarezerwowany port dla SSH, a płatne plany dodają porty otwarte dla TCP i UDP.",
+      "plan": "Plan",
+      "extraPorts": "Dodatkowe porty",
+      "none": "Brak (tylko port SSH)",
+      "docs": "Jak działa sieć",
+      "dedicated": "Potrzebujesz dedykowanego IPv4? Skontaktuj się z nami"
+    }
+  },
+  "fa": {
+    "updated": "آخرین به‌روزرسانی: ۲۴ دسامبر ۲۰۲۶",
+    "support": {
+      "title": "هدف زمان نخستین پاسخ",
+      "intro": "این‌ها هدف هستند، نه تضمین. زمان در ساعات پشتیبانی حساب می‌شود: دوشنبه تا شنبه، ۹:۰۰ تا ۲۲:۰۰ (UTC+1). پیامی که خارج از این ساعات برسد، از شروع کار بعدی حساب می‌شود. یکشنبه‌ها پشتیبانی فقط با ایمیل است و زمان حساب نمی‌شود.",
+      "rows": [
+        [
+          "از کار افتادن سرویس پولی",
+          "۴ ساعت"
+        ],
+        [
+          "پرسش‌های فنی و صورتحساب",
+          "۱۲ ساعت"
+        ],
+        [
+          "درخواست‌های دیگر و سرویس‌های رایگان",
+          "۲۴ ساعت"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "پورت‌ها روی IPv4 مشترک",
+      "intro": "سرورها از یک نشانی IPv4 عمومی مشترک استفاده می‌کنند. هر VPS یک پورت رزروشده برای SSH دارد و طرح‌های پولی پورت‌های بیشتری اضافه می‌کنند که روی TCP و UDP باز هستند.",
+      "plan": "طرح",
+      "extraPorts": "پورت‌های اضافی",
+      "none": "ندارد (فقط پورت SSH)",
+      "docs": "شبکه چگونه کار می‌کند",
+      "dedicated": "به IPv4 اختصاصی نیاز دارید؟ با ما تماس بگیرید"
+    }
+  },
+  "ta": {
+    "updated": "கடைசிப் புதுப்பிப்பு: 24 டிசம்பர் 2026",
+    "support": {
+      "title": "முதல் பதிலுக்கான இலக்கு நேரம்",
+      "intro": "இவை இலக்குகள், உத்தரவாதங்கள் அல்ல. நேரம் ஆதரவு நேரத்தில் கணக்கிடப்படும்: திங்கள் முதல் சனி வரை, 9:00 முதல் 22:00 வரை (UTC+1). இந்த நேரத்துக்கு வெளியே வரும் செய்தி அடுத்த தொடக்கத்திலிருந்து கணக்கிடப்படும். ஞாயிற்றுக்கிழமைகளில் மின்னஞ்சல் ஆதரவு மட்டுமே; அந்த நேரம் கணக்கிடப்படாது.",
+      "rows": [
+        [
+          "கட்டணச் சேவை செயலிழப்பு",
+          "4 மணிநேரம்"
+        ],
+        [
+          "தொழில்நுட்பம் மற்றும் பில்லிங் கேள்விகள்",
+          "12 மணிநேரம்"
+        ],
+        [
+          "பிற கோரிக்கைகள் மற்றும் இலவசச் சேவைகள்",
+          "24 மணிநேரம்"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "பகிரப்பட்ட IPv4-இல் போர்ட்கள்",
+      "intro": "சர்வர்கள் ஒரே பொது IPv4 முகவரியைப் பகிர்கின்றன. ஒவ்வொரு VPS-க்கும் SSH-க்காக ஒதுக்கப்பட்ட ஒரு போர்ட் உண்டு; கட்டணத் திட்டங்களில் TCP மற்றும் UDP-இல் திறந்த கூடுதல் போர்ட்கள் கிடைக்கும்.",
+      "plan": "திட்டம்",
+      "extraPorts": "கூடுதல் போர்ட்கள்",
+      "none": "இல்லை (SSH போர்ட் மட்டும்)",
+      "docs": "நெட்வொர்க் எப்படிச் செயல்படுகிறது",
+      "dedicated": "பிரத்யேக IPv4 தேவையா? எங்களைத் தொடர்புகொள்ளுங்கள்"
+    }
+  },
+  "te": {
+    "updated": "చివరి అప్‌డేట్: 24 డిసెంబర్ 2026",
+    "support": {
+      "title": "మొదటి స్పందన లక్ష్యాలు",
+      "intro": "ఇవి లక్ష్యాలు, హామీలు కావు. సమయాన్ని సపోర్ట్ వేళల్లో లెక్కిస్తాం: సోమవారం నుంచి శనివారం వరకు, 9:00 నుంచి 22:00 (UTC+1). ఈ వేళల బయట వచ్చిన సందేశాన్ని తర్వాత సపోర్ట్ మొదలైనప్పటి నుంచి లెక్కిస్తాం. ఆదివారం ఈమెయిల్ ద్వారా మాత్రమే సపోర్ట్ ఉంటుంది, ఆ సమయాన్ని లెక్కించం.",
+      "rows": [
+        [
+          "చెల్లింపు సేవ పనిచేయడం లేదు",
+          "4 గంటలు"
+        ],
+        [
+          "సాంకేతిక, బిల్లింగ్ ప్రశ్నలు",
+          "12 గంటలు"
+        ],
+        [
+          "ఇతర అభ్యర్థనలు, ఉచిత సేవలు",
+          "24 గంటలు"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "షేర్డ్ IPv4లో పోర్ట్‌లు",
+      "intro": "సర్వర్‌లు ఒకే పబ్లిక్ IPv4 చిరునామాను పంచుకుంటాయి. ప్రతి VPSకు SSH కోసం కేటాయించిన ఒక పోర్ట్ ఉంటుంది, చెల్లింపు ప్లాన్‌లలో TCP, UDPలో తెరిచి ఉన్న అదనపు పోర్ట్‌లు లభిస్తాయి.",
+      "plan": "ప్లాన్",
+      "extraPorts": "అదనపు పోర్ట్‌లు",
+      "none": "లేవు (SSH పోర్ట్ మాత్రమే)",
+      "docs": "నెట్‌వర్క్ ఎలా పనిచేస్తుంది",
+      "dedicated": "ప్రత్యేక IPv4 కావాలా? మమ్మల్ని సంప్రదించండి"
+    }
+  },
+  "mr": {
+    "updated": "शेवटचे अपडेट: 24 डिसेंबर 2026",
+    "support": {
+      "title": "पहिल्या प्रतिसादाची लक्ष्ये",
+      "intro": "ही लक्ष्ये आहेत, हमी नाही. वेळ सपोर्टच्या वेळेत मोजली जाते: सोमवार ते शनिवार, 9:00 ते 22:00 (UTC+1). या वेळेबाहेर आलेला संदेश पुढील वेळी सपोर्ट सुरू झाल्यापासून मोजला जातो. रविवारी फक्त ईमेलद्वारे सपोर्ट मिळतो आणि वेळ मोजली जात नाही.",
+      "rows": [
+        [
+          "सशुल्क सेवा बंद",
+          "4 तास"
+        ],
+        [
+          "तांत्रिक आणि बिलिंग प्रश्न",
+          "12 तास"
+        ],
+        [
+          "इतर विनंत्या आणि मोफत सेवा",
+          "24 तास"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "शेअर्ड IPv4 वरील पोर्ट",
+      "intro": "सर्व्हर एक सार्वजनिक IPv4 पत्ता शेअर करतात. प्रत्येक VPS ला SSH साठी एक राखीव पोर्ट असतो आणि सशुल्क प्लॅनमध्ये TCP आणि UDP वर उघडे असलेले अतिरिक्त पोर्ट मिळतात.",
+      "plan": "प्लॅन",
+      "extraPorts": "अतिरिक्त पोर्ट",
+      "none": "नाही (फक्त SSH पोर्ट)",
+      "docs": "नेटवर्क कसे काम करते",
+      "dedicated": "स्वतंत्र IPv4 हवा आहे का? आमच्याशी संपर्क साधा"
+    }
+  },
+  "gu": {
+    "updated": "છેલ્લું અપડેટ: 24 ડિસેમ્બર 2026",
+    "support": {
+      "title": "પ્રથમ જવાબના લક્ષ્યો",
+      "intro": "આ લક્ષ્યો છે, ગેરંટી નથી. સમય સપોર્ટના કલાકોમાં ગણાય છે: સોમવારથી શનિવાર, 9:00 થી 22:00 (UTC+1). આ કલાકો બહાર મળેલો સંદેશ આગલી વાર સપોર્ટ શરૂ થાય ત્યારથી ગણાય છે. રવિવારે ફક્ત ઇમેઇલથી સપોર્ટ મળે છે અને સમય ગણાતો નથી.",
+      "rows": [
+        [
+          "પેઇડ સેવા બંધ છે",
+          "4 કલાક"
+        ],
+        [
+          "ટેકનિકલ અને બિલિંગ પ્રશ્નો",
+          "12 કલાક"
+        ],
+        [
+          "અન્ય વિનંતીઓ અને મફત સેવાઓ",
+          "24 કલાક"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "શેર્ડ IPv4 પરના પોર્ટ",
+      "intro": "સર્વર એક જાહેર IPv4 સરનામું શેર કરે છે. દરેક VPS ને SSH માટે એક અનામત પોર્ટ હોય છે, અને પેઇડ પ્લાનમાં TCP અને UDP પર ખુલ્લા વધારાના પોર્ટ મળે છે.",
+      "plan": "પ્લાન",
+      "extraPorts": "વધારાના પોર્ટ",
+      "none": "કોઈ નહીં (ફક્ત SSH પોર્ટ)",
+      "docs": "નેટવર્ક કેવી રીતે કામ કરે છે",
+      "dedicated": "અલગ IPv4 જોઈએ છે? અમારો સંપર્ક કરો"
+    }
+  },
+  "pa": {
+    "updated": "ਆਖ਼ਰੀ ਅੱਪਡੇਟ: 24 ਦਸੰਬਰ 2026",
+    "support": {
+      "title": "ਪਹਿਲੇ ਜਵਾਬ ਦੇ ਟੀਚੇ",
+      "intro": "ਇਹ ਟੀਚੇ ਹਨ, ਗਾਰੰਟੀ ਨਹੀਂ. ਸਮਾਂ ਸਹਾਇਤਾ ਦੇ ਘੰਟਿਆਂ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ: ਸੋਮਵਾਰ ਤੋਂ ਸ਼ਨੀਵਾਰ, 9:00 ਤੋਂ 22:00 (UTC+1). ਇਨ੍ਹਾਂ ਘੰਟਿਆਂ ਤੋਂ ਬਾਹਰ ਮਿਲਿਆ ਸੁਨੇਹਾ ਅਗਲੀ ਵਾਰ ਸਹਾਇਤਾ ਖੁੱਲ੍ਹਣ ਤੋਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ. ਐਤਵਾਰ ਨੂੰ ਸਹਾਇਤਾ ਸਿਰਫ਼ ਈਮੇਲ ਰਾਹੀਂ ਮਿਲਦੀ ਹੈ ਅਤੇ ਸਮਾਂ ਨਹੀਂ ਗਿਣਿਆ ਜਾਂਦਾ.",
+      "rows": [
+        [
+          "ਭੁਗਤਾਨ ਵਾਲੀ ਸੇਵਾ ਬੰਦ ਹੈ",
+          "4 ਘੰਟੇ"
+        ],
+        [
+          "ਤਕਨੀਕੀ ਅਤੇ ਬਿਲਿੰਗ ਸਵਾਲ",
+          "12 ਘੰਟੇ"
+        ],
+        [
+          "ਹੋਰ ਬੇਨਤੀਆਂ ਅਤੇ ਮੁਫ਼ਤ ਸੇਵਾਵਾਂ",
+          "24 ਘੰਟੇ"
+        ]
+      ]
+    },
+    "ports": {
+      "title": "ਸਾਂਝੇ IPv4 ਉੱਤੇ ਪੋਰਟ",
+      "intro": "ਸਰਵਰ ਇੱਕ ਜਨਤਕ IPv4 ਪਤਾ ਸਾਂਝਾ ਕਰਦੇ ਹਨ. ਹਰ VPS ਦਾ SSH ਲਈ ਇੱਕ ਰਾਖਵਾਂ ਪੋਰਟ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਭੁਗਤਾਨ ਵਾਲੇ ਪਲਾਨਾਂ ਵਿੱਚ TCP ਅਤੇ UDP ਉੱਤੇ ਖੁੱਲ੍ਹੇ ਵਾਧੂ ਪੋਰਟ ਮਿਲਦੇ ਹਨ.",
+      "plan": "ਪਲਾਨ",
+      "extraPorts": "ਵਾਧੂ ਪੋਰਟ",
+      "none": "ਕੋਈ ਨਹੀਂ (ਸਿਰਫ਼ SSH ਪੋਰਟ)",
+      "docs": "ਨੈੱਟਵਰਕ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",
+      "dedicated": "ਵੱਖਰਾ IPv4 ਚਾਹੀਦਾ ਹੈ? ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ"
+    }
+  }
+}

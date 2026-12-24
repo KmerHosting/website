@@ -208,7 +208,7 @@
         "id": "maintenance",
         "title": "10. Pemeliharaan, pencadangan, dan tanggung jawab data",
         "paragraphs": [
-          "Layanan dapat tidak tersedia atau menurun kinerjanya karena pemeliharaan, peningkatan, peristiwa jaringan, kegagalan penyedia, penyalahgunaan, serangan, atau keadaan di luar kendali yang wajar. Kami akan melakukan upaya yang wajar untuk memulihkan layanan yang terdampak, tetapi halaman katalog bukan jaminan uptime kecuali berlaku komitmen tingkat layanan yang terpisah.",
+          "Layanan dapat tidak tersedia atau menurun kinerjanya karena pemeliharaan, peningkatan, peristiwa jaringan, kegagalan penyedia, penyalahgunaan, serangan, atau keadaan di luar kendali yang wajar. Kami akan melakukan upaya yang wajar untuk memulihkan layanan yang terdampak, tetapi halaman katalog bukan jaminan uptime kecuali berlaku komitmen tingkat layanan yang terpisah. Target ketersediaan untuk layanan berbayar dan kredit layanan dijelaskan di halaman SLA (kmerhosting.com/sla).",
           "Anda bertanggung jawab untuk memelihara cadangan independen dan terkini atas konten dan konfigurasi Anda kecuali paket layanan tertulis secara tegas menyatakan kewajiban pencadangan. Fitur pencadangan bukan janji bahwa setiap berkas atau titik pemulihan akan selalu tersedia."
         ]
       },
@@ -469,7 +469,7 @@
         "title": "1. Apa yang dicakup kebijakan ini",
         "paragraphs": [
           "Kebijakan Pengembalian Dana ini menjelaskan bagaimana KmerHosting menangani pembayaran layanan yang gagal, pemulihan kredit akun, permintaan pengembalian dana, pembatalan, dan pembayaran keluar eksternal. Kebijakan ini berlaku bersama pesanan terkait, deskripsi layanan, aturan registrar atau penyedia, persyaratan penyedia pembayaran, dan hak konsumen wajib yang berlaku di lokasi Anda.",
-          "KmerHosting menawarkan jaminan uang kembali 30 hari untuk langganan Shared Hosting baru yang memenuhi syarat, termasuk paket standar atau berfokus aplikasi DirectAdmin dan cPanel, dengan tunduk pada persyaratan dan pengecualian di bawah. Email Hosting, VPS, domain, reseller hosting, server khusus, lisensi, add-on, dan layanan kustom tidak dicakup kecuali pesanan yang berlaku menyatakan lain secara tegas."
+          "KmerHosting menawarkan jaminan uang kembali 30 hari untuk langganan Shared Hosting baru yang memenuhi syarat, termasuk paket standar atau berfokus aplikasi DirectAdmin dan cPanel, dengan tunduk pada persyaratan dan pengecualian di bawah. Email Hosting, domain, reseller hosting, server khusus, lisensi, add-on, dan layanan kustom tidak dicakup kecuali pesanan yang berlaku menyatakan lain secara tegas. VPS Hosting (LXC) berbayar pertama pada sebuah akun memiliki aturan 72 jam tersendiri, dijelaskan di bagian 3. Perpanjangan dan VPS lainnya tidak dicakup."
         ]
       },
       {
@@ -485,7 +485,9 @@
         "title": "3. Kapan pengembalian dana tambahan dapat berlaku",
         "paragraphs": [
           "Untuk langganan Shared Hosting baru yang memenuhi syarat, Anda dapat meminta pengembalian dana dalam 30 hari kalender setelah aktivasi layanan awal berdasarkan jaminan uang kembali 30 hari. Permintaan harus diajukan oleh pemegang akun ke billing@kmerhosting.com sebelum periode 30 hari berakhir. Provisioning normal, konfigurasi, dan penggunaan biasa akun hosting yang memenuhi syarat untuk evaluasi tidak dengan sendirinya membatalkan jaminan 30 hari ini.",
-          "Kami juga dapat menyetujui pengembalian dana penuh atau sebagian, kredit akun, penggantian, atau solusi lain yang sesuai ketika layanan yang memenuhi syarat tidak disampaikan sebagaimana disepakati, pembayaran ganda dikonfirmasi, jaminan layanan lain yang diiklankan berlaku, atau hak konsumen wajib mengharuskan suatu solusi. Kelayakan dinilai berdasarkan layanan, periode penagihan, penggunaan, penyebab masalah, dan ketentuan yang berlaku."
+          "Kami juga dapat menyetujui pengembalian dana penuh atau sebagian, kredit akun, penggantian, atau solusi lain yang sesuai ketika layanan yang memenuhi syarat tidak disampaikan sebagaimana disepakati, pembayaran ganda dikonfirmasi, jaminan layanan lain yang diiklankan berlaku, atau hak konsumen wajib mengharuskan suatu solusi. Kelayakan dinilai berdasarkan layanan, periode penagihan, penggunaan, penyebab masalah, dan ketentuan yang berlaku.",
+          "VPS Hosting (LXC): untuk VPS berbayar pertama di akun Anda, Anda dapat meminta pengembalian dana dalam 72 jam setelah pembayaran, dari Faktur dan kuitansi di dasbor. Jumlah yang dikembalikan adalah yang benar-benar Anda bayar setelah diskon, sebagai kredit akun KmerHosting. Dana ini tidak pernah dibayarkan ke kartu, rekening bank, atau Mobile Money, sehingga bagian 6 dan 7 tidak berlaku. Setelah disetujui, server dihentikan lalu dihapus beserta datanya.",
+          "Pengembalian dana VPS ini tersedia satu kali per akun. Peningkatan dari VPS gratis ke paket berbayar dihitung sebagai VPS berbayar pertama. Perpanjangan dan VPS berikutnya tidak termasuk. Tidak tersedia jika Ketentuan dilanggar atau server telah memakai lebih dari 100 GB trafik."
         ]
       },
       {
@@ -493,7 +495,7 @@
         "title": "4. Layanan dan biaya yang dapat dikecualikan",
         "bullets": [
           "Pendaftaran domain, perpanjangan, transfer, privasi, registri, dan biaya pihak ketiga lainnya setelah pengajuan atau aktivasi, kecuali aturan registri atau hukum wajib menentukan lain.",
-          "Layanan domain, server khusus, lisensi, add-on, biaya penyiapan, pekerjaan migrasi, pekerjaan kustom, dan layanan lain yang tidak secara tegas diidentifikasi memenuhi syarat untuk jaminan uang kembali 30 hari.",
+          "Layanan domain, server khusus, lisensi, add-on, biaya penyiapan, pekerjaan migrasi, pekerjaan kustom, dan layanan lain yang tidak secara tegas diidentifikasi memenuhi syarat untuk jaminan uang kembali 30 hari. VPS berbayar pertama mengikuti aturan 72 jam di bagian 3.",
           "Layanan habis pakai non-hosting, biaya berbasis penggunaan, atau pekerjaan yang telah diserahkan jika ketentuan yang berlaku tidak memberikan hak pengembalian dana. Pengecualian ini tidak menghapus jaminan 30 hari hanya karena akun hosting baru yang memenuhi syarat telah disediakan atau digunakan secara normal untuk evaluasi.",
           "Pekerjaan kustom, penyiapan, migrasi, konsultasi, pekerjaan dipercepat, atau pekerjaan lain yang telah dilakukan.",
           "Biaya yang dibayarkan langsung kepada penyedia eksternal atau biaya yang diatur oleh kebijakan pengembalian dana penyedia tersebut.",
