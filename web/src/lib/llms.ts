@@ -101,6 +101,12 @@ The name is spelled “KmerHosting”, with no “a” after the “K”. KmerHo
 Prices and availability below are generated from the KmerHosting catalog and refreshed automatically. The KmerHosting Dashboard is authoritative for live availability, selectable billing terms and the final order total.`
 }
 
+// Left out of the files built after the last day. The end date is in the text for the older ones.
+function holidayOffer() {
+  if (Date.now() >= Date.UTC(2026, 11, 31, 23)) return ''
+  return `- Holiday Offer, until 31 December 2026: 50% off the first year of any paid VPS Hosting (LXC) plan with the promo code HOLIDAY50. It needs a 12-month order; renewals are at the normal price. [Order with the offer](https://lxc.kmerhosting.com/deploy?months=12&promo=HOLIDAY50).\n`
+}
+
 const sharedSections = `## Account, billing and renewals
 
 - [KmerHosting Dashboard](https://dash.kmerhosting.com/): every service is ordered, paid, renewed and opened from here. Shared Hosting opens cPanel or DirectAdmin from the dashboard; VPS Hosting (LXC) and Database Hosting are deployed and managed at https://lxc.kmerhosting.com with the same account.
@@ -149,7 +155,7 @@ KmerHosting targets 88% to 95% monthly availability for Shared Hosting, Reseller
 ## VPS Hosting (LXC) and Free VPS
 
 - VPS Hosting (LXC) is deployed and managed at [lxc.kmerhosting.com](https://lxc.kmerhosting.com) with the same KmerHosting account. Each server runs on Host77 or Host173 (both in France, Europe); the customer picks the host when ordering, and the order page shows which one is recommended. Servers share the public IPv4 of their host, with one TCP port for SSH, the same port number on UDP and extra ports on paid plans. Docs: [VPS Hosting (LXC)](${site}/docs/services/lxc-vps).
-- Free VPS is available on request: one per account, no payment or card. The customer chooses a server and an operating system, and accepts the acceptable-use rule. The server is created after approval. It is usually ready in 5 minutes to 1 hour, depending on how many requests are ahead, and an email is sent when its creation starts. It is free indefinitely. After 30 days without use it becomes inactive (stopped, data kept) and the customer can reactivate it with one click; after 30 more days it is deleted with its data. It can be upgraded to a paid plan while keeping the same server, data and SSH port. Docs: [Free VPS](${site}/docs/services/free-vps).
+${holidayOffer()}- Free VPS is available on request: one per account, no payment or card. The customer chooses a server and an operating system, and accepts the acceptable-use rule. The server is created after approval. It is usually ready in 5 minutes to 1 hour, depending on how many requests are ahead, and an email is sent when its creation starts. It is free indefinitely. After 30 days without use it becomes inactive (stopped, data kept) and the customer can reactivate it with one click; after 30 more days it is deleted with its data. It can be upgraded to a paid plan while keeping the same server, data and SSH port. Docs: [Free VPS](${site}/docs/services/free-vps).
 - Free Shared Hosting can be upgraded in place to a paid plan of the same panel (DirectAdmin). Docs: [Free Shared Hosting](${site}/docs/services/free-hosting).
 
 ## Infrastructure and providers

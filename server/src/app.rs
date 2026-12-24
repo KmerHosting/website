@@ -68,7 +68,7 @@ const HEALTH: &str = r#"{"status":"ok","service":"kmerhosting-website","monitor_
 const API_V1: &str = r#"{"status":"ok","service":"kmerhosting-public-api-v1","message":"The public catalog API is available.","catalog_url":"/api/v1/catalog/offers"}"#;
 
 /// app/robots.ts
-const ROBOTS: &str = "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\n\nHost: https://kmerhosting.com\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\n";
+const ROBOTS: &str = "# Search engines and AI assistants are welcome on every public page.\nUser-Agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\nDisallow: /*/maintenance\n\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\n";
 
 /// app/manifest.ts
 const MANIFEST: &str = r##"{"name":"KmerHosting","short_name":"KmerHosting","description":"cPanel and DirectAdmin hosting, reseller hosting, VPS Hosting (LXC) and VPS Hosting (KVM), domains and professional email.","start_url":"/","display":"standalone","background_color":"#ffffff","theme_color":"#1A73E8","icons":[{"src":"/favicon_io/android-chrome-192x192.png","sizes":"192x192","type":"image/png"},{"src":"/favicon_io/android-chrome-512x512.png","sizes":"512x512","type":"image/png"}]}"##;
