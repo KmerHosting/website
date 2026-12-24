@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.70.0](https://github.com/KmerHosting/website/compare/v1.69.0...v1.70.0) (2026-12-24)
+
+
+### Features
+
+* promotional banner in every language ([#84](https://github.com/KmerHosting/website/issues/84)) ([541a3d0](https://github.com/KmerHosting/website/commit/541a3d0e1c6e6e087c66b29a8b8892dbe45e91fc)), closes [#83](https://github.com/KmerHosting/website/issues/83)
+
 ## [1.69.0](https://github.com/KmerHosting/website/compare/v1.68.0...v1.69.0) (2026-12-24)
 
 
