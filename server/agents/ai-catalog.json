@@ -1,0 +1,10 @@
+{
+  "specVersion": "0.9",
+  "entries": [
+    {
+      "identifier": "urn:air:kmerhosting.com:kmerhosting:mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://kmerhosting.com/.well-known/mcp-server-card"
+    }
+  ]
+}

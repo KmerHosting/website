@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "kmerhosting",
+      "type": "skill-md",
+      "description": "Check domain names, read plans and prices, and manage KmerHosting services with the customer's permission.",
+      "url": "https://kmerhosting.com/.well-known/agent-skills/kmerhosting/SKILL.md",
+      "digest": "sha256:527850886a7315e59428aad47b7263b32a2058497bd24a718e505df94484cfa6"
+    }
+  ]
+}

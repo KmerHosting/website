@@ -1,0 +1,55 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://api.kmerhosting.com",
+      "service-desc": [
+        {
+          "href": "https://api.kmerhosting.com/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://api.kmerhosting.com/docs",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://api.kmerhosting.com/health",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://api.kmerhosting.com/api/domain-search",
+      "service-doc": [
+        {
+          "href": "https://kmerhosting.com/docs/developer/domain-search-api",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "anchor": "https://mcp.kmerhosting.com/mcp",
+      "service-desc": [
+        {
+          "href": "https://kmerhosting.com/.well-known/mcp-server-card",
+          "type": "application/mcp-server-card+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://kmerhosting.com/docs/developer/mcp",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://mcp.kmerhosting.com/health",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

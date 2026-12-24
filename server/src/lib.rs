@@ -1,6 +1,7 @@
 //! kmerhosting.com, served by Rust: the pages prerendered by the Solid build in web/, with the
 //! behaviour of the Next.js site (proxy.ts, next.config.mjs, app/api) in front of them.
 
+pub mod agents;
 pub mod app;
 pub mod clicks;
 pub mod config;
@@ -8,6 +9,7 @@ pub mod dates;
 pub mod error;
 pub mod live;
 pub mod locale;
+pub mod markdown;
 pub mod platform;
 pub mod site;
 
