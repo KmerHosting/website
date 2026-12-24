@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.71.0](https://github.com/KmerHosting/website/compare/v1.70.0...v1.71.0) (2026-12-24)
+
+
+### Features
+
+* publish the new SLA, VPS refund, support targets and shared IPv4 in every language ([#87](https://github.com/KmerHosting/website/issues/87)) ([d152791](https://github.com/KmerHosting/website/commit/d152791987243fa13179d3d0ba26fb1b9edfaa05))
+
 ## [1.70.0](https://github.com/KmerHosting/website/compare/v1.69.0...v1.70.0) (2026-12-24)
 
 
