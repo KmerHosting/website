@@ -701,7 +701,7 @@ dependencies = [
 
 [[package]]
 name = "kmerhosting-website"
-version = "1.67.2"
+version = "1.68.0"
 dependencies = [
  "axum",
  "form_urlencoded",

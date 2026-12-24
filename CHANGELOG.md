@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.68.0](https://github.com/KmerHosting/website/compare/v1.67.2...v1.68.0) (2026-12-24)
+
+
+### Features
+
+* robots.txt welcomes AI assistants, llms.txt names the current offer ([#78](https://github.com/KmerHosting/website/issues/78)) ([e632f24](https://github.com/KmerHosting/website/commit/e632f242fc0821b3f09a414417e0b2c815b93fb6))
+
 ## [1.67.2](https://github.com/KmerHosting/website/compare/v1.67.1...v1.67.2) (2026-12-23)
 
 
