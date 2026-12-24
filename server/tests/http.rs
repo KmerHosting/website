@@ -226,6 +226,9 @@ async fn metadata_routes() {
         body,
         "# Search engines and AI assistants are welcome on every public page.\nUser-Agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\nDisallow: /*/maintenance\n\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\n"
     );
+    let (response, body) = get(&f.app, "/6852945ef6ce8786b8b47d3bfcc71900.txt").await;
+    assert_eq!(response.status(), StatusCode::OK);
+    assert_eq!(body, "6852945ef6ce8786b8b47d3bfcc71900");
     let (response, body) = get(&f.app, "/sitemap.xml").await;
     assert_eq!(header(&response, "content-type"), "application/xml");
     assert_eq!(
