@@ -18,9 +18,8 @@ from pathlib import Path
 KEY = "6852945ef6ce8786b8b47d3bfcc71900"
 STATE = Path(os.environ.get("INDEXNOW_STATE", "/var/lib/kmerhosting-indexnow/pages.json"))
 SITEMAPS = {
-    "kmerhosting.com": ["https://kmerhosting.com/sitemap.xml", "https://kmerhosting.com/docs/sitemap.xml"],
+    "kmerhosting.com": ["https://kmerhosting.com/sitemap.xml", "https://kmerhosting.com/docs/sitemap.xml", "https://kmerhosting.com/blog/sitemap.xml"],
     "lxc.kmerhosting.com": ["https://lxc.kmerhosting.com/sitemap.xml"],
-    "blog.kmerhosting.com": ["https://blog.kmerhosting.com/sitemap.xml"],
 }
 AGENT = {"User-Agent": "indexnow-sender/1.0"}
 

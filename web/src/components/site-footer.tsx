@@ -1,5 +1,6 @@
 // Site footer, as components/site-footer.tsx of the Next.js site. Static HTML: the mobile
 // accordions open through behaviors/carbon.ts and the live chat link through behaviors/brevo.ts.
+import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
 import { Accordion, AccordionItem, Column, Grid, Link, Theme } from '@/carbon'
 import { LogoGithub, LogoLinkedin, LogoSlack, LogoX, LogoYoutube } from '@/carbon/icons'
@@ -56,8 +57,9 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
       links: [
         { label: copy.pricing, href: localizedHref('/pricing', locale) },
         { label: locale === 'fr' ? 'Comparer les offres' : pageOverlay('footer', locale)?.compare ?? 'Compare hosting', href: localizedHref('/compare', locale) },
+        { label: benchmarksCopy(locale).title, href: localizedHref('/benchmarks', locale) },
         { label: copy.forum, href: 'https://forum.kmerhosting.com' },
-        { label: copy.blog, href: 'https://blog.kmerhosting.com' },
+        { label: copy.blog, href: 'https://kmerhosting.com/blog' },
       ],
     },
     {

@@ -1,0 +1,1796 @@
+{
+  "en": {
+    "metaTitle": "VPS benchmark and price comparison",
+    "metaDescription": "KmerHosting VPS next to OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr and Amazon Lightsail: official prices, what is included and speeds measured on our servers.",
+    "title": "VPS benchmark",
+    "intro": "Our VPS next to seven large providers: official prices, what is included, and speeds measured on our own servers.",
+    "checked": "Checked on {date}",
+    "plans": "See VPS plans",
+    "seeSpeeds": "See the speeds",
+    "summaryTitle": "In short",
+    "priceTitle": "Prices at the same memory",
+    "priceIntro": "Monthly prices published by each provider, before tax. Our plan comes first.",
+    "provider": "Provider",
+    "storage": "Storage",
+    "traffic": "Traffic",
+    "price": "Price per month",
+    "unlimited": "Unlimited",
+    "includedTitle": "What is included",
+    "includedIntro": "Our VPS are containers that share one public IPv4 per host. The other offers are virtual machines with their own IPv4.",
+    "availability": "Published availability",
+    "ipv4": "Public IPv4",
+    "server": "Type",
+    "dedicated": "Dedicated",
+    "shared": "Shared",
+    "container": "Container (LXC)",
+    "machine": "Virtual machine",
+    "measuredTitle": "Speeds measured on our VPS",
+    "measuredIntro": "We only tested our own servers, so this table has no figures for other providers.",
+    "test": "Test",
+    "median": "Median",
+    "range": "Lowest to highest",
+    "methodTitle": "How we measured",
+    "commandsTitle": "Commands",
+    "commandsIntro": "Run the same commands on any server to compare.",
+    "sourcesTitle": "Official sources",
+    "sourcesIntro": "Something out of date? Write to support@kmerhosting.com. We are not affiliated with these providers.",
+    "summary": [
+      [
+        "1 GB and 2 GB",
+        "KmerHosting has the lowest price in this list."
+      ],
+      [
+        "4 GB and 8 GB",
+        "OVHcloud costs a little less, and so does Contabo at 8 GB. Both include a dedicated IPv4."
+      ]
+    ],
+    "tests": [
+      "Processor",
+      "Disk, random read",
+      "Disk, random write",
+      "Disk, sequential read",
+      "Disk, sequential write",
+      "Download",
+      "Upload"
+    ],
+    "method": [
+      [
+        "Server",
+        "A temporary VPS with the limits of a paid plan, on a host in France that was also serving customers. Each test ran several times."
+      ],
+      [
+        "Limits",
+        "These results are from one day. They change with the load of the host and are not a guarantee."
+      ],
+      [
+        "Prices",
+        "* Hostinger: 24 months paid upfront, then $11.99 (4 GB) or $14.99 (8 GB) per month. “From” prices depend on the location or contract length. Contabo can add a setup fee. Hetzner traffic is for Europe."
+      ]
+    ]
+  },
+  "fr": {
+    "metaTitle": "Benchmark VPS et comparaison des prix",
+    "metaDescription": "Les VPS KmerHosting face à OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr et Amazon Lightsail : prix officiels, ce qui est inclus et vitesses mesurées sur nos serveurs.",
+    "title": "Benchmark VPS",
+    "intro": "Nos VPS face à sept grands fournisseurs : prix officiels, ce qui est inclus et vitesses mesurées sur nos propres serveurs.",
+    "checked": "Vérifié le {date}",
+    "plans": "Voir les offres VPS",
+    "seeSpeeds": "Voir les vitesses",
+    "summaryTitle": "En bref",
+    "priceTitle": "Prix à mémoire égale",
+    "priceIntro": "Prix mensuels publiés par chaque fournisseur, hors taxes. Notre offre est en premier.",
+    "provider": "Fournisseur",
+    "storage": "Stockage",
+    "traffic": "Trafic",
+    "price": "Prix par mois",
+    "unlimited": "Illimité",
+    "includedTitle": "Ce qui est inclus",
+    "includedIntro": "Nos VPS sont des conteneurs qui partagent une IPv4 publique par serveur hôte. Les autres offres sont des machines virtuelles avec leur propre IPv4.",
+    "availability": "Disponibilité annoncée",
+    "ipv4": "IPv4 publique",
+    "server": "Type",
+    "dedicated": "Dédiée",
+    "shared": "Partagée",
+    "container": "Conteneur (LXC)",
+    "machine": "Machine virtuelle",
+    "measuredTitle": "Vitesses mesurées sur nos VPS",
+    "measuredIntro": "Nous avons testé uniquement nos serveurs. Ce tableau ne donne donc aucun chiffre pour les autres fournisseurs.",
+    "test": "Test",
+    "median": "Médiane",
+    "range": "Du plus bas au plus haut",
+    "methodTitle": "Comment nous avons mesuré",
+    "commandsTitle": "Commandes",
+    "commandsIntro": "Lancez les mêmes commandes sur n’importe quel serveur pour comparer.",
+    "sourcesTitle": "Sources officielles",
+    "sourcesIntro": "Une information n’est plus à jour ? Écrivez à support@kmerhosting.com. Nous ne sommes pas affiliés à ces fournisseurs.",
+    "summary": [
+      [
+        "1 Go et 2 Go",
+        "KmerHosting a le prix le plus bas de cette liste."
+      ],
+      [
+        "4 Go et 8 Go",
+        "OVHcloud coûte un peu moins cher, tout comme Contabo à 8 Go. Les deux incluent une IPv4 dédiée."
+      ]
+    ],
+    "tests": [
+      "Processeur",
+      "Disque, lecture aléatoire",
+      "Disque, écriture aléatoire",
+      "Disque, lecture séquentielle",
+      "Disque, écriture séquentielle",
+      "Téléchargement",
+      "Envoi"
+    ],
+    "method": [
+      [
+        "Serveur",
+        "Un VPS temporaire avec les limites d’une offre payante, sur un serveur hôte en France qui servait aussi des clients. Chaque test a été lancé plusieurs fois."
+      ],
+      [
+        "Limites",
+        "Ces résultats viennent d’une seule journée. Ils changent avec la charge du serveur hôte et ne sont pas une garantie."
+      ],
+      [
+        "Prix",
+        "* Hostinger : 24 mois payés d’avance, puis 11,99 $ (4 Go) ou 14,99 $ (8 Go) par mois. Les prix « à partir de » dépendent du lieu ou de la durée du contrat. Contabo peut ajouter des frais d’installation. Le trafic de Hetzner vaut pour l’Europe."
+      ]
+    ]
+  },
+  "es": {
+    "metaTitle": "Benchmark de VPS y comparación de precios",
+    "metaDescription": "Los VPS de KmerHosting junto a OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr y Amazon Lightsail: precios oficiales, qué incluyen y velocidades medidas en nuestros servidores.",
+    "title": "Benchmark de VPS",
+    "intro": "Nuestros VPS junto a siete grandes proveedores: precios oficiales, qué incluyen y velocidades medidas en nuestros propios servidores.",
+    "checked": "Comprobado el {date}",
+    "plans": "Ver planes VPS",
+    "seeSpeeds": "Ver las velocidades",
+    "summaryTitle": "En resumen",
+    "priceTitle": "Precios con la misma memoria",
+    "priceIntro": "Precios mensuales publicados por cada proveedor, sin impuestos. Nuestro plan va primero.",
+    "provider": "Proveedor",
+    "storage": "Almacenamiento",
+    "traffic": "Tráfico",
+    "price": "Precio al mes",
+    "unlimited": "Ilimitado",
+    "includedTitle": "Qué incluyen",
+    "includedIntro": "Nuestros VPS son contenedores que comparten una IPv4 pública por servidor anfitrión. Las demás ofertas son máquinas virtuales con su propia IPv4.",
+    "availability": "Disponibilidad publicada",
+    "ipv4": "IPv4 pública",
+    "server": "Tipo",
+    "dedicated": "Dedicada",
+    "shared": "Compartida",
+    "container": "Contenedor (LXC)",
+    "machine": "Máquina virtual",
+    "measuredTitle": "Velocidades medidas en nuestros VPS",
+    "measuredIntro": "Solo probamos nuestros servidores, así que esta tabla no da cifras de otros proveedores.",
+    "test": "Prueba",
+    "median": "Mediana",
+    "range": "Del más bajo al más alto",
+    "methodTitle": "Cómo medimos",
+    "commandsTitle": "Comandos",
+    "commandsIntro": "Ejecute los mismos comandos en cualquier servidor para comparar.",
+    "sourcesTitle": "Fuentes oficiales",
+    "sourcesIntro": "¿Hay algo desactualizado? Escriba a support@kmerhosting.com. No estamos afiliados a estos proveedores.",
+    "summary": [
+      [
+        "1 GB y 2 GB",
+        "KmerHosting tiene el precio más bajo de esta lista."
+      ],
+      [
+        "4 GB y 8 GB",
+        "OVHcloud cuesta un poco menos, igual que Contabo con 8 GB. Ambos incluyen una IPv4 dedicada."
+      ]
+    ],
+    "tests": [
+      "Procesador",
+      "Disco, lectura aleatoria",
+      "Disco, escritura aleatoria",
+      "Disco, lectura secuencial",
+      "Disco, escritura secuencial",
+      "Descarga",
+      "Subida"
+    ],
+    "method": [
+      [
+        "Servidor",
+        "Un VPS temporal con los límites de un plan de pago, en un anfitrión en Francia que también atendía a clientes. Cada prueba se ejecutó varias veces."
+      ],
+      [
+        "Límites",
+        "Estos resultados son de un solo día. Cambian con la carga del anfitrión y no son una garantía."
+      ],
+      [
+        "Precios",
+        "* Hostinger: 24 meses pagados por adelantado, luego $11.99 (4 GB) o $14.99 (8 GB) al mes. Los precios «desde» dependen de la ubicación o de la duración del contrato. Contabo puede añadir un coste de alta. El tráfico de Hetzner es para Europa."
+      ]
+    ]
+  },
+  "pt": {
+    "metaTitle": "Benchmark de VPS e comparação de preços",
+    "metaDescription": "Os VPS da KmerHosting ao lado de OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr e Amazon Lightsail: preços oficiais, o que está incluído e velocidades medidas nos nossos servidores.",
+    "title": "Benchmark de VPS",
+    "intro": "Os nossos VPS ao lado de sete grandes fornecedores: preços oficiais, o que está incluído e velocidades medidas nos nossos próprios servidores.",
+    "checked": "Verificado em {date}",
+    "plans": "Ver planos VPS",
+    "seeSpeeds": "Ver as velocidades",
+    "summaryTitle": "Em resumo",
+    "priceTitle": "Preços com a mesma memória",
+    "priceIntro": "Preços mensais publicados por cada fornecedor, sem impostos. O nosso plano vem primeiro.",
+    "provider": "Fornecedor",
+    "storage": "Armazenamento",
+    "traffic": "Tráfego",
+    "price": "Preço por mês",
+    "unlimited": "Ilimitado",
+    "includedTitle": "O que está incluído",
+    "includedIntro": "Os nossos VPS são contentores que partilham um IPv4 público por servidor anfitrião. As outras ofertas são máquinas virtuais com o seu próprio IPv4.",
+    "availability": "Disponibilidade publicada",
+    "ipv4": "IPv4 público",
+    "server": "Tipo",
+    "dedicated": "Dedicado",
+    "shared": "Partilhado",
+    "container": "Contentor (LXC)",
+    "machine": "Máquina virtual",
+    "measuredTitle": "Velocidades medidas nos nossos VPS",
+    "measuredIntro": "Testámos apenas os nossos servidores, por isso esta tabela não tem números de outros fornecedores.",
+    "test": "Teste",
+    "median": "Mediana",
+    "range": "Do mais baixo ao mais alto",
+    "methodTitle": "Como medimos",
+    "commandsTitle": "Comandos",
+    "commandsIntro": "Execute os mesmos comandos em qualquer servidor para comparar.",
+    "sourcesTitle": "Fontes oficiais",
+    "sourcesIntro": "Algo desatualizado? Escreva para support@kmerhosting.com. Não somos afiliados a estes fornecedores.",
+    "summary": [
+      [
+        "1 GB e 2 GB",
+        "A KmerHosting tem o preço mais baixo desta lista."
+      ],
+      [
+        "4 GB e 8 GB",
+        "A OVHcloud custa um pouco menos, tal como a Contabo com 8 GB. Ambas incluem um IPv4 dedicado."
+      ]
+    ],
+    "tests": [
+      "Processador",
+      "Disco, leitura aleatória",
+      "Disco, escrita aleatória",
+      "Disco, leitura sequencial",
+      "Disco, escrita sequencial",
+      "Download",
+      "Upload"
+    ],
+    "method": [
+      [
+        "Servidor",
+        "Um VPS temporário com os limites de um plano pago, num anfitrião em França que também servia clientes. Cada teste foi executado várias vezes."
+      ],
+      [
+        "Limites",
+        "Estes resultados são de um só dia. Mudam com a carga do anfitrião e não são uma garantia."
+      ],
+      [
+        "Preços",
+        "* Hostinger: 24 meses pagos adiantado, depois $11.99 (4 GB) ou $14.99 (8 GB) por mês. Os preços «a partir de» dependem do local ou da duração do contrato. A Contabo pode acrescentar uma taxa de instalação. O tráfego da Hetzner é para a Europa."
+      ]
+    ]
+  },
+  "de": {
+    "metaTitle": "VPS-Benchmark und Preisvergleich",
+    "metaDescription": "KmerHosting VPS neben OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr und Amazon Lightsail: offizielle Preise, enthaltene Leistungen und auf unseren Servern gemessene Geschwindigkeiten.",
+    "title": "VPS-Benchmark",
+    "intro": "Unsere VPS neben sieben großen Anbietern: offizielle Preise, enthaltene Leistungen und auf unseren eigenen Servern gemessene Geschwindigkeiten.",
+    "checked": "Geprüft am {date}",
+    "plans": "VPS-Tarife ansehen",
+    "seeSpeeds": "Geschwindigkeiten ansehen",
+    "summaryTitle": "Kurz gesagt",
+    "priceTitle": "Preise bei gleichem Arbeitsspeicher",
+    "priceIntro": "Monatspreise, wie von jedem Anbieter veröffentlicht, ohne Steuern. Unser Tarif steht zuerst.",
+    "provider": "Anbieter",
+    "storage": "Speicherplatz",
+    "traffic": "Datenverkehr",
+    "price": "Preis pro Monat",
+    "unlimited": "Unbegrenzt",
+    "includedTitle": "Was enthalten ist",
+    "includedIntro": "Unsere VPS sind Container, die sich eine öffentliche IPv4 pro Host teilen. Die anderen Angebote sind virtuelle Maschinen mit eigener IPv4.",
+    "availability": "Veröffentlichte Verfügbarkeit",
+    "ipv4": "Öffentliche IPv4",
+    "server": "Typ",
+    "dedicated": "Eigene",
+    "shared": "Geteilt",
+    "container": "Container (LXC)",
+    "machine": "Virtuelle Maschine",
+    "measuredTitle": "Auf unseren VPS gemessene Geschwindigkeiten",
+    "measuredIntro": "Wir haben nur unsere eigenen Server getestet. Diese Tabelle enthält daher keine Werte anderer Anbieter.",
+    "test": "Test",
+    "median": "Median",
+    "range": "Niedrigster bis höchster Wert",
+    "methodTitle": "So haben wir gemessen",
+    "commandsTitle": "Befehle",
+    "commandsIntro": "Führen Sie dieselben Befehle auf einem beliebigen Server aus, um zu vergleichen.",
+    "sourcesTitle": "Offizielle Quellen",
+    "sourcesIntro": "Etwas ist veraltet? Schreiben Sie an support@kmerhosting.com. Wir sind mit diesen Anbietern nicht verbunden.",
+    "summary": [
+      [
+        "1 GB und 2 GB",
+        "KmerHosting hat den niedrigsten Preis in dieser Liste."
+      ],
+      [
+        "4 GB und 8 GB",
+        "OVHcloud kostet etwas weniger, bei 8 GB auch Contabo. Beide enthalten eine eigene IPv4."
+      ]
+    ],
+    "tests": [
+      "Prozessor",
+      "Festplatte, zufälliges Lesen",
+      "Festplatte, zufälliges Schreiben",
+      "Festplatte, sequenzielles Lesen",
+      "Festplatte, sequenzielles Schreiben",
+      "Download",
+      "Upload"
+    ],
+    "method": [
+      [
+        "Server",
+        "Ein temporärer VPS mit den Limits eines bezahlten Tarifs, auf einem Host in Frankreich, der gleichzeitig Kunden bediente. Jeder Test lief mehrmals."
+      ],
+      [
+        "Grenzen",
+        "Diese Ergebnisse stammen von einem einzigen Tag. Sie ändern sich mit der Auslastung des Hosts und sind keine Garantie."
+      ],
+      [
+        "Preise",
+        "* Hostinger: 24 Monate im Voraus bezahlt, danach $11.99 (4 GB) oder $14.99 (8 GB) pro Monat. „Ab“-Preise hängen vom Standort oder von der Vertragslaufzeit ab. Contabo kann eine Einrichtungsgebühr berechnen. Der Datenverkehr bei Hetzner gilt für Europa."
+      ]
+    ]
+  },
+  "it": {
+    "metaTitle": "Benchmark VPS e confronto dei prezzi",
+    "metaDescription": "I VPS KmerHosting accanto a OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr e Amazon Lightsail: prezzi ufficiali, cosa è incluso e velocità misurate sui nostri server.",
+    "title": "Benchmark VPS",
+    "intro": "I nostri VPS accanto a sette grandi fornitori: prezzi ufficiali, cosa è incluso e velocità misurate sui nostri server.",
+    "checked": "Verificato il {date}",
+    "plans": "Vedi i piani VPS",
+    "seeSpeeds": "Vedi le velocità",
+    "summaryTitle": "In breve",
+    "priceTitle": "Prezzi a parità di memoria",
+    "priceIntro": "Prezzi mensili pubblicati da ciascun fornitore, tasse escluse. Il nostro piano è il primo.",
+    "provider": "Fornitore",
+    "storage": "Spazio",
+    "traffic": "Traffico",
+    "price": "Prezzo al mese",
+    "unlimited": "Illimitato",
+    "includedTitle": "Cosa è incluso",
+    "includedIntro": "I nostri VPS sono container che condividono un IPv4 pubblico per host. Le altre offerte sono macchine virtuali con un proprio IPv4.",
+    "availability": "Disponibilità pubblicata",
+    "ipv4": "IPv4 pubblico",
+    "server": "Tipo",
+    "dedicated": "Dedicato",
+    "shared": "Condiviso",
+    "container": "Container (LXC)",
+    "machine": "Macchina virtuale",
+    "measuredTitle": "Velocità misurate sui nostri VPS",
+    "measuredIntro": "Abbiamo testato solo i nostri server, quindi questa tabella non riporta cifre di altri fornitori.",
+    "test": "Test",
+    "median": "Mediana",
+    "range": "Dal più basso al più alto",
+    "methodTitle": "Come abbiamo misurato",
+    "commandsTitle": "Comandi",
+    "commandsIntro": "Esegui gli stessi comandi su qualsiasi server per confrontare.",
+    "sourcesTitle": "Fonti ufficiali",
+    "sourcesIntro": "Qualcosa non è aggiornato? Scrivi a support@kmerhosting.com. Non siamo affiliati a questi fornitori.",
+    "summary": [
+      [
+        "1 GB e 2 GB",
+        "KmerHosting ha il prezzo più basso di questo elenco."
+      ],
+      [
+        "4 GB e 8 GB",
+        "OVHcloud costa un po’ meno, e così Contabo con 8 GB. Entrambi includono un IPv4 dedicato."
+      ]
+    ],
+    "tests": [
+      "Processore",
+      "Disco, lettura casuale",
+      "Disco, scrittura casuale",
+      "Disco, lettura sequenziale",
+      "Disco, scrittura sequenziale",
+      "Download",
+      "Upload"
+    ],
+    "method": [
+      [
+        "Server",
+        "Un VPS temporaneo con i limiti di un piano a pagamento, su un host in Francia che serviva anche clienti. Ogni test è stato eseguito più volte."
+      ],
+      [
+        "Limiti",
+        "Questi risultati sono di un solo giorno. Cambiano con il carico dell’host e non sono una garanzia."
+      ],
+      [
+        "Prezzi",
+        "* Hostinger: 24 mesi pagati in anticipo, poi $11.99 (4 GB) o $14.99 (8 GB) al mese. I prezzi «da» dipendono dalla sede o dalla durata del contratto. Contabo può aggiungere un costo di attivazione. Il traffico di Hetzner vale per l’Europa."
+      ]
+    ]
+  },
+  "nl": {
+    "metaTitle": "VPS-benchmark en prijsvergelijking",
+    "metaDescription": "KmerHosting VPS naast OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr en Amazon Lightsail: officiële prijzen, wat inbegrepen is en snelheden gemeten op onze servers.",
+    "title": "VPS-benchmark",
+    "intro": "Onze VPS naast zeven grote aanbieders: officiële prijzen, wat inbegrepen is en snelheden gemeten op onze eigen servers.",
+    "checked": "Gecontroleerd op {date}",
+    "plans": "VPS-pakketten bekijken",
+    "seeSpeeds": "Snelheden bekijken",
+    "summaryTitle": "In het kort",
+    "priceTitle": "Prijzen bij hetzelfde geheugen",
+    "priceIntro": "Maandprijzen zoals gepubliceerd door elke aanbieder, exclusief btw. Ons pakket staat bovenaan.",
+    "provider": "Aanbieder",
+    "storage": "Opslag",
+    "traffic": "Dataverkeer",
+    "price": "Prijs per maand",
+    "unlimited": "Onbeperkt",
+    "includedTitle": "Wat inbegrepen is",
+    "includedIntro": "Onze VPS zijn containers die per host één openbaar IPv4 delen. De andere aanbiedingen zijn virtuele machines met een eigen IPv4.",
+    "availability": "Gepubliceerde beschikbaarheid",
+    "ipv4": "Openbaar IPv4",
+    "server": "Type",
+    "dedicated": "Eigen",
+    "shared": "Gedeeld",
+    "container": "Container (LXC)",
+    "machine": "Virtuele machine",
+    "measuredTitle": "Snelheden gemeten op onze VPS",
+    "measuredIntro": "We hebben alleen onze eigen servers getest. Deze tabel bevat dus geen cijfers van andere aanbieders.",
+    "test": "Test",
+    "median": "Mediaan",
+    "range": "Laagste tot hoogste",
+    "methodTitle": "Hoe we hebben gemeten",
+    "commandsTitle": "Opdrachten",
+    "commandsIntro": "Voer dezelfde opdrachten uit op een willekeurige server om te vergelijken.",
+    "sourcesTitle": "Officiële bronnen",
+    "sourcesIntro": "Iets verouderd? Schrijf naar support@kmerhosting.com. Wij zijn niet verbonden aan deze aanbieders.",
+    "summary": [
+      [
+        "1 GB en 2 GB",
+        "KmerHosting heeft de laagste prijs in deze lijst."
+      ],
+      [
+        "4 GB en 8 GB",
+        "OVHcloud kost iets minder, en bij 8 GB ook Contabo. Beide bevatten een eigen IPv4."
+      ]
+    ],
+    "tests": [
+      "Processor",
+      "Schijf, willekeurig lezen",
+      "Schijf, willekeurig schrijven",
+      "Schijf, sequentieel lezen",
+      "Schijf, sequentieel schrijven",
+      "Download",
+      "Upload"
+    ],
+    "method": [
+      [
+        "Server",
+        "Een tijdelijke VPS met de limieten van een betaald pakket, op een host in Frankrijk die ook klanten bediende. Elke test is meerdere keren uitgevoerd."
+      ],
+      [
+        "Beperkingen",
+        "Deze resultaten komen van één dag. Ze veranderen met de belasting van de host en zijn geen garantie."
+      ],
+      [
+        "Prijzen",
+        "* Hostinger: 24 maanden vooruitbetaald, daarna $11.99 (4 GB) of $14.99 (8 GB) per maand. Vanaf-prijzen hangen af van de locatie of de contractduur. Contabo kan installatiekosten rekenen. Het dataverkeer van Hetzner geldt voor Europa."
+      ]
+    ]
+  },
+  "pl": {
+    "metaTitle": "Benchmark VPS i porównanie cen",
+    "metaDescription": "VPS KmerHosting obok OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr i Amazon Lightsail: oficjalne ceny, zawartość oferty i prędkości zmierzone na naszych serwerach.",
+    "title": "Benchmark VPS",
+    "intro": "Nasze VPS obok siedmiu dużych dostawców: oficjalne ceny, zawartość oferty i prędkości zmierzone na naszych własnych serwerach.",
+    "checked": "Sprawdzono: {date}",
+    "plans": "Zobacz plany VPS",
+    "seeSpeeds": "Zobacz prędkości",
+    "summaryTitle": "W skrócie",
+    "priceTitle": "Ceny przy tej samej pamięci",
+    "priceIntro": "Miesięczne ceny opublikowane przez każdego dostawcę, bez podatku. Nasz plan jest pierwszy.",
+    "provider": "Dostawca",
+    "storage": "Dysk",
+    "traffic": "Transfer",
+    "price": "Cena za miesiąc",
+    "unlimited": "Bez limitu",
+    "includedTitle": "Co zawiera oferta",
+    "includedIntro": "Nasze VPS to kontenery, które współdzielą jeden publiczny adres IPv4 na hosta. Pozostałe oferty to maszyny wirtualne z własnym IPv4.",
+    "availability": "Publikowana dostępność",
+    "ipv4": "Publiczny IPv4",
+    "server": "Typ",
+    "dedicated": "Dedykowany",
+    "shared": "Współdzielony",
+    "container": "Kontener (LXC)",
+    "machine": "Maszyna wirtualna",
+    "measuredTitle": "Prędkości zmierzone na naszych VPS",
+    "measuredIntro": "Testowaliśmy tylko własne serwery, więc ta tabela nie zawiera wyników innych dostawców.",
+    "test": "Test",
+    "median": "Mediana",
+    "range": "Od najniższego do najwyższego",
+    "methodTitle": "Jak mierzyliśmy",
+    "commandsTitle": "Polecenia",
+    "commandsIntro": "Uruchom te same polecenia na dowolnym serwerze, aby porównać.",
+    "sourcesTitle": "Oficjalne źródła",
+    "sourcesIntro": "Coś jest nieaktualne? Napisz na support@kmerhosting.com. Nie jesteśmy powiązani z tymi dostawcami.",
+    "summary": [
+      [
+        "1 GB i 2 GB",
+        "KmerHosting ma najniższą cenę na tej liście."
+      ],
+      [
+        "4 GB i 8 GB",
+        "OVHcloud kosztuje nieco mniej, a przy 8 GB także Contabo. Obie oferty zawierają dedykowany adres IPv4."
+      ]
+    ],
+    "tests": [
+      "Procesor",
+      "Dysk, odczyt losowy",
+      "Dysk, zapis losowy",
+      "Dysk, odczyt sekwencyjny",
+      "Dysk, zapis sekwencyjny",
+      "Pobieranie",
+      "Wysyłanie"
+    ],
+    "method": [
+      [
+        "Serwer",
+        "Tymczasowy VPS z limitami płatnego planu, na hoście we Francji, który w tym czasie obsługiwał też klientów. Każdy test uruchomiono kilka razy."
+      ],
+      [
+        "Ograniczenia",
+        "Wyniki pochodzą z jednego dnia. Zmieniają się wraz z obciążeniem hosta i nie są gwarancją."
+      ],
+      [
+        "Ceny",
+        "* Hostinger: 24 miesiące płatne z góry, potem $11.99 (4 GB) lub $14.99 (8 GB) miesięcznie. Ceny „od” zależą od lokalizacji lub długości umowy. Contabo może doliczyć opłatę instalacyjną. Transfer Hetzner dotyczy Europy."
+      ]
+    ]
+  },
+  "ru": {
+    "metaTitle": "Тест VPS и сравнение цен",
+    "metaDescription": "VPS KmerHosting рядом с OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr и Amazon Lightsail: официальные цены, что включено и скорости, измеренные на наших серверах.",
+    "title": "Тест VPS",
+    "intro": "Наши VPS рядом с семью крупными провайдерами: официальные цены, что включено и скорости, измеренные на наших собственных серверах.",
+    "checked": "Проверено: {date}",
+    "plans": "Посмотреть тарифы VPS",
+    "seeSpeeds": "Посмотреть скорости",
+    "summaryTitle": "Коротко",
+    "priceTitle": "Цены при одинаковой памяти",
+    "priceIntro": "Ежемесячные цены, опубликованные каждым провайдером, без налогов. Наш тариф указан первым.",
+    "provider": "Провайдер",
+    "storage": "Диск",
+    "traffic": "Трафик",
+    "price": "Цена в месяц",
+    "unlimited": "Без ограничений",
+    "includedTitle": "Что включено",
+    "includedIntro": "Наши VPS — это контейнеры с одним общим публичным IPv4 на хост. Остальные предложения — виртуальные машины с собственным IPv4.",
+    "availability": "Заявленная доступность",
+    "ipv4": "Публичный IPv4",
+    "server": "Тип",
+    "dedicated": "Выделенный",
+    "shared": "Общий",
+    "container": "Контейнер (LXC)",
+    "machine": "Виртуальная машина",
+    "measuredTitle": "Скорости, измеренные на наших VPS",
+    "measuredIntro": "Мы тестировали только свои серверы, поэтому в таблице нет данных о других провайдерах.",
+    "test": "Тест",
+    "median": "Медиана",
+    "range": "От низшего к высшему",
+    "methodTitle": "Как мы измеряли",
+    "commandsTitle": "Команды",
+    "commandsIntro": "Запустите те же команды на любом сервере для сравнения.",
+    "sourcesTitle": "Официальные источники",
+    "sourcesIntro": "Что-то устарело? Напишите на support@kmerhosting.com. Мы не связаны с этими провайдерами.",
+    "summary": [
+      [
+        "1 ГБ и 2 ГБ",
+        "У KmerHosting самая низкая цена в этом списке."
+      ],
+      [
+        "4 ГБ и 8 ГБ",
+        "OVHcloud стоит немного дешевле, а при 8 ГБ — и Contabo. Оба включают выделенный IPv4."
+      ]
+    ],
+    "tests": [
+      "Процессор",
+      "Диск, случайное чтение",
+      "Диск, случайная запись",
+      "Диск, последовательное чтение",
+      "Диск, последовательная запись",
+      "Загрузка",
+      "Отправка"
+    ],
+    "method": [
+      [
+        "Сервер",
+        "Временный VPS с лимитами платного тарифа на хосте во Франции, который в это время обслуживал и клиентов. Каждый тест запускался несколько раз."
+      ],
+      [
+        "Ограничения",
+        "Это результаты одного дня. Они меняются в зависимости от нагрузки хоста и не являются гарантией."
+      ],
+      [
+        "Цены",
+        "* Hostinger: оплата за 24 месяца вперёд, затем $11.99 (4 ГБ) или $14.99 (8 ГБ) в месяц. Цены «от» зависят от расположения или срока договора. Contabo может добавить плату за установку. Трафик Hetzner указан для Европы."
+      ]
+    ]
+  },
+  "tr": {
+    "metaTitle": "VPS karşılaştırma testi ve fiyatlar",
+    "metaDescription": "KmerHosting VPS ile OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr ve Amazon Lightsail yan yana: resmî fiyatlar, dahil olanlar ve sunucularımızda ölçülen hızlar.",
+    "title": "VPS karşılaştırma testi",
+    "intro": "VPS'lerimiz yedi büyük sağlayıcının yanında: resmî fiyatlar, dahil olanlar ve kendi sunucularımızda ölçülen hızlar.",
+    "checked": "Kontrol tarihi: {date}",
+    "plans": "VPS planlarını gör",
+    "seeSpeeds": "Hızları gör",
+    "summaryTitle": "Kısaca",
+    "priceTitle": "Aynı bellekte fiyatlar",
+    "priceIntro": "Her sağlayıcının yayımladığı aylık fiyatlar, vergi hariç. Bizim planımız ilk sıradadır.",
+    "provider": "Sağlayıcı",
+    "storage": "Depolama",
+    "traffic": "Trafik",
+    "price": "Aylık fiyat",
+    "unlimited": "Sınırsız",
+    "includedTitle": "Neler dahil",
+    "includedIntro": "VPS'lerimiz, ana sunucu başına tek bir genel IPv4'ü paylaşan konteynerlerdir. Diğer teklifler kendi IPv4'ü olan sanal makinelerdir.",
+    "availability": "Yayımlanan erişilebilirlik",
+    "ipv4": "Genel IPv4",
+    "server": "Tür",
+    "dedicated": "Ayrılmış",
+    "shared": "Paylaşımlı",
+    "container": "Konteyner (LXC)",
+    "machine": "Sanal makine",
+    "measuredTitle": "VPS'lerimizde ölçülen hızlar",
+    "measuredIntro": "Yalnızca kendi sunucularımızı test ettik, bu yüzden tabloda diğer sağlayıcılar için değer yoktur.",
+    "test": "Test",
+    "median": "Medyan",
+    "range": "En düşükten en yükseğe",
+    "methodTitle": "Nasıl ölçtük",
+    "commandsTitle": "Komutlar",
+    "commandsIntro": "Karşılaştırmak için aynı komutları herhangi bir sunucuda çalıştırın.",
+    "sourcesTitle": "Resmî kaynaklar",
+    "sourcesIntro": "Güncel olmayan bir şey mi var? support@kmerhosting.com adresine yazın. Bu sağlayıcılarla bağlantımız yoktur.",
+    "summary": [
+      [
+        "1 GB ve 2 GB",
+        "Bu listedeki en düşük fiyat KmerHosting'de."
+      ],
+      [
+        "4 GB ve 8 GB",
+        "OVHcloud biraz daha ucuz, 8 GB'ta Contabo da öyle. İkisi de ayrılmış bir IPv4 içerir."
+      ]
+    ],
+    "tests": [
+      "İşlemci",
+      "Disk, rastgele okuma",
+      "Disk, rastgele yazma",
+      "Disk, sıralı okuma",
+      "Disk, sıralı yazma",
+      "İndirme",
+      "Yükleme"
+    ],
+    "method": [
+      [
+        "Sunucu",
+        "Ücretli bir planın sınırlarına sahip geçici bir VPS, aynı anda müşterilere de hizmet veren Fransa'daki bir ana sunucuda. Her test birkaç kez çalıştırıldı."
+      ],
+      [
+        "Sınırlar",
+        "Bu sonuçlar tek bir güne aittir. Ana sunucunun yüküne göre değişir ve garanti değildir."
+      ],
+      [
+        "Fiyatlar",
+        "* Hostinger: 24 ay peşin ödenir, sonra ayda $11.99 (4 GB) veya $14.99 (8 GB). Başlangıç fiyatları konuma veya sözleşme süresine bağlıdır. Contabo kurulum ücreti ekleyebilir. Hetzner trafiği Avrupa içindir."
+      ]
+    ]
+  },
+  "id": {
+    "metaTitle": "Benchmark VPS dan perbandingan harga",
+    "metaDescription": "VPS KmerHosting di samping OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr, dan Amazon Lightsail: harga resmi, yang termasuk, dan kecepatan yang diukur di server kami.",
+    "title": "Benchmark VPS",
+    "intro": "VPS kami di samping tujuh penyedia besar: harga resmi, yang termasuk, dan kecepatan yang diukur di server kami sendiri.",
+    "checked": "Diperiksa pada {date}",
+    "plans": "Lihat paket VPS",
+    "seeSpeeds": "Lihat kecepatan",
+    "summaryTitle": "Ringkasnya",
+    "priceTitle": "Harga dengan memori yang sama",
+    "priceIntro": "Harga bulanan yang diterbitkan tiap penyedia, sebelum pajak. Paket kami di urutan pertama.",
+    "provider": "Penyedia",
+    "storage": "Penyimpanan",
+    "traffic": "Trafik",
+    "price": "Harga per bulan",
+    "unlimited": "Tanpa batas",
+    "includedTitle": "Yang termasuk",
+    "includedIntro": "VPS kami adalah kontainer yang berbagi satu IPv4 publik per host. Penawaran lain adalah mesin virtual dengan IPv4 sendiri.",
+    "availability": "Ketersediaan yang diterbitkan",
+    "ipv4": "IPv4 publik",
+    "server": "Jenis",
+    "dedicated": "Khusus",
+    "shared": "Bersama",
+    "container": "Kontainer (LXC)",
+    "machine": "Mesin virtual",
+    "measuredTitle": "Kecepatan yang diukur di VPS kami",
+    "measuredIntro": "Kami hanya menguji server kami sendiri, jadi tabel ini tidak memuat angka penyedia lain.",
+    "test": "Pengujian",
+    "median": "Median",
+    "range": "Terendah hingga tertinggi",
+    "methodTitle": "Cara kami mengukur",
+    "commandsTitle": "Perintah",
+    "commandsIntro": "Jalankan perintah yang sama di server mana pun untuk membandingkan.",
+    "sourcesTitle": "Sumber resmi",
+    "sourcesIntro": "Ada yang sudah usang? Tulis ke support@kmerhosting.com. Kami tidak berafiliasi dengan penyedia ini.",
+    "summary": [
+      [
+        "1 GB dan 2 GB",
+        "KmerHosting memiliki harga terendah dalam daftar ini."
+      ],
+      [
+        "4 GB dan 8 GB",
+        "OVHcloud sedikit lebih murah, begitu juga Contabo pada 8 GB. Keduanya menyertakan IPv4 khusus."
+      ]
+    ],
+    "tests": [
+      "Prosesor",
+      "Disk, baca acak",
+      "Disk, tulis acak",
+      "Disk, baca berurutan",
+      "Disk, tulis berurutan",
+      "Unduh",
+      "Unggah"
+    ],
+    "method": [
+      [
+        "Server",
+        "VPS sementara dengan batas paket berbayar, di host di Prancis yang juga sedang melayani pelanggan. Setiap pengujian dijalankan beberapa kali."
+      ],
+      [
+        "Batasan",
+        "Hasil ini berasal dari satu hari. Hasilnya berubah mengikuti beban host dan bukan jaminan."
+      ],
+      [
+        "Harga",
+        "* Hostinger: 24 bulan dibayar di muka, lalu $11.99 (4 GB) atau $14.99 (8 GB) per bulan. Harga “mulai” bergantung pada lokasi atau lama kontrak. Contabo dapat menambahkan biaya pemasangan. Trafik Hetzner berlaku untuk Eropa."
+      ]
+    ]
+  },
+  "vi": {
+    "metaTitle": "Đo hiệu năng VPS và so sánh giá",
+    "metaDescription": "VPS KmerHosting bên cạnh OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr và Amazon Lightsail: giá chính thức, những gì đi kèm và tốc độ đo trên máy chủ của chúng tôi.",
+    "title": "Đo hiệu năng VPS",
+    "intro": "VPS của chúng tôi bên cạnh bảy nhà cung cấp lớn: giá chính thức, những gì đi kèm và tốc độ đo trên chính máy chủ của chúng tôi.",
+    "checked": "Kiểm tra ngày {date}",
+    "plans": "Xem các gói VPS",
+    "seeSpeeds": "Xem tốc độ",
+    "summaryTitle": "Tóm tắt",
+    "priceTitle": "Giá ở cùng mức bộ nhớ",
+    "priceIntro": "Giá hằng tháng do từng nhà cung cấp công bố, chưa gồm thuế. Gói của chúng tôi đứng đầu.",
+    "provider": "Nhà cung cấp",
+    "storage": "Lưu trữ",
+    "traffic": "Lưu lượng",
+    "price": "Giá mỗi tháng",
+    "unlimited": "Không giới hạn",
+    "includedTitle": "Những gì đi kèm",
+    "includedIntro": "VPS của chúng tôi là container dùng chung một IPv4 công khai trên mỗi máy chủ vật lý. Các gói khác là máy ảo có IPv4 riêng.",
+    "availability": "Độ sẵn sàng công bố",
+    "ipv4": "IPv4 công khai",
+    "server": "Loại",
+    "dedicated": "Riêng",
+    "shared": "Dùng chung",
+    "container": "Container (LXC)",
+    "machine": "Máy ảo",
+    "measuredTitle": "Tốc độ đo trên VPS của chúng tôi",
+    "measuredIntro": "Chúng tôi chỉ thử máy chủ của mình, nên bảng này không có số liệu của nhà cung cấp khác.",
+    "test": "Bài thử",
+    "median": "Trung vị",
+    "range": "Thấp nhất đến cao nhất",
+    "methodTitle": "Cách chúng tôi đo",
+    "commandsTitle": "Lệnh",
+    "commandsIntro": "Chạy cùng các lệnh này trên bất kỳ máy chủ nào để so sánh.",
+    "sourcesTitle": "Nguồn chính thức",
+    "sourcesIntro": "Có thông tin đã cũ? Viết cho support@kmerhosting.com. Chúng tôi không liên kết với các nhà cung cấp này.",
+    "summary": [
+      [
+        "1 GB và 2 GB",
+        "KmerHosting có giá thấp nhất trong danh sách này."
+      ],
+      [
+        "4 GB và 8 GB",
+        "OVHcloud rẻ hơn một chút, Contabo ở mức 8 GB cũng vậy. Cả hai đều kèm IPv4 riêng."
+      ]
+    ],
+    "tests": [
+      "Bộ xử lý",
+      "Ổ đĩa, đọc ngẫu nhiên",
+      "Ổ đĩa, ghi ngẫu nhiên",
+      "Ổ đĩa, đọc tuần tự",
+      "Ổ đĩa, ghi tuần tự",
+      "Tải xuống",
+      "Tải lên"
+    ],
+    "method": [
+      [
+        "Máy chủ",
+        "Một VPS tạm thời với giới hạn của gói trả phí, trên máy chủ vật lý tại Pháp đang phục vụ cả khách hàng. Mỗi bài thử chạy nhiều lần."
+      ],
+      [
+        "Giới hạn",
+        "Các kết quả này là của một ngày. Chúng thay đổi theo tải của máy chủ vật lý và không phải là cam kết."
+      ],
+      [
+        "Giá",
+        "* Hostinger: trả trước 24 tháng, sau đó $11.99 (4 GB) hoặc $14.99 (8 GB) mỗi tháng. Giá “từ” tùy vào vị trí hoặc thời hạn hợp đồng. Contabo có thể thêm phí thiết lập. Lưu lượng của Hetzner áp dụng cho châu Âu."
+      ]
+    ]
+  },
+  "zh-Hans": {
+    "metaTitle": "VPS 基准测试与价格对比",
+    "metaDescription": "KmerHosting VPS 与 OVHcloud、Hostinger、Contabo、Hetzner、DigitalOcean、Vultr 和 Amazon Lightsail 对比：官方价格、包含内容以及在我们服务器上测得的速度。",
+    "title": "VPS 基准测试",
+    "intro": "我们的 VPS 与七家大型服务商对比：官方价格、包含内容，以及在我们自己的服务器上测得的速度。",
+    "checked": "核对日期：{date}",
+    "plans": "查看 VPS 套餐",
+    "seeSpeeds": "查看速度",
+    "summaryTitle": "简要结论",
+    "priceTitle": "相同内存下的价格",
+    "priceIntro": "各服务商公布的月价，不含税。我们的套餐排在第一位。",
+    "provider": "服务商",
+    "storage": "存储",
+    "traffic": "流量",
+    "price": "每月价格",
+    "unlimited": "不限",
+    "includedTitle": "包含内容",
+    "includedIntro": "我们的 VPS 是容器，每台宿主机共用一个公网 IPv4。其他产品是拥有独立 IPv4 的虚拟机。",
+    "availability": "公布的可用性",
+    "ipv4": "公网 IPv4",
+    "server": "类型",
+    "dedicated": "独立",
+    "shared": "共享",
+    "container": "容器 (LXC)",
+    "machine": "虚拟机",
+    "measuredTitle": "在我们的 VPS 上测得的速度",
+    "measuredIntro": "我们只测试了自己的服务器，因此此表没有其他服务商的数据。",
+    "test": "测试",
+    "median": "中位数",
+    "range": "最低至最高",
+    "methodTitle": "测试方法",
+    "commandsTitle": "命令",
+    "commandsIntro": "在任意服务器上运行相同的命令即可对比。",
+    "sourcesTitle": "官方来源",
+    "sourcesIntro": "发现信息过时？请写信至 support@kmerhosting.com。我们与这些服务商没有关联。",
+    "summary": [
+      [
+        "1 GB 和 2 GB",
+        "KmerHosting 是此列表中价格最低的。"
+      ],
+      [
+        "4 GB 和 8 GB",
+        "OVHcloud 略便宜，8 GB 时 Contabo 也更便宜。两者都包含独立 IPv4。"
+      ]
+    ],
+    "tests": [
+      "处理器",
+      "磁盘随机读取",
+      "磁盘随机写入",
+      "磁盘顺序读取",
+      "磁盘顺序写入",
+      "下载",
+      "上传"
+    ],
+    "method": [
+      [
+        "服务器",
+        "一台采用付费套餐限制的临时 VPS，位于法国的宿主机上，该宿主机当时也在为客户提供服务。每项测试运行多次。"
+      ],
+      [
+        "局限",
+        "这些结果来自同一天。它们会随宿主机负载变化，不构成保证。"
+      ],
+      [
+        "价格",
+        "* Hostinger：预付 24 个月，之后每月 $11.99（4 GB）或 $14.99（8 GB）。“起”价取决于地区或合同期限。Contabo 可能收取安装费。Hetzner 的流量适用于欧洲。"
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "metaTitle": "VPS 基準測試與價格比較",
+    "metaDescription": "KmerHosting VPS 與 OVHcloud、Hostinger、Contabo、Hetzner、DigitalOcean、Vultr 和 Amazon Lightsail 比較：官方價格、包含內容以及在我們伺服器上測得的速度。",
+    "title": "VPS 基準測試",
+    "intro": "我們的 VPS 與七家大型供應商比較：官方價格、包含內容，以及在我們自己的伺服器上測得的速度。",
+    "checked": "核對日期：{date}",
+    "plans": "查看 VPS 方案",
+    "seeSpeeds": "查看速度",
+    "summaryTitle": "重點摘要",
+    "priceTitle": "相同記憶體下的價格",
+    "priceIntro": "各供應商公布的月費，未含稅。我們的方案排在第一位。",
+    "provider": "供應商",
+    "storage": "儲存空間",
+    "traffic": "流量",
+    "price": "每月價格",
+    "unlimited": "不限",
+    "includedTitle": "包含內容",
+    "includedIntro": "我們的 VPS 是容器，每台主機共用一個公用 IPv4。其他產品是擁有獨立 IPv4 的虛擬機器。",
+    "availability": "公布的可用性",
+    "ipv4": "公用 IPv4",
+    "server": "類型",
+    "dedicated": "獨立",
+    "shared": "共用",
+    "container": "容器 (LXC)",
+    "machine": "虛擬機器",
+    "measuredTitle": "在我們的 VPS 上測得的速度",
+    "measuredIntro": "我們只測試了自己的伺服器，因此此表沒有其他供應商的數據。",
+    "test": "測試",
+    "median": "中位數",
+    "range": "最低至最高",
+    "methodTitle": "測試方法",
+    "commandsTitle": "指令",
+    "commandsIntro": "在任何伺服器上執行相同的指令即可比較。",
+    "sourcesTitle": "官方來源",
+    "sourcesIntro": "發現資訊過時？請寫信至 support@kmerhosting.com。我們與這些供應商沒有關聯。",
+    "summary": [
+      [
+        "1 GB 和 2 GB",
+        "KmerHosting 是此清單中價格最低的。"
+      ],
+      [
+        "4 GB 和 8 GB",
+        "OVHcloud 稍微便宜，8 GB 時 Contabo 也較便宜。兩者都包含獨立 IPv4。"
+      ]
+    ],
+    "tests": [
+      "處理器",
+      "磁碟隨機讀取",
+      "磁碟隨機寫入",
+      "磁碟循序讀取",
+      "磁碟循序寫入",
+      "下載",
+      "上傳"
+    ],
+    "method": [
+      [
+        "伺服器",
+        "一台採用付費方案限制的臨時 VPS，位於法國的主機上，該主機當時也在為客戶提供服務。每項測試執行多次。"
+      ],
+      [
+        "限制",
+        "這些結果來自同一天。它們會隨主機負載變化，不構成保證。"
+      ],
+      [
+        "價格",
+        "* Hostinger：預付 24 個月，之後每月 $11.99（4 GB）或 $14.99（8 GB）。「起」價取決於地區或合約期限。Contabo 可能收取安裝費。Hetzner 的流量適用於歐洲。"
+      ]
+    ]
+  },
+  "ja": {
+    "metaTitle": "VPS ベンチマークと料金比較",
+    "metaDescription": "KmerHosting の VPS を OVHcloud、Hostinger、Contabo、Hetzner、DigitalOcean、Vultr、Amazon Lightsail と比較。公式料金、含まれる内容、当社サーバーで測定した速度を掲載。",
+    "title": "VPS ベンチマーク",
+    "intro": "当社の VPS と大手 7 社を比較します。公式料金、含まれる内容、当社サーバーで測定した速度です。",
+    "checked": "確認日：{date}",
+    "plans": "VPS プランを見る",
+    "seeSpeeds": "速度を見る",
+    "summaryTitle": "要点",
+    "priceTitle": "同じメモリでの料金",
+    "priceIntro": "各社が公表している月額料金（税別）です。当社のプランを先頭に載せています。",
+    "provider": "事業者",
+    "storage": "ストレージ",
+    "traffic": "転送量",
+    "price": "月額料金",
+    "unlimited": "無制限",
+    "includedTitle": "含まれる内容",
+    "includedIntro": "当社の VPS はコンテナで、ホストごとに 1 つのパブリック IPv4 を共有します。他社の製品は専用 IPv4 を持つ仮想マシンです。",
+    "availability": "公表されている可用性",
+    "ipv4": "パブリック IPv4",
+    "server": "種類",
+    "dedicated": "専用",
+    "shared": "共有",
+    "container": "コンテナ (LXC)",
+    "machine": "仮想マシン",
+    "measuredTitle": "当社 VPS で測定した速度",
+    "measuredIntro": "測定したのは当社のサーバーだけです。そのため、この表に他社の数値はありません。",
+    "test": "テスト",
+    "median": "中央値",
+    "range": "最低から最高",
+    "methodTitle": "測定方法",
+    "commandsTitle": "コマンド",
+    "commandsIntro": "同じコマンドを任意のサーバーで実行すると比較できます。",
+    "sourcesTitle": "公式の情報源",
+    "sourcesIntro": "情報が古い場合は support@kmerhosting.com までご連絡ください。当社はこれらの事業者と提携していません。",
+    "summary": [
+      [
+        "1 GB と 2 GB",
+        "この一覧では KmerHosting が最安です。"
+      ],
+      [
+        "4 GB と 8 GB",
+        "OVHcloud が少し安く、8 GB では Contabo も安くなります。どちらも専用 IPv4 が付きます。"
+      ]
+    ],
+    "tests": [
+      "プロセッサ",
+      "ディスク、ランダム読み取り",
+      "ディスク、ランダム書き込み",
+      "ディスク、順次読み取り",
+      "ディスク、順次書き込み",
+      "ダウンロード",
+      "アップロード"
+    ],
+    "method": [
+      [
+        "サーバー",
+        "有料プランと同じ制限の一時的な VPS を、お客様も利用中のフランスのホストで動かしました。各テストは複数回実行しました。"
+      ],
+      [
+        "制約",
+        "これは 1 日分の結果です。ホストの負荷によって変わり、保証ではありません。"
+      ],
+      [
+        "料金",
+        "* Hostinger：24 か月分の前払い、その後は月額 $11.99（4 GB）または $14.99（8 GB）。「最安」の料金は場所や契約期間によって変わります。Contabo では初期費用がかかる場合があります。Hetzner の転送量はヨーロッパのものです。"
+      ]
+    ]
+  },
+  "ko": {
+    "metaTitle": "VPS 벤치마크 및 가격 비교",
+    "metaDescription": "KmerHosting VPS와 OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr, Amazon Lightsail 비교: 공식 가격, 포함 사항, 자사 서버에서 측정한 속도.",
+    "title": "VPS 벤치마크",
+    "intro": "당사 VPS와 대형 제공업체 7곳을 비교합니다. 공식 가격, 포함 사항, 자사 서버에서 측정한 속도입니다.",
+    "checked": "확인 날짜: {date}",
+    "plans": "VPS 요금제 보기",
+    "seeSpeeds": "속도 보기",
+    "summaryTitle": "요약",
+    "priceTitle": "같은 메모리 기준 가격",
+    "priceIntro": "각 제공업체가 공개한 월 가격이며 세금은 제외입니다. 당사 요금제가 맨 위에 있습니다.",
+    "provider": "제공업체",
+    "storage": "저장 공간",
+    "traffic": "트래픽",
+    "price": "월 가격",
+    "unlimited": "무제한",
+    "includedTitle": "포함 사항",
+    "includedIntro": "당사 VPS는 호스트마다 공인 IPv4 하나를 공유하는 컨테이너입니다. 다른 상품은 자체 IPv4가 있는 가상 머신입니다.",
+    "availability": "공개된 가용성",
+    "ipv4": "공인 IPv4",
+    "server": "유형",
+    "dedicated": "전용",
+    "shared": "공유",
+    "container": "컨테이너 (LXC)",
+    "machine": "가상 머신",
+    "measuredTitle": "당사 VPS에서 측정한 속도",
+    "measuredIntro": "자사 서버만 테스트했으므로 이 표에는 다른 제공업체의 수치가 없습니다.",
+    "test": "테스트",
+    "median": "중앙값",
+    "range": "최저~최고",
+    "methodTitle": "측정 방법",
+    "commandsTitle": "명령어",
+    "commandsIntro": "같은 명령어를 원하는 서버에서 실행해 비교해 보세요.",
+    "sourcesTitle": "공식 출처",
+    "sourcesIntro": "오래된 정보가 있나요? support@kmerhosting.com으로 알려 주세요. 당사는 이 제공업체들과 제휴 관계가 없습니다.",
+    "summary": [
+      [
+        "1 GB 및 2 GB",
+        "이 목록에서 KmerHosting의 가격이 가장 낮습니다."
+      ],
+      [
+        "4 GB 및 8 GB",
+        "OVHcloud가 조금 더 저렴하며, 8 GB에서는 Contabo도 더 저렴합니다. 둘 다 전용 IPv4를 포함합니다."
+      ]
+    ],
+    "tests": [
+      "프로세서",
+      "디스크, 임의 읽기",
+      "디스크, 임의 쓰기",
+      "디스크, 순차 읽기",
+      "디스크, 순차 쓰기",
+      "다운로드",
+      "업로드"
+    ],
+    "method": [
+      [
+        "서버",
+        "유료 요금제와 같은 제한을 둔 임시 VPS를 고객도 사용 중인 프랑스 호스트에서 실행했습니다. 각 테스트는 여러 번 실행했습니다."
+      ],
+      [
+        "한계",
+        "하루 동안의 결과입니다. 호스트 부하에 따라 달라지며 보장 수치가 아닙니다."
+      ],
+      [
+        "가격",
+        "* Hostinger: 24개월 선불, 이후 월 $11.99(4 GB) 또는 $14.99(8 GB). ‘시작가’는 위치나 계약 기간에 따라 다릅니다. Contabo는 설치비를 추가할 수 있습니다. Hetzner 트래픽은 유럽 기준입니다."
+      ]
+    ]
+  },
+  "ar": {
+    "metaTitle": "اختبار أداء VPS ومقارنة الأسعار",
+    "metaDescription": "خوادم VPS من KmerHosting إلى جانب OVHcloud وHostinger وContabo وHetzner وDigitalOcean وVultr وAmazon Lightsail: الأسعار الرسمية وما تتضمنه العروض والسرعات المقاسة على خوادمنا.",
+    "title": "اختبار أداء VPS",
+    "intro": "خوادم VPS لدينا إلى جانب سبعة مزودين كبار: الأسعار الرسمية وما تتضمنه العروض والسرعات المقاسة على خوادمنا.",
+    "checked": "تاريخ التحقق: {date}",
+    "plans": "عرض خطط VPS",
+    "seeSpeeds": "عرض السرعات",
+    "summaryTitle": "باختصار",
+    "priceTitle": "الأسعار عند الذاكرة نفسها",
+    "priceIntro": "الأسعار الشهرية التي ينشرها كل مزود، قبل الضريبة. خطتنا في الصف الأول.",
+    "provider": "المزود",
+    "storage": "التخزين",
+    "traffic": "حركة البيانات",
+    "price": "السعر شهريًا",
+    "unlimited": "غير محدود",
+    "includedTitle": "ما تتضمنه العروض",
+    "includedIntro": "خوادم VPS لدينا حاويات تتشارك عنوان IPv4 عامًا واحدًا لكل خادم مضيف. العروض الأخرى أجهزة افتراضية لها عنوان IPv4 خاص بها.",
+    "availability": "التوفر المعلن",
+    "ipv4": "عنوان IPv4 العام",
+    "server": "النوع",
+    "dedicated": "مخصص",
+    "shared": "مشترك",
+    "container": "حاوية (LXC)",
+    "machine": "جهاز افتراضي",
+    "measuredTitle": "السرعات المقاسة على خوادم VPS لدينا",
+    "measuredIntro": "اختبرنا خوادمنا فقط، لذلك لا يتضمن هذا الجدول أرقامًا لمزودين آخرين.",
+    "test": "الاختبار",
+    "median": "الوسيط",
+    "range": "من الأدنى إلى الأعلى",
+    "methodTitle": "كيف أجرينا القياس",
+    "commandsTitle": "الأوامر",
+    "commandsIntro": "شغّل الأوامر نفسها على أي خادم للمقارنة.",
+    "sourcesTitle": "المصادر الرسمية",
+    "sourcesIntro": "هل هناك معلومة قديمة؟ اكتب إلى support@kmerhosting.com. لسنا تابعين لهؤلاء المزودين.",
+    "summary": [
+      [
+        "1–2 GB",
+        "لدى KmerHosting أقل سعر في هذه القائمة."
+      ],
+      [
+        "4–8 GB",
+        "سعر OVHcloud أقل قليلًا، وكذلك Contabo عند 8 GB. كلاهما يتضمن عنوان IPv4 مخصصًا."
+      ]
+    ],
+    "tests": [
+      "المعالج",
+      "القرص، قراءة عشوائية",
+      "القرص، كتابة عشوائية",
+      "القرص، قراءة متتابعة",
+      "القرص، كتابة متتابعة",
+      "التنزيل",
+      "الرفع"
+    ],
+    "method": [
+      [
+        "الخادم",
+        "خادم VPS مؤقت بحدود خطة مدفوعة، على مضيف في فرنسا كان يخدم العملاء أيضًا. أُجري كل اختبار عدة مرات."
+      ],
+      [
+        "الحدود",
+        "هذه نتائج يوم واحد. تتغير بحسب الحمل على المضيف وليست ضمانًا."
+      ],
+      [
+        "الأسعار",
+        "* Hostinger: دفع 24 شهرًا مقدمًا، ثم $11.99 (4 GB) أو $14.99 (8 GB) شهريًا. أسعار «ابتداءً من» تعتمد على الموقع أو مدة العقد. قد تضيف Contabo رسوم إعداد. حركة البيانات لدى Hetzner خاصة بأوروبا."
+      ]
+    ]
+  },
+  "fa": {
+    "metaTitle": "بنچمارک VPS و مقایسه قیمت",
+    "metaDescription": "VPS های KmerHosting در کنار OVHcloud، Hostinger، Contabo، Hetzner، DigitalOcean، Vultr و Amazon Lightsail: قیمت‌های رسمی، موارد همراه و سرعت‌های اندازه‌گیری‌شده روی سرورهای ما.",
+    "title": "بنچمارک VPS",
+    "intro": "VPS های ما در کنار هفت ارائه‌دهنده بزرگ: قیمت‌های رسمی، موارد همراه و سرعت‌های اندازه‌گیری‌شده روی سرورهای خودمان.",
+    "checked": "تاریخ بررسی: {date}",
+    "plans": "دیدن پلن‌های VPS",
+    "seeSpeeds": "دیدن سرعت‌ها",
+    "summaryTitle": "خلاصه",
+    "priceTitle": "قیمت با حافظه برابر",
+    "priceIntro": "قیمت ماهانه اعلام‌شده هر ارائه‌دهنده، بدون مالیات. پلن ما در ردیف اول است.",
+    "provider": "ارائه‌دهنده",
+    "storage": "فضای ذخیره‌سازی",
+    "traffic": "ترافیک",
+    "price": "قیمت ماهانه",
+    "unlimited": "نامحدود",
+    "includedTitle": "موارد همراه",
+    "includedIntro": "VPS های ما کانتینر هستند و در هر میزبان یک IPv4 عمومی مشترک دارند. پیشنهادهای دیگر ماشین مجازی با IPv4 مخصوص خود هستند.",
+    "availability": "دسترس‌پذیری اعلام‌شده",
+    "ipv4": "IPv4 عمومی",
+    "server": "نوع",
+    "dedicated": "اختصاصی",
+    "shared": "مشترک",
+    "container": "کانتینر (LXC)",
+    "machine": "ماشین مجازی",
+    "measuredTitle": "سرعت‌های اندازه‌گیری‌شده روی VPS های ما",
+    "measuredIntro": "ما فقط سرورهای خودمان را آزمایش کردیم، بنابراین این جدول عددی برای دیگر ارائه‌دهندگان ندارد.",
+    "test": "آزمون",
+    "median": "میانه",
+    "range": "کمترین تا بیشترین",
+    "methodTitle": "روش اندازه‌گیری",
+    "commandsTitle": "دستورها",
+    "commandsIntro": "برای مقایسه، همین دستورها را روی هر سروری اجرا کنید.",
+    "sourcesTitle": "منابع رسمی",
+    "sourcesIntro": "چیزی قدیمی شده است؟ به support@kmerhosting.com بنویسید. ما به این ارائه‌دهندگان وابسته نیستیم.",
+    "summary": [
+      [
+        "1–2 GB",
+        "KmerHosting کمترین قیمت این فهرست را دارد."
+      ],
+      [
+        "4–8 GB",
+        "OVHcloud کمی ارزان‌تر است و در 8 GB، Contabo هم ارزان‌تر است. هر دو IPv4 اختصاصی دارند."
+      ]
+    ],
+    "tests": [
+      "پردازنده",
+      "دیسک، خواندن تصادفی",
+      "دیسک، نوشتن تصادفی",
+      "دیسک، خواندن ترتیبی",
+      "دیسک، نوشتن ترتیبی",
+      "دانلود",
+      "آپلود"
+    ],
+    "method": [
+      [
+        "سرور",
+        "یک VPS موقت با محدودیت‌های یک پلن پولی، روی میزبانی در فرانسه که همزمان به مشتریان هم سرویس می‌داد. هر آزمون چند بار اجرا شد."
+      ],
+      [
+        "محدودیت‌ها",
+        "این نتایج مربوط به یک روز است. با بار میزبان تغییر می‌کند و تضمین نیست."
+      ],
+      [
+        "قیمت‌ها",
+        "* Hostinger: پرداخت پیشاپیش 24 ماه، سپس ماهانه $11.99 (4 GB) یا $14.99 (8 GB). قیمت‌های «از» به مکان یا مدت قرارداد بستگی دارد. Contabo ممکن است هزینه راه‌اندازی اضافه کند. ترافیک Hetzner برای اروپا است."
+      ]
+    ]
+  },
+  "ur": {
+    "metaTitle": "VPS بینچ مارک اور قیمتوں کا موازنہ",
+    "metaDescription": "KmerHosting VPS کا OVHcloud، Hostinger، Contabo، Hetzner، DigitalOcean، Vultr اور Amazon Lightsail سے موازنہ: سرکاری قیمتیں، شامل سہولتیں اور ہمارے سرورز پر ناپی گئی رفتار۔",
+    "title": "VPS بینچ مارک",
+    "intro": "ہمارے VPS سات بڑے فراہم کنندگان کے ساتھ: سرکاری قیمتیں، شامل سہولتیں اور ہمارے اپنے سرورز پر ناپی گئی رفتار۔",
+    "checked": "جانچ کی تاریخ: {date}",
+    "plans": "VPS پلان دیکھیں",
+    "seeSpeeds": "رفتار دیکھیں",
+    "summaryTitle": "مختصراً",
+    "priceTitle": "یکساں میموری پر قیمتیں",
+    "priceIntro": "ہر فراہم کنندہ کی شائع کردہ ماہانہ قیمتیں، ٹیکس کے بغیر۔ ہمارا پلان سب سے پہلے ہے۔",
+    "provider": "فراہم کنندہ",
+    "storage": "اسٹوریج",
+    "traffic": "ٹریفک",
+    "price": "ماہانہ قیمت",
+    "unlimited": "لامحدود",
+    "includedTitle": "کیا شامل ہے",
+    "includedIntro": "ہمارے VPS کنٹینر ہیں جو ہر ہوسٹ پر ایک عوامی IPv4 شیئر کرتے ہیں۔ دوسری پیشکشیں اپنے IPv4 والی ورچوئل مشینیں ہیں۔",
+    "availability": "شائع شدہ دستیابی",
+    "ipv4": "عوامی IPv4",
+    "server": "قسم",
+    "dedicated": "مخصوص",
+    "shared": "مشترکہ",
+    "container": "کنٹینر (LXC)",
+    "machine": "ورچوئل مشین",
+    "measuredTitle": "ہمارے VPS پر ناپی گئی رفتار",
+    "measuredIntro": "ہم نے صرف اپنے سرورز آزمائے، اس لیے اس جدول میں دوسرے فراہم کنندگان کے اعداد نہیں ہیں۔",
+    "test": "ٹیسٹ",
+    "median": "وسطانیہ",
+    "range": "کم سے کم تا زیادہ سے زیادہ",
+    "methodTitle": "ہم نے کیسے ناپا",
+    "commandsTitle": "کمانڈز",
+    "commandsIntro": "موازنے کے لیے یہی کمانڈز کسی بھی سرور پر چلائیں۔",
+    "sourcesTitle": "سرکاری ذرائع",
+    "sourcesIntro": "کوئی معلومات پرانی ہے؟ support@kmerhosting.com پر لکھیں۔ ہمارا ان فراہم کنندگان سے کوئی تعلق نہیں۔",
+    "summary": [
+      [
+        "1–2 GB",
+        "اس فہرست میں KmerHosting کی قیمت سب سے کم ہے۔"
+      ],
+      [
+        "4–8 GB",
+        "OVHcloud کچھ سستا ہے، اور 8 GB پر Contabo بھی۔ دونوں میں مخصوص IPv4 شامل ہے۔"
+      ]
+    ],
+    "tests": [
+      "پروسیسر",
+      "ڈسک، بے ترتیب پڑھنا",
+      "ڈسک، بے ترتیب لکھنا",
+      "ڈسک، ترتیب وار پڑھنا",
+      "ڈسک، ترتیب وار لکھنا",
+      "ڈاؤن لوڈ",
+      "اپ لوڈ"
+    ],
+    "method": [
+      [
+        "سرور",
+        "ادا شدہ پلان کی حدود والا ایک عارضی VPS، فرانس کے ایک ہوسٹ پر جو اس وقت صارفین کو بھی خدمت دے رہا تھا۔ ہر ٹیسٹ کئی بار چلایا گیا۔"
+      ],
+      [
+        "حدود",
+        "یہ ایک دن کے نتائج ہیں۔ یہ ہوسٹ کے بوجھ کے ساتھ بدلتے ہیں اور ضمانت نہیں ہیں۔"
+      ],
+      [
+        "قیمتیں",
+        "* Hostinger: 24 ماہ کی پیشگی ادائیگی، پھر ماہانہ $11.99 (4 GB) یا $14.99 (8 GB)۔ ابتدائی قیمتیں مقام یا معاہدے کی مدت پر منحصر ہیں۔ Contabo سیٹ اپ فیس شامل کر سکتا ہے۔ Hetzner کی ٹریفک یورپ کے لیے ہے۔"
+      ]
+    ]
+  },
+  "hi": {
+    "metaTitle": "VPS बेंचमार्क और कीमतों की तुलना",
+    "metaDescription": "KmerHosting VPS की OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr और Amazon Lightsail से तुलना: आधिकारिक कीमतें, क्या शामिल है और हमारे सर्वर पर मापी गई गति।",
+    "title": "VPS बेंचमार्क",
+    "intro": "सात बड़े प्रदाताओं के साथ हमारे VPS: आधिकारिक कीमतें, क्या शामिल है और हमारे अपने सर्वर पर मापी गई गति।",
+    "checked": "जाँच की तारीख: {date}",
+    "plans": "VPS प्लान देखें",
+    "seeSpeeds": "गति देखें",
+    "summaryTitle": "संक्षेप में",
+    "priceTitle": "समान मेमोरी पर कीमतें",
+    "priceIntro": "हर प्रदाता की प्रकाशित मासिक कीमतें, कर से पहले। हमारा प्लान सबसे पहले है।",
+    "provider": "प्रदाता",
+    "storage": "स्टोरेज",
+    "traffic": "ट्रैफ़िक",
+    "price": "प्रति माह कीमत",
+    "unlimited": "असीमित",
+    "includedTitle": "क्या शामिल है",
+    "includedIntro": "हमारे VPS कंटेनर हैं जो हर होस्ट पर एक सार्वजनिक IPv4 साझा करते हैं। अन्य ऑफ़र अपने IPv4 वाली वर्चुअल मशीनें हैं।",
+    "availability": "प्रकाशित उपलब्धता",
+    "ipv4": "सार्वजनिक IPv4",
+    "server": "प्रकार",
+    "dedicated": "समर्पित",
+    "shared": "साझा",
+    "container": "कंटेनर (LXC)",
+    "machine": "वर्चुअल मशीन",
+    "measuredTitle": "हमारे VPS पर मापी गई गति",
+    "measuredIntro": "हमने केवल अपने सर्वर जाँचे, इसलिए इस तालिका में अन्य प्रदाताओं के आँकड़े नहीं हैं।",
+    "test": "परीक्षण",
+    "median": "माध्यिका",
+    "range": "न्यूनतम से अधिकतम",
+    "methodTitle": "हमने कैसे मापा",
+    "commandsTitle": "कमांड",
+    "commandsIntro": "तुलना के लिए यही कमांड किसी भी सर्वर पर चलाएँ।",
+    "sourcesTitle": "आधिकारिक स्रोत",
+    "sourcesIntro": "कोई जानकारी पुरानी है? support@kmerhosting.com पर लिखें। हम इन प्रदाताओं से संबद्ध नहीं हैं।",
+    "summary": [
+      [
+        "1 GB और 2 GB",
+        "इस सूची में KmerHosting की कीमत सबसे कम है।"
+      ],
+      [
+        "4 GB और 8 GB",
+        "OVHcloud थोड़ा सस्ता है, और 8 GB पर Contabo भी। दोनों में समर्पित IPv4 शामिल है।"
+      ]
+    ],
+    "tests": [
+      "प्रोसेसर",
+      "डिस्क, रैंडम रीड",
+      "डिस्क, रैंडम राइट",
+      "डिस्क, क्रमिक रीड",
+      "डिस्क, क्रमिक राइट",
+      "डाउनलोड",
+      "अपलोड"
+    ],
+    "method": [
+      [
+        "सर्वर",
+        "सशुल्क प्लान की सीमाओं वाला एक अस्थायी VPS, फ़्रांस के एक होस्ट पर जो उस समय ग्राहकों को भी सेवा दे रहा था। हर परीक्षण कई बार चलाया गया।"
+      ],
+      [
+        "सीमाएँ",
+        "ये एक दिन के परिणाम हैं। ये होस्ट के लोड के साथ बदलते हैं और कोई गारंटी नहीं हैं।"
+      ],
+      [
+        "कीमतें",
+        "* Hostinger: 24 महीने का अग्रिम भुगतान, फिर $11.99 (4 GB) या $14.99 (8 GB) प्रति माह। शुरुआती कीमतें स्थान या अनुबंध की अवधि पर निर्भर करती हैं। Contabo सेटअप शुल्क जोड़ सकता है। Hetzner का ट्रैफ़िक यूरोप के लिए है।"
+      ]
+    ]
+  },
+  "bn": {
+    "metaTitle": "VPS বেঞ্চমার্ক ও মূল্য তুলনা",
+    "metaDescription": "OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr ও Amazon Lightsail-এর পাশে KmerHosting VPS: অফিসিয়াল মূল্য, কী অন্তর্ভুক্ত এবং আমাদের সার্ভারে মাপা গতি।",
+    "title": "VPS বেঞ্চমার্ক",
+    "intro": "সাতটি বড় প্রদানকারীর পাশে আমাদের VPS: অফিসিয়াল মূল্য, কী অন্তর্ভুক্ত এবং আমাদের নিজস্ব সার্ভারে মাপা গতি।",
+    "checked": "যাচাইয়ের তারিখ: {date}",
+    "plans": "VPS প্ল্যান দেখুন",
+    "seeSpeeds": "গতি দেখুন",
+    "summaryTitle": "সংক্ষেপে",
+    "priceTitle": "একই মেমোরিতে মূল্য",
+    "priceIntro": "প্রতিটি প্রদানকারীর প্রকাশিত মাসিক মূল্য, কর ছাড়া। আমাদের প্ল্যান সবার আগে।",
+    "provider": "প্রদানকারী",
+    "storage": "স্টোরেজ",
+    "traffic": "ট্রাফিক",
+    "price": "মাসিক মূল্য",
+    "unlimited": "সীমাহীন",
+    "includedTitle": "কী অন্তর্ভুক্ত",
+    "includedIntro": "আমাদের VPS হলো কন্টেইনার, যেগুলো প্রতি হোস্টে একটি পাবলিক IPv4 ভাগ করে। অন্য অফারগুলো নিজস্ব IPv4-সহ ভার্চুয়াল মেশিন।",
+    "availability": "প্রকাশিত প্রাপ্যতা",
+    "ipv4": "পাবলিক IPv4",
+    "server": "ধরন",
+    "dedicated": "ডেডিকেটেড",
+    "shared": "শেয়ার্ড",
+    "container": "কন্টেইনার (LXC)",
+    "machine": "ভার্চুয়াল মেশিন",
+    "measuredTitle": "আমাদের VPS-এ মাপা গতি",
+    "measuredIntro": "আমরা শুধু নিজেদের সার্ভার পরীক্ষা করেছি, তাই এই টেবিলে অন্য প্রদানকারীর সংখ্যা নেই।",
+    "test": "পরীক্ষা",
+    "median": "মধ্যমা",
+    "range": "সর্বনিম্ন থেকে সর্বোচ্চ",
+    "methodTitle": "আমরা যেভাবে মেপেছি",
+    "commandsTitle": "কমান্ড",
+    "commandsIntro": "তুলনার জন্য একই কমান্ড যেকোনো সার্ভারে চালান।",
+    "sourcesTitle": "অফিসিয়াল উৎস",
+    "sourcesIntro": "কোনো তথ্য পুরোনো? support@kmerhosting.com-এ লিখুন। আমরা এই প্রদানকারীদের সঙ্গে সংশ্লিষ্ট নই।",
+    "summary": [
+      [
+        "1 GB ও 2 GB",
+        "এই তালিকায় KmerHosting-এর মূল্য সবচেয়ে কম।"
+      ],
+      [
+        "4 GB ও 8 GB",
+        "OVHcloud সামান্য সস্তা, 8 GB-তে Contabo-ও। দুটিতেই ডেডিকেটেড IPv4 অন্তর্ভুক্ত।"
+      ]
+    ],
+    "tests": [
+      "প্রসেসর",
+      "ডিস্ক, র‍্যান্ডম রিড",
+      "ডিস্ক, র‍্যান্ডম রাইট",
+      "ডিস্ক, ক্রমিক রিড",
+      "ডিস্ক, ক্রমিক রাইট",
+      "ডাউনলোড",
+      "আপলোড"
+    ],
+    "method": [
+      [
+        "সার্ভার",
+        "পেইড প্ল্যানের সীমাসহ একটি অস্থায়ী VPS, ফ্রান্সের একটি হোস্টে যা তখন গ্রাহকদেরও সেবা দিচ্ছিল। প্রতিটি পরীক্ষা কয়েকবার চালানো হয়েছে।"
+      ],
+      [
+        "সীমাবদ্ধতা",
+        "এগুলো এক দিনের ফলাফল। হোস্টের লোডের সঙ্গে বদলায় এবং কোনো নিশ্চয়তা নয়।"
+      ],
+      [
+        "মূল্য",
+        "* Hostinger: 24 মাসের অগ্রিম পরিশোধ, তারপর মাসে $11.99 (4 GB) বা $14.99 (8 GB)। শুরুর মূল্য অবস্থান বা চুক্তির মেয়াদের ওপর নির্ভর করে। Contabo সেটআপ ফি যোগ করতে পারে। Hetzner-এর ট্রাফিক ইউরোপের জন্য।"
+      ]
+    ]
+  },
+  "mr": {
+    "metaTitle": "VPS बेंचमार्क आणि किमतींची तुलना",
+    "metaDescription": "OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr आणि Amazon Lightsail यांच्या शेजारी KmerHosting VPS: अधिकृत किमती, काय समाविष्ट आहे आणि आमच्या सर्व्हरवर मोजलेला वेग.",
+    "title": "VPS बेंचमार्क",
+    "intro": "सात मोठ्या प्रदात्यांच्या शेजारी आमचे VPS: अधिकृत किमती, काय समाविष्ट आहे आणि आमच्या स्वतःच्या सर्व्हरवर मोजलेला वेग.",
+    "checked": "तपासणीची तारीख: {date}",
+    "plans": "VPS प्लॅन पाहा",
+    "seeSpeeds": "वेग पाहा",
+    "summaryTitle": "थोडक्यात",
+    "priceTitle": "समान मेमरीवरील किमती",
+    "priceIntro": "प्रत्येक प्रदात्याने प्रसिद्ध केलेल्या मासिक किमती, करापूर्वी. आमचा प्लॅन सर्वात आधी आहे.",
+    "provider": "प्रदाता",
+    "storage": "स्टोरेज",
+    "traffic": "ट्रॅफिक",
+    "price": "दरमहा किंमत",
+    "unlimited": "अमर्यादित",
+    "includedTitle": "काय समाविष्ट आहे",
+    "includedIntro": "आमचे VPS कंटेनर आहेत, जे प्रत्येक होस्टवर एक सार्वजनिक IPv4 शेअर करतात. इतर ऑफर स्वतःचा IPv4 असलेली व्हर्च्युअल मशीन आहेत.",
+    "availability": "प्रसिद्ध केलेली उपलब्धता",
+    "ipv4": "सार्वजनिक IPv4",
+    "server": "प्रकार",
+    "dedicated": "समर्पित",
+    "shared": "सामायिक",
+    "container": "कंटेनर (LXC)",
+    "machine": "व्हर्च्युअल मशीन",
+    "measuredTitle": "आमच्या VPS वर मोजलेला वेग",
+    "measuredIntro": "आम्ही फक्त आमचे सर्व्हर तपासले, त्यामुळे या तक्त्यात इतर प्रदात्यांचे आकडे नाहीत.",
+    "test": "चाचणी",
+    "median": "मध्यक",
+    "range": "सर्वात कमी ते सर्वात जास्त",
+    "methodTitle": "आम्ही कसे मोजले",
+    "commandsTitle": "कमांड",
+    "commandsIntro": "तुलनेसाठी हेच कमांड कोणत्याही सर्व्हरवर चालवा.",
+    "sourcesTitle": "अधिकृत स्रोत",
+    "sourcesIntro": "काही माहिती जुनी आहे? support@kmerhosting.com वर लिहा. आमचा या प्रदात्यांशी संबंध नाही.",
+    "summary": [
+      [
+        "1 GB आणि 2 GB",
+        "या यादीत KmerHosting ची किंमत सर्वात कमी आहे."
+      ],
+      [
+        "4 GB आणि 8 GB",
+        "OVHcloud थोडे स्वस्त आहे, 8 GB वर Contabo सुद्धा. दोन्हींमध्ये समर्पित IPv4 समाविष्ट आहे."
+      ]
+    ],
+    "tests": [
+      "प्रोसेसर",
+      "डिस्क, रँडम रीड",
+      "डिस्क, रँडम राइट",
+      "डिस्क, क्रमिक रीड",
+      "डिस्क, क्रमिक राइट",
+      "डाउनलोड",
+      "अपलोड"
+    ],
+    "method": [
+      [
+        "सर्व्हर",
+        "सशुल्क प्लॅनच्या मर्यादा असलेला तात्पुरता VPS, फ्रान्समधील एका होस्टवर जो तेव्हा ग्राहकांनाही सेवा देत होता. प्रत्येक चाचणी अनेक वेळा चालवली."
+      ],
+      [
+        "मर्यादा",
+        "हे एका दिवसाचे निकाल आहेत. ते होस्टच्या लोडनुसार बदलतात आणि हमी नाहीत."
+      ],
+      [
+        "किमती",
+        "* Hostinger: 24 महिन्यांचे आगाऊ पेमेंट, नंतर दरमहा $11.99 (4 GB) किंवा $14.99 (8 GB). सुरुवातीच्या किमती ठिकाण किंवा कराराच्या कालावधीवर अवलंबून असतात. Contabo सेटअप शुल्क जोडू शकते. Hetzner चे ट्रॅफिक युरोपसाठी आहे."
+      ]
+    ]
+  },
+  "gu": {
+    "metaTitle": "VPS બેન્ચમાર્ક અને કિંમતની સરખામણી",
+    "metaDescription": "OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr અને Amazon Lightsail ની સાથે KmerHosting VPS: સત્તાવાર કિંમતો, શું સામેલ છે અને અમારા સર્વર પર માપેલી ઝડપ.",
+    "title": "VPS બેન્ચમાર્ક",
+    "intro": "સાત મોટા પ્રદાતાઓની સાથે અમારા VPS: સત્તાવાર કિંમતો, શું સામેલ છે અને અમારા પોતાના સર્વર પર માપેલી ઝડપ.",
+    "checked": "ચકાસણીની તારીખ: {date}",
+    "plans": "VPS પ્લાન જુઓ",
+    "seeSpeeds": "ઝડપ જુઓ",
+    "summaryTitle": "ટૂંકમાં",
+    "priceTitle": "સમાન મેમરી પર કિંમતો",
+    "priceIntro": "દરેક પ્રદાતાએ પ્રકાશિત કરેલી માસિક કિંમતો, કર પહેલાં. અમારો પ્લાન સૌથી પહેલો છે.",
+    "provider": "પ્રદાતા",
+    "storage": "સ્ટોરેજ",
+    "traffic": "ટ્રાફિક",
+    "price": "દર મહિને કિંમત",
+    "unlimited": "અમર્યાદિત",
+    "includedTitle": "શું સામેલ છે",
+    "includedIntro": "અમારા VPS કન્ટેનર છે, જે દરેક હોસ્ટ પર એક જાહેર IPv4 વહેંચે છે. અન્ય ઑફર પોતાના IPv4 વાળા વર્ચ્યુઅલ મશીન છે.",
+    "availability": "પ્રકાશિત ઉપલબ્ધતા",
+    "ipv4": "જાહેર IPv4",
+    "server": "પ્રકાર",
+    "dedicated": "સમર્પિત",
+    "shared": "વહેંચાયેલ",
+    "container": "કન્ટેનર (LXC)",
+    "machine": "વર્ચ્યુઅલ મશીન",
+    "measuredTitle": "અમારા VPS પર માપેલી ઝડપ",
+    "measuredIntro": "અમે ફક્ત અમારા સર્વર ચકાસ્યા છે, તેથી આ કોષ્ટકમાં અન્ય પ્રદાતાઓના આંકડા નથી.",
+    "test": "પરીક્ષણ",
+    "median": "મધ્યસ્થ",
+    "range": "સૌથી ઓછું થી સૌથી વધુ",
+    "methodTitle": "અમે કેવી રીતે માપ્યું",
+    "commandsTitle": "કમાન્ડ",
+    "commandsIntro": "સરખામણી માટે આ જ કમાન્ડ કોઈ પણ સર્વર પર ચલાવો.",
+    "sourcesTitle": "સત્તાવાર સ્રોતો",
+    "sourcesIntro": "કોઈ માહિતી જૂની છે? support@kmerhosting.com પર લખો. અમે આ પ્રદાતાઓ સાથે જોડાયેલા નથી.",
+    "summary": [
+      [
+        "1 GB અને 2 GB",
+        "આ યાદીમાં KmerHosting ની કિંમત સૌથી ઓછી છે."
+      ],
+      [
+        "4 GB અને 8 GB",
+        "OVHcloud થોડું સસ્તું છે, અને 8 GB પર Contabo પણ. બંનેમાં સમર્પિત IPv4 સામેલ છે."
+      ]
+    ],
+    "tests": [
+      "પ્રોસેસર",
+      "ડિસ્ક, રેન્ડમ રીડ",
+      "ડિસ્ક, રેન્ડમ રાઇટ",
+      "ડિસ્ક, ક્રમિક રીડ",
+      "ડિસ્ક, ક્રમિક રાઇટ",
+      "ડાઉનલોડ",
+      "અપલોડ"
+    ],
+    "method": [
+      [
+        "સર્વર",
+        "પેઇડ પ્લાનની મર્યાદાવાળું કામચલાઉ VPS, ફ્રાન્સના એક હોસ્ટ પર જે ત્યારે ગ્રાહકોને પણ સેવા આપતું હતું. દરેક પરીક્ષણ ઘણી વાર ચલાવ્યું."
+      ],
+      [
+        "મર્યાદાઓ",
+        "આ એક દિવસના પરિણામો છે. તે હોસ્ટના લોડ પ્રમાણે બદલાય છે અને ગેરંટી નથી."
+      ],
+      [
+        "કિંમતો",
+        "* Hostinger: 24 મહિનાની અગાઉથી ચુકવણી, પછી દર મહિને $11.99 (4 GB) અથવા $14.99 (8 GB). શરૂઆતની કિંમતો સ્થાન અથવા કરારની મુદત પર આધાર રાખે છે. Contabo સેટઅપ ફી ઉમેરી શકે છે. Hetzner નો ટ્રાફિક યુરોપ માટે છે."
+      ]
+    ]
+  },
+  "pa": {
+    "metaTitle": "VPS ਬੈਂਚਮਾਰਕ ਅਤੇ ਕੀਮਤਾਂ ਦੀ ਤੁਲਨਾ",
+    "metaDescription": "OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr ਅਤੇ Amazon Lightsail ਦੇ ਨਾਲ KmerHosting VPS: ਅਧਿਕਾਰਤ ਕੀਮਤਾਂ, ਕੀ ਸ਼ਾਮਲ ਹੈ ਅਤੇ ਸਾਡੇ ਸਰਵਰਾਂ 'ਤੇ ਮਾਪੀ ਗਤੀ।",
+    "title": "VPS ਬੈਂਚਮਾਰਕ",
+    "intro": "ਸੱਤ ਵੱਡੇ ਪ੍ਰਦਾਤਿਆਂ ਦੇ ਨਾਲ ਸਾਡੇ VPS: ਅਧਿਕਾਰਤ ਕੀਮਤਾਂ, ਕੀ ਸ਼ਾਮਲ ਹੈ ਅਤੇ ਸਾਡੇ ਆਪਣੇ ਸਰਵਰਾਂ 'ਤੇ ਮਾਪੀ ਗਤੀ।",
+    "checked": "ਜਾਂਚ ਦੀ ਤਾਰੀਖ: {date}",
+    "plans": "VPS ਪਲਾਨ ਵੇਖੋ",
+    "seeSpeeds": "ਗਤੀ ਵੇਖੋ",
+    "summaryTitle": "ਸੰਖੇਪ ਵਿੱਚ",
+    "priceTitle": "ਇੱਕੋ ਮੈਮੋਰੀ 'ਤੇ ਕੀਮਤਾਂ",
+    "priceIntro": "ਹਰ ਪ੍ਰਦਾਤਾ ਵੱਲੋਂ ਪ੍ਰਕਾਸ਼ਿਤ ਮਹੀਨਾਵਾਰ ਕੀਮਤਾਂ, ਟੈਕਸ ਤੋਂ ਪਹਿਲਾਂ। ਸਾਡਾ ਪਲਾਨ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਹੈ।",
+    "provider": "ਪ੍ਰਦਾਤਾ",
+    "storage": "ਸਟੋਰੇਜ",
+    "traffic": "ਟ੍ਰੈਫਿਕ",
+    "price": "ਪ੍ਰਤੀ ਮਹੀਨਾ ਕੀਮਤ",
+    "unlimited": "ਅਸੀਮਤ",
+    "includedTitle": "ਕੀ ਸ਼ਾਮਲ ਹੈ",
+    "includedIntro": "ਸਾਡੇ VPS ਕੰਟੇਨਰ ਹਨ ਜੋ ਹਰ ਹੋਸਟ 'ਤੇ ਇੱਕ ਜਨਤਕ IPv4 ਸਾਂਝਾ ਕਰਦੇ ਹਨ। ਹੋਰ ਪੇਸ਼ਕਸ਼ਾਂ ਆਪਣੇ IPv4 ਵਾਲੀਆਂ ਵਰਚੁਅਲ ਮਸ਼ੀਨਾਂ ਹਨ।",
+    "availability": "ਪ੍ਰਕਾਸ਼ਿਤ ਉਪਲਬਧਤਾ",
+    "ipv4": "ਜਨਤਕ IPv4",
+    "server": "ਕਿਸਮ",
+    "dedicated": "ਸਮਰਪਿਤ",
+    "shared": "ਸਾਂਝਾ",
+    "container": "ਕੰਟੇਨਰ (LXC)",
+    "machine": "ਵਰਚੁਅਲ ਮਸ਼ੀਨ",
+    "measuredTitle": "ਸਾਡੇ VPS 'ਤੇ ਮਾਪੀ ਗਤੀ",
+    "measuredIntro": "ਅਸੀਂ ਸਿਰਫ਼ ਆਪਣੇ ਸਰਵਰ ਪਰਖੇ, ਇਸ ਲਈ ਇਸ ਸਾਰਣੀ ਵਿੱਚ ਹੋਰ ਪ੍ਰਦਾਤਿਆਂ ਦੇ ਅੰਕੜੇ ਨਹੀਂ ਹਨ।",
+    "test": "ਟੈਸਟ",
+    "median": "ਮੱਧਮਾਨ",
+    "range": "ਸਭ ਤੋਂ ਘੱਟ ਤੋਂ ਸਭ ਤੋਂ ਵੱਧ",
+    "methodTitle": "ਅਸੀਂ ਕਿਵੇਂ ਮਾਪਿਆ",
+    "commandsTitle": "ਕਮਾਂਡਾਂ",
+    "commandsIntro": "ਤੁਲਨਾ ਲਈ ਇਹੀ ਕਮਾਂਡਾਂ ਕਿਸੇ ਵੀ ਸਰਵਰ 'ਤੇ ਚਲਾਓ।",
+    "sourcesTitle": "ਅਧਿਕਾਰਤ ਸਰੋਤ",
+    "sourcesIntro": "ਕੋਈ ਜਾਣਕਾਰੀ ਪੁਰਾਣੀ ਹੈ? support@kmerhosting.com 'ਤੇ ਲਿਖੋ। ਸਾਡਾ ਇਨ੍ਹਾਂ ਪ੍ਰਦਾਤਿਆਂ ਨਾਲ ਕੋਈ ਸੰਬੰਧ ਨਹੀਂ ਹੈ।",
+    "summary": [
+      [
+        "1 GB ਅਤੇ 2 GB",
+        "ਇਸ ਸੂਚੀ ਵਿੱਚ KmerHosting ਦੀ ਕੀਮਤ ਸਭ ਤੋਂ ਘੱਟ ਹੈ।"
+      ],
+      [
+        "4 GB ਅਤੇ 8 GB",
+        "OVHcloud ਥੋੜ੍ਹਾ ਸਸਤਾ ਹੈ, ਅਤੇ 8 GB 'ਤੇ Contabo ਵੀ। ਦੋਵਾਂ ਵਿੱਚ ਸਮਰਪਿਤ IPv4 ਸ਼ਾਮਲ ਹੈ।"
+      ]
+    ],
+    "tests": [
+      "ਪ੍ਰੋਸੈਸਰ",
+      "ਡਿਸਕ, ਰੈਂਡਮ ਰੀਡ",
+      "ਡਿਸਕ, ਰੈਂਡਮ ਰਾਈਟ",
+      "ਡਿਸਕ, ਕ੍ਰਮਵਾਰ ਰੀਡ",
+      "ਡਿਸਕ, ਕ੍ਰਮਵਾਰ ਰਾਈਟ",
+      "ਡਾਊਨਲੋਡ",
+      "ਅੱਪਲੋਡ"
+    ],
+    "method": [
+      [
+        "ਸਰਵਰ",
+        "ਭੁਗਤਾਨ ਵਾਲੇ ਪਲਾਨ ਦੀਆਂ ਸੀਮਾਵਾਂ ਵਾਲਾ ਇੱਕ ਅਸਥਾਈ VPS, ਫਰਾਂਸ ਦੇ ਇੱਕ ਹੋਸਟ 'ਤੇ ਜੋ ਉਸ ਵੇਲੇ ਗਾਹਕਾਂ ਨੂੰ ਵੀ ਸੇਵਾ ਦੇ ਰਿਹਾ ਸੀ। ਹਰ ਟੈਸਟ ਕਈ ਵਾਰ ਚਲਾਇਆ ਗਿਆ।"
+      ],
+      [
+        "ਸੀਮਾਵਾਂ",
+        "ਇਹ ਇੱਕ ਦਿਨ ਦੇ ਨਤੀਜੇ ਹਨ। ਇਹ ਹੋਸਟ ਦੇ ਲੋਡ ਨਾਲ ਬਦਲਦੇ ਹਨ ਅਤੇ ਕੋਈ ਗਾਰੰਟੀ ਨਹੀਂ ਹਨ।"
+      ],
+      [
+        "ਕੀਮਤਾਂ",
+        "* Hostinger: 24 ਮਹੀਨਿਆਂ ਦਾ ਅਗਾਊਂ ਭੁਗਤਾਨ, ਫਿਰ $11.99 (4 GB) ਜਾਂ $14.99 (8 GB) ਪ੍ਰਤੀ ਮਹੀਨਾ। ਸ਼ੁਰੂਆਤੀ ਕੀਮਤਾਂ ਸਥਾਨ ਜਾਂ ਇਕਰਾਰਨਾਮੇ ਦੀ ਮਿਆਦ 'ਤੇ ਨਿਰਭਰ ਹਨ। Contabo ਸੈੱਟਅੱਪ ਫੀਸ ਜੋੜ ਸਕਦਾ ਹੈ। Hetzner ਦਾ ਟ੍ਰੈਫਿਕ ਯੂਰਪ ਲਈ ਹੈ।"
+      ]
+    ]
+  },
+  "ta": {
+    "metaTitle": "VPS செயல்திறன் சோதனை மற்றும் விலை ஒப்பீடு",
+    "metaDescription": "OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr மற்றும் Amazon Lightsail உடன் KmerHosting VPS: அதிகாரப்பூர்வ விலைகள், உள்ளடங்குபவை, எங்கள் சர்வர்களில் அளந்த வேகம்.",
+    "title": "VPS செயல்திறன் சோதனை",
+    "intro": "ஏழு பெரிய வழங்குநர்களுடன் எங்கள் VPS: அதிகாரப்பூர்வ விலைகள், உள்ளடங்குபவை, எங்கள் சொந்த சர்வர்களில் அளந்த வேகம்.",
+    "checked": "சரிபார்த்த தேதி: {date}",
+    "plans": "VPS திட்டங்களைக் காண்க",
+    "seeSpeeds": "வேகங்களைக் காண்க",
+    "summaryTitle": "சுருக்கமாக",
+    "priceTitle": "ஒரே நினைவகத்தில் விலைகள்",
+    "priceIntro": "ஒவ்வொரு வழங்குநரும் வெளியிட்ட மாத விலைகள், வரிக்கு முன். எங்கள் திட்டம் முதலில் உள்ளது.",
+    "provider": "வழங்குநர்",
+    "storage": "சேமிப்பகம்",
+    "traffic": "டிராஃபிக்",
+    "price": "மாத விலை",
+    "unlimited": "வரம்பற்றது",
+    "includedTitle": "உள்ளடங்குபவை",
+    "includedIntro": "எங்கள் VPS கண்டெய்னர்கள்; ஒவ்வொரு ஹோஸ்டிலும் ஒரு பொது IPv4-ஐப் பகிர்கின்றன. மற்றவை சொந்த IPv4 கொண்ட மெய்நிகர் இயந்திரங்கள்.",
+    "availability": "வெளியிட்ட கிடைக்கும் நிலை",
+    "ipv4": "பொது IPv4",
+    "server": "வகை",
+    "dedicated": "தனி",
+    "shared": "பகிர்ந்தது",
+    "container": "கண்டெய்னர் (LXC)",
+    "machine": "மெய்நிகர் இயந்திரம்",
+    "measuredTitle": "எங்கள் VPS-இல் அளந்த வேகம்",
+    "measuredIntro": "நாங்கள் எங்கள் சர்வர்களை மட்டுமே சோதித்தோம்; எனவே இந்த அட்டவணையில் மற்ற வழங்குநர்களின் எண்கள் இல்லை.",
+    "test": "சோதனை",
+    "median": "இடைநிலை",
+    "range": "குறைந்தது முதல் அதிகபட்சம் வரை",
+    "methodTitle": "நாங்கள் அளந்த முறை",
+    "commandsTitle": "கட்டளைகள்",
+    "commandsIntro": "ஒப்பிட, இதே கட்டளைகளை எந்த சர்வரிலும் இயக்கவும்.",
+    "sourcesTitle": "அதிகாரப்பூர்வ மூலங்கள்",
+    "sourcesIntro": "ஏதேனும் பழைய தகவல் உள்ளதா? support@kmerhosting.com க்கு எழுதவும். இந்த வழங்குநர்களுடன் எங்களுக்குத் தொடர்பு இல்லை.",
+    "summary": [
+      [
+        "1 GB மற்றும் 2 GB",
+        "இந்தப் பட்டியலில் KmerHosting விலை மிகக் குறைவு."
+      ],
+      [
+        "4 GB மற்றும் 8 GB",
+        "OVHcloud சற்று மலிவு, 8 GB-இல் Contabo-வும் மலிவு. இரண்டிலும் தனி IPv4 அடங்கும்."
+      ]
+    ],
+    "tests": [
+      "செயலி",
+      "வட்டு, சீரற்ற வாசிப்பு",
+      "வட்டு, சீரற்ற எழுத்து",
+      "வட்டு, தொடர் வாசிப்பு",
+      "வட்டு, தொடர் எழுத்து",
+      "பதிவிறக்கம்",
+      "பதிவேற்றம்"
+    ],
+    "method": [
+      [
+        "சர்வர்",
+        "கட்டணத் திட்டத்தின் வரம்புகளுடன் ஒரு தற்காலிக VPS, அப்போது வாடிக்கையாளர்களுக்கும் சேவை செய்த பிரான்ஸ் ஹோஸ்டில். ஒவ்வொரு சோதனையும் பலமுறை இயக்கப்பட்டது."
+      ],
+      [
+        "வரம்புகள்",
+        "இவை ஒரு நாளின் முடிவுகள். ஹோஸ்டின் சுமைக்கு ஏற்ப மாறும்; இவை உத்தரவாதம் அல்ல."
+      ],
+      [
+        "விலைகள்",
+        "* Hostinger: 24 மாதங்கள் முன்பணம், பின்னர் மாதம் $11.99 (4 GB) அல்லது $14.99 (8 GB). தொடக்க விலைகள் இடம் அல்லது ஒப்பந்தக் காலத்தைப் பொறுத்தவை. Contabo அமைவுக் கட்டணம் சேர்க்கலாம். Hetzner டிராஃபிக் ஐரோப்பாவுக்கானது."
+      ]
+    ]
+  },
+  "te": {
+    "metaTitle": "VPS బెంచ్‌మార్క్ మరియు ధరల పోలిక",
+    "metaDescription": "OVHcloud, Hostinger, Contabo, Hetzner, DigitalOcean, Vultr మరియు Amazon Lightsail పక్కన KmerHosting VPS: అధికారిక ధరలు, ఏమి చేర్చబడింది, మా సర్వర్లలో కొలిచిన వేగం.",
+    "title": "VPS బెంచ్‌మార్క్",
+    "intro": "ఏడు పెద్ద ప్రొవైడర్ల పక్కన మా VPS: అధికారిక ధరలు, ఏమి చేర్చబడింది, మా సొంత సర్వర్లలో కొలిచిన వేగం.",
+    "checked": "తనిఖీ తేదీ: {date}",
+    "plans": "VPS ప్లాన్‌లు చూడండి",
+    "seeSpeeds": "వేగాలు చూడండి",
+    "summaryTitle": "క్లుప్తంగా",
+    "priceTitle": "ఒకే మెమరీ వద్ద ధరలు",
+    "priceIntro": "ప్రతి ప్రొవైడర్ ప్రచురించిన నెలవారీ ధరలు, పన్ను లేకుండా. మా ప్లాన్ మొదట ఉంటుంది.",
+    "provider": "ప్రొవైడర్",
+    "storage": "స్టోరేజ్",
+    "traffic": "ట్రాఫిక్",
+    "price": "నెలకు ధర",
+    "unlimited": "అపరిమితం",
+    "includedTitle": "ఏమి చేర్చబడింది",
+    "includedIntro": "మా VPS కంటైనర్లు; ప్రతి హోస్ట్‌లో ఒక పబ్లిక్ IPv4ను పంచుకుంటాయి. ఇతర ఆఫర్లు సొంత IPv4 ఉన్న వర్చువల్ మెషీన్లు.",
+    "availability": "ప్రచురించిన లభ్యత",
+    "ipv4": "పబ్లిక్ IPv4",
+    "server": "రకం",
+    "dedicated": "ప్రత్యేకం",
+    "shared": "భాగస్వామ్యం",
+    "container": "కంటైనర్ (LXC)",
+    "machine": "వర్చువల్ మెషీన్",
+    "measuredTitle": "మా VPSలో కొలిచిన వేగం",
+    "measuredIntro": "మేము మా సర్వర్లను మాత్రమే పరీక్షించాం, కాబట్టి ఈ పట్టికలో ఇతర ప్రొవైడర్ల సంఖ్యలు లేవు.",
+    "test": "పరీక్ష",
+    "median": "మధ్యగతం",
+    "range": "కనిష్ఠం నుండి గరిష్ఠం",
+    "methodTitle": "మేము ఎలా కొలిచాం",
+    "commandsTitle": "కమాండ్‌లు",
+    "commandsIntro": "పోల్చడానికి ఇవే కమాండ్‌లను ఏ సర్వర్‌లోనైనా నడపండి.",
+    "sourcesTitle": "అధికారిక మూలాలు",
+    "sourcesIntro": "ఏదైనా సమాచారం పాతదా? support@kmerhosting.com కు రాయండి. ఈ ప్రొవైడర్లతో మాకు సంబంధం లేదు.",
+    "summary": [
+      [
+        "1 GB మరియు 2 GB",
+        "ఈ జాబితాలో KmerHosting ధర అతి తక్కువ."
+      ],
+      [
+        "4 GB మరియు 8 GB",
+        "OVHcloud కొంచెం తక్కువ ధర, 8 GB వద్ద Contabo కూడా. రెండింటిలో ప్రత్యేక IPv4 ఉంటుంది."
+      ]
+    ],
+    "tests": [
+      "ప్రాసెసర్",
+      "డిస్క్, రాండమ్ రీడ్",
+      "డిస్క్, రాండమ్ రైట్",
+      "డిస్క్, వరుస రీడ్",
+      "డిస్క్, వరుస రైట్",
+      "డౌన్‌లోడ్",
+      "అప్‌లోడ్"
+    ],
+    "method": [
+      [
+        "సర్వర్",
+        "చెల్లింపు ప్లాన్ పరిమితులతో ఒక తాత్కాలిక VPS, అప్పుడు కస్టమర్లకు కూడా సేవ చేస్తున్న ఫ్రాన్స్‌లోని హోస్ట్‌పై. ప్రతి పరీక్షను చాలాసార్లు నడిపాం."
+      ],
+      [
+        "పరిమితులు",
+        "ఇవి ఒక రోజు ఫలితాలు. హోస్ట్ లోడ్‌ను బట్టి మారతాయి, హామీ కాదు."
+      ],
+      [
+        "ధరలు",
+        "* Hostinger: 24 నెలల ముందస్తు చెల్లింపు, తర్వాత నెలకు $11.99 (4 GB) లేదా $14.99 (8 GB). ప్రారంభ ధరలు ప్రదేశం లేదా ఒప్పంద కాలంపై ఆధారపడతాయి. Contabo సెటప్ రుసుము జోడించవచ్చు. Hetzner ట్రాఫిక్ యూరప్‌కు వర్తిస్తుంది."
+      ]
+    ]
+  }
+}

@@ -70,7 +70,7 @@ const HEALTH: &str = r#"{"status":"ok","service":"kmerhosting-website","monitor_
 const API_V1: &str = r#"{"status":"ok","service":"kmerhosting-public-api-v1","message":"The public catalog API is available.","catalog_url":"/api/v1/catalog/offers"}"#;
 
 /// app/robots.ts
-const ROBOTS: &str = "# Search engines and AI assistants are welcome on every public page.\nUser-Agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\nDisallow: /*/maintenance\n\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\n";
+const ROBOTS: &str = "# Search engines and AI assistants are welcome on every public page.\nUser-Agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\nDisallow: /*/maintenance\n\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\nSitemap: https://kmerhosting.com/blog/sitemap.xml\n";
 
 /// Public proof of ownership for IndexNow (deploy/indexnow.py), served at `/<key>.txt`.
 const INDEXNOW_KEY: &str = "6852945ef6ce8786b8b47d3bfcc71900";
@@ -654,6 +654,13 @@ fn configured_redirect(path: &str) -> Option<(StatusCode, String)> {
         }
         if lower.starts_with("/docs/") {
             return Some((permanent, format!("/docs{}", &rest[5..])));
+        }
+        // The blog is only in English.
+        if lower == "/blog" {
+            return Some((permanent, "/blog".into()));
+        }
+        if lower.starts_with("/blog/") {
+            return Some((permanent, format!("/blog{}", &rest[5..])));
         }
         if lower == "/roadmap" || lower == "/products" || lower.starts_with("/products/") {
             return Some((permanent, format!("/{code}/services")));

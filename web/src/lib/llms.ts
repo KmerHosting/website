@@ -178,10 +178,11 @@ ${holidayOffer()}- Free VPS is available on request: one per account, no payment
 
 - [About KmerHosting](${site}/about)
 - [Compare hosting options](${site}/compare)
+- [VPS benchmark](${site}/benchmarks): official prices of seven large providers at the same memory, and speeds measured on KmerHosting VPS
 - [Changelog](${site}/changelog)
 - [Partner Program](${site}/partners), [Affiliate program](${site}/affiliates) and [Referral program](${site}/referral) (details below)
 - [Careers](${site}/careers)
-- [Blog](https://blog.kmerhosting.com/)
+- [Blog](${site}/blog)
 - [Community forum](https://forum.kmerhosting.com/)
 
 ## Partner Program (reseller)

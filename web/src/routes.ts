@@ -8,6 +8,7 @@ import * as affiliatesApplyPage from '@/pages/affiliates_apply'
 import * as aiUsagePage from '@/pages/ai-usage'
 import * as careersPage from '@/pages/careers'
 import * as changelogPage from '@/pages/changelog'
+import * as benchmarksPage from '@/pages/benchmarks'
 import * as comparePage from '@/pages/compare'
 import * as cookiesPage from '@/pages/cookies'
 import * as domainRegistrationPage from '@/pages/domain-registration'
@@ -49,6 +50,7 @@ const staticPages: Record<string, PageModule> = {
   '/ai-usage': aiUsagePage,
   '/careers': careersPage,
   '/changelog': changelogPage,
+  '/benchmarks': benchmarksPage,
   '/compare': comparePage,
   '/cookies': cookiesPage,
   '/domain-registration': domainRegistrationPage,

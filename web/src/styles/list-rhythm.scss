@@ -53,6 +53,44 @@ section[aria-labelledby='about-support-title'] .section .cds--structured-list-ro
 }
 
 // Cells with only a number or a plan name read as left-to-right: keep them under their header.
+[dir='rtl'] .commitment-table .cds--structured-list-th,
 [dir='rtl'] .commitment-table .cds--structured-list-td {
   text-align: right;
+}
+
+// Benchmarks: wide tables scroll inside their panel on a phone, our rows have a light tint.
+.benchmark-table {
+  margin-block-start: spacing.$spacing-06;
+  overflow-x: auto;
+
+  .cds--structured-list {
+    margin-block-end: 0;
+    min-inline-size: 34rem;
+  }
+
+  .benchmark-table__group .cds--structured-list-td {
+    padding-block-start: spacing.$spacing-06;
+  }
+
+  .benchmark-table__ours .cds--structured-list-td {
+    background: color-mix(in srgb, #1a73e8 12%, transparent);
+  }
+}
+
+.benchmark-commands {
+  margin-block-start: spacing.$spacing-06;
+  padding: spacing.$spacing-05;
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  background: var(--cds-layer);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+
+.benchmark-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: spacing.$spacing-04 spacing.$spacing-06;
+  margin-block-start: spacing.$spacing-06;
 }
