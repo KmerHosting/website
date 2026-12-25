@@ -2,7 +2,7 @@
 // account state and the side menu of small screens. Same markup and behaviour as
 // components/site-header.tsx of the Next.js site.
 import { buttonClass, uid } from '@/carbon'
-import { Application, Asleep, Checkmark, Close, Currency, DataBase, Document, Email, Light, Menu, Partnership, ServerProxy, Terminal, Wikis } from '@/carbon/icons'
+import { Application, Asleep, Checkmark, Close, Currency, DataBase, Document, Email, Light, Menu, Partnership, VirtualMachine, Terminal, Wikis } from '@/carbon/icons'
 import { isRtl, LOCALES, localeCookie, type CommonMessages, type KmerLocale } from '@/lib/locales'
 import { createSignal, For, onCleanup, onMount, Show } from 'solid-js'
 import { Portal } from 'solid-js/web'
@@ -16,7 +16,7 @@ export type HeaderCopy = SiteShellCopy & Pick<CommonMessages, 'language' | 'crea
 
 // The same links, in the same order, on desktop and in the small screen menu.
 const navLinks = [
-  { href: '/vps-hosting', label: 'navVps', icon: ServerProxy },
+  { href: '/vps-hosting', label: 'navVps', icon: VirtualMachine },
   { href: '/services/bare-metal-server', label: 'navDedicated', icon: Terminal },
   { href: '/shared-hosting', label: 'navShared', icon: Application },
   { href: '/reseller-hosting', label: 'navReseller', icon: Partnership },

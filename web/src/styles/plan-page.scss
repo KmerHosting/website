@@ -1,0 +1,179 @@
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+
+// Service pages: the panel demo sits straight on the page.
+
+.panel-try__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$spacing-05;
+}
+
+.panel-try__logo { flex: none; inline-size: 2.5rem; block-size: 2.5rem; object-fit: contain; }
+
+.page-main .panel-try__text {
+  flex: 0 1 auto;
+  min-inline-size: 0;
+  max-inline-size: 42rem;
+  margin-inline-end: spacing.$spacing-06;
+
+  .section__title { margin: 0; }
+  p { margin-block-start: spacing.$spacing-02; color: var(--cds-text-secondary); font-size: 0.875rem; line-height: 1.45; }
+}
+
+.page-main .panel-try__logins {
+  display: flex;
+  flex-wrap: wrap;
+  gap: spacing.$spacing-05 spacing.$spacing-08;
+  margin: spacing.$spacing-06 0 0;
+
+  dt { color: var(--cds-text-secondary); font-size: 0.75rem; }
+  dd { display: flex; align-items: center; gap: spacing.$spacing-02; margin: 0; }
+  code { color: var(--cds-text-primary); font-family: var(--font-mono), ui-monospace, monospace; font-size: 0.875rem; }
+  .cds--copy-btn { background: transparent; }
+  .cds--copy-btn:hover { background: var(--cds-layer-hover-01); }
+}
+
+.page-main .panel-try__note { margin-block-start: spacing.$spacing-03; color: var(--cds-text-helper); font-size: 0.75rem; }
+
+@include breakpoint.breakpoint-down('md') {
+  .panel-try__head { align-items: flex-start; }
+  .page-main .panel-try__text { flex: 1 1 0; margin-inline-end: 0; }
+  .panel-try__head > .cds--btn { flex: 1 0 100%; max-inline-size: none; }
+}
+
+.page-main .catalog-features__group--icon .catalog-features__group-title {
+  margin-block-start: spacing.$spacing-03;
+  padding: 0;
+  border: 0;
+}
+
+// kmerhosting.com/help: five shortcuts under the title, then the topics.
+.page-main .help-center__shortcuts {
+  padding-block: spacing.$spacing-03 spacing.$spacing-05;
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: spacing.$spacing-03;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li:last-child { grid-column: 1 / -1; }
+
+    @include breakpoint.breakpoint('md') { li:last-child { grid-column: auto; } grid-template-columns: repeat(5, minmax(0, 1fr)); gap: spacing.$spacing-05; }
+  }
+
+  .help-center__shortcut {
+    display: flex;
+    align-items: center;
+    gap: spacing.$spacing-04;
+    block-size: 100%;
+    min-block-size: 3rem;
+    max-inline-size: none;
+    padding: spacing.$spacing-04 spacing.$spacing-05;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.35;
+
+    span { min-inline-size: 0; overflow-wrap: anywhere; }
+    > .cds--tile--icon { display: none; }
+  }
+}
+
+.page-main .help-center__choices {
+  padding-block: spacing.$spacing-06 spacing.$spacing-09;
+
+  .support-grid { margin-block-start: spacing.$spacing-05; }
+}
+
+// kmerhosting.com/compare: two products side by side, thin lines between the rows, no panel.
+.page-main.compare-page .section { padding-block: spacing.$spacing-07; }
+
+.page-main .compare-table.cds--structured-list {
+  display: block;
+  margin: spacing.$spacing-06 0 0;
+  background: transparent;
+
+  :is(.cds--structured-list-thead, .cds--structured-list-tbody) { display: block; }
+
+  .cds--structured-list-row {
+    display: grid;
+    grid-template-columns: minmax(0, 24fr) repeat(2, minmax(0, 38fr));
+    column-gap: spacing.$spacing-05;
+    padding-block: spacing.$spacing-05;
+    border: 0;
+    border-block-end: 1px solid var(--cds-border-subtle-01);
+    background: transparent;
+  }
+  .cds--structured-list-tbody > .cds--structured-list-row:last-child { border-block-end: 0; }
+
+  :is(.cds--structured-list-th, .cds--structured-list-td) {
+    display: block;
+    block-size: auto;
+    max-inline-size: none;
+    padding: 0;
+    color: var(--cds-text-primary);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    text-align: start;
+    white-space: normal;
+  }
+
+  .compare-table__feature { display: flex; gap: spacing.$spacing-04; color: var(--cds-text-secondary); }
+  .cds--link { display: flex; inline-size: fit-content; font-size: 0.875rem; }
+  .cds--tag { margin-block: spacing.$spacing-02 spacing.$spacing-03; }
+}
+
+// The cells find their own direction; in a right-to-left page every column starts on the right.
+[dir='rtl'] .compare-table :is(.cds--structured-list-th, .cds--structured-list-td) { direction: rtl; }
+
+.page-main .compare-table__name {
+  display: flex;
+  align-items: center;
+  gap: spacing.$spacing-03;
+  font-size: 1rem;
+  font-weight: 600;
+
+  img { flex: none; object-fit: contain; }
+}
+
+.page-main .compare-table__price {
+  display: block;
+  margin-block-start: spacing.$spacing-03;
+  color: var(--cds-text-secondary);
+  font-size: 0.8125rem;
+
+  strong { color: var(--cds-text-primary); font-size: 1.5rem; font-weight: 600; }
+}
+
+.page-main .compare-note__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$spacing-03 spacing.$spacing-05;
+
+  > div { flex: 0 1 auto; min-inline-size: 0; max-inline-size: 48rem; }
+  h2 { margin: 0; font-size: 1rem; font-weight: 600; }
+  p { margin-block-start: spacing.$spacing-02; color: var(--cds-text-secondary); font-size: 0.875rem; }
+}
+
+// Phones: each question on its own line, the two answers under it.
+@include breakpoint.breakpoint-down('md') {
+  .page-main .compare-table.cds--structured-list {
+    .cds--structured-list-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .compare-table__corner { display: none; }
+    .compare-table__feature { grid-column: 1 / -1; margin-block-end: spacing.$spacing-03; }
+  }
+
+  .page-main .compare-note__row {
+    align-items: flex-start;
+
+    > div { flex: 1 1 0; }
+    > .cds--link { margin-inline-start: spacing.$spacing-08; }
+  }
+}

@@ -4,18 +4,22 @@ import type { Metadata } from '@/seo/metadata'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { helpCopy } from '@/lib/help-i18n'
 import helpTopics from '@/lib/i18n/help-topics.json'
-import { BrevoChatButton } from '@/components/brevo-chat'
-import { Button, ClickableTile, Column, Grid, Layer } from '@/carbon'
+import { ClickableTile, Column, Grid } from '@/carbon'
 import {
-  ChevronRight,
+  Application,
+  Chat,
+  CheckmarkFilled,
   Code,
   Currency,
   DataCenter,
+  Document,
   Email,
+  Headset,
   Wikis,
   Launch,
-  ServerProxy,
+  VirtualMachine,
   Tools,
+  UserFollow,
 } from '@/carbon/icons'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
@@ -39,7 +43,7 @@ const helpChoices = [
     title: 'Start with KmerHosting',
     description: 'Create an account, add credit, choose a live service and understand which customer portal to use.',
     href: '/docs/quickstart',
-    icon: Launch,
+    icon: UserFollow,
   },
   {
     title: 'Account and billing',
@@ -69,7 +73,7 @@ const helpChoices = [
     title: 'LXC and KVM',
     description: 'Operate an instance safely, understand snapshots, networking, terminal access and product differences.',
     href: '/docs/services/lxc-vps',
-    icon: ServerProxy,
+    icon: VirtualMachine,
   },
   {
     title: 'Developer tools',
@@ -90,17 +94,18 @@ export default function HelpPage() {
   const copy = siteShellCopy(locale)
   const help = helpCopy(locale)
   const topics = (helpTopics as Record<string, string[]>)[locale]
-  const directLinks = [
-    { label: copy.dash, href: 'https://dash.kmerhosting.com' },
-    { label: copy.documentation, href: '/docs' },
-    { label: copy.systemStatus, href: 'https://status.kmerhosting.com' },
-  ] as const
+  const shortcuts = [
+    { label: copy.dash, href: 'https://dash.kmerhosting.com', icon: Application },
+    { label: copy.documentation, href: '/docs', icon: Document },
+    { label: copy.systemStatus, href: 'https://status.kmerhosting.com', icon: CheckmarkFilled },
+    { label: copy.liveChat, href: '/support', icon: Chat, chat: true },
+    { label: copy.support, href: '/support', icon: Headset },
+  ]
   return (
-    <main id="main-content" class="page-main">
+    <main id="main-content" class="page-main help-page">
       <section class="page-hero help-center__intro" aria-labelledby="help-center-title">
         <Grid>
           <Column sm={4} md={7} lg={11}>
-            
             <h1 id="help-center-title">{help.question}</h1>
             <p>{help.intro}</p>
             <div class="hero__actions">
@@ -110,37 +115,41 @@ export default function HelpPage() {
         </Grid>
       </section>
 
-      <section class="help-center__choices" aria-label={help.topics}>
-        <Grid narrow aria-label={help.topics}>
-          <For each={helpChoices}>{({ title, description, href, icon: Icon }, index) => (
-            <Column sm={4} md={4} lg={4}>
-              <ClickableTile href={href} class="help-center__tile">
-                <Icon size={28} aria-hidden="true" />
-                <div>
-                  <h2>{topics?.[index() * 2] ?? title}</h2>
-                  <p>{topics?.[index() * 2 + 1] ?? description}</p>
-                </div>
-                <ChevronRight size={18} aria-hidden="true" />
-              </ClickableTile>
-            </Column>
-          )}</For>
-        </Grid>
-      </section>
-
-      <section class="section products-section" aria-labelledby="help-direct-title">
+      <nav class="help-center__shortcuts" aria-label={help.resources}>
         <Grid>
-          <Column sm={4} md={4} lg={5}>
-            <h2 id="help-direct-title" class="section__title">{copy.viewAllServices}</h2>
-            <p class="section__subtitle">{help.resourcesIntro}</p>
-          </Column>
-          <Column sm={4} md={4} lg={{ span: 10, offset: 1 }}>
-            <Layer class="help-center__direct-links">
-              <For each={directLinks}>{({ label, href }) => (
-                <Button href={href} kind="tertiary">{label}</Button>
+          <Column sm={4} md={8} lg={16}>
+            <ul role="list">
+              <For each={shortcuts}>{(shortcut) => (
+                <li>
+                  <ClickableTile href={shortcut.href} class="help-center__shortcut" data-kh-livechat={shortcut.chat ? '' : undefined}>
+                    <shortcut.icon size={20} class="support-icon" />
+                    <span>{shortcut.label}</span>
+                  </ClickableTile>
+                </li>
               )}</For>
-              <BrevoChatButton label={copy.liveChat} kind="secondary" />
-              <Button href="/support">{copy.support}</Button>
-            </Layer>
+            </ul>
+          </Column>
+        </Grid>
+      </nav>
+
+      <section class="help-center__choices" aria-labelledby="help-topics-title">
+        <Grid>
+          <Column sm={4} md={8} lg={16}>
+            <h2 id="help-topics-title" class="section__title">{help.topics}</h2>
+            <ul class="support-grid" role="list">
+              <For each={helpChoices}>{({ title, description, href, icon: Icon }, index) => (
+                <li class="support-channel">
+                  <ClickableTile href={href} class="support-channel__link">
+                    <span class="support-channel__head">
+                      <Icon size={24} class="support-icon" />
+                      <Launch size={16} class="support-channel__go" />
+                    </span>
+                    <h3>{topics?.[index() * 2] ?? title}</h3>
+                    <p>{topics?.[index() * 2 + 1] ?? description}</p>
+                  </ClickableTile>
+                </li>
+              )}</For>
+            </ul>
           </Column>
         </Grid>
       </section>

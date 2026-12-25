@@ -1,7 +1,7 @@
 import { normalizeLocale, type KmerLocale } from '@/lib/locales'
 
 // Short texts of the support page. The topics, the Managed VPS scope and the request checklist
-// are in lib/public-pages-i18n.ts; the response targets in lib/commitments-i18n.ts.
+// are in lib/public-pages-i18n.ts.
 export type SupportPageCopy = {
   lead: string
   chatDays: string

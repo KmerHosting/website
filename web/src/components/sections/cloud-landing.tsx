@@ -2,7 +2,7 @@
 import { For, Show } from 'solid-js'
 import type { KmerLocale } from '@/lib/locales'
 import { Button, Column, Grid, Link, Tag, Tile } from '@/carbon'
-import { Catalog, Certificate, DataBase, Email, ServerProxy, Terminal, Wikis } from '@/carbon/icons'
+import { Catalog, Certificate, DataBase, Email, VirtualMachine, Terminal, Wikis } from '@/carbon/icons'
 import type { IconComponent } from '@/carbon/icon'
 import { services as serviceCatalog, type CatalogStatus } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
@@ -31,8 +31,8 @@ const serviceIcons: Record<string, IconComponent> = {
   'email-hosting': Email,
   'database-hosting': DataBase,
   'ssl-certificates': Certificate,
-  'kvm-vps-hosting': ServerProxy,
-  'reseller-hosting-directadmin': ServerProxy,
+  'kvm-vps-hosting': VirtualMachine,
+  'reseller-hosting-directadmin': VirtualMachine,
   'bare-metal-server': Terminal,
 }
 
@@ -110,7 +110,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
             <ul class="service-grid" aria-label={copy.servicesTitle}>
               <For each={localizedServices}>
                 {(service) => {
-                  const Icon = serviceIcons[service.slug] ?? ServerProxy
+                  const Icon = serviceIcons[service.slug] ?? VirtualMachine
                   const logo = serviceLogos[service.slug]
                   return (
                     <li class="service-grid__item">
