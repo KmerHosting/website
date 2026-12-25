@@ -164,7 +164,7 @@ const emailPricing: PricingGroup = {
 const domainPricing: PricingGroup = {
   eyebrow: 'Domain Registration',
   title: 'Popular domain extensions',
-  note: 'Prices are a frontend preview from the KmerHosting domain catalog. Search and order from the Customer Dashboard Domains workspace.',
+  note: 'Registration is completed in the KmerHosting dashboard.',
   externalUrl: 'https://dash.kmerhosting.com/domains/',
   plans: [
     { name: '.com', price: '$15.59', priceValue: 15.59, cadence: 'registration', description: 'The familiar choice for businesses and projects.', features: ['$15.98 renewal', '$15.07 transfer'] },
