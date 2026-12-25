@@ -1,6 +1,7 @@
 import { For } from 'solid-js'
 import { requestLocale } from '@/request'
 import type { Metadata } from '@/seo/metadata'
+import { docsHref } from '@/components/localized-href'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { helpCopy } from '@/lib/help-i18n'
 import helpTopics from '@/lib/i18n/help-topics.json'
@@ -121,7 +122,7 @@ export default function HelpPage() {
             <ul role="list">
               <For each={shortcuts}>{(shortcut) => (
                 <li>
-                  <ClickableTile href={shortcut.href} class="help-center__shortcut" data-kh-livechat={shortcut.chat ? '' : undefined}>
+                  <ClickableTile href={docsHref(shortcut.href, locale)} class="help-center__shortcut" data-kh-livechat={shortcut.chat ? '' : undefined}>
                     <shortcut.icon size={20} class="support-icon" />
                     <span>{shortcut.label}</span>
                   </ClickableTile>
@@ -139,7 +140,7 @@ export default function HelpPage() {
             <ul class="support-grid" role="list">
               <For each={helpChoices}>{({ title, description, href, icon: Icon }, index) => (
                 <li class="support-channel">
-                  <ClickableTile href={href} class="support-channel__link">
+                  <ClickableTile href={docsHref(href, locale)} class="support-channel__link">
                     <span class="support-channel__head">
                       <Icon size={24} class="support-icon" />
                       <Launch size={16} class="support-channel__go" />

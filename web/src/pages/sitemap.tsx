@@ -6,6 +6,7 @@ import sitemapLabels from '@/lib/i18n/sitemap-labels.json'
 import type { Metadata } from '@/seo/metadata'
 import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
+import { docsHref } from '@/components/localized-href'
 import { services } from '@/lib/catalog'
 import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { siteShellCopy } from '@/lib/site-i18n'
@@ -19,6 +20,7 @@ const baseMetadata: Metadata = {
 
 function localizedHref(pathname: string, locale: KmerLocale) {
   if (/^https?:\/\//i.test(pathname)) return pathname
+  if (pathname === '/docs' || pathname.startsWith('/docs/')) return docsHref(pathname, locale)
   return locale === 'en' ? pathname : `/${locale}${pathname === '/' ? '' : pathname}`
 }
 

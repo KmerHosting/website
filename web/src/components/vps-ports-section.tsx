@@ -1,9 +1,11 @@
 import { For } from 'solid-js'
 import { Button, Column, Grid, Layer, StructuredListBody, StructuredListCell, StructuredListHead, StructuredListRow, StructuredListWrapper } from '@/carbon'
+import type { KmerLocale } from '@/lib/locales'
+import { docsHref } from '@/components/localized-href'
 import { commitmentsCopy, extraPortsByPlan } from '@/lib/commitments-i18n'
 
 /** VPS Hosting (LXC): how many ports each plan has on the shared public IPv4. */
-export function VpsPortsSection(props: { locale: string; localePrefix: string }) {
+export function VpsPortsSection(props: { locale: KmerLocale; localePrefix: string }) {
   const copy = commitmentsCopy(props.locale).ports
   return (
     <section class="section" id="ports" aria-labelledby="ports-title">
@@ -30,7 +32,7 @@ export function VpsPortsSection(props: { locale: string; localePrefix: string })
             </StructuredListWrapper>
           </Layer>
           <div class="hero__actions">
-            <Button href="/docs/services/vps-network" kind="tertiary">{copy.docs}</Button>
+            <Button href={docsHref('/docs/services/vps-network', props.locale)} kind="tertiary">{copy.docs}</Button>
             {/* The topic tells this link apart in the click statistics (behaviors/clicks.ts). */}
             <Button href={`${props.localePrefix}/support?topic=dedicated-ipv4`} kind="ghost">{copy.dedicated}</Button>
           </div>
