@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.74.0](https://github.com/KmerHosting/website/compare/v1.73.0...v1.74.0) (2026-12-25)
+
+
+### Features
+
+* name search engines and AI assistants in robots.txt ([#96](https://github.com/KmerHosting/website/issues/96)) ([1753f54](https://github.com/KmerHosting/website/commit/1753f54a95ece40629f9706d2d8bde4806f50819)), closes [#95](https://github.com/KmerHosting/website/issues/95)
+
 ## [1.73.0](https://github.com/KmerHosting/website/compare/v1.72.0...v1.73.0) (2026-12-25)
 
 
