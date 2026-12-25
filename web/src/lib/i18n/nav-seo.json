@@ -47,20 +47,20 @@
   "zh-Hans": {
     "navVps": "VPS",
     "navDedicated": "独立服务器",
-    "navReseller": "经销商主机",
+    "navReseller": "分销主机",
     "navDatabase": "数据库托管",
     "navDomains": "域名",
     "navEmail": "邮箱",
-    "navShared": "虚拟主机"
+    "navShared": "共享主机"
   },
   "zh-Hant": {
     "navVps": "VPS",
     "navDedicated": "獨立伺服器",
-    "navReseller": "經銷商主機",
+    "navReseller": "經銷主機",
     "navDatabase": "資料庫託管",
-    "navDomains": "域名",
-    "navEmail": "郵箱",
-    "navShared": "虛擬主機"
+    "navDomains": "網域",
+    "navEmail": "電子信箱",
+    "navShared": "共享主機"
   },
   "ar": {
     "navVps": "VPS",

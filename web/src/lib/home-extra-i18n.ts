@@ -75,8 +75,8 @@ const copies: Record<KmerLocale, HomeExtraCopy> = {
   'zh-Hans': {
     needHelp: '需要帮助？', commonQuestions: '常见问题。', faqIntro: '不知道该选哪项服务？我们可以协助选择、迁移和配置。',
     faq: [
-      { question: '我可以用 KmerHosting 做什么？', answer: '在共享主机（DirectAdmin 或 cPanel）上托管网站和应用，用 LXC VPS 运行自己的 Linux 服务器，注册域名，创建专业邮箱，并通过经销商主机开展自己的主机业务。所有服务都在一个 KmerHosting 账户中订购和管理。' },
-      { question: '我应该选择哪种服务？', answer: '大多数网站适合共享主机：根据技术栈选择 WordPress、PHP、Node.js、Python 或 Laravel 主机。需要 root 权限和完全控制时选择 LXC VPS，需要自有域名邮箱时选择邮件托管，想为自己的客户提供主机时选择经销商主机。' },
+      { question: '我可以用 KmerHosting 做什么？', answer: '在共享主机（DirectAdmin 或 cPanel）上托管网站和应用，用 LXC VPS 运行自己的 Linux 服务器，注册域名，创建专业邮箱，并通过分销主机开展自己的主机业务。所有服务都在一个 KmerHosting 账户中订购和管理。' },
+      { question: '我应该选择哪种服务？', answer: '大多数网站适合共享主机：根据技术栈选择 WordPress、PHP、Node.js、Python 或 Laravel 主机。需要 root 权限和完全控制时选择 LXC VPS，需要自有域名邮箱时选择邮件托管，想为自己的客户提供主机时选择分销主机。' },
       { question: '如何支付服务费用？', answer: '价格以美元计，套餐每月 $1 起。您使用账户余额付款，可通过银行卡（Visa、Mastercard）、PayPal 或 Mobile Money 充值。订单和续费从余额中支付，每笔付款都会在控制面板中生成发票和收据。' },
       { question: '是否有免费域名或长期付费折扣？', answer: '共享主机的付费年付方案包含一个首年免费域名，可在下单时或之后在控制面板中领取。共享主机没有长期付费折扣：按 1、3、6 或 12 个月付款，每月价格都相同。分销主机则提供折扣：3 个月 5%，6 个月 10%，12 个月 15%。' },
       { question: '可以退款吗？', answer: '新的共享主机订阅享有 30 天退款保证，具体条件见退款政策。账户的首个付费 VPS Hosting (LXC) 也可以退款：在付款后 72 小时内提出申请，款项退回账户余额。如果某项服务付款失败，金额会直接退回您的账户余额。' },
@@ -84,16 +84,16 @@ const copies: Record<KmerLocale, HomeExtraCopy> = {
     ],
     readyTitle: '准备开始了吗？', readyText: '选择一项服务，或立即创建账户，准备好后随时下单。', chooseService: '选择服务', register: '注册',
   }, 'zh-Hant': {
-    needHelp: '需要幫助？', commonQuestions: '常見問題。', faqIntro: '不知道該選哪項服務？我們可以協助選擇、遷移和配置。',
+    needHelp: '需要幫助？', commonQuestions: '常見問題。', faqIntro: '不知道該選哪項服務？我們可以協助選擇、遷移和設定。',
     faq: [
-      { question: '我可以用 KmerHosting 做什麼？', answer: '在共享主機（DirectAdmin 或 cPanel）上託管網站和應用，用 LXC VPS 執行自己的 Linux 伺服器，註冊域名，建立專業郵箱，並透過經銷商主機開展自己的主機業務。所有服務都在一個 KmerHosting 賬戶中訂購和管理。' },
-      { question: '我應該選擇哪種服務？', answer: '大多數網站適合共享主機：根據技術棧選擇 WordPress、PHP、Node.js、Python 或 Laravel 主機。需要 root 許可權和完全控制時選擇 LXC VPS，需要自有域名郵箱時選擇郵件託管，想為自己的客戶提供主機時選擇經銷商主機。' },
-      { question: '如何支付服務費用？', answer: '价格以美元计，套餐每月 $1 起。您使用账户余额付款，可通过银行卡（Visa、Mastercard）、PayPal 或 Mobile Money 充值。訂單和續費從餘額中支付，每筆付款都會在控制面板中生成發票和收據。' },
-      { question: '是否有免費域名或長期付費折扣？', answer: '共享主機的付費年付方案包含一個首年免費域名，可在下單時或之後在控制面板中領取。共享主機沒有長期付費折扣：按 1、3、6 或 12 個月付款，每月價格都相同。分銷主機則提供折扣：3 個月 5%，6 個月 10%，12 個月 15%。' },
-      { question: '可以退款嗎？', answer: '新的共享主機訂閱享有 30 天退款保證，具體條件見退款政策。帳戶的首個付費 VPS Hosting (LXC) 也可以退款：在付款後 72 小時內提出申請，款項退回帳戶餘額。如果某項服務付款失敗，金額會直接退回您的賬戶餘額。' },
-      { question: '在哪裡管理我的服務和續費？', answer: '在 KmerHosting 控制面板中：訂單、賬戶餘額、發票、續費、自動續費和 API 金鑰都集中在一處。您可以從這裡開啟 cPanel 或 DirectAdmin、VPS Hosting (LXC)、郵箱以及域名設定。' },
+      { question: '我可以用 KmerHosting 做什麼？', answer: '在共享主機（DirectAdmin 或 cPanel）上託管網站和應用程式，用 LXC VPS 執行自己的 Linux 伺服器，註冊網域，建立專業電子信箱，並透過經銷主機開展自己的主機業務。所有服務都在一個 KmerHosting 帳戶中訂購和管理。' },
+      { question: '我應該選擇哪種服務？', answer: '大多數網站適合共享主機：根據技術架構選擇 WordPress、PHP、Node.js、Python 或 Laravel 主機。需要 root 權限和完全控制時選擇 LXC VPS，需要自有網域電子信箱時選擇郵件託管，想為自己的客戶提供主機時選擇經銷主機。' },
+      { question: '如何支付服務費用？', answer: '價格以美元計，方案每月 $1 起。您使用帳戶餘額付款，可透過信用卡或簽帳卡（Visa、Mastercard）、PayPal 或 Mobile Money 儲值。訂單和續費從餘額中支付，每筆付款都會在控制面板中生成發票和收據。' },
+      { question: '是否有免費網域或長期付費折扣？', answer: '共享主機的付費年付方案包含一個首年免費網域，可在下單時或之後在控制面板中領取。共享主機沒有長期付費折扣：按 1、3、6 或 12 個月付款，每月價格都相同。經銷主機則提供折扣：3 個月 5%，6 個月 10%，12 個月 15%。' },
+      { question: '可以退款嗎？', answer: '新的共享主機訂閱享有 30 天退款保證，具體條件見退款政策。帳戶的首個付費 VPS Hosting (LXC) 也可以退款：在付款後 72 小時內提出申請，款項退回帳戶餘額。如果某項服務付款失敗，金額會直接退回您的帳戶餘額。' },
+      { question: '在哪裡管理我的服務和續費？', answer: '在 KmerHosting 控制面板中：訂單、帳戶餘額、發票、續費、自動續費和 API 金鑰都集中在一處。您可以從這裡開啟 cPanel 或 DirectAdmin、VPS Hosting (LXC)、電子信箱以及網域設定。' },
     ],
-    readyTitle: '準備開始了嗎？', readyText: '選擇一項服務，或立即建立賬戶，準備好後隨時下單。', chooseService: '選擇服務', register: '註冊',
+    readyTitle: '準備開始了嗎？', readyText: '選擇一項服務，或立即建立帳戶，準備好後隨時下單。', chooseService: '選擇服務', register: '註冊',
   },
   ar: {
     needHelp: 'هل تحتاج إلى مساعدة؟', commonQuestions: 'أسئلة شائعة.', faqIntro: 'هل تحتاج إلى مساعدة في اختيار خدمة؟ يمكننا مساعدتك في الاختيار والترحيل والإعداد.',

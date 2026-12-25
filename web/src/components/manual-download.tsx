@@ -34,7 +34,6 @@ export function ManualDownload(props: {
   const [open, setOpen] = createSignal(false)
   const [mounted, setMounted] = createSignal(false)
   const modalId = createUniqueId()
-  const labelId = `cds--modal-header__label--${modalId}`
   const titleId = `cds--modal-header__heading--${modalId}`
   let trigger: HTMLElement | null = null
   let container: HTMLDivElement | undefined
@@ -77,10 +76,9 @@ export function ManualDownload(props: {
               if (container && !container.contains(event.target as Node)) close()
             }}
           >
-            <div ref={container} class="cds--modal-container cds--modal-container--xs" role="dialog" aria-modal="true" aria-label={props.copy.chooseLanguage}>
+            <div ref={container} class="cds--modal-container cds--modal-container--xs" role="dialog" aria-modal="true" aria-label={`${props.copy.name[props.manual]}: ${props.copy.chooseLanguage}`}>
               <div class="cds--modal-container-body">
                 <div class="cds--modal-header">
-                  <h2 id={labelId} class="cds--modal-header__label cds--type-delta">{props.copy.name[props.manual]}</h2>
                   <h2 id={titleId} class="cds--modal-header__heading cds--type-beta">{props.copy.chooseLanguage}</h2>
                   <div class="cds--modal-close-button">
                     <IconButton label={props.copy.close} aria-label={props.copy.close} align="left" buttonClass="cds--modal-close" kind="ghost" onClick={close}>
