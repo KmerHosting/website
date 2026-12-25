@@ -6,7 +6,6 @@
 import { createUniqueId, For, Show, splitProps, type JSX } from 'solid-js'
 import type { IconComponent } from './icon'
 import {
-  ArrowRight,
   CheckmarkFilled,
   ChevronDown,
   ChevronRight,
@@ -14,6 +13,7 @@ import {
   Copy,
   ErrorFilled,
   InformationFilled,
+  Launch,
   Search as SearchIcon,
   WarningFilled,
 } from './icons'
@@ -232,7 +232,7 @@ export function ClickableTile(props: { href: string; class?: string; children?: 
   return (
     <a class={cx('cds--link cds--tile cds--tile--clickable', local.class)} {...rest}>
       {local.children}
-      <ArrowRight size={16} class="cds--tile--icon" aria-hidden="true" />
+      <Launch size={16} class="cds--tile--icon" aria-hidden="true" />
     </a>
   )
 }

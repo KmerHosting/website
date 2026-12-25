@@ -2,7 +2,7 @@ import { For } from 'solid-js'
 import { requestLocale } from '@/request'
 import type { Metadata } from '@/seo/metadata'
 import { Accordion, AccordionItem, Button, Column, Grid, Tile } from '@/carbon'
-import { ChevronRight, Checkmark, ServerProxy, Store } from '@/carbon/icons'
+import { ChevronRight, Checkmark, VirtualMachine, Store } from '@/carbon/icons'
 import { RESELLER_TIERS, RESELLER_VPS_PLANS, formatNumber, formatUsd, partnersCopy } from '@/lib/partners-i18n'
 import { localizedMetadata } from '@/lib/seo-metadata'
 import { ManualDownloadButton } from '@/components/sections/islands'
@@ -20,7 +20,7 @@ const baseMetadata: Metadata = {
   },
 }
 
-const PRODUCT_ICONS = { da: Store, vps: ServerProxy } as const
+const PRODUCT_ICONS = { da: Store, vps: VirtualMachine } as const
 
 export default function PartnersPage() {
   const locale = requestLocale()

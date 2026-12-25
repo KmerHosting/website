@@ -1,7 +1,7 @@
 import { createSignal, createUniqueId, For, onCleanup, onMount, Show } from 'solid-js'
 import { isServer, Portal } from 'solid-js/web'
 import { Button, IconButton } from '@/carbon'
-import { ArrowRight, Close, DocumentPdf, Download } from '@/carbon/icons'
+import { Close, DocumentPdf, Download, Launch } from '@/carbon/icons'
 import type { ManualKey, ManualsCopy } from '@/lib/manuals-i18n'
 
 // One "Download (PDF)" button that always asks for the language first (English, then French).
@@ -107,7 +107,7 @@ export function ManualDownload(props: {
                         </span>
                         <Download size={20} aria-hidden="true" class="manual-download__action" />
                         {/* ClickableTile's v12 default icon */}
-                        <ArrowRight size={16} class="cds--tile--icon" aria-hidden="true" />
+                        <Launch size={16} class="cds--tile--icon" aria-hidden="true" />
                       </a>
                     )}
                   </For>

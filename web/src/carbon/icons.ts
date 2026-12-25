@@ -1,10 +1,6 @@
 // Carbon icons (@carbon/icons, the source of @carbon/icons-react), printed with the same SVG markup.
 // Each size uses the descriptor @carbon/icons publishes for it (a dedicated glyph when there is one,
 // the 32 px glyph scaled otherwise), and any other size the 32 px glyph, like @carbon/icons-react.
-import ArrowRight16 from '@carbon/icons/es/arrow--right/16.js'
-import ArrowRight20 from '@carbon/icons/es/arrow--right/20.js'
-import ArrowRight24 from '@carbon/icons/es/arrow--right/24.js'
-import ArrowRight32 from '@carbon/icons/es/arrow--right/32.js'
 import { createIcon } from './icon'
 import Certificate16 from '@carbon/icons/es/certificate/16.js'
 import Certificate20 from '@carbon/icons/es/certificate/20.js'
@@ -182,10 +178,10 @@ import SearchLocate16 from '@carbon/icons/es/search--locate/16.js'
 import SearchLocate20 from '@carbon/icons/es/search--locate/20.js'
 import SearchLocate24 from '@carbon/icons/es/search--locate/24.js'
 import SearchLocate32 from '@carbon/icons/es/search--locate/32.js'
-import ServerProxy16 from '@carbon/icons/es/server--proxy/16.js'
-import ServerProxy20 from '@carbon/icons/es/server--proxy/20.js'
-import ServerProxy24 from '@carbon/icons/es/server--proxy/24.js'
-import ServerProxy32 from '@carbon/icons/es/server--proxy/32.js'
+import VirtualMachine16 from '@carbon/icons/es/virtual-machine/16.js'
+import VirtualMachine20 from '@carbon/icons/es/virtual-machine/20.js'
+import VirtualMachine24 from '@carbon/icons/es/virtual-machine/24.js'
+import VirtualMachine32 from '@carbon/icons/es/virtual-machine/32.js'
 import Store16 from '@carbon/icons/es/store/16.js'
 import Store20 from '@carbon/icons/es/store/20.js'
 import Store24 from '@carbon/icons/es/store/24.js'
@@ -259,7 +255,6 @@ import MisuseOutline20 from '@carbon/icons/es/misuse--outline/20.js'
 import MisuseOutline24 from '@carbon/icons/es/misuse--outline/24.js'
 import MisuseOutline32 from '@carbon/icons/es/misuse--outline/32.js'
 
-export const ArrowRight = /* @__PURE__ */ createIcon({ 16: ArrowRight16, 20: ArrowRight20, 24: ArrowRight24, 32: ArrowRight32 })
 export const Application = /* @__PURE__ */ createIcon({ 16: Application16, 20: Application20, 24: Application24, 32: Application32 })
 export const Asleep = /* @__PURE__ */ createIcon({ 16: Asleep16, 20: Asleep20, 24: Asleep24, 32: Asleep32 })
 export const Catalog = /* @__PURE__ */ createIcon({ 16: Catalog16, 20: Catalog20, 24: Catalog24, 32: Catalog32 })
@@ -299,7 +294,7 @@ export const Play = /* @__PURE__ */ createIcon({ 16: Play16, 20: Play20, 24: Pla
 export const Renew = /* @__PURE__ */ createIcon({ 16: Renew16, 20: Renew20, 24: Renew24, 32: Renew32 })
 export const Search = /* @__PURE__ */ createIcon({ 16: Search16, 20: Search20, 24: Search24, 32: Search32 })
 export const SearchLocate = /* @__PURE__ */ createIcon({ 16: SearchLocate16, 20: SearchLocate20, 24: SearchLocate24, 32: SearchLocate32 })
-export const ServerProxy = /* @__PURE__ */ createIcon({ 16: ServerProxy16, 20: ServerProxy20, 24: ServerProxy24, 32: ServerProxy32 })
+export const VirtualMachine = /* @__PURE__ */ createIcon({ 16: VirtualMachine16, 20: VirtualMachine20, 24: VirtualMachine24, 32: VirtualMachine32 })
 export const Store = /* @__PURE__ */ createIcon({ 16: Store16, 20: Store20, 24: Store24, 32: Store32 })
 export const Terminal = /* @__PURE__ */ createIcon({ 16: Terminal16, 20: Terminal20, 24: Terminal24, 32: Terminal32 })
 export const Time = /* @__PURE__ */ createIcon({ 16: Time16, 20: Time20, 24: Time24, 32: Time32 })

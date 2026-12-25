@@ -7,7 +7,7 @@ import {
   Grid,
   InlineNotification,
 } from '@/carbon'
-import { Checkmark, CurrencyDollar, Help, Launch } from '@/carbon/icons'
+import { Application, Checkmark, Code, CurrencyDollar, Help, Launch, Security } from '@/carbon/icons'
 import { WAITLIST_PRODUCTS } from '@/lib/waitlist-i18n'
 import type { CatalogItem } from '@/lib/catalog'
 import { isCatalogUnavailable } from '@/lib/catalog'
@@ -25,6 +25,9 @@ import { TrustStandardsStrip } from '@/components/trust-standards-strip'
 import { catalogUiCopy } from '@/lib/catalog-ui-i18n'
 import { homeCatalogDescription } from '@/lib/home-catalog-i18n'
 import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
+
+// The shared hosting pages have three feature groups (lib/catalog-display.ts), in this order.
+const sharedHostingIcons = [Application, Code, Security]
 
 type CatalogDetailPageProps = {
   item: CatalogItem
@@ -65,6 +68,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
   const isComingSoon = itemStatus === 'coming-soon'
   const isOutOfStock = itemStatus === 'out-of-stock'
   const featureGroups = item.featureGroups
+  const groupIcons = props.item.slug.startsWith('shared-hosting-') && featureGroups.length === 3 ? sharedHostingIcons : []
   // An entry that is out of stock or coming soon never advertises offers: it is described as a Service.
   const structuredItem = isCatalogUnavailable(item.status) ? { ...item, pricing: undefined } : item
   const structuredData = { '@context': 'https://schema.org', ...catalogItemStructuredData(structuredItem, canonicalUrl) }
@@ -135,8 +139,11 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
             <h2 id="features-title" class="section__title">{copy.whatIncluded}</h2>
             <p class="section__subtitle">{copy.reviewFeatures}</p>
             <div class="catalog-features__groups">
-              <For each={featureGroups}>{(group) => (
-                <div class="catalog-features__group">
+              <For each={featureGroups}>{(group, index) => {
+                const Icon = groupIcons[index()]
+                return (
+                <div class="catalog-features__group" classList={{ 'catalog-features__group--icon': Boolean(Icon) }}>
+                  {Icon ? <Icon size={24} class="support-icon" /> : null}
                   <h3 class="catalog-features__group-title">{group.title}</h3>
                   <ul class="catalog-checklist" aria-label={`${group.title} features`}>
                     <For each={group.items}>{(feature) => (
@@ -147,7 +154,8 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
                     )}</For>
                   </ul>
                 </div>
-              )}</For>
+                )
+              }}</For>
             </div>
           </Column>
         </Grid>

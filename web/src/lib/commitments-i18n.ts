@@ -1,5 +1,5 @@
-// Texts of the public commitments shared by several pages: when they were last updated, the first
-// response targets (Support) and the ports of each VPS plan. Every language has its own entry.
+// Texts of the public commitments shared by several pages: when they were last updated and the
+// ports of each VPS plan. Every language has its own entry.
 import { normalizeLocale } from '@/lib/locales'
 import commitments from './i18n/commitments.json'
 
@@ -8,7 +8,6 @@ export const commitmentsDate = '2026-12-24'
 
 export type CommitmentsCopy = {
   updated: string
-  support: { title: string; intro: string; rows: string[][] }
   ports: { title: string; intro: string; plan: string; extraPorts: string; none: string; docs: string; dedicated: string }
 }
 

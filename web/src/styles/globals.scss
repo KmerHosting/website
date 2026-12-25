@@ -677,49 +677,6 @@ body {
   color: var(--cds-text-secondary);
 }
 
-.help-center__choices {
-  padding-block: spacing.$spacing-08 spacing.$spacing-11;
-  background: var(--cds-background);
-  border-block-end: 1px solid var(--cds-border-subtle-01);
-}
-
-.help-center__choices .cds--css-grid-column {
-  margin-block-start: spacing.$spacing-05;
-}
-
-.help-center__tile {
-  display: flex;
-  min-block-size: 10rem;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: spacing.$spacing-06;
-}
-
-.help-center__tile h2 {
-  @include type.type-style('heading-03');
-}
-
-.help-center__tile p {
-  @include type.type-style('body-01');
-  margin-block-start: spacing.$spacing-03;
-  color: var(--cds-text-secondary);
-}
-
-.help-center__tile .cds--tile--icon {
-  display: none;
-}
-
-.help-center__tile > svg:last-child {
-  align-self: flex-end;
-}
-
-.help-center__direct-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: spacing.$spacing-03;
-  padding: spacing.$spacing-06;
-}
-
 .legal-page__body,
 .legal-policy-page__body {
   background: var(--cds-background);

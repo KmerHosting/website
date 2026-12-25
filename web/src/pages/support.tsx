@@ -5,19 +5,18 @@ import { isRtl } from '@/lib/locales'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { publicPagesCopy, supportRows } from '@/lib/public-pages-i18n'
 import { supportPageCopy } from '@/lib/support-page-i18n'
-import { commitmentsCopy } from '@/lib/commitments-i18n'
 import { STATUS_PAGE_URL, STATUS_SUPPORT_EMAIL, STATUS_WHATSAPP_NUMBER, STATUS_WHATSAPP_URL } from '@/lib/status-support'
 import { ClickableTile, Column, CopyButton, Grid, Link, Tile } from '@/carbon'
-import { ArrowRight, Chat, Checkmark, Email, Headset, Help, Launch, Migrate, MisuseOutline, Phone, Receipt, Security, ShoppingCatalog, Time, WarningAlt } from '@/carbon/icons'
+import { Chat, Checkmark, Email, Headset, Help, Launch, Migrate, MisuseOutline, Phone, Receipt, Security, ShoppingCatalog, WarningAlt } from '@/carbon/icons'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Support',
-  description: 'KmerHosting support channels, scope, response expectations and incident communication.',
+  description: 'KmerHosting support channels, scope and incident communication.',
   alternates: { canonical: 'https://kmerhosting.com/support' },
   openGraph: {
     title: 'Support',
-    description: 'Support channels, scope and response expectations for KmerHosting services.',
+    description: 'Support channels and scope for KmerHosting services.',
     url: 'https://kmerhosting.com/support',
     type: 'website',
   },
@@ -26,18 +25,11 @@ const baseMetadata: Metadata = {
 // Same order as supportScope in lib/public-pages-i18n.ts.
 const topicIcons = [WarningAlt, Receipt, Migrate, ShoppingCatalog]
 
-/** "4 hours" with the number drawn large. The text itself, spaces included, stays as translated. */
-function ResponseValue(props: { value: string }) {
-  const parts = () => props.value.match(/^(\D*?)(\p{Nd}+)(.*)$/u) ?? ['', '', props.value, '']
-  return <p class="support-target__value">{parts()[1]}<strong>{parts()[2]}</strong>{parts()[3]}</p>
-}
-
 export default function SupportPage() {
   const locale = requestLocale()
   const shell = siteShellCopy(locale)
   const copy = publicPagesCopy(locale)
   const page = supportPageCopy(locale)
-  const commitments = commitmentsCopy(locale)
   const { supportScope, requestChecklist } = supportRows(locale)
   const channels = [
     { title: copy.email, line: STATUS_SUPPORT_EMAIL, href: `mailto:${STATUS_SUPPORT_EMAIL}`, icon: Email, kind: 'email' },
@@ -60,7 +52,6 @@ export default function SupportPage() {
             <p class="catalog-detail__subtitle">{page.lead}</p>
             <p class="support-page__meta">
               <Link href={STATUS_PAGE_URL} target="_blank" renderIcon={Launch}>{shell.systemStatus}</Link>
-              <span>{commitments.updated}</span>
             </p>
           </Column>
         </Grid>
@@ -83,7 +74,7 @@ export default function SupportPage() {
                     <span class="support-channel__head">
                       <channel.icon size={24} class="support-icon" />
                       <Show when={channel.kind !== 'email'}>
-                        {channel.kind === 'external' ? <Launch size={16} class="support-channel__go" /> : <ArrowRight size={16} class="support-channel__go" />}
+                        <Launch size={16} class="support-channel__go" />
                       </Show>
                     </span>
                     <h3>{channel.title}</h3>
@@ -95,25 +86,6 @@ export default function SupportPage() {
                 </li>
               )}</For>
             </ul>
-          </Column>
-        </Grid>
-      </section>
-
-      <section class="section" id="response-targets" aria-labelledby="response-targets-title">
-        <Grid>
-          <Column sm={4} md={8} lg={16}>
-            <h2 id="response-targets-title" class="section__title">{commitments.support.title}</h2>
-            <ul class="support-grid support-grid--three" role="list">
-              <For each={commitments.support.rows}>{([request, target]) => (
-                <li>
-                  <Tile class="support-target">
-                    <h3>{request}</h3>
-                    <ResponseValue value={target} />
-                  </Tile>
-                </li>
-              )}</For>
-            </ul>
-            <p class="support-page__note"><Time size={16} /><span>{commitments.support.intro}</span></p>
           </Column>
         </Grid>
       </section>
@@ -143,13 +115,13 @@ export default function SupportPage() {
       <section class="section" id="managed-vps-support" aria-labelledby="managed-vps-support-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
-            <Tile class="support-managed">
+            <div class="support-managed">
               <div class="support-managed__intro">
                 <h2 id="managed-vps-support-title" class="section__title">{copy.managedVpsScope}</h2>
                 <p>{copy.managedVpsSupportIntro}</p>
-                <Link href="/terms#service-responsibilities-infrastructure" renderIcon={ArrowRight}>{copy.managedVpsTermsLink}</Link>
+                <Link href="/terms#service-responsibilities-infrastructure" renderIcon={Launch}>{copy.managedVpsTermsLink}</Link>
               </div>
-              <ul class="support-managed__scope" role="list">
+              <ul class="support-grid support-managed__scope" role="list">
                 <For each={managed}>{(item) => (
                   <li>
                     <item.icon size={20} class="support-icon" />
@@ -160,7 +132,7 @@ export default function SupportPage() {
                   </li>
                 )}</For>
               </ul>
-            </Tile>
+            </div>
           </Column>
         </Grid>
       </section>
