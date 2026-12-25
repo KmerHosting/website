@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.76.0](https://github.com/KmerHosting/website/compare/v1.75.0...v1.76.0) (2026-12-25)
+
+
+### Features
+
+* clearer About page ([#102](https://github.com/KmerHosting/website/issues/102)) ([08280a5](https://github.com/KmerHosting/website/commit/08280a565132cd5261865b967a532db557658a30))
+
 ## [1.75.0](https://github.com/KmerHosting/website/compare/v1.74.0...v1.75.0) (2026-12-25)
 
 
