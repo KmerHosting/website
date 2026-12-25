@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.79.0](https://github.com/KmerHosting/website/compare/v1.78.1...v1.79.0) (2026-12-25)
+
+
+### Features
+
+* new layout for the domain registration page ([#114](https://github.com/KmerHosting/website/issues/114)) ([45ff18b](https://github.com/KmerHosting/website/commit/45ff18b97b5dfabd2d5a2927f853e3c8b8683551))
+
 ## [1.78.1](https://github.com/KmerHosting/website/compare/v1.78.0...v1.78.1) (2026-12-25)
 
 
