@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.75.0](https://github.com/KmerHosting/website/compare/v1.74.0...v1.75.0) (2026-12-25)
+
+
+### Features
+
+* simpler service, compare, help and support pages ([#99](https://github.com/KmerHosting/website/issues/99)) ([bc517f9](https://github.com/KmerHosting/website/commit/bc517f9bd5e17c7d530fd86f770448471809bc42)), closes [#98](https://github.com/KmerHosting/website/issues/98)
+
 ## [1.74.0](https://github.com/KmerHosting/website/compare/v1.73.0...v1.74.0) (2026-12-25)
 
 
