@@ -1,4 +1,5 @@
 import type { KmerLocale } from '@/lib/locales'
+import { translateCatalogText } from '@/lib/catalog-i18n'
 
 const names: Partial<Record<KmerLocale, Record<string, string>>> = {
   fr: {'free-vps': "VPS gratuit", 'domain-registration':'Enregistrement de domaines','email-hosting':'Hébergement e-mail','lxc-vps-hosting':'VPS Hosting (LXC)','kvm-vps-hosting':'VPS Hosting (KVM)','shared-hosting-directadmin':'Hébergement mutualisé DirectAdmin','shared-hosting-cpanel':'Hébergement mutualisé cPanel','free-hosting':'Hébergement gratuit','php-hosting':'Hébergement PHP','wordpress-hosting':'Hébergement WordPress','nodejs-hosting':'Hébergement Node.js','python-hosting':'Hébergement Python','laravel-hosting':'Hébergement Laravel'},
@@ -24,5 +25,5 @@ const names: Partial<Record<KmerLocale, Record<string, string>>> = {
 
 export function homeCatalogName(locale: KmerLocale, slug: string, fallback: string) {
   if (locale === 'en') return fallback
-  return names[locale]?.[slug] ?? fallback
+  return names[locale]?.[slug] ?? translateCatalogText(locale, fallback)
 }

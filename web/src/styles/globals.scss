@@ -595,41 +595,6 @@ body {
   color: var(--cds-text-secondary);
 }
 
-.domain-api__step + .domain-api__step {
-  margin-block-start: spacing.$spacing-07;
-}
-
-.domain-api__step h3 {
-  @include type.type-style('heading-03');
-  margin-block-end: spacing.$spacing-04;
-}
-
-.domain-api__step pre {
-  @include type.type-style('code-01');
-  margin: 0;
-  padding: spacing.$spacing-05;
-  overflow-x: auto;
-  background: var(--cds-layer-01);
-  color: var(--cds-text-primary);
-}
-
-.domain-api__links {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: spacing.$spacing-04;
-  margin-block: spacing.$spacing-06 spacing.$spacing-09;
-}
-
-.domain-api__notes {
-  display: grid;
-  gap: spacing.$spacing-03;
-  padding-inline-start: spacing.$spacing-05;
-  list-style: disc;
-  color: var(--cds-text-secondary);
-  @include type.type-style('body-01');
-}
-
 @include breakpoint.breakpoint-down(md) {
   .domain-search__form {
     flex-direction: column;

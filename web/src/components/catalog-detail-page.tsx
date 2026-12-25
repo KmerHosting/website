@@ -7,7 +7,8 @@ import {
   Grid,
   InlineNotification,
 } from '@/carbon'
-import { Application, Checkmark, Code, CurrencyDollar, Help, Launch, Security } from '@/carbon/icons'
+import { Application, Checkmark, Code, CurrencyDollar, DataBase, Help, Launch, Partnership, Renew, Security, Tools, VirtualMachine, Wikis } from '@/carbon/icons'
+import type { IconComponent } from '@/carbon/icon'
 import { WAITLIST_PRODUCTS } from '@/lib/waitlist-i18n'
 import type { CatalogItem } from '@/lib/catalog'
 import { isCatalogUnavailable } from '@/lib/catalog'
@@ -28,6 +29,13 @@ import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 
 // The shared hosting pages have three feature groups (lib/catalog-display.ts), in this order.
 const sharedHostingIcons = [Application, Code, Security]
+
+// Pages that show their benefits as icon columns. Same order as `benefits` and `featureGroups` in lib/catalog.ts.
+const pageIcons: Record<string, { benefits: IconComponent[]; groups: IconComponent[] }> = {
+  'reseller-hosting-directadmin': { benefits: [Partnership, DataBase, Code, Wikis], groups: [Tools, Application] },
+  'database-hosting': { benefits: [DataBase, VirtualMachine, Security, Renew], groups: [DataBase, Security] },
+  'domain-registration': { benefits: [CurrencyDollar, Wikis, Application], groups: [Wikis, Application] },
+}
 
 type CatalogDetailPageProps = {
   item: CatalogItem
@@ -68,7 +76,8 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
   const isComingSoon = itemStatus === 'coming-soon'
   const isOutOfStock = itemStatus === 'out-of-stock'
   const featureGroups = item.featureGroups
-  const groupIcons = props.item.slug.startsWith('shared-hosting-') && featureGroups.length === 3 ? sharedHostingIcons : []
+  const groupIcons = props.item.slug.startsWith('shared-hosting-') && featureGroups.length === 3 ? sharedHostingIcons : pageIcons[props.item.slug]?.groups ?? []
+  const benefitIcons = pageIcons[props.item.slug]?.benefits
   // An entry that is out of stock or coming soon never advertises offers: it is described as a Service.
   const structuredItem = isCatalogUnavailable(item.status) ? { ...item, pricing: undefined } : item
   const structuredData = { '@context': 'https://schema.org', ...catalogItemStructuredData(structuredItem, canonicalUrl) }
@@ -92,15 +101,13 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
           </Column>
           <Column sm={4} md={6} lg={10}>
             <h1 id="catalog-title" class="catalog-detail__title" itemProp="name">{item.name}</h1>
-            {isDomainPage ? (
-              <DomainSearchBox locale={stripLocale} />
-            ) : null}
             <p class="catalog-detail__subtitle" itemProp="description">{item.description}</p>
+            {isDomainPage ? <DomainSearchBox locale={stripLocale} /> : null}
             {props.item.slug === 'free-vps' ? <p class="legal-policy-page__date">{commitmentsCopy(stripLocale).updated}</p> : null}
             <div class="hero__actions">
               {isComingSoon || isOutOfStock ? (
                 <Button href="/support" renderIcon={Help}>{copy.availabilitySupport}</Button>
-              ) : item.externalUrl ? (
+              ) : item.externalUrl && !isDomainPage ? (
                 <Button href={item.externalUrl} target="_blank" rel="noreferrer" renderIcon={Launch}>
                   {copy.openServicePortal}
                 </Button>
@@ -121,14 +128,23 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
           <Column sm={4} md={8} lg={16}>
             <h2 id="benefits-title" class="section__title">{copy.whyChoose}</h2>
             <p class="section__subtitle" itemProp="audience">{item.audience}</p>
-            <ul class="catalog-checklist catalog-checklist--benefits" aria-label={`${item.name} benefits`}>
-              <For each={item.benefits}>{(benefit) => (
-                <li class="catalog-checklist__item">
-                  <Checkmark size={20} aria-hidden="true" class="catalog-checklist__icon" />
-                  <span>{benefit}</span>
-                </li>
-              )}</For>
-            </ul>
+            {benefitIcons ? (
+              <ul class="about-columns" classList={{ 'about-columns--four': item.benefits.length === 4 }} role="list">
+                <For each={item.benefits}>{(benefit, index) => {
+                  const Icon = benefitIcons[index()] ?? Checkmark
+                  return <li><Icon size={24} class="support-icon" /><p class="about-columns__lead">{benefit}</p></li>
+                }}</For>
+              </ul>
+            ) : (
+              <ul class="catalog-checklist catalog-checklist--benefits" aria-label={`${item.name} benefits`}>
+                <For each={item.benefits}>{(benefit) => (
+                  <li class="catalog-checklist__item">
+                    <Checkmark size={20} aria-hidden="true" class="catalog-checklist__icon" />
+                    <span>{benefit}</span>
+                  </li>
+                )}</For>
+              </ul>
+            )}
           </Column>
         </Grid>
       </section>

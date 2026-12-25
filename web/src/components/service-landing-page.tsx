@@ -4,8 +4,11 @@ import { serviceLandingName } from '@/lib/service-landing-i18n'
 import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata } from '@/lib/seo-metadata'
 import { catalogItemStructuredData } from '@/lib/structured-data'
-import { type KmerLocale } from '@/lib/locales'
-import { Column, Grid, Link, Tag, Tile } from '@/carbon'
+import { COMMON_MESSAGES, type KmerLocale } from '@/lib/locales'
+import { liveFrom, lowestPrice } from '@/lib/starting-price'
+import { compareCopy } from '@/lib/trust-pages-i18n'
+import { Breadcrumb, BreadcrumbItem, ClickableTile, Column, Grid, Tag } from '@/carbon'
+import { Application, Launch, VirtualMachine } from '@/carbon/icons'
 import { CatalogDetailPage } from '@/components/catalog-detail-page'
 import { findLiveCatalogItem } from '@/lib/live-catalog'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'
@@ -14,8 +17,20 @@ import { homeCatalogDescription } from '@/lib/home-catalog-i18n'
 import { localizeCatalogItem } from '@/lib/catalog-i18n'
 import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { findServiceLanding } from '@/lib/service-landing'
+import { homeCopy } from '@/lib/home-i18n'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
+
+// Services with a well-known logo show it; the others get an icon.
+const logos: Record<string, string> = {
+  'shared-hosting-directadmin': '/platform-logos/directadmin.svg',
+  'shared-hosting-cpanel': '/platform-logos/cpanel.svg',
+  'php-hosting': '/service-logos/php.svg',
+  'wordpress-hosting': '/service-logos/wordpress.svg',
+  'nodejs-hosting': '/service-logos/nodejs.svg',
+  'python-hosting': '/service-logos/python.svg',
+  'laravel-hosting': '/service-logos/laravel.svg',
+}
 
 const siteUrl = 'https://kmerhosting.com'
 
@@ -61,6 +76,8 @@ export function ServiceLandingPage(props: { path: string }) {
     return <CatalogDetailPage item={localizeCatalogItem(first, locale)} locale={locale} canonicalPath={`/${landing.path}`} displayName={name} />
   }
 
+  const words = compareCopy(locale)
+  const FallbackIcon = landing.path === 'vps-hosting' ? VirtualMachine : Application
   const description = homeCatalogDescription(locale, first.slug, first.description)
   const breadcrumbData = {
     '@context': 'https://schema.org',
@@ -87,36 +104,49 @@ export function ServiceLandingPage(props: { path: string }) {
     })),
   }
   return (
-    <main id="main-content" class="page-main">
+    <main id="main-content" class="page-main service-landing">
       <script type="application/ld+json" innerHTML={JSON.stringify(breadcrumbData)} />
       <script type="application/ld+json" innerHTML={JSON.stringify(listData)} />
       <section class="page-hero catalog-detail__hero" aria-labelledby="service-landing-title">
         <Grid>
-          <Column sm={4} md={6} lg={10}>
+          <Column sm={4} md={8} lg={12}>
+            <Breadcrumb noTrailingSlash class="catalog-detail__breadcrumb page-breadcrumb">
+              <BreadcrumbItem href={localizedPath('/', locale)}>{COMMON_MESSAGES[locale].home}</BreadcrumbItem>
+              <BreadcrumbItem isCurrentPage>{name}</BreadcrumbItem>
+            </Breadcrumb>
             <h1 id="service-landing-title" class="catalog-detail__title">{name}</h1>
             <p class="catalog-detail__subtitle">{description}</p>
           </Column>
         </Grid>
       </section>
-      <section class="section services-index" aria-label={name}>
+      <section class="section" aria-label={name}>
         <Grid>
           <Column sm={4} md={8} lg={16}>
-            <div class="services-index__grid">
+            <ul class="support-grid landing-grid" classList={{ 'landing-grid--three': items.length === 3 }} role="list">
               <For each={items}>{(item) => {
                 const status = getCatalogStatus(item)
+                const unavailable = status === 'coming-soon' || status === 'out-of-stock'
+                const price = unavailable ? null : lowestPrice(item)
                 return (
-                  <Link href={localizedPath(`/services/${item.slug}`, locale)} class="services-index__link">
-                    <Tile class="services-index__tile">
-                      <div>
-                        <h2>{homeCatalogName(locale, item.slug, item.name)}</h2>
-                        <p>{homeCatalogDescription(locale, item.slug, item.shortDescription)}</p>
-                      </div>
-                      {status === 'coming-soon' || status === 'out-of-stock' ? <Tag class="kh-dot" type={status === 'out-of-stock' ? 'red' : 'blue'}>{status === 'coming-soon' ? 'Coming soon' : 'Out of stock'}</Tag> : null}
-                    </Tile>
-                  </Link>
+                  <li class="support-channel">
+                    <ClickableTile href={localizedPath(`/services/${item.slug}`, locale)} class="support-channel__link">
+                      <span class="support-channel__head">
+                        {logos[item.slug]
+                          ? <img class={`landing-grid__logo support-icon${item.slug === 'wordpress-hosting' ? ' landing-grid__logo--dark' : ''}`} src={logos[item.slug]} alt="" width="28" height="28" />
+                          : <FallbackIcon size={24} class="support-icon" />}
+                        <Launch size={16} class="support-channel__go" />
+                      </span>
+                      <h2>{homeCatalogName(locale, item.slug, item.name)}</h2>
+                      <p>{homeCatalogDescription(locale, item.slug, item.shortDescription)}</p>
+                      {price !== null ? (
+                        <p class="landing-grid__price">{words.from} <strong {...liveFrom(item, price)}>{`$${price.toFixed(2)}`}</strong>{words.perMonth}</p>
+                      ) : null}
+                      {unavailable ? <Tag class="kh-dot" type={status === 'out-of-stock' ? 'red' : 'blue'}>{status === 'coming-soon' ? homeCopy(locale).comingSoon : homeCopy(locale).outOfStock}</Tag> : null}
+                    </ClickableTile>
+                  </li>
                 )
               }}</For>
-            </div>
+            </ul>
           </Column>
         </Grid>
       </section>
