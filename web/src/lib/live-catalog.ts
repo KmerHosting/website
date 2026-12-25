@@ -1,5 +1,6 @@
 import { services, type CatalogItem, type CatalogStatus, type PricingPlan } from './catalog'
-import { LIVE_CATALOG_URL } from './live-catalog-url'
+import { LIVE_CATALOG_URL, LIVE_PRICES_URL } from './live-catalog-url'
+import { liveFeatures } from './live-prices'
 
 /**
  * Live catalog overlay. The static catalog in ./catalog.ts is always the base;
@@ -14,6 +15,8 @@ export type LiveCatalog = {
   sharedPrices: Map<string, number>
   emailPrices: Map<string, number>
   lxcPrices: Map<string, number>
+  /** By key: `domain:<tld>`, `domain-renewal:<tld>`, `domain-transfer:<tld>`. */
+  domainPrices: Map<string, number>
   freeOpen: boolean | null
   freeVpsOpen: boolean | null
 }
@@ -40,12 +43,14 @@ const lxcCodes: Record<string, string> = {
   'Tiny 12G': 't12g',
   'Tiny 16G': 't16g',
 }
+// The extensions with a price card (domainPricing in lib/catalog.ts; DOMAIN_TLDS in server/src/live.rs).
+const domainTlds = new Set(['.com', '.net', '.org', '.io', '.co', '.dev'])
 // Shared plans are matched by name, which the dashboard uses verbatim.
 const sharedSlugs = new Set([
   'shared-hosting-directadmin', 'shared-hosting-cpanel', 'php-hosting', 'wordpress-hosting',
   'nodejs-hosting', 'python-hosting', 'laravel-hosting',
 ])
-const pricedSlugs = new Set([...sharedSlugs, 'reseller-hosting-directadmin', 'email-hosting', 'lxc-vps-hosting'])
+const pricedSlugs = new Set([...sharedSlugs, 'reseller-hosting-directadmin', 'email-hosting', 'lxc-vps-hosting', 'domain-registration'])
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
@@ -58,7 +63,7 @@ function positive(value: unknown): number | null {
 /** Pure parser: returns null when the payload is not usable at all. */
 export function parseLiveCatalog(payload: unknown): LiveCatalog | null {
   if (!isRecord(payload) || payload.currency !== 'USD') return null
-  const live: LiveCatalog = { sharedPrices: new Map(), emailPrices: new Map(), lxcPrices: new Map(), freeOpen: null, freeVpsOpen: null }
+  const live: LiveCatalog = { sharedPrices: new Map(), emailPrices: new Map(), lxcPrices: new Map(), domainPrices: new Map(), freeOpen: null, freeVpsOpen: null }
 
   if (Array.isArray(payload.sharedHosting)) {
     for (const plan of payload.sharedHosting) {
@@ -90,6 +95,15 @@ export function parseLiveCatalog(payload: unknown): LiveCatalog | null {
       if (price !== null) live.lxcPrices.set(plan.code, price)
     }
   }
+  if (Array.isArray(payload.domains)) {
+    for (const domain of payload.domains) {
+      if (!isRecord(domain) || typeof domain.tld !== 'string' || !domainTlds.has(domain.tld)) continue
+      for (const [prefix, value] of [['domain', domain.registration], ['domain-renewal', domain.renewal], ['domain-transfer', domain.transfer]] as const) {
+        const price = positive(value)
+        if (price !== null) live.domainPrices.set(`${prefix}:${domain.tld}`, price)
+      }
+    }
+  }
   return live
 }
 
@@ -105,14 +119,22 @@ function sharedNameMap(payload: unknown): Map<string, string> {
 
 /**
  * Key of a plan's price in the live catalog, as the Rust server lists them in /api/live-catalog
- * (server/src/live.rs): `shared:<code>`, `shared-name:<plan name>`, `email:<id>`, `lxc:<code>`.
+ * (server/src/live.rs): `shared:<code>`, `shared-name:<plan name>`, `email:<id>`, `lxc:<code>`,
+ * `domain:<tld>`.
  */
 export function liveKeyFor(slug: string, planName: string): string | undefined {
   if (slug === 'reseller-hosting-directadmin') return resellerCodes[planName] ? `shared:${resellerCodes[planName]}` : undefined
   if (slug === 'email-hosting') return emailIds[planName] ? `email:${emailIds[planName]}` : undefined
   if (slug === 'lxc-vps-hosting') return lxcCodes[planName] ? `lxc:${lxcCodes[planName]}` : undefined
   if (sharedSlugs.has(slug)) return `shared-name:${planName}`
+  if (slug === 'domain-registration') return domainTlds.has(planName) ? `domain:${planName}` : undefined
   return undefined
+}
+
+/** Keys of the renewal and transfer prices, in the order of the features of a domain card. */
+function liveFeatureKeysFor(slug: string, planName: string): string[] | undefined {
+  if (slug !== 'domain-registration' || !domainTlds.has(planName)) return undefined
+  return [`domain-renewal:${planName}`, `domain-transfer:${planName}`]
 }
 
 /** Every valid live price by key (the same map the Rust server builds); null for an unusable payload. */
@@ -127,6 +149,7 @@ export function livePriceMap(payload: unknown): Record<string, number> | null {
   }
   for (const [id, price] of live.emailPrices) prices[`email:${id}`] = price
   for (const [code, price] of live.lxcPrices) prices[`lxc:${code}`] = price
+  for (const [key, price] of live.domainPrices) prices[key] = price
   return Object.fromEntries(Object.entries(prices).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)))
 }
 
@@ -135,6 +158,7 @@ function livePrice(live: LiveCatalog, names: Map<string, string>, slug: string, 
   if (slug === 'reseller-hosting-directadmin') value = live.sharedPrices.get(resellerCodes[plan.name] ?? '')
   else if (slug === 'email-hosting') value = live.emailPrices.get(emailIds[plan.name] ?? '')
   else if (slug === 'lxc-vps-hosting') value = live.lxcPrices.get(lxcCodes[plan.name] ?? '')
+  else if (slug === 'domain-registration') value = live.domainPrices.get(`domain:${plan.name}`)
   else if (sharedSlugs.has(slug)) value = live.sharedPrices.get(names.get(plan.name) ?? '')
   return positive(value)
 }
@@ -149,7 +173,8 @@ export function withLiveKeys(items: CatalogItem[]): CatalogItem[] {
         ...group,
         plans: group.plans.map((plan) => {
           const liveKey = liveKeyFor(item.slug, plan.name)
-          return liveKey ? { ...plan, liveKey } : plan
+          const liveFeatureKeys = liveFeatureKeysFor(item.slug, plan.name)
+          return liveKey ? { ...plan, liveKey, ...(liveFeatureKeys ? { liveFeatureKeys } : {}) } : plan
         }),
       })),
     }
@@ -187,7 +212,9 @@ export function applyLivePayload(base: CatalogItem[], payload: unknown): Catalog
             ...group,
             plans: group.plans.map((plan) => {
               const price = livePrice(live, names, item.slug, plan)
-              return price === null ? plan : { ...plan, price: `$${price.toFixed(2)}`, priceValue: price }
+              const priced = price === null ? plan : { ...plan, price: `$${price.toFixed(2)}`, priceValue: price }
+              const keys = liveFeatureKeysFor(item.slug, plan.name)
+              return keys ? { ...priced, features: liveFeatures(plan.features, keys, Object.fromEntries(live.domainPrices)) } : priced
             }),
           })),
         }
@@ -210,7 +237,7 @@ export function applyLivePayload(base: CatalogItem[], payload: unknown): Catalog
 /** The raw live catalog, or null when it cannot be read. */
 export async function fetchLivePayload(): Promise<unknown> {
   try {
-    const response = await fetch(LIVE_CATALOG_URL, {
+    const response = await fetch(LIVE_PRICES_URL, {
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
       headers: { accept: 'application/json' },
     })

@@ -18,10 +18,13 @@ use time::OffsetDateTime;
 
 /// lib/live-catalog-url.ts
 pub const DEFAULT_LIVE_CATALOG_URL: &str =
-    "https://igihzeyfgwhnuiflamvn.supabase.co/functions/v1/dashboard-public-catalog";
+    "https://igihzeyfgwhnuiflamvn.supabase.co/functions/v1/dashboard-public-catalog?tlds=.com,.net,.org,.io,.co,.dev";
 
 /// The set of pages with Free Hosting and Free VPS both open: the base set of the build.
 pub const BASE_SET: &str = "hosting-open-vps-open";
+
+/// The extensions with a price card (`domainTlds` in lib/live-catalog.ts).
+const DOMAIN_TLDS: [&str; 6] = [".com", ".net", ".org", ".io", ".co", ".dev"];
 
 /// How often the catalog is read again (the `revalidate: 600` of the Next.js site).
 pub const REFRESH: Duration = Duration::from_secs(600);
@@ -59,7 +62,8 @@ impl Availability {
 pub struct LiveData {
     pub availability: Availability,
     /// Every valid price by key: `shared:<code>`, `shared-name:<name>`, `email:<id>`,
-    /// `lxc:<code>` (the keys of `liveKeyFor` in lib/live-catalog.ts).
+    /// `lxc:<code>`, `domain:<tld>`, `domain-renewal:<tld>`, `domain-transfer:<tld>` (the keys of
+    /// `livePriceMap` in lib/live-catalog.ts).
     pub prices: BTreeMap<String, f64>,
     pub fetched_at: Option<OffsetDateTime>,
 }
@@ -244,6 +248,23 @@ pub fn parse(payload: &Value) -> Option<LiveData> {
             data.prices.insert(format!("lxc:{code}"), price);
         }
     }
+    for domain in items(object.get("domains")) {
+        let Some(tld) = domain.get("tld").and_then(Value::as_str) else {
+            continue;
+        };
+        if !DOMAIN_TLDS.contains(&tld) {
+            continue;
+        }
+        for (prefix, field) in [
+            ("domain", "registration"),
+            ("domain-renewal", "renewal"),
+            ("domain-transfer", "transfer"),
+        ] {
+            if let Some(price) = positive(domain.get(field)) {
+                data.prices.insert(format!("{prefix}:{tld}"), price);
+            }
+        }
+    }
     Some(data)
 }
 
@@ -281,7 +302,11 @@ mod tests {
                 {"code": "da-reseller-launch", "name": "DAResellerLaunch", "monthly_price_micros": 5_500_000}
             ],
             "emailHosting": {"plans": [{"id": "starter", "monthly_price": 2.5}, {"id": "plus", "monthly_price": null}]},
-            "lxc": [{"code": "free", "price": 0, "open": false}, {"code": "t512", "price": 1.99, "open": true}, {"code": "t1g", "price": -1}]
+            "lxc": [{"code": "free", "price": 0, "open": false}, {"code": "t512", "price": 1.99, "open": true}, {"code": "t1g", "price": -1}],
+            "domains": [
+                {"tld": ".net", "registration": 19, "renewal": 25.5, "transfer": 0},
+                {"tld": ".abc", "registration": 5, "renewal": 5, "transfer": 5}
+            ]
         })
     }
 
@@ -297,6 +322,8 @@ mod tests {
         );
         // Same map as livePriceMap() in scripts/test-live-catalog.ts.
         let expected: BTreeMap<String, f64> = [
+            ("domain-renewal:.net", 25.5),
+            ("domain:.net", 19.0),
             ("email:starter", 2.5),
             ("lxc:t512", 1.99),
             ("shared-name:DA Starter", 3.49),
