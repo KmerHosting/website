@@ -27,7 +27,13 @@
     "apiNotes[2]": "Los resultados incluyen la disponibilidad (registrar.status), el precio en vivo y los precios de renovación y transferencia.",
     "apiNotes[3]": "La API solo comprueba la disponibilidad. Registra y gestiona tus dominios en el panel de KmerHosting.",
     "apiDocsLink": "Leer la documentación completa",
-    "apiReferenceLink": "Abrir la referencia de la API"
+    "apiReferenceLink": "Abrir la referencia de la API",
+    "searchButton": "Buscar",
+    "clear": "Borrar",
+    "available": "Disponible",
+    "taken": "Ocupado",
+    "unknown": "Desconocido",
+    "register": "Registrar"
   },
   "pt": {
     "bulkSearch": "Pesquisa múltipla",
@@ -57,7 +63,13 @@
     "apiNotes[2]": "Os resultados incluem a disponibilidade (registrar.status), o preço em tempo real e os preços de renovação e transferência.",
     "apiNotes[3]": "A API apenas verifica a disponibilidade. Registe e gira os domínios no painel da KmerHosting.",
     "apiDocsLink": "Ler a documentação completa",
-    "apiReferenceLink": "Abrir a referência da API"
+    "apiReferenceLink": "Abrir a referência da API",
+    "searchButton": "Pesquisar",
+    "clear": "Limpar",
+    "available": "Disponível",
+    "taken": "Ocupado",
+    "unknown": "Desconhecido",
+    "register": "Registar"
   },
   "de": {
     "bulkSearch": "Mehrfachsuche",
@@ -87,7 +99,13 @@
     "apiNotes[2]": "Die Ergebnisse enthalten die Verfügbarkeit (registrar.status), den aktuellen Preis sowie Verlängerungs- und Transferpreise.",
     "apiNotes[3]": "Die API prüft nur die Verfügbarkeit. Registrieren und verwalten Sie Domains im KmerHosting-Dashboard.",
     "apiDocsLink": "Vollständige Dokumentation lesen",
-    "apiReferenceLink": "API-Referenz öffnen"
+    "apiReferenceLink": "API-Referenz öffnen",
+    "searchButton": "Suchen",
+    "clear": "Löschen",
+    "available": "Verfügbar",
+    "taken": "Vergeben",
+    "unknown": "Unbekannt",
+    "register": "Registrieren"
   },
   "zh-Hans": {
     "bulkSearch": "批量搜索",
@@ -117,7 +135,13 @@
     "apiNotes[2]": "结果包括可用性（registrar.status）、实时价格以及续费和转入价格。",
     "apiNotes[3]": "该 API 仅查询可用性。请在 KmerHosting 控制台中注册和管理域名。",
     "apiDocsLink": "阅读完整文档",
-    "apiReferenceLink": "打开 API 参考"
+    "apiReferenceLink": "打开 API 参考",
+    "searchButton": "搜索",
+    "clear": "清除",
+    "available": "可注册",
+    "taken": "已被注册",
+    "unknown": "未知",
+    "register": "注册"
   },
   "zh-Hant": {
     "bulkSearch": "批次搜尋",
@@ -147,7 +171,13 @@
     "apiNotes[2]": "結果包括可用性（registrar.status）、實時價格以及續費和轉入價格。",
     "apiNotes[3]": "該 API 僅查詢可用性。請在 KmerHosting 控制檯中註冊和管理域名。",
     "apiDocsLink": "閱讀完整文件",
-    "apiReferenceLink": "開啟 API 參考"
+    "apiReferenceLink": "開啟 API 參考",
+    "searchButton": "搜尋",
+    "clear": "清除",
+    "available": "可註冊",
+    "taken": "已被註冊",
+    "unknown": "未知",
+    "register": "註冊"
   },
   "ar": {
     "bulkSearch": "بحث متعدد",
@@ -177,7 +207,13 @@
     "apiNotes[2]": "تتضمن النتائج التوفر (registrar.status) والسعر المباشر وأسعار التجديد والنقل.",
     "apiNotes[3]": "تتحقق الواجهة من التوفر فقط. سجّل نطاقاتك وأدرها من لوحة تحكم KmerHosting.",
     "apiDocsLink": "قراءة الوثائق الكاملة",
-    "apiReferenceLink": "فتح مرجع API"
+    "apiReferenceLink": "فتح مرجع API",
+    "searchButton": "بحث",
+    "clear": "مسح",
+    "available": "متاح",
+    "taken": "محجوز",
+    "unknown": "غير معروف",
+    "register": "تسجيل"
   },
   "hi": {
     "bulkSearch": "एक साथ कई खोजें",
@@ -207,7 +243,13 @@
     "apiNotes[2]": "परिणामों में उपलब्धता (registrar.status), लाइव कीमत और नवीनीकरण/ट्रांसफ़र कीमतें शामिल हैं।",
     "apiNotes[3]": "API केवल उपलब्धता जाँचता है। डोमेन का पंजीकरण और प्रबंधन KmerHosting डैशबोर्ड में करें।",
     "apiDocsLink": "पूरा दस्तावेज़ पढ़ें",
-    "apiReferenceLink": "API संदर्भ खोलें"
+    "apiReferenceLink": "API संदर्भ खोलें",
+    "searchButton": "खोजें",
+    "clear": "साफ़ करें",
+    "available": "उपलब्ध",
+    "taken": "पहले से पंजीकृत",
+    "unknown": "अज्ञात",
+    "register": "रजिस्टर करें"
   },
   "bn": {
     "bulkSearch": "একসঙ্গে অনেক খোঁজ",
@@ -237,7 +279,13 @@
     "apiNotes[2]": "ফলাফলে প্রাপ্যতা (registrar.status), সরাসরি দাম এবং নবায়ন ও ট্রান্সফারের দাম থাকে।",
     "apiNotes[3]": "API শুধু প্রাপ্যতা যাচাই করে। ডোমেইন নিবন্ধন ও ব্যবস্থাপনা KmerHosting ড্যাশবোর্ডে করুন।",
     "apiDocsLink": "সম্পূর্ণ ডকুমেন্টেশন পড়ুন",
-    "apiReferenceLink": "API রেফারেন্স খুলুন"
+    "apiReferenceLink": "API রেফারেন্স খুলুন",
+    "searchButton": "খুঁজুন",
+    "clear": "মুছুন",
+    "available": "পাওয়া যাচ্ছে",
+    "taken": "আগেই নিবন্ধিত",
+    "unknown": "অজানা",
+    "register": "রেজিস্টার করুন"
   },
   "id": {
     "bulkSearch": "Pencarian massal",
@@ -267,7 +315,13 @@
     "apiNotes[2]": "Hasil mencakup ketersediaan (registrar.status), harga langsung, serta harga perpanjangan dan transfer.",
     "apiNotes[3]": "API hanya mengecek ketersediaan. Daftarkan dan kelola domain di dashboard KmerHosting.",
     "apiDocsLink": "Baca dokumentasi lengkap",
-    "apiReferenceLink": "Buka referensi API"
+    "apiReferenceLink": "Buka referensi API",
+    "searchButton": "Cari",
+    "clear": "Hapus",
+    "available": "Tersedia",
+    "taken": "Sudah terdaftar",
+    "unknown": "Tidak diketahui",
+    "register": "Daftarkan"
   },
   "ja": {
     "bulkSearch": "一括検索",
@@ -297,7 +351,13 @@
     "apiNotes[2]": "結果には空き状況（registrar.status）、最新価格、更新・移管価格が含まれます。",
     "apiNotes[3]": "API は空き状況の確認のみです。ドメインの登録と管理は KmerHosting ダッシュボードで行ってください。",
     "apiDocsLink": "ドキュメント全文を読む",
-    "apiReferenceLink": "API リファレンスを開く"
+    "apiReferenceLink": "API リファレンスを開く",
+    "searchButton": "検索",
+    "clear": "クリア",
+    "available": "取得可能",
+    "taken": "取得済み",
+    "unknown": "不明",
+    "register": "登録する"
   },
   "ru": {
     "bulkSearch": "Массовый поиск",
@@ -327,7 +387,13 @@
     "apiNotes[2]": "В результатах есть доступность (registrar.status), текущая цена и цены продления и переноса.",
     "apiNotes[3]": "API только проверяет доступность. Регистрируйте домены и управляйте ими в панели KmerHosting.",
     "apiDocsLink": "Читать полную документацию",
-    "apiReferenceLink": "Открыть справочник API"
+    "apiReferenceLink": "Открыть справочник API",
+    "searchButton": "Найти",
+    "clear": "Очистить",
+    "available": "Доступен",
+    "taken": "Занят",
+    "unknown": "Неизвестно",
+    "register": "Зарегистрировать"
   },
   "it": {
     "bulkSearch": "Ricerca multipla",
@@ -357,7 +423,13 @@
     "apiNotes[2]": "I risultati includono la disponibilità (registrar.status), il prezzo in tempo reale e i prezzi di rinnovo e trasferimento.",
     "apiNotes[3]": "L’API verifica solo la disponibilità. Registra e gestisci i domini nella dashboard KmerHosting.",
     "apiDocsLink": "Leggi la documentazione completa",
-    "apiReferenceLink": "Apri il riferimento API"
+    "apiReferenceLink": "Apri il riferimento API",
+    "searchButton": "Cerca",
+    "clear": "Cancella",
+    "available": "Disponibile",
+    "taken": "Occupato",
+    "unknown": "Sconosciuto",
+    "register": "Registra"
   },
   "ko": {
     "bulkSearch": "일괄 검색",
@@ -387,7 +459,13 @@
     "apiNotes[2]": "결과에는 사용 가능 여부(registrar.status), 실시간 가격, 갱신 및 이전 가격이 포함됩니다.",
     "apiNotes[3]": "API는 사용 가능 여부만 확인합니다. 도메인 등록과 관리는 KmerHosting 대시보드에서 하세요.",
     "apiDocsLink": "전체 문서 읽기",
-    "apiReferenceLink": "API 참조 열기"
+    "apiReferenceLink": "API 참조 열기",
+    "searchButton": "검색",
+    "clear": "지우기",
+    "available": "등록 가능",
+    "taken": "이미 등록됨",
+    "unknown": "알 수 없음",
+    "register": "등록"
   },
   "tr": {
     "bulkSearch": "Toplu arama",
@@ -417,7 +495,13 @@
     "apiNotes[2]": "Sonuçlar uygunluğu (registrar.status), canlı fiyatı ve yenileme/transfer fiyatlarını içerir.",
     "apiNotes[3]": "API yalnızca uygunluğu kontrol eder. Alan adlarını KmerHosting panelinde kaydedip yönetin.",
     "apiDocsLink": "Belgelerin tamamını okuyun",
-    "apiReferenceLink": "API başvurusunu açın"
+    "apiReferenceLink": "API başvurusunu açın",
+    "searchButton": "Ara",
+    "clear": "Temizle",
+    "available": "Uygun",
+    "taken": "Alınmış",
+    "unknown": "Bilinmiyor",
+    "register": "Kaydet"
   },
   "vi": {
     "bulkSearch": "Tìm hàng loạt",
@@ -447,7 +531,13 @@
     "apiNotes[2]": "Kết quả gồm tình trạng (registrar.status), giá hiện tại và giá gia hạn/chuyển.",
     "apiNotes[3]": "API chỉ kiểm tra tình trạng. Hãy đăng ký và quản lý tên miền trong bảng điều khiển KmerHosting.",
     "apiDocsLink": "Đọc toàn bộ tài liệu",
-    "apiReferenceLink": "Mở tài liệu tham chiếu API"
+    "apiReferenceLink": "Mở tài liệu tham chiếu API",
+    "searchButton": "Tìm kiếm",
+    "clear": "Xóa",
+    "available": "Còn trống",
+    "taken": "Đã được đăng ký",
+    "unknown": "Không xác định",
+    "register": "Đăng ký"
   },
   "ur": {
     "bulkSearch": "ایک ساتھ کئی تلاشیں",
@@ -477,7 +567,13 @@
     "apiNotes[2]": "نتائج میں دستیابی (registrar.status)، براہ راست قیمت اور تجدید/منتقلی کی قیمتیں شامل ہیں۔",
     "apiNotes[3]": "API صرف دستیابی جانچتی ہے۔ ڈومینز کی رجسٹریشن اور انتظام KmerHosting ڈیش بورڈ میں کریں۔",
     "apiDocsLink": "مکمل دستاویزات پڑھیں",
-    "apiReferenceLink": "API حوالہ کھولیں"
+    "apiReferenceLink": "API حوالہ کھولیں",
+    "searchButton": "تلاش کریں",
+    "clear": "صاف کریں",
+    "available": "دستیاب",
+    "taken": "پہلے سے رجسٹرڈ",
+    "unknown": "نامعلوم",
+    "register": "رجسٹر کریں"
   },
   "nl": {
     "bulkSearch": "Bulkzoeken",
@@ -507,7 +603,13 @@
     "apiNotes[2]": "De resultaten bevatten de beschikbaarheid (registrar.status), de actuele prijs en de verlengings- en verhuisprijzen.",
     "apiNotes[3]": "De API controleert alleen de beschikbaarheid. Registreer en beheer domeinen in het KmerHosting-dashboard.",
     "apiDocsLink": "Volledige documentatie lezen",
-    "apiReferenceLink": "API-referentie openen"
+    "apiReferenceLink": "API-referentie openen",
+    "searchButton": "Zoeken",
+    "clear": "Wissen",
+    "available": "Beschikbaar",
+    "taken": "Bezet",
+    "unknown": "Onbekend",
+    "register": "Registreren"
   },
   "pl": {
     "bulkSearch": "Wyszukiwanie zbiorcze",
@@ -537,7 +639,13 @@
     "apiNotes[2]": "Wyniki zawierają dostępność (registrar.status), aktualną cenę oraz ceny odnowienia i transferu.",
     "apiNotes[3]": "API sprawdza tylko dostępność. Rejestruj domeny i zarządzaj nimi w panelu KmerHosting.",
     "apiDocsLink": "Przeczytaj pełną dokumentację",
-    "apiReferenceLink": "Otwórz dokumentację API"
+    "apiReferenceLink": "Otwórz dokumentację API",
+    "searchButton": "Szukaj",
+    "clear": "Wyczyść",
+    "available": "Dostępna",
+    "taken": "Zajęta",
+    "unknown": "Nieznany",
+    "register": "Zarejestruj"
   },
   "fa": {
     "bulkSearch": "جست‌وجوی گروهی",
@@ -567,7 +675,13 @@
     "apiNotes[2]": "نتایج شامل دسترس‌پذیری (registrar.status)، قیمت لحظه‌ای و قیمت تمدید و انتقال است.",
     "apiNotes[3]": "API فقط دسترس‌پذیری را بررسی می‌کند. دامنه‌ها را در داشبورد KmerHosting ثبت و مدیریت کنید.",
     "apiDocsLink": "خواندن مستندات کامل",
-    "apiReferenceLink": "باز کردن مرجع API"
+    "apiReferenceLink": "باز کردن مرجع API",
+    "searchButton": "جستجو",
+    "clear": "پاک کردن",
+    "available": "موجود",
+    "taken": "ثبت‌شده",
+    "unknown": "نامشخص",
+    "register": "ثبت"
   },
   "ta": {
     "bulkSearch": "ஒரே நேரத்தில் பல தேடல்",
@@ -597,7 +711,13 @@
     "apiNotes[2]": "முடிவுகளில் கிடைக்கும் தன்மை (registrar.status), நேரலை விலை மற்றும் புதுப்பித்தல்/மாற்ற விலைகள் அடங்கும்.",
     "apiNotes[3]": "API கிடைக்கும் தன்மையை மட்டுமே சரிபார்க்கிறது. டொமைனின் பதிவையும் நிர்வாகத்தையும் KmerHosting டாஷ்போர்டில் செய்யுங்கள்.",
     "apiDocsLink": "முழு ஆவணத்தைப் படியுங்கள்",
-    "apiReferenceLink": "API குறிப்பைத் திறக்கவும்"
+    "apiReferenceLink": "API குறிப்பைத் திறக்கவும்",
+    "searchButton": "தேடு",
+    "clear": "அழி",
+    "available": "கிடைக்கிறது",
+    "taken": "ஏற்கனவே பதிவானது",
+    "unknown": "தெரியவில்லை",
+    "register": "பதிவு செய்"
   },
   "te": {
     "bulkSearch": "ఒకేసారి అనేక శోధనలు",
@@ -627,7 +747,13 @@
     "apiNotes[2]": "ఫలితాల్లో అందుబాటు (registrar.status), ప్రత్యక్ష ధర, రెన్యువల్/ట్రాన్స్‌ఫర్ ధరలు ఉంటాయి.",
     "apiNotes[3]": "API అందుబాటును మాత్రమే తనిఖీ చేస్తుంది. డొమైన్ నమోదు, నిర్వహణ KmerHosting డ్యాష్‌బోర్డ్‌లో చేయండి.",
     "apiDocsLink": "పూర్తి డాక్యుమెంటేషన్ చదవండి",
-    "apiReferenceLink": "API రిఫరెన్స్ తెరవండి"
+    "apiReferenceLink": "API రిఫరెన్స్ తెరవండి",
+    "searchButton": "వెతకండి",
+    "clear": "తొలగించు",
+    "available": "అందుబాటులో ఉంది",
+    "taken": "ఇప్పటికే నమోదైంది",
+    "unknown": "తెలియదు",
+    "register": "నమోదు చేయండి"
   },
   "mr": {
     "bulkSearch": "एकाच वेळी अनेक शोध",
@@ -657,7 +783,13 @@
     "apiNotes[2]": "निकालांमध्ये उपलब्धता (registrar.status), लाइव्ह किंमत आणि नूतनीकरण/ट्रान्सफर किंमती समाविष्ट आहेत.",
     "apiNotes[3]": "API फक्त उपलब्धता तपासतो. डोमेनची नोंदणी आणि व्यवस्थापन KmerHosting डॅशबोर्डमध्ये करा.",
     "apiDocsLink": "संपूर्ण दस्तऐवज वाचा",
-    "apiReferenceLink": "API संदर्भ उघडा"
+    "apiReferenceLink": "API संदर्भ उघडा",
+    "searchButton": "शोधा",
+    "clear": "साफ करा",
+    "available": "उपलब्ध",
+    "taken": "आधीच नोंदणीकृत",
+    "unknown": "अज्ञात",
+    "register": "नोंदणी करा"
   },
   "gu": {
     "bulkSearch": "એકસાથે ઘણી શોધ",
@@ -687,7 +819,13 @@
     "apiNotes[2]": "પરિણામોમાં ઉપલબ્ધતા (registrar.status), લાઇવ કિંમત અને નવીકરણ/ટ્રાન્સફર કિંમતો શામેલ છે.",
     "apiNotes[3]": "API ફક્ત ઉપલબ્ધતા તપાસે છે. ડોમેનનું રજિસ્ટ્રેશન અને સંચાલન KmerHosting ડેશબોર્ડમાં કરો.",
     "apiDocsLink": "પૂરું દસ્તાવેજીકરણ વાંચો",
-    "apiReferenceLink": "API સંદર્ભ ખોલો"
+    "apiReferenceLink": "API સંદર્ભ ખોલો",
+    "searchButton": "શોધો",
+    "clear": "સાફ કરો",
+    "available": "ઉપલબ્ધ",
+    "taken": "પહેલેથી નોંધાયેલ",
+    "unknown": "અજ્ઞાત",
+    "register": "નોંધણી કરો"
   },
   "pa": {
     "bulkSearch": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਕਈ ਖੋਜਾਂ",
@@ -717,6 +855,12 @@
     "apiNotes[2]": "ਨਤੀਜਿਆਂ ਵਿੱਚ ਉਪਲਬਧਤਾ (registrar.status), ਲਾਈਵ ਕੀਮਤ ਅਤੇ ਨਵੀਨੀਕਰਨ/ਟ੍ਰਾਂਸਫਰ ਕੀਮਤਾਂ ਸ਼ਾਮਲ ਹਨ.",
     "apiNotes[3]": "API ਸਿਰਫ਼ ਉਪਲਬਧਤਾ ਜਾਂਚਦਾ ਹੈ. ਡੋਮੇਨ ਦੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਅਤੇ ਪ੍ਰਬੰਧਨ KmerHosting ਡੈਸ਼ਬੋਰਡ ਵਿੱਚ ਕਰੋ.",
     "apiDocsLink": "ਪੂਰਾ ਦਸਤਾਵੇਜ਼ ਪੜ੍ਹੋ",
-    "apiReferenceLink": "API ਹਵਾਲਾ ਖੋਲ੍ਹੋ"
+    "apiReferenceLink": "API ਹਵਾਲਾ ਖੋਲ੍ਹੋ",
+    "searchButton": "ਖੋਜੋ",
+    "clear": "ਸਾਫ਼ ਕਰੋ",
+    "available": "ਉਪਲਬਧ",
+    "taken": "ਪਹਿਲਾਂ ਹੀ ਰਜਿਸਟਰਡ",
+    "unknown": "ਅਣਜਾਣ",
+    "register": "ਰਜਿਸਟਰ ਕਰੋ"
   }
 }
