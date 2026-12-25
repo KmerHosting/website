@@ -372,6 +372,7 @@ mod tests {
     fn compares_with_the_rendered_prices() {
         let live = parse(&payload()).unwrap();
         let rendered = json!({"prices": {
+            "domain-renewal:.net": 25.5, "domain:.net": 19,
             "email:starter": 2.5, "lxc:t512": 1.99, "shared-name:DA Starter": 3.49,
             "shared-name:DAResellerLaunch": 5.5, "shared:da-reseller-launch": 5.5, "shared:da-starter": 3.49
         }});
