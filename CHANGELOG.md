@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.79.2](https://github.com/KmerHosting/website/compare/v1.79.1...v1.79.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* domain cards follow the live prices ([#120](https://github.com/KmerHosting/website/issues/120)) ([596e319](https://github.com/KmerHosting/website/commit/596e3198fb2da081c6b4173a0fa908bbe2c2ad78))
+
 ## [1.79.1](https://github.com/KmerHosting/website/compare/v1.79.0...v1.79.1) (2026-12-25)
 
 
