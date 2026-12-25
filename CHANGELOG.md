@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.77.0](https://github.com/KmerHosting/website/compare/v1.76.0...v1.77.0) (2026-12-25)
+
+
+### Features
+
+* clearer hosting, database and domain pages ([#105](https://github.com/KmerHosting/website/issues/105)) ([2f24d87](https://github.com/KmerHosting/website/commit/2f24d8716d1d7d674eb4e7d7864717c9fa969fcd))
+
 ## [1.76.0](https://github.com/KmerHosting/website/compare/v1.75.0...v1.76.0) (2026-12-25)
 
 
