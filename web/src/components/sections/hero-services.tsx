@@ -3,7 +3,7 @@
 import { For, Show } from 'solid-js'
 import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
-import { Application, Checkmark, DataBase, Partnership, VirtualMachine } from '@/carbon/icons'
+import { Application, Checkmark, DataBase, Partnership, Terminal } from '@/carbon/icons'
 import type { IconComponent } from '@/carbon/icon'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { localizeCatalogValue } from '@/lib/catalog-i18n'
@@ -21,7 +21,7 @@ const vpsServer: Record<string, string> = {
 
 type NavKey = 'navShared' | 'navDatabase' | 'navReseller'
 const main: Array<{ slug: string; path: string; icon: IconComponent; label?: NavKey }> = [
-  { slug: 'lxc-vps-hosting', path: '/vps-hosting', icon: VirtualMachine },
+  { slug: 'lxc-vps-hosting', path: '/vps-hosting', icon: Terminal },
   { slug: 'shared-hosting-directadmin', path: '/shared-hosting', icon: Application, label: 'navShared' },
   { slug: 'database-hosting', path: '/services/database-hosting', icon: DataBase, label: 'navDatabase' },
   { slug: 'reseller-hosting-directadmin', path: '/reseller-hosting', icon: Partnership, label: 'navReseller' },
