@@ -222,10 +222,18 @@ async fn metadata_routes() {
     let f = fixture();
     let (response, body) = get(&f.app, "/robots.txt").await;
     assert_eq!(header(&response, "content-type"), "text/plain");
-    assert_eq!(
-        body,
-        "# Search engines and AI assistants are welcome on every public page.\nUser-Agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /api/\nDisallow: /maintenance\nDisallow: /*/maintenance\n\nSitemap: https://kmerhosting.com/sitemap.xml\nSitemap: https://kmerhosting.com/docs/sitemap.xml\nSitemap: https://kmerhosting.com/blog/sitemap.xml\n"
-    );
+    assert_eq!(body, include_str!("../src/robots.txt"));
+    // A bot named in the file ignores the `*` group: both groups must hold the same rules.
+    for rule in [
+        "Allow: /\n",
+        "Disallow: /api/\n",
+        "Disallow: /maintenance\n",
+        "Disallow: /*/maintenance\n",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=yes\n",
+    ] {
+        assert_eq!(body.matches(rule).count(), 2, "{rule}");
+    }
+    assert!(body.contains("Sitemap: https://kmerhosting.com/sitemap.xml\n"));
     let (response, body) = get(&f.app, "/6852945ef6ce8786b8b47d3bfcc71900.txt").await;
     assert_eq!(response.status(), StatusCode::OK);
     assert_eq!(body, "6852945ef6ce8786b8b47d3bfcc71900");
