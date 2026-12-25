@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.78.1](https://github.com/KmerHosting/website/compare/v1.78.0...v1.78.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* clearer VPS icon under the home hero ([#111](https://github.com/KmerHosting/website/issues/111)) ([a9a894e](https://github.com/KmerHosting/website/commit/a9a894eb421dac1bff49ba8cd4320da54b137ae3))
+
 ## [1.78.0](https://github.com/KmerHosting/website/compare/v1.77.0...v1.78.0) (2026-12-25)
 
 
