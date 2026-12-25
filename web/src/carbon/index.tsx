@@ -227,7 +227,7 @@ export function Tile(props: { class?: string; children?: JSX.Element; id?: strin
 }
 
 /** Clickable tile with the v12 default arrow icon (the site enables enableV12TileDefaultIcons). */
-export function ClickableTile(props: { href: string; class?: string; children?: JSX.Element; target?: string; rel?: string; 'aria-label'?: string }) {
+export function ClickableTile(props: { href: string; class?: string; children?: JSX.Element; target?: string; rel?: string; 'aria-label'?: string; 'data-kh-livechat'?: string }) {
   const [local, rest] = splitProps(props, ['class', 'children'])
   return (
     <a class={cx('cds--link cds--tile cds--tile--clickable', local.class)} {...rest}>
@@ -643,6 +643,30 @@ export function StructuredListCell(props: { head?: boolean; noWrap?: boolean; cl
     <div class={cx(props.head ? 'cds--structured-list-th' : 'cds--structured-list-td', props.noWrap && 'cds--structured-list-content--nowrap', props.class)} role={props.head ? 'columnheader' : 'cell'} dir="auto">
       {props.children}
     </div>
+  )
+}
+
+/** Icon-only copy button with a tooltip (Carbon CopyButton; copy handled by behaviors.ts). */
+export function CopyButton(props: { text: string; label: string; feedback: string; class?: string; align?: string }) {
+  const tooltipId = uid('tooltip')
+  return (
+    <span class={cx('cds--popover-container cds--popover--caret cds--popover--high-contrast', `cds--popover--${props.align ?? 'bottom'}`, 'cds--tooltip cds--icon-tooltip', props.class)}>
+      <div class="cds--tooltip-trigger__wrapper">
+        <button
+          aria-labelledby={tooltipId}
+          class="cds--copy-btn cds--copy cds--btn cds--btn--sm cds--layout--size-sm cds--btn--ghost cds--btn--icon-only"
+          type="button"
+          data-kh-copy={props.text}
+          data-kh-feedback={props.feedback}
+        >
+          <Copy size={16} class="cds--snippet__icon" />
+        </button>
+      </div>
+      <span aria-hidden="true" id={tooltipId} role="tooltip" class="cds--popover">
+        <span class="cds--popover-content cds--tooltip-content">{props.label}</span>
+        <span class="cds--popover-caret" />
+      </span>
+    </span>
   )
 }
 

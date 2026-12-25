@@ -1,0 +1,224 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+
+// kmerhosting.com/support: flat panels, small type, brand blue icons. Nothing moves on hover;
+// a clickable card only changes its background (dash-look.scss).
+
+.page-main.support-page {
+  h3 {
+    margin: 0;
+    color: var(--cds-text-primary);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .catalog-detail__subtitle { max-inline-size: 60rem; }
+  .cds--tile--clickable:focus-visible { outline: 2px solid var(--cds-focus); outline-offset: -2px; }
+
+  .section { padding-block: spacing.$spacing-07; }
+  .support-page__contact { padding-block-start: spacing.$spacing-05; }
+  .support-page__last { padding-block-end: spacing.$spacing-10; }
+  .section__title + .support-grid { margin-block-start: spacing.$spacing-05; }
+}
+
+.page-main .support-icon { flex: none; fill: var(--cds-link-primary); }
+
+.page-main .support-page__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$spacing-02 spacing.$spacing-05;
+  margin-block-start: spacing.$spacing-05;
+  color: var(--cds-text-secondary);
+  font-size: 0.8125rem;
+}
+
+.page-main .support-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: spacing.$spacing-05;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li { min-inline-size: 0; }
+  .cds--tile { block-size: 100%; min-block-size: 0; padding: spacing.$spacing-06; }
+
+  @include breakpoint.breakpoint('md') { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @include breakpoint.breakpoint('lg') { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.page-main .support-grid--three {
+  @include breakpoint.breakpoint('md') { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+// ---- Contact cards ---------------------------------------------------------------------------
+.page-main .support-channel { position: relative; }
+
+.page-main .support-channel__link {
+  display: flex;
+  flex-direction: column;
+  max-inline-size: none;
+
+  h3 { margin-block-start: spacing.$spacing-05; }
+
+  p {
+    margin-block-start: spacing.$spacing-02;
+    color: var(--cds-text-secondary);
+    font-size: 0.875rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  > .cds--tile--icon { display: none; }
+}
+
+.page-main .support-channel__head { display: flex; justify-content: space-between; }
+.page-main .support-channel__go { flex: none; fill: var(--cds-icon-secondary); }
+[dir='rtl'] .support-page .support-channel__go { transform: scaleX(-1); }
+
+// The copy button sits over the corner of the card, beside the link and not inside it.
+.page-main .support-channel__copy {
+  position: absolute;
+  inset-block-start: spacing.$spacing-05;
+  inset-inline-end: spacing.$spacing-05;
+
+  .cds--copy-btn { background: transparent; }
+  .cds--copy-btn:hover { background: var(--cds-layer-active-01); }
+}
+
+// Phones: one compact row per channel, icon first and arrow last.
+@include breakpoint.breakpoint-down('md') {
+  .page-main .support-grid .support-channel__link {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: spacing.$spacing-05;
+    padding: spacing.$spacing-05;
+
+    h3, p { grid-column: 2; }
+    h3 { grid-row: 1; margin-block-start: 0; }
+    p { grid-row: 2; }
+  }
+
+  .page-main .support-channel__head {
+    display: contents;
+
+    .support-icon { grid-area: 1 / 1 / 3 / 2; }
+    .support-channel__go { grid-area: 1 / 3 / 3 / 4; }
+  }
+
+  .page-main .support-grid .support-channel:has(.support-channel__copy) .support-channel__link { padding-inline-end: spacing.$spacing-09; }
+
+  .page-main .support-channel .support-channel__copy {
+    inset-block: 0;
+    inset-inline-end: spacing.$spacing-03;
+    block-size: fit-content;
+    margin-block: auto;
+  }
+
+  .page-main .support-page__contact .support-grid { gap: spacing.$spacing-03; }
+}
+
+// ---- Response targets ------------------------------------------------------------------------
+.page-main .support-target {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: spacing.$spacing-04;
+
+  h3 { color: var(--cds-text-secondary); font-size: 0.875rem; font-weight: 400; }
+}
+
+.page-main .support-target__value {
+  margin: 0;
+  color: var(--cds-text-primary);
+  font-size: 1rem;
+  line-height: 1;
+
+  strong { color: var(--cds-link-primary); font-size: 2.25rem; font-weight: 600; }
+}
+
+.page-main .support-page__note {
+  display: flex;
+  gap: spacing.$spacing-03;
+  max-inline-size: 60rem;
+  margin-block-start: spacing.$spacing-05;
+  color: var(--cds-text-secondary);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+
+  svg { flex: none; margin-block-start: 0.125rem; }
+}
+
+// ---- Topics, Managed VPS and steps -------------------------------------------------------------
+.page-main :is(.support-topic, .support-managed, .support-steps) p {
+  margin: 0;
+  color: var(--cds-text-secondary);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.page-main .support-topic {
+  h3 { margin-block: spacing.$spacing-04 spacing.$spacing-02; }
+}
+
+.page-main .support-managed {
+  display: grid;
+  gap: spacing.$spacing-07;
+  padding: spacing.$spacing-06;
+
+  @include breakpoint.breakpoint('lg') {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: spacing.$spacing-09;
+    padding: spacing.$spacing-07;
+  }
+}
+
+.page-main .support-managed__intro {
+  .section__title { font-size: 1.25rem; }
+  p { margin-block: spacing.$spacing-03 spacing.$spacing-05; }
+  .cds--link { font-size: 0.875rem; }
+}
+[dir='rtl'] .support-page .support-managed__intro .cds--link__icon { transform: scaleX(-1); }
+
+.page-main .support-managed__scope {
+  display: grid;
+  gap: spacing.$spacing-06 spacing.$spacing-07;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li { display: flex; gap: spacing.$spacing-04; }
+  li > div { min-inline-size: 0; }
+  p { margin-block-start: spacing.$spacing-02; }
+
+  @include breakpoint.breakpoint('md') { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.page-main .support-steps {
+  gap: spacing.$spacing-06 spacing.$spacing-05;
+
+  h3 { margin-block: spacing.$spacing-04 spacing.$spacing-02; }
+
+  @include breakpoint.breakpoint-down('md') {
+    li { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: spacing.$spacing-04; }
+    h3 { align-self: center; margin-block: 0; }
+    p { grid-column: 2; }
+  }
+}
+
+.page-main .support-steps__number {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  border-radius: 50%;
+  background: var(--cds-layer-01);
+  color: var(--cds-link-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
