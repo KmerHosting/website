@@ -177,3 +177,39 @@
     > .cds--link { margin-inline-start: spacing.$spacing-08; }
   }
 }
+
+// kmerhosting.com/about: five service cards, then plain columns straight on the page.
+.page-main.about-page .section__subtitle + .support-grid { margin-block-start: spacing.$spacing-05; }
+
+.page-main .support-grid--five {
+  @include breakpoint.breakpoint('lg') {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    .cds--tile { padding: spacing.$spacing-05; }
+  }
+}
+
+.page-main .about-columns {
+  display: grid;
+  gap: spacing.$spacing-06 spacing.$spacing-07;
+  margin: spacing.$spacing-05 0 0;
+  padding: 0;
+  list-style: none;
+
+  h3 { margin-block: spacing.$spacing-03 spacing.$spacing-02; }
+  p, address { margin: 0; color: var(--cds-text-secondary); font-size: 0.875rem; font-style: normal; line-height: 1.5; }
+  address span { display: block; }
+  .cds--link { font-size: 0.875rem; }
+  p + .cds--link { margin-block-start: spacing.$spacing-03; }
+
+  @include breakpoint.breakpoint('md') { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.page-main .about-contact__mail {
+  display: flex;
+  align-items: center;
+  gap: spacing.$spacing-02;
+
+  .cds--link { min-inline-size: 0; overflow-wrap: anywhere; }
+  .cds--copy-btn { background: transparent; }
+  .cds--copy-btn:hover { background: var(--cds-layer-hover-01); }
+}

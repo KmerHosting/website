@@ -5,7 +5,7 @@
 // kmerhosting.com/support: flat panels, small type, brand blue icons. Nothing moves on hover;
 // a clickable card only changes its background (dash-look.scss).
 
-.page-main:is(.support-page, .help-page) {
+.page-main:is(.support-page, .help-page, .about-page) {
   h3 {
     margin: 0;
     color: var(--cds-text-primary);

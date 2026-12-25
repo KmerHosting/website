@@ -3,19 +3,11 @@ import { requestLocale } from '@/request'
 import type { Metadata } from '@/seo/metadata'
 import { applyOverlay, type Overlay } from '@/lib/i18n-overlay'
 import aboutTranslations from '@/lib/i18n/about.json'
-import {
-  Button,
-  Column,
-  Grid,
-  Layer,
-  StructuredListBody,
-  StructuredListCell,
-  StructuredListRow,
-  StructuredListWrapper,
-} from '@/carbon'
-import { ChevronRight, Email, Enterprise, Location } from '@/carbon/icons'
+import { ClickableTile, Column, CopyButton, Grid, Link } from '@/carbon'
+import { Application, CurrencyDollar, Email, Headset, Launch, Location, Partnership, User, VirtualMachine, Wikis } from '@/carbon/icons'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
+import { planPageCopy } from '@/lib/plan-page-i18n'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
@@ -119,19 +111,30 @@ const fr: AboutPageCopy = {
   contactSupport: 'Contacter le support',
 }
 
+// Same order as `services` and `principles` in the texts above.
+const serviceIcons = [Application, Partnership, VirtualMachine, Wikis, Email]
+const principleIcons = [User, CurrencyDollar, Headset]
+
 const addressLines = ['KmerHosting', 'P.O. Box 19901', 'Bastos, Yaoundé', 'Centre Region, Cameroon']
 
 export default function AboutPage() {
   const locale = requestLocale()
   const copy = locale === 'fr' ? fr : applyOverlay(en, (aboutTranslations as Record<string, Overlay>)[locale])
   const prefix = locale === 'en' ? '' : `/${locale}`
+  const page = planPageCopy(locale)
+  const mail = (address: string) => (
+    <span class="about-contact__mail">
+      <a class="cds--link" href={`mailto:${address}`}>{address}</a>
+      <CopyButton text={address} label={`${page.copyLabel}: ${address}`} feedback={page.copied} />
+    </span>
+  )
   return (
-    <main id="main-content" class="page-main">
+    <main id="main-content" class="page-main about-page">
       <script type="application/ld+json" innerHTML={JSON.stringify(organizationStructuredData)} />
 
       <section class="page-hero catalog-detail__hero" aria-labelledby="about-title">
         <Grid>
-          <Column sm={4} md={6} lg={10}>
+          <Column sm={4} md={8} lg={12}>
             <h1 id="about-title" class="catalog-detail__title">{copy.title}</h1>
             <p class="catalog-detail__subtitle">{copy.intro}</p>
           </Column>
@@ -143,79 +146,71 @@ export default function AboutPage() {
           <Column sm={4} md={8} lg={16}>
             <h2 id="about-offer-title" class="section__title">{copy.offerTitle}</h2>
             <p class="section__subtitle">{copy.offerIntro}</p>
-            <ul class="compact-links">
-              <For each={copy.services}>{({ title, description, href }) => (
-                <li>
-                  <a href={`${prefix}${href}`} class="compact-links__item">
-                    <strong>{title} <ChevronRight size={16} aria-hidden="true" /></strong>
-                    <span>{description}</span>
-                  </a>
-                </li>
-              )}</For>
+            <ul class="support-grid support-grid--five" role="list">
+              <For each={copy.services}>{({ title, description, href }, index) => {
+                const Icon = serviceIcons[index()] ?? Application
+                return (
+                  <li class="support-channel">
+                    <ClickableTile href={`${prefix}${href}`} class="support-channel__link">
+                      <span class="support-channel__head">
+                        <Icon size={24} class="support-icon" />
+                        <Launch size={16} class="support-channel__go" />
+                      </span>
+                      <h3>{title}</h3>
+                      <p>{description}</p>
+                    </ClickableTile>
+                  </li>
+                )
+              }}</For>
             </ul>
           </Column>
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="about-work-title">
+      <section class="section" aria-labelledby="about-work-title">
         <Grid>
-          <Column sm={4} md={4} lg={5}>
+          <Column sm={4} md={8} lg={16}>
             <h2 id="about-work-title" class="section__title">{copy.workTitle}</h2>
-          </Column>
-          <Column sm={4} md={4} lg={{ span: 10, offset: 1 }}>
-            <Layer>
-              <StructuredListWrapper aria-label={copy.workTitle}>
-                <StructuredListBody>
-                  <For each={copy.principles}>{([title, description]) => (
-                    <StructuredListRow>
-                      <StructuredListCell><strong>{title}</strong></StructuredListCell>
-                      <StructuredListCell><p>{description}</p></StructuredListCell>
-                    </StructuredListRow>
-                  )}</For>
-                </StructuredListBody>
-              </StructuredListWrapper>
-            </Layer>
+            <ul class="about-columns" role="list">
+              <For each={copy.principles}>{([title, description], index) => {
+                const Icon = principleIcons[index()] ?? User
+                return (
+                  <li>
+                    <Icon size={24} class="support-icon" />
+                    <h3>{title}</h3>
+                    <p>{description}</p>
+                  </li>
+                )
+              }}</For>
+            </ul>
           </Column>
         </Grid>
       </section>
 
       <section class="section" aria-labelledby="about-contact-title">
         <Grid>
-          <Column sm={4} md={4} lg={5}>
+          <Column sm={4} md={8} lg={16}>
             <h2 id="about-contact-title" class="section__title">{copy.contactTitle}</h2>
             <p class="section__subtitle">{copy.contactIntro}</p>
-          </Column>
-          <Column sm={4} md={4} lg={{ span: 10, offset: 1 }}>
-            <Layer>
-              <StructuredListWrapper aria-label={copy.contactTitle}>
-                <StructuredListBody>
-                  <StructuredListRow>
-                    <StructuredListCell><Location size={20} aria-hidden="true" /> <strong>{copy.addressLabel}</strong></StructuredListCell>
-                    <StructuredListCell>
-                      <address style={{ 'font-style': 'normal' }}>
-                        <For each={addressLines}>{(line) => <span style={{ display: 'block' }}>{line}</span>}</For>
-                      </address>
-                    </StructuredListCell>
-                  </StructuredListRow>
-                  <StructuredListRow>
-                    <StructuredListCell><Enterprise size={20} aria-hidden="true" /> <strong>{copy.emailLabel}</strong></StructuredListCell>
-                    <StructuredListCell>
-                      <a href="mailto:hello@kmerhosting.com">hello@kmerhosting.com</a>
-                    </StructuredListCell>
-                  </StructuredListRow>
-                  <StructuredListRow>
-                    <StructuredListCell><Email size={20} aria-hidden="true" /> <strong>{copy.supportLabel}</strong></StructuredListCell>
-                    <StructuredListCell>
-                      <a href="mailto:support@kmerhosting.com">support@kmerhosting.com</a>
-                      <p>{copy.supportValue}</p>
-                    </StructuredListCell>
-                  </StructuredListRow>
-                </StructuredListBody>
-              </StructuredListWrapper>
-            </Layer>
-            <div class="hero__actions">
-              <Button href={`${prefix}/support`}>{copy.contactSupport}</Button>
-            </div>
+            <ul class="about-columns" role="list">
+              <li>
+                <Location size={24} class="support-icon" />
+                <h3>{copy.addressLabel}</h3>
+                <address><For each={addressLines}>{(line) => <span>{line}</span>}</For></address>
+              </li>
+              <li>
+                <Email size={24} class="support-icon" />
+                <h3>{copy.emailLabel}</h3>
+                {mail('hello@kmerhosting.com')}
+              </li>
+              <li>
+                <Headset size={24} class="support-icon" />
+                <h3>{copy.supportLabel}</h3>
+                {mail('support@kmerhosting.com')}
+                <p>{copy.supportValue}</p>
+                <Link href={`${prefix}/support`} renderIcon={Launch}>{copy.contactSupport}</Link>
+              </li>
+            </ul>
           </Column>
         </Grid>
       </section>
