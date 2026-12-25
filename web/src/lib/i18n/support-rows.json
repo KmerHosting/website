@@ -73,21 +73,21 @@
   },
   "zh-Hant": {
     "supportScope[0].0": "服務不可用或安全問題",
-    "supportScope[0].1": "賬戶相關的調查請聯絡支援。全平臺事件和維護請先檢視公開狀態頁面。",
-    "supportScope[1].0": "賬戶與賬單",
-    "supportScope[1].1": "關於賬戶訪問、發票、餘額、續費、退款和服務歸屬的問題。",
+    "supportScope[0].1": "帳戶相關的調查請聯絡支援。全平台事件和維護請先查看公開狀態頁面。",
+    "supportScope[1].0": "帳戶與帳單",
+    "supportScope[1].1": "關於帳戶存取、發票、餘額、續費、退款和服務歸屬的問題。",
     "supportScope[2].0": "託管與遷移",
-    "supportScope[2].1": "配置問題、符合條件的遷移、控制面板訪問以及特定服務的故障排查。",
+    "supportScope[2].1": "設定問題、符合條件的遷移、控制面板存取以及特定服務的疑難排解。",
     "supportScope[3].0": "銷售與服務選擇",
-    "supportScope[3].1": "關於套餐是否合適、當前可用性以及以哪個門戶為準下單的問題。",
+    "supportScope[3].1": "關於方案是否合適、目前可用性以及以哪個入口網站為準下單的問題。",
     "requestChecklist[0].0": "說明是哪個服務",
-    "requestChecklist[0].1": "請提供域名、主機名或服務名稱，必要時提供賬戶郵箱。",
+    "requestChecklist[0].1": "請提供網域、主機名稱或服務名稱，必要時提供帳戶電子郵件。",
     "requestChecklist[1].0": "提供時間",
     "requestChecklist[1].1": "出現錯誤或中斷時，請提供大致時間和時區，以便對照日誌。",
     "requestChecklist[2].0": "說明發生了什麼變化",
     "requestChecklist[2].1": "請說明您嘗試的操作、預期結果和實際結果。",
     "requestChecklist[3].0": "不要傳送機密資訊",
-    "requestChecklist[3].1": "切勿透過電子郵件或線上聊天傳送密碼、私鑰、銀行卡資訊、CVV、一次性驗證碼或 API 金鑰。"
+    "requestChecklist[3].1": "切勿透過電子郵件或線上聊天傳送密碼、私鑰、支付卡資訊、CVV、一次性驗證碼或 API 金鑰。"
   },
   "ar": {
     "supportScope[0].0": "خدمة غير متاحة أو مشكلة أمنية",

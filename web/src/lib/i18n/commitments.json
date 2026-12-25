@@ -74,8 +74,8 @@
   "zh-Hant": {
     "updated": "最後更新：2026年12月24日",
     "ports": {
-      "title": "共享 IPv4 上的連接埠",
-      "intro": "伺服器共用一個公網 IPv4 位址。每台 VPS 有一個保留的 SSH 連接埠，付費方案另外提供同時開放 TCP 和 UDP 的連接埠。",
+      "title": "共用 IPv4 上的連接埠",
+      "intro": "伺服器共用一個公用 IPv4 位址。每台 VPS 有一個保留的 SSH 連接埠，付費方案另外提供同時開放 TCP 和 UDP 的連接埠。",
       "plan": "方案",
       "extraPorts": "額外連接埠",
       "none": "無（僅 SSH 連接埠）",

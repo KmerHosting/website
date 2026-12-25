@@ -11,6 +11,7 @@ import { getCatalogStatus } from '@/lib/catalog-availability'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { NewsletterSignup, newsletterCopy } from '@/components/newsletter-signup'
 import { publicPagesCopy } from '@/lib/public-pages-i18n'
+import { docsHref } from '@/components/localized-href'
 import { island } from '@/island'
 import { requestLocale } from '@/request'
 
@@ -26,7 +27,7 @@ function isExternalHref(href: string) {
 
 function localizedHref(href: string, locale: KmerLocale) {
   if (!href.startsWith('/') || href.startsWith('//')) return href
-  if (href === '/docs' || href.startsWith('/docs/')) return href
+  if (href === '/docs' || href.startsWith('/docs/')) return docsHref(href, locale)
   if (locale === 'en') return href
   return `/${locale}${href === '/' ? '/' : href}`
 }

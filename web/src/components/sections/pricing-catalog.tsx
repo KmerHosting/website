@@ -11,7 +11,9 @@ import { getVisiblePricingNote } from '@/lib/pricing'
 import { pricingCopy } from '@/lib/pricing-i18n'
 import { orderCopy } from '@/lib/order-i18n'
 import { orderLink } from '@/lib/order-links'
-import { panelDemoForGroup } from '@/lib/panel-demos'
+import { panelDemoForGroup, type PanelDemo } from '@/lib/panel-demos'
+import { panelDemoText } from '@/lib/legal-index-i18n'
+import { publicPagesCopy } from '@/lib/public-pages-i18n'
 import { island } from '@/island'
 import { PricingCatalog as PricingCatalogIsland, type PricingEntry } from '@/components/pricing-catalog'
 
@@ -50,16 +52,30 @@ function pricingFor(catalog: CatalogItem[], compact: boolean) {
   })
 }
 
+/** The demo of a group, matched on its English title, with the names of the logins translated. */
+function demoFor(group: PricingEntry['group'], locale: KmerLocale): PanelDemo | null {
+  const demo = panelDemoForGroup(group.title)
+  if (!demo?.credentials || locale === 'en') return demo
+  const labels: Record<string, string> = {
+    'User account': panelDemoText(locale, 2, 'User account'),
+    'Reseller account': panelDemoText(locale, 3, 'Reseller account'),
+    Password: panelDemoText(locale, 4, 'Password'),
+    Email: publicPagesCopy(locale).emailAddress,
+  }
+  return { ...demo, credentials: demo.credentials.map(({ label, value }) => ({ label: labels[label] ?? label, value })) }
+}
+
 export function PricingCatalogSection(props: { locale: KmerLocale; compact?: boolean }) {
   const { groupsShown: _groupsShown, ...copy } = pricingCopy(props.locale)
   const compact = props.compact ?? false
-  // Links and demos come from the localized groups, as the React client computed them.
-  const entries: PricingEntry[] = localizeCatalogValue(pricingFor(liveServices(), compact), props.locale).map((entry) => {
+  // Links come from the localized groups, as the React client computed them.
+  const source = pricingFor(liveServices(), compact)
+  const entries: PricingEntry[] = localizeCatalogValue(source, props.locale).map((entry, index) => {
     const status = entry.group.status ?? 'available'
     const unavailable = status === 'coming-soon' || status === 'out-of-stock'
     return {
       ...entry,
-      demo: unavailable ? null : panelDemoForGroup(entry.group.title),
+      demo: unavailable ? null : demoFor(source[index].group, props.locale),
       links: entry.group.plans.map((plan) => orderLink(entry.serviceSlug, entry.group, plan)),
     }
   })

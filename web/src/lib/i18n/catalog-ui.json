@@ -25,9 +25,9 @@
   },
   "zh-Hant": {
     "availabilitySupport": "可用性與支援",
-    "infrastructureBody": "瞭解哪些責任屬於 KmerHosting，哪些取決於註冊商、平臺或基礎設施供應商。",
-    "slaBody": "檢視預設的可用性立場、維護規則，以及何時適用服務專屬 SLA。",
-    "supportBody": "檢視可用的支援渠道以及 KmerHosting 實際公佈的響應承諾。"
+    "infrastructureBody": "瞭解哪些責任屬於 KmerHosting，哪些取決於註冊商、平台或基礎設施供應商。",
+    "slaBody": "查看預設的可用性立場、維護規則，以及何時適用服務專屬 SLA。",
+    "supportBody": "查看可用的支援管道以及 KmerHosting 實際公布的回應承諾。"
   },
   "ar": {
     "availabilitySupport": "التوفر والدعم",

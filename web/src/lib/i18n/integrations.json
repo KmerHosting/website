@@ -48,15 +48,15 @@
     "cliBestFor": "管理员、脚本、部署任务和可重复的基础设施任务。"
   },
   "zh-Hant": {
-    "sectionIntro": "四種介面使用同一個 KmerHosting 平臺和同一套有文件說明的許可權。選擇最適合您工作方式的一種。",
-    "securityBody": "API 金鑰是機密資訊。請將其儲存在受保護的伺服器或客戶端環境中，限制許可權範圍，切勿放在瀏覽器程式碼、公開程式碼庫、日誌或提示詞中。",
-    "mcpDescription": "透過 Model Context Protocol 將相容的 AI 客戶端連線到 KmerHosting。",
-    "mcpBestFor": "Claude、ChatGPT、Gemini、Cursor 及其他相容 MCP 的客戶端。",
-    "sdkDescription": "使用 TypeScript、Python、PHP 和 Java 官方客戶端庫。",
-    "sdkBestFor": "需要型別化或原生 API 訪問的後端應用和服務。",
-    "apiDescription": "使用限定許可權的 API 金鑰和有文件的介面直接呼叫 KmerHosting REST API。",
-    "apiBestFor": "需要直接控制 HTTP 的自定義後端、整合和系統。",
-    "cliDescription": "從終端或 CI 流水線操作受支援的 KmerHosting 資源。",
+    "sectionIntro": "四種介面使用同一個 KmerHosting 平台和同一套有文件說明的權限。選擇最適合您工作方式的一種。",
+    "securityBody": "API 金鑰是機密資訊。請將其儲存在受保護的伺服器或用戶端環境中，限制權限範圍，切勿放在瀏覽器程式碼、公開程式碼庫、日誌或提示詞中。",
+    "mcpDescription": "透過 Model Context Protocol 將相容的 AI 用戶端連線到 KmerHosting。",
+    "mcpBestFor": "Claude、ChatGPT、Gemini、Cursor 及其他相容 MCP 的用戶端。",
+    "sdkDescription": "使用 TypeScript、Python、PHP 和 Java 官方用戶端函式庫。",
+    "sdkBestFor": "需要具型別或原生 API 存取的後端應用程式和服務。",
+    "apiDescription": "使用限定權限的 API 金鑰和有文件的介面直接呼叫 KmerHosting REST API。",
+    "apiBestFor": "需要直接控制 HTTP 的自訂後端、整合和系統。",
+    "cliDescription": "從終端機或 CI 管線操作受支援的 KmerHosting 資源。",
     "cliBestFor": "管理員、指令碼、部署任務和可重複的基礎設施任務。"
   },
   "ar": {

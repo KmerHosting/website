@@ -32,7 +32,7 @@
       "提交此表單即表示您同意 KmerHosting 透過郵件、電話或 WhatsApp 就與 KmerHosting 的合作機會與您聯絡。如需瞭解 KmerHosting 如何處理和保護您的個人資訊，請參閱我們的",
       "。"
     ],
-    "success": "謝謝。您的參考編號是 {reference}。確認郵件已傳送到您的郵箱。"
+    "success": "謝謝。您的參考編號是 {reference}。確認郵件已傳送到您的電子信箱。"
   },
   "ar": {
     "consent": [
