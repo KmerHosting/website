@@ -15,6 +15,7 @@ import { isCatalogUnavailable } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { catalogItemStructuredData } from '@/lib/structured-data'
 import { DomainApiTutorial } from '@/components/domain-api-tutorial'
+import { DomainBenefits } from '@/components/domain-benefits'
 import { CatalogPricing, DomainSearchBox, WaitlistForm } from '@/components/sections/islands'
 import { PanelDemoSection } from '@/components/panel-demo-section'
 import { PaymentMethodsStrip } from '@/components/payment-methods-strip'
@@ -34,7 +35,6 @@ const sharedHostingIcons = [Application, Code, Security]
 const pageIcons: Record<string, { benefits: IconComponent[]; groups: IconComponent[] }> = {
   'reseller-hosting-directadmin': { benefits: [Partnership, DataBase, Code, Wikis], groups: [Tools, Application] },
   'database-hosting': { benefits: [DataBase, VirtualMachine, Security, Renew], groups: [DataBase, Security] },
-  'domain-registration': { benefits: [CurrencyDollar, Wikis, Application], groups: [Wikis, Application] },
 }
 
 type CatalogDetailPageProps = {
@@ -122,6 +122,13 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
 
       <PanelDemoSection item={item} locale={props.locale ?? 'en'} />
 
+      {isDomainPage ? (
+        <>
+          <CatalogPricing item={item} locale={props.locale ?? 'en'} />
+          <DomainBenefits item={item} title={copy.whyChoose} />
+        </>
+      ) : (
+        <>
       {/* Headings and lists share one left edge: plain check lists, no boxed rows or accordions. */}
       <section class="section catalog-detail__body" aria-labelledby="benefits-title">
         <Grid>
@@ -178,6 +185,8 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
       </section>
 
       <CatalogPricing item={item} locale={props.locale ?? 'en'} />
+        </>
+      )}
 
       {props.item.slug === 'lxc-vps-hosting' ? <VpsPortsSection locale={stripLocale} localePrefix={localePrefix} /> : null}
 

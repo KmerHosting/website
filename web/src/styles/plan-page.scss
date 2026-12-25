@@ -243,18 +243,61 @@
 
 .page-main .landing-grid--three { @include breakpoint.breakpoint('lg') { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-// kmerhosting.com/domain-registration: the search API, two lines to copy and nothing boxed.
-.page-main .domain-api__examples {
+// kmerhosting.com/domain-registration: flat panels for the benefits and for the two API examples.
+.page-main .domain-panels {
   display: grid;
   gap: spacing.$spacing-05;
   margin: spacing.$spacing-06 0 0;
+  padding: 0;
+  list-style: none;
+}
 
-  dt { color: var(--cds-text-secondary); font-size: 0.8125rem; }
-  dd { display: flex; align-items: center; gap: spacing.$spacing-02; margin: 0; justify-content: flex-start; }
-  code { min-inline-size: 0; color: var(--cds-text-primary); font-family: var(--font-mono), ui-monospace, monospace; font-size: 0.875rem; overflow-wrap: anywhere; }
-  .cds--copy-btn { flex: none; background: transparent; }
+.page-main .domain-panels--three {
+  @include breakpoint.breakpoint('lg') { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.page-main .domain-panel {
+  min-inline-size: 0;
+  padding: spacing.$spacing-06;
+  border-radius: 1rem;
+  background: var(--cds-layer-01);
+
+  h3 { margin: 0; color: var(--cds-text-primary); font-size: 0.9375rem; font-weight: 600; line-height: 1.35; }
+  .support-icon + h3 { margin-block-start: spacing.$spacing-05; }
+  .catalog-checklist { margin-block-start: spacing.$spacing-04; font-size: 0.875rem; }
+}
+
+.page-main .domain-api__examples { @include breakpoint.breakpoint('lg') { margin-block-start: 0; } }
+
+.page-main .domain-api__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: spacing.$spacing-04;
+
+  .cds--copy-btn { flex: none; margin-inline-end: calc(-1 * #{spacing.$spacing-03}); background: transparent; }
   .cds--copy-btn:hover { background: var(--cds-layer-hover-01); }
 }
 
-.page-main .domain-api__notes { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); font-size: 0.875rem; }
-.page-main .domain-api__links { display: flex; flex-wrap: wrap; gap: spacing.$spacing-04 spacing.$spacing-07; margin-block-start: spacing.$spacing-06; }
+.page-main .domain-api__examples code {
+  display: block;
+  margin-block-start: spacing.$spacing-03;
+  color: var(--cds-text-secondary);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  text-align: left;
+  overflow-wrap: anywhere;
+
+  b { color: var(--cds-link-primary); font-weight: 500; }
+}
+
+.page-main .domain-api__notes { margin-block-start: spacing.$spacing-07; p { margin-block-start: spacing.$spacing-03; } }
+.page-main .domain-api__links { display: flex; flex-direction: column; align-items: flex-start; gap: spacing.$spacing-04; margin-block-start: spacing.$spacing-06; }
+
+// The search of this page: one line on computers, a full-width button on phones.
+.catalog-detail__hero .domain-search__form > .cds--btn { justify-content: center; padding-inline: spacing.$spacing-07; text-align: center; }
+.catalog-detail__hero .domain-search__options { margin-inline-start: calc(-1 * #{spacing.$spacing-05}); }
+@include breakpoint.breakpoint-down('md') {
+  .catalog-detail__hero .domain-search__form > .cds--btn { inline-size: 100%; max-inline-size: none; }
+}
