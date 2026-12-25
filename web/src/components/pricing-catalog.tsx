@@ -3,6 +3,7 @@
 import { createSignal, For, onMount, Show } from 'solid-js'
 import { createStore } from 'solid-js/store'
 import type { KmerLocale } from '@/lib/locales'
+import { registrationLabel } from '@/lib/cadence'
 import { Button, Column, ContentSwitcher, Grid, Layer, Link, Tag } from '@/carbon'
 import { Checkmark, Help, View } from '@/carbon/icons'
 import type { CatalogStatus, PricingCategory, PricingGroup } from '@/lib/catalog'
@@ -57,7 +58,7 @@ const monthly: Partial<Record<KmerLocale, string>> = {
 }
 
 export function localizedCadence(cadence: string, locale: KmerLocale) {
-  if (cadence !== '/month') return cadence
+  if (cadence !== '/month') return registrationLabel(cadence, locale)
   return monthly[locale] ?? cadence
 }
 

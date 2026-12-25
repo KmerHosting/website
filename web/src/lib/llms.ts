@@ -193,7 +193,7 @@ ${holidayOffer()}- Free VPS is available on request: one per account, no payment
 - Reseller VPS Server pools: Reseller VPS 8, Reseller VPS 20, Reseller VPS 40 and Reseller VPS 80 (up to 8, 20, 40 or 80 VPS). Each pool is split into LXC VPS from the dashboard's Reseller view.
 - The partner discount applies at purchase to new orders and renewals and depends on monthly recurring revenue (MRR) from active reseller services, measured at month close and kept for the whole next month: Bronze 15% (from activation), Silver 20% (MRR from $250), Gold 25% (from $1,000), Platinum 30% (from $2,000). Billing-term discounts apply first, then the partner discount.
 - Activation needs at least $50 of available account credit; it stays the partner's credit and is not a fee.
-- Domains are not included in the Partner Program: each service gets a KmerHosting subdomain, and domains are bought separately.
+- Domains are not included in the Partner Program: partners and their customers use their own domains.
 
 ## Affiliate and referral programs
 

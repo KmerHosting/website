@@ -7,6 +7,7 @@ import { Checkmark, Launch } from '@/carbon/icons'
 import type { PricingGroup } from '@/lib/catalog'
 import { catalogStatusLabel, isCatalogUnavailable } from '@/lib/catalog'
 import { getVisiblePricingNote } from '@/lib/pricing'
+import { registrationLabel } from '@/lib/cadence'
 import type { OrderCopy } from '@/lib/order-i18n'
 import { orderLink } from '@/lib/order-links'
 import { BrevoChatButton } from '@/components/brevo-chat'
@@ -100,7 +101,7 @@ function PricingGroupSection(props: { slug: string; group: PricingGroup; first: 
                     return (
                       <PricingCard orderLabel={props.order.order} link={link()}>
                         <h3>{plan.name}</h3>
-                        <strong>{monthly() !== undefined ? money(monthly()!) : plan.price}<small>{plan.cadence}</small></strong>
+                        <strong>{monthly() !== undefined ? money(monthly()!) : plan.price}<small>{registrationLabel(plan.cadence, props.locale)}</small></strong>
                         <Show when={selected() && total() !== undefined}>
                           <span class="pricing-card__billing"><span>{props.copy.billedFor} {money(total()!)}</span><span>{selected()!.label}</span><span>{props.copy.save} {selected()!.discountPercent}%</span></span>
                         </Show>
