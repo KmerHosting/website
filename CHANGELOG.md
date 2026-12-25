@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.79.1](https://github.com/KmerHosting/website/compare/v1.79.0...v1.79.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* clearer domain texts, own domains instead of free subdomains ([#117](https://github.com/KmerHosting/website/issues/117)) ([01a7954](https://github.com/KmerHosting/website/commit/01a79541d77bc710712d26c6ce9fe400c63727ec))
+
 ## [1.79.0](https://github.com/KmerHosting/website/compare/v1.78.1...v1.79.0) (2026-12-25)
 
 
