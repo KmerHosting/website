@@ -1,3 +1,4 @@
+import { STATUS_WHATSAPP_NUMBER } from '@/lib/status-support'
 import { SUPPORTED_LOCALES } from '@/lib/locales'
 import type { CatalogItem, PricingPlan } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
@@ -145,7 +146,7 @@ The hosted MCP server uses user-scoped OAuth and Streamable HTTP and works with 
 
 ## Support, status and commitments
 
-- [Support](${site}/support): email (support@kmerhosting.com) and live chat, Monday to Saturday, 9:00 to 22:00 (UTC+1); email only on Sunday.
+- [Support](${site}/support): email (support@kmerhosting.com), live chat and WhatsApp (${STATUS_WHATSAPP_NUMBER}), Monday to Saturday, 9:00 to 22:00 (UTC+1); email only on Sunday.
 - [Platform status](https://status.kmerhosting.com/)
 - [SLA and availability](${site}/sla)
 - [Security](${site}/security)

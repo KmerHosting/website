@@ -234,6 +234,30 @@ import Menu16 from '@carbon/icons/es/menu/16.js'
 import Menu20 from '@carbon/icons/es/menu/20.js'
 import Menu24 from '@carbon/icons/es/menu/24.js'
 import Menu32 from '@carbon/icons/es/menu/32.js'
+import Receipt16 from '@carbon/icons/es/receipt/16.js'
+import Receipt20 from '@carbon/icons/es/receipt/20.js'
+import Receipt24 from '@carbon/icons/es/receipt/24.js'
+import Receipt32 from '@carbon/icons/es/receipt/32.js'
+import Security16 from '@carbon/icons/es/security/16.js'
+import Security20 from '@carbon/icons/es/security/20.js'
+import Security24 from '@carbon/icons/es/security/24.js'
+import Security32 from '@carbon/icons/es/security/32.js'
+import WarningAlt16 from '@carbon/icons/es/warning--alt/16.js'
+import WarningAlt20 from '@carbon/icons/es/warning--alt/20.js'
+import WarningAlt24 from '@carbon/icons/es/warning--alt/24.js'
+import WarningAlt32 from '@carbon/icons/es/warning--alt/32.js'
+import Migrate16 from '@carbon/icons/es/migrate/16.js'
+import Migrate20 from '@carbon/icons/es/migrate/20.js'
+import Migrate24 from '@carbon/icons/es/migrate/24.js'
+import Migrate32 from '@carbon/icons/es/migrate/32.js'
+import ShoppingCatalog16 from '@carbon/icons/es/shopping--catalog/16.js'
+import ShoppingCatalog20 from '@carbon/icons/es/shopping--catalog/20.js'
+import ShoppingCatalog24 from '@carbon/icons/es/shopping--catalog/24.js'
+import ShoppingCatalog32 from '@carbon/icons/es/shopping--catalog/32.js'
+import MisuseOutline16 from '@carbon/icons/es/misuse--outline/16.js'
+import MisuseOutline20 from '@carbon/icons/es/misuse--outline/20.js'
+import MisuseOutline24 from '@carbon/icons/es/misuse--outline/24.js'
+import MisuseOutline32 from '@carbon/icons/es/misuse--outline/32.js'
 
 export const ArrowRight = /* @__PURE__ */ createIcon({ 16: ArrowRight16, 20: ArrowRight20, 24: ArrowRight24, 32: ArrowRight32 })
 export const Application = /* @__PURE__ */ createIcon({ 16: Application16, 20: Application20, 24: Application24, 32: Application32 })
@@ -293,3 +317,9 @@ export const Code = /* @__PURE__ */ createIcon({ 16: Code16, 20: Code20, 24: Cod
 export const DataCenter = /* @__PURE__ */ createIcon({ 16: DataCenter16, 20: DataCenter20, 24: DataCenter24, 32: DataCenter32 })
 export const Tools = /* @__PURE__ */ createIcon({ 16: Tools16, 20: Tools20, 24: Tools24, 32: Tools32 })
 export const Phone = /* @__PURE__ */ createIcon({ 16: Phone16, 20: Phone20, 24: Phone24, 32: Phone32 })
+export const Receipt = /* @__PURE__ */ createIcon({ 16: Receipt16, 20: Receipt20, 24: Receipt24, 32: Receipt32 })
+export const Security = /* @__PURE__ */ createIcon({ 16: Security16, 20: Security20, 24: Security24, 32: Security32 })
+export const WarningAlt = /* @__PURE__ */ createIcon({ 16: WarningAlt16, 20: WarningAlt20, 24: WarningAlt24, 32: WarningAlt32 })
+export const Migrate = /* @__PURE__ */ createIcon({ 16: Migrate16, 20: Migrate20, 24: Migrate24, 32: Migrate32 })
+export const ShoppingCatalog = /* @__PURE__ */ createIcon({ 16: ShoppingCatalog16, 20: ShoppingCatalog20, 24: ShoppingCatalog24, 32: ShoppingCatalog32 })
+export const MisuseOutline = /* @__PURE__ */ createIcon({ 16: MisuseOutline16, 20: MisuseOutline20, 24: MisuseOutline24, 32: MisuseOutline32 })
