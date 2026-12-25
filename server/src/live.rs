@@ -17,8 +17,7 @@ use serde_json::Value;
 use time::OffsetDateTime;
 
 /// lib/live-catalog-url.ts
-pub const DEFAULT_LIVE_CATALOG_URL: &str =
-    "https://igihzeyfgwhnuiflamvn.supabase.co/functions/v1/dashboard-public-catalog?tlds=.com,.net,.org,.io,.co,.dev";
+pub const DEFAULT_LIVE_CATALOG_URL: &str = "https://igihzeyfgwhnuiflamvn.supabase.co/functions/v1/dashboard-public-catalog?tlds=.com,.net,.org,.io,.co,.dev";
 
 /// The set of pages with Free Hosting and Free VPS both open: the base set of the build.
 pub const BASE_SET: &str = "hosting-open-vps-open";
