@@ -44,7 +44,21 @@ export function changedPrice(plan: Pick<PricingPlan, 'liveKey' | 'priceValue'>, 
   return price
 }
 
-export type PriceChange = { group: number; plan: number; price: string; priceValue: number }
+/**
+ * The features with their live price. Only the number changes: the words are already translated, and
+ * the decimal sign of the language stays ("15,98 $").
+ */
+export function liveFeatures(features: string[], keys: readonly string[] | undefined, prices: LivePrices): string[] {
+  if (!keys) return features
+  const next = features.map((feature, index) => {
+    const price = positive(prices[keys[index]])
+    return price === null ? feature : feature.replace(/\d+([.,])\d{2}/, (_, sign: string) => price.toFixed(2).replace('.', sign))
+  })
+  return next.some((feature, index) => feature !== features[index]) ? next : features
+}
+
+/** What to write over a plan: its price, and the features when a price in them moved. */
+export type PriceChange = { group: number; plan: number; values: Partial<Pick<PricingPlan, 'price' | 'priceValue' | 'features'>> }
 
 /** Every plan of the groups whose live price differs, as the overlay of lib/live-catalog.ts writes it. */
 export function priceChanges(groups: readonly PricingGroup[], prices: LivePrices): PriceChange[] {
@@ -52,7 +66,12 @@ export function priceChanges(groups: readonly PricingGroup[], prices: LivePrices
   groups.forEach((group, groupIndex) => {
     group.plans.forEach((plan, planIndex) => {
       const price = changedPrice(plan, prices)
-      if (price !== null) changes.push({ group: groupIndex, plan: planIndex, price: `$${price.toFixed(2)}`, priceValue: price })
+      const features = liveFeatures(plan.features, plan.liveFeatureKeys, prices)
+      const values = {
+        ...(price !== null ? { price: `$${price.toFixed(2)}`, priceValue: price } : {}),
+        ...(features !== plan.features ? { features } : {}),
+      }
+      if (Object.keys(values).length) changes.push({ group: groupIndex, plan: planIndex, values })
     })
   })
   return changes

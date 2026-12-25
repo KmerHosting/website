@@ -149,7 +149,7 @@ export function PricingCatalog(props: PricingCatalogProps) {
       if (!prices) return
       entries.forEach((entry, index) => {
         for (const change of priceChanges([entry.group], prices)) {
-          setEntries(index, 'group', 'plans', change.plan, { price: change.price, priceValue: change.priceValue })
+          setEntries(index, 'group', 'plans', change.plan, change.values)
         }
       })
     })

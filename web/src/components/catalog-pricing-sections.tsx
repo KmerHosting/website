@@ -130,7 +130,7 @@ export function CatalogPricingSections(props: CatalogPricingProps) {
     void fetchLivePrices().then((prices) => {
       if (!prices) return
       for (const change of priceChanges(pricing, prices)) {
-        setPricing(change.group, 'plans', change.plan, { price: change.price, priceValue: change.priceValue })
+        setPricing(change.group, 'plans', change.plan, change.values)
       }
     })
   })

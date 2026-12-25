@@ -18,6 +18,7 @@ const payload = {
   ],
   emailHosting: { plans: [{ id: 'starter', monthly_price: 2.5 }, { id: 'plus', monthly_price: Number.NaN }] },
   lxc: [{ code: 'free', price: 0, open: false }, { code: 't512', price: 1.99, open: true }, { code: 't1g', price: -1 }],
+  domains: [{ tld: '.net', registration: 19, renewal: 25.5, transfer: 0 }, { tld: '.abc', registration: 5, renewal: 5, transfer: 5 }],
 }
 const out = applyLivePayload(services, payload)
 const get = (slug: string, name: string) => out.find((s) => s.slug === slug)!.pricing!.flatMap((g) => g.plans).find((p) => p.name === name)!
@@ -46,6 +47,8 @@ for (const bad of [null, undefined, 'x', 42, [], {}, { currency: 'EUR' }, { curr
 console.log('Live catalog tests passed.')
 
 // Live price keys and the map the Rust server serves (server/src/live.rs builds the same keys).
+import { localizeCatalogItem } from '../src/lib/catalog-i18n'
+import { SUPPORTED_LOCALES as locales } from '../src/lib/locales'
 import { liveKeyFor, livePriceMap, withAvailability, withLiveKeys } from '../src/lib/live-catalog'
 import { changedPrice, parseLivePrices, priceChanges } from '../src/lib/live-prices'
 import { lowestLivePrice } from '../src/behaviors/live-prices'
@@ -54,7 +57,9 @@ assert(liveKeyFor('lxc-vps-hosting', 'Tiny 1G') === 'lxc:t1g', 'lxc key')
 assert(liveKeyFor('email-hosting', 'Mail Plus') === 'email:plus', 'email key')
 assert(liveKeyFor('reseller-hosting-directadmin', 'Scale') === 'shared:da-reseller-scale', 'reseller key')
 assert(liveKeyFor('shared-hosting-directadmin', 'DA Starter') === 'shared-name:DA Starter', 'shared key')
-assert(liveKeyFor('domain-registration', 'x') === undefined, 'no key outside priced services')
+assert(liveKeyFor('domain-registration', '.net') === 'domain:.net', 'domain key')
+assert(liveKeyFor('domain-registration', 'x') === undefined, 'no key for an extension without a card')
+assert(liveKeyFor('ssl-certificates', 'x') === undefined, 'no key outside priced services')
 const keyed = withLiveKeys(services)
 const keyedPlan = keyed.find((s) => s.slug === 'lxc-vps-hosting')!.pricing![0].plans.find((p) => p.name === 'Tiny 512')!
 assert(keyedPlan.liveKey === 'lxc:t512', 'withLiveKeys must set the key')
@@ -66,6 +71,8 @@ for (const item of keyed.filter((s) => ['lxc-vps-hosting', 'email-hosting', 'res
 
 const map = livePriceMap(payload)!
 assert(JSON.stringify(map) === JSON.stringify({
+  'domain-renewal:.net': 25.5,
+  'domain:.net': 19,
   'email:starter': 2.5,
   'lxc:t512': 1.99,
   'shared-name:DA Starter': 3.49,
@@ -91,9 +98,25 @@ assert(changedPrice({ liveKey: 'lxc:t1g', priceValue: 1.99 }, prices) === 2.49, 
 assert(changedPrice({ priceValue: 1.99 }, prices) === null, 'no key is no change')
 const lxcGroups = keyed.find((s) => s.slug === 'lxc-vps-hosting')!.pricing!
 const changes = priceChanges(lxcGroups, prices)
-assert(changes.length === 1 && changes[0].price === '$2.49' && changes[0].priceValue === 2.49, `priceChanges: ${JSON.stringify(changes)}`)
+assert(changes.length === 1 && changes[0].values.price === '$2.49' && changes[0].values.priceValue === 2.49 && !changes[0].values.features, `priceChanges: ${JSON.stringify(changes)}`)
 
 assert(lowestLivePrice(JSON.stringify([['lxc:t512', 1], ['lxc:t1g', 1.99], [null, 0.5]]), { 'lxc:t512': 3 }) === 0.5, 'static plan counts')
 assert(lowestLivePrice(JSON.stringify([['lxc:t512', 1], ['lxc:t1g', 1.99]]), { 'lxc:t512': 3 }) === 1.99, 'live price raises the start')
 assert(lowestLivePrice('not json', {}) === null, 'bad spec')
+// Domain cards: registration, renewal and transfer follow the live catalog.
+assert(get('domain-registration', '.net').price === '$19.00', 'domain registration price must override')
+assert(JSON.stringify(get('domain-registration', '.net').features) === JSON.stringify(['$25.50 renewal', plan('domain-registration', '.net').features[1]]), 'renewal must override, a zero transfer must not')
+assert(JSON.stringify(get('domain-registration', '.com')) === JSON.stringify(plan('domain-registration', '.com')), 'a domain without live price keeps its card')
+const domainItem = keyed.find((s) => s.slug === 'domain-registration')!
+for (const p of domainItem.pricing![0].plans) assert(p.liveKey && p.liveFeatureKeys?.length === p.features.length, `${p.name} must have live keys`)
+const moved = Object.fromEntries(domainItem.pricing![0].plans.flatMap((p) => p.liveFeatureKeys!.map((key) => [key, 77.31])))
+for (const locale of locales) {
+  const groups = localizeCatalogItem(domainItem, locale).pricing!
+  const domainChanges = priceChanges(groups, moved)
+  assert(domainChanges.length === groups[0].plans.length, `${locale}: every domain card must follow its renewal price`)
+  for (const change of domainChanges) {
+    assert(change.values.price === undefined, `${locale}: unchanged registration price`)
+    for (const feature of change.values.features!) assert(/77[.,]31/.test(feature), `${locale}: ${feature}`)
+  }
+}
 console.log('Live price key tests passed.')

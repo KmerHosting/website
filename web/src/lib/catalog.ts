@@ -8,6 +8,8 @@ export type PricingPlan = {
   previewFeatures?: string[]
   /** Key of the plan's price in the live catalog (/api/live-catalog), set by lib/live-catalog.ts. */
   liveKey?: string
+  /** Same, for the features that are a price themselves (domain renewal and transfer), by index. */
+  liveFeatureKeys?: string[]
 }
 
 export type CatalogStatus = 'available' | 'coming-soon' | 'out-of-stock'
@@ -168,11 +170,11 @@ const domainPricing: PricingGroup = {
   externalUrl: 'https://dash.kmerhosting.com/domains/',
   plans: [
     { name: '.com', price: '$15.59', priceValue: 15.59, cadence: 'registration', description: 'The familiar choice for businesses and projects.', features: ['$15.98 renewal', '$15.07 transfer'] },
-    { name: '.net', price: '$18.19', priceValue: 18.19, cadence: 'registration', description: 'A trusted option for networks and technology.', features: ['$18.22 renewal', '$18.22 transfer'] },
+    { name: '.net', price: '$18.19', priceValue: 18.19, cadence: 'registration', description: 'A trusted option for networks and technology.', features: ['$24.69 renewal', '$18.22 transfer'] },
     { name: '.org', price: '$12.99', priceValue: 12.99, cadence: 'registration', description: 'A strong fit for communities and organizations.', features: ['$18.19 renewal', '$18.19 transfer'] },
     { name: '.io', price: '$58.49', priceValue: 58.49, cadence: 'registration', description: 'A recognizable extension for technology teams.', features: ['$84.37 renewal', '$84.37 transfer'] },
     { name: '.co', price: '$25.34', priceValue: 25.34, cadence: 'registration', description: 'A concise domain for companies and brands.', features: ['$50.69 renewal', '$50.69 transfer'] },
-    { name: '.dev', price: '$26.56', priceValue: 26.56, cadence: 'registration', description: 'Built for developers and technical products.', features: ['$26.56 renewal', '$26.56 transfer'] },
+    { name: '.dev', price: '$21.83', priceValue: 21.83, cadence: 'registration', description: 'Built for developers and technical products.', features: ['$21.83 renewal', '$21.83 transfer'] },
   ],
 }
 
