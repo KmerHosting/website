@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.78.0](https://github.com/KmerHosting/website/compare/v1.77.0...v1.78.0) (2026-12-25)
+
+
+### Features
+
+* better Chinese, Chinese documentation links and compact pop-ups ([#108](https://github.com/KmerHosting/website/issues/108)) ([57f95cf](https://github.com/KmerHosting/website/commit/57f95cf0e8530b6dd0210f768a69107e1061f2a3))
+
 ## [1.77.0](https://github.com/KmerHosting/website/compare/v1.76.0...v1.77.0) (2026-12-25)
 
 
