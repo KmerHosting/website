@@ -1,5 +1,6 @@
 // Site footer, as components/site-footer.tsx of the Next.js site. Static HTML: the mobile
 // accordions open through behaviors/carbon.ts and the live chat link through behaviors/brevo.ts.
+import { abuseCopy } from '@/lib/abuse-i18n'
 import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
 import { Accordion, AccordionItem, Column, Grid, Link, Theme } from '@/carbon'
@@ -112,6 +113,7 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
         { label: copy.aiUsage, href: localizedHref('/ai-usage', locale) },
         { label: copy.trademarkGuidelines, href: localizedHref('/trademark-guidelines', locale) },
         { label: copy.thirdPartyNotices, href: localizedHref('/third-party-notices', locale) },
+        { label: abuseCopy(locale).title, href: localizedHref('/abuse', locale) },
       ],
     },
   ]

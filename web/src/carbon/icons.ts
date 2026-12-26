@@ -2,6 +2,22 @@
 // Each size uses the descriptor @carbon/icons publishes for it (a dedicated glyph when there is one,
 // the 32 px glyph scaled otherwise), and any other size the 32 px glyph, like @carbon/icons-react.
 import { createIcon } from './icon'
+import Debug16 from '@carbon/icons/es/debug/16.js'
+import Debug20 from '@carbon/icons/es/debug/20.js'
+import Debug24 from '@carbon/icons/es/debug/24.js'
+import Debug32 from '@carbon/icons/es/debug/32.js'
+import Identification16 from '@carbon/icons/es/identification/16.js'
+import Identification20 from '@carbon/icons/es/identification/20.js'
+import Identification24 from '@carbon/icons/es/identification/24.js'
+import Identification32 from '@carbon/icons/es/identification/32.js'
+import Money16 from '@carbon/icons/es/money/16.js'
+import Money20 from '@carbon/icons/es/money/20.js'
+import Money24 from '@carbon/icons/es/money/24.js'
+import Money32 from '@carbon/icons/es/money/32.js'
+import PedestrianChild16 from '@carbon/icons/es/pedestrian-child/16.js'
+import PedestrianChild20 from '@carbon/icons/es/pedestrian-child/20.js'
+import PedestrianChild24 from '@carbon/icons/es/pedestrian-child/24.js'
+import PedestrianChild32 from '@carbon/icons/es/pedestrian-child/32.js'
 import Certificate16 from '@carbon/icons/es/certificate/16.js'
 import Certificate20 from '@carbon/icons/es/certificate/20.js'
 import Certificate24 from '@carbon/icons/es/certificate/24.js'
@@ -318,3 +334,7 @@ export const WarningAlt = /* @__PURE__ */ createIcon({ 16: WarningAlt16, 20: War
 export const Migrate = /* @__PURE__ */ createIcon({ 16: Migrate16, 20: Migrate20, 24: Migrate24, 32: Migrate32 })
 export const ShoppingCatalog = /* @__PURE__ */ createIcon({ 16: ShoppingCatalog16, 20: ShoppingCatalog20, 24: ShoppingCatalog24, 32: ShoppingCatalog32 })
 export const MisuseOutline = /* @__PURE__ */ createIcon({ 16: MisuseOutline16, 20: MisuseOutline20, 24: MisuseOutline24, 32: MisuseOutline32 })
+export const Debug = /* @__PURE__ */ createIcon({ 16: Debug16, 20: Debug20, 24: Debug24, 32: Debug32 })
+export const Identification = /* @__PURE__ */ createIcon({ 16: Identification16, 20: Identification20, 24: Identification24, 32: Identification32 })
+export const Money = /* @__PURE__ */ createIcon({ 16: Money16, 20: Money20, 24: Money24, 32: Money32 })
+export const PedestrianChild = /* @__PURE__ */ createIcon({ 16: PedestrianChild16, 20: PedestrianChild20, 24: PedestrianChild24, 32: PedestrianChild32 })

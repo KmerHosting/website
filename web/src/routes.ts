@@ -3,6 +3,7 @@
 import type { PageModule } from '@/page'
 import * as home from '@/pages/home'
 import * as aboutPage from '@/pages/about'
+import * as abusePage from '@/pages/abuse'
 import * as affiliatesPage from '@/pages/affiliates'
 import * as affiliatesApplyPage from '@/pages/affiliates_apply'
 import * as aiUsagePage from '@/pages/ai-usage'
@@ -45,6 +46,7 @@ import * as maintenance from '@/pages/maintenance'
 const staticPages: Record<string, PageModule> = {
   '/': home,
   '/about': aboutPage,
+  '/abuse': abusePage,
   '/affiliates': affiliatesPage,
   '/affiliates/apply': affiliatesApplyPage,
   '/ai-usage': aiUsagePage,

@@ -9,6 +9,7 @@ use axum::body::Body;
 use axum::http::{Method, Request, Response, StatusCode};
 use http_body_util::BodyExt;
 use tower::ServiceExt;
+use website::abuse::AbuseReports;
 use website::app::{AppState, router};
 use website::clicks::Clicks;
 use website::live::{self, LiveCatalog};
@@ -132,6 +133,7 @@ fn fixture() -> Fixture {
         status: status.clone(),
         live: live.clone(),
         clicks: clicks.clone(),
+        abuse: AbuseReports::off(),
     });
     Fixture {
         _dir: dir,
@@ -279,6 +281,8 @@ async fn redirects() {
         ("/fr/blog/articles/x", 308, "/blog/articles/x"),
         ("/ROADMAP", 308, "/services"),
         ("/FR/roadmap", 308, "/FR/services"),
+        ("/report-abuse", 308, "/abuse"),
+        ("/fr/report-abuse", 308, "/fr/abuse"),
         ("/roadmap?a=1", 308, "/services?a=1"),
         ("/cart?ref=abcd1234", 308, "/?ref=abcd1234"),
         ("/login", 307, "https://dash.kmerhosting.com/login/"),
@@ -594,6 +598,7 @@ async fn maintenance_without_a_build_sends_the_plain_page() {
         }),
         live: LiveCatalog::fixed(None),
         clicks: Clicks::off(),
+        abuse: AbuseReports::off(),
     });
     let app = router(state);
     let (response, body) = get(&app, "/pricing").await;
@@ -737,4 +742,103 @@ async fn clicks_are_kept_with_the_address_given_by_cloudflare() {
         (kept[0].ip.as_str(), kept[0].country.as_str()),
         ("2001:db8::7", "CM")
     );
+}
+
+const REPORT: &str = r#"{"category":"phishing","targets":["https://bad.example/login"],"description":"","reporterName":"","reporterEmail":"reporter@example.com","accurate":true,"locale":"fr","website":"","extra":"dropped"}"#;
+
+fn report(body: impl Into<Body>) -> Request<Body> {
+    Request::builder()
+        .method(Method::POST)
+        .uri("/api/abuse-reports")
+        .header("content-type", "application/json")
+        .header("sec-fetch-site", "same-origin")
+        .header("x-kh-client-ip", "192.0.2.66")
+        .header("x-forwarded-for", "192.0.2.1, 172.70.1.2")
+        .header("cf-connecting-ip", "198.51.100.7")
+        .body(body.into())
+        .unwrap()
+}
+
+/// The website in front of a stand-in for the function, which answers `status` and `body` when it
+/// receives what the contract says and 500 otherwise.
+async fn abuse_app(status: u16, body: &'static str) -> Router {
+    let function = Router::new().route(
+        "/functions/v1/site-clicks-ingest/abuse-report",
+        axum::routing::post(
+            move |headers: axum::http::HeaderMap, sent: axum::Json<serde_json::Value>| async move {
+                let mut expected: serde_json::Value = serde_json::from_str(REPORT).unwrap();
+                expected.as_object_mut().unwrap().remove("extra");
+                let good = headers["authorization"] == "Bearer secret"
+                    && headers["x-kh-client-ip"] == "198.51.100.7"
+                    && headers.get_all("x-kh-client-ip").iter().count() == 1
+                    && sent.0 == expected;
+                let status = if good { status } else { 500 };
+                (StatusCode::from_u16(status).unwrap(), body)
+            },
+        ),
+    );
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let url = format!(
+        "http://{}/functions/v1/site-clicks-ingest",
+        listener.local_addr().unwrap()
+    );
+    tokio::spawn(async move { axum::serve(listener, function).await.unwrap() });
+    let dir = tempfile::tempdir().unwrap();
+    router(Arc::new(AppState {
+        site: Site::new(dir.path()),
+        status: PlatformStatus::fixed(PlatformState::default()),
+        live: LiveCatalog::fixed(None),
+        clicks: Clicks::off(),
+        abuse: AbuseReports::remote(reqwest::Client::new(), &url, "secret".into()),
+    }))
+}
+
+#[tokio::test]
+async fn abuse_reports_are_handed_on_with_the_real_address() {
+    let field = r#"{"error":{"code":"invalid","field":"targets","message":"No"}}"#;
+    for (status, body, answer, expected) in [
+        (
+            201,
+            r#"{"reference":"AB-7K2M9Q","id":5}"#,
+            201,
+            r#"{"reference":"AB-7K2M9Q"}"#,
+        ),
+        (422, field, 422, field),
+        (
+            429,
+            r#"{"error":{"code":"rate_limited"}}"#,
+            429,
+            r#"{"error":{"code":"rate_limited"}}"#,
+        ),
+        (201, "{}", 502, r#"{"error":{"code":"unavailable"}}"#),
+        (401, "no", 502, r#"{"error":{"code":"unavailable"}}"#),
+    ] {
+        let app = abuse_app(status, body).await;
+        let (response, text) = send(&app, report(REPORT)).await;
+        assert_eq!(response.status().as_u16(), answer, "{status} {text}");
+        assert_eq!(header(&response, "cache-control"), "no-store");
+        let value = |text: &str| serde_json::from_str::<serde_json::Value>(text).unwrap();
+        assert_eq!(value(&text), value(expected));
+    }
+}
+
+#[tokio::test]
+async fn abuse_reports_refused_before_the_function() {
+    let app = abuse_app(201, r#"{"reference":"AB-7K2M9Q"}"#).await;
+    let (response, _) = get(&app, "/api/abuse-reports").await;
+    assert_eq!(response.status(), StatusCode::METHOD_NOT_ALLOWED);
+    let (response, _) = send(&app, report("[]")).await;
+    assert_eq!(response.status(), StatusCode::BAD_REQUEST);
+    let (response, _) = send(&app, report("x".repeat(32 * 1024 + 1))).await;
+    assert_eq!(response.status(), StatusCode::PAYLOAD_TOO_LARGE);
+    let mut other_site = report(REPORT);
+    other_site
+        .headers_mut()
+        .insert("sec-fetch-site", "cross-site".parse().unwrap());
+    let (response, _) = send(&app, other_site).await;
+    assert_eq!(response.status(), StatusCode::FORBIDDEN);
+    // Without the secret the page must not say that the report arrived.
+    let f = fixture();
+    let (response, _) = send(&f.app, report(REPORT)).await;
+    assert_eq!(response.status(), StatusCode::BAD_GATEWAY);
 }

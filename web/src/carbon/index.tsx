@@ -465,7 +465,7 @@ export function TextArea(props: FieldProps & { rows?: number; maxCount?: number;
           placeholder={props.placeholder ?? ''}
           class={cx('cds--text-area', props.invalid && 'cds--text-area--invalid')}
           aria-invalid={props.invalid ? 'true' : 'false'}
-          aria-describedby={!props.invalid && props.helperText ? helperId : undefined}
+          aria-describedby={props.invalid ? `${props.id}-error-msg` : props.helperText ? helperId : undefined}
           required={props.required}
           rows={props.rows ?? 4}
           autocapitalize={props.autoCapitalize}
@@ -480,7 +480,7 @@ export function TextArea(props: FieldProps & { rows?: number; maxCount?: number;
         <span class="cds--text-area__counter-alert" role="alert" aria-live="assertive" aria-atomic="true" />
       </div>
       <Show when={props.invalid && props.invalidText}>
-        <div class="cds--form-requirement" dir="auto">{props.invalidText}</div>
+        <div class="cds--form-requirement" id={`${props.id}-error-msg`} dir="auto">{props.invalidText}</div>
       </Show>
       <Show when={!props.invalid && props.helperText}>
         <div class="cds--form__helper-text" id={helperId} dir="auto">{props.helperText}</div>
@@ -530,6 +530,16 @@ export function Select(props: FieldProps & { options: { value: string; text: str
   )
 }
 
+/** One choice of a radio group shown as a tile (styles/abuse.scss). */
+export function RadioTile(props: { id: string; name: string; value: string; checked?: boolean; onSelect?: () => void; children?: JSX.Element }) {
+  return (
+    <div class="kh-radio-tile">
+      <input type="radio" id={props.id} name={props.name} value={props.value} checked={props.checked} onChange={() => props.onSelect?.()} />
+      <label for={props.id}>{props.children}</label>
+    </div>
+  )
+}
+
 export function Checkbox(props: { id: string; labelText: JSX.Element; checked?: boolean; required?: boolean; invalid?: boolean; invalidText?: JSX.Element; name?: string; onChange?: (checked: boolean) => void; class?: string }) {
   return (
     <div class={cx('cds--form-item cds--checkbox-wrapper', props.invalid && 'cds--checkbox-wrapper--invalid', props.class)}>
@@ -540,6 +550,8 @@ export function Checkbox(props: { id: string; labelText: JSX.Element; checked?: 
         name={props.name}
         checked={props.checked}
         required={props.required}
+        aria-invalid={props.invalid ? 'true' : undefined}
+        aria-describedby={props.invalid ? `${props.id}-error-msg` : undefined}
         onChange={(event) => props.onChange?.(event.currentTarget.checked)}
       />
       <label for={props.id} class="cds--checkbox-label" title="">
@@ -548,7 +560,7 @@ export function Checkbox(props: { id: string; labelText: JSX.Element; checked?: 
       <div class="cds--checkbox__validation-msg">
         <Show when={props.invalid && props.invalidText}>
           <WarningFilled size={16} class="cds--checkbox__invalid-icon" />
-          <div class="cds--form-requirement">{props.invalidText}</div>
+          <div class="cds--form-requirement" id={`${props.id}-error-msg`}>{props.invalidText}</div>
         </Show>
       </div>
     </div>

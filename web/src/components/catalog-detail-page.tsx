@@ -24,6 +24,7 @@ import { COMMON_MESSAGES, normalizeLocale, type KmerLocale } from '@/lib/locales
 import { VpsPortsSection } from '@/components/vps-ports-section'
 import { commitmentsCopy } from '@/lib/commitments-i18n'
 import { TrustStandardsStrip } from '@/components/trust-standards-strip'
+import { hasServiceTop, ServiceArt, ServiceBenefits } from '@/components/service-top'
 import { catalogUiCopy } from '@/lib/catalog-ui-i18n'
 import { homeCatalogDescription } from '@/lib/home-catalog-i18n'
 import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
@@ -78,12 +79,48 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
   const featureGroups = item.featureGroups
   const groupIcons = props.item.slug.startsWith('shared-hosting-') && featureGroups.length === 3 ? sharedHostingIcons : pageIcons[props.item.slug]?.groups ?? []
   const benefitIcons = pageIcons[props.item.slug]?.benefits
+  const newTop = hasServiceTop(props.item.slug)
   // An entry that is out of stock or coming soon never advertises offers: it is described as a Service.
   const structuredItem = isCatalogUnavailable(item.status) ? { ...item, pricing: undefined } : item
   const structuredData = { '@context': 'https://schema.org', ...catalogItemStructuredData(structuredItem, canonicalUrl) }
   const underServices = !props.canonicalPath
   const breadcrumbData = breadcrumbStructuredData(item, canonicalUrl, underServices)
   const localePrefix = stripLocale === 'en' ? '' : `/${stripLocale}`
+
+  // The parts of the page header, laid out by one of the two tops below.
+  const Trail = () => (
+    <Breadcrumb noTrailingSlash class="catalog-detail__breadcrumb page-breadcrumb">
+      <BreadcrumbItem href={`${localePrefix}/`}>{COMMON_MESSAGES[stripLocale].home}</BreadcrumbItem>
+      {underServices ? <BreadcrumbItem href={`${localePrefix}/services`}>{copy.services}</BreadcrumbItem> : null}
+      <BreadcrumbItem isCurrentPage>{item.name}</BreadcrumbItem>
+    </Breadcrumb>
+  )
+  const Title = () => <h1 id="catalog-title" class="catalog-detail__title" itemProp="name">{item.name}</h1>
+  const Lead = () => (
+    <>
+      <p class="catalog-detail__subtitle" itemProp="description">{item.description}</p>
+      {isDomainPage ? <DomainSearchBox locale={stripLocale} /> : null}
+      {props.item.slug === 'free-vps' ? <p class="legal-policy-page__date">{commitmentsCopy(stripLocale).updated}</p> : null}
+      <div class="hero__actions">
+        {isComingSoon || isOutOfStock ? (
+          <Button href="/support" renderIcon={Help}>{copy.availabilitySupport}</Button>
+        ) : item.externalUrl && !isDomainPage ? (
+          <Button href={item.externalUrl} target="_blank" rel="noreferrer" renderIcon={Launch}>
+            {copy.openServicePortal}
+          </Button>
+        ) : null}
+        {!isUnavailable && !item.externalUrl && item.pricing ? (
+          <Button href="#pricing" kind="tertiary" renderIcon={CurrencyDollar}>{copy.viewPricing}</Button>
+        ) : null}
+      </div>
+    </>
+  )
+  const WhyIntro = () => (
+    <>
+      <h2 id="benefits-title" class="section__title">{copy.whyChoose}</h2>
+      <p class="section__subtitle" itemProp="audience">{item.audience}</p>
+    </>
+  )
 
   return (
     <main id="main-content" class="page-main catalog-detail">
@@ -92,31 +129,19 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
 
       <section class="page-hero catalog-detail__hero" aria-labelledby="catalog-title">
         <Grid>
-          <Column sm={4} md={8} lg={12}>
-            <Breadcrumb noTrailingSlash class="catalog-detail__breadcrumb page-breadcrumb">
-              <BreadcrumbItem href={`${localePrefix}/`}>{COMMON_MESSAGES[stripLocale].home}</BreadcrumbItem>
-              {underServices ? <BreadcrumbItem href={`${localePrefix}/services`}>{copy.services}</BreadcrumbItem> : null}
-              <BreadcrumbItem isCurrentPage>{item.name}</BreadcrumbItem>
-            </Breadcrumb>
-          </Column>
-          <Column sm={4} md={6} lg={10}>
-            <h1 id="catalog-title" class="catalog-detail__title" itemProp="name">{item.name}</h1>
-            <p class="catalog-detail__subtitle" itemProp="description">{item.description}</p>
-            {isDomainPage ? <DomainSearchBox locale={stripLocale} /> : null}
-            {props.item.slug === 'free-vps' ? <p class="legal-policy-page__date">{commitmentsCopy(stripLocale).updated}</p> : null}
-            <div class="hero__actions">
-              {isComingSoon || isOutOfStock ? (
-                <Button href="/support" renderIcon={Help}>{copy.availabilitySupport}</Button>
-              ) : item.externalUrl && !isDomainPage ? (
-                <Button href={item.externalUrl} target="_blank" rel="noreferrer" renderIcon={Launch}>
-                  {copy.openServicePortal}
-                </Button>
-              ) : null}
-              {!isUnavailable && !item.externalUrl && item.pricing ? (
-                <Button href="#pricing" kind="tertiary" renderIcon={CurrencyDollar}>{copy.viewPricing}</Button>
-              ) : null}
-            </div>
-          </Column>
+          {newTop ? (
+            <Column sm={4} md={8} lg={16} class="service-top">
+              <Trail />
+              <Title />
+              <div class="service-top__text"><Lead /></div>
+              <ServiceArt slug={props.item.slug} />
+            </Column>
+          ) : (
+            <>
+              <Column sm={4} md={8} lg={12}><Trail /></Column>
+              <Column sm={4} md={6} lg={10}><Title /><Lead /></Column>
+            </>
+          )}
         </Grid>
       </section>
 
@@ -129,28 +154,36 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
         </>
       ) : (
         <>
-      {/* Headings and lists share one left edge: plain check lists, no boxed rows or accordions. */}
+      {/* New top: one flat panel with an icon row. Everything else: plain lists on the shared left edge. */}
       <section class="section catalog-detail__body" aria-labelledby="benefits-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
-            <h2 id="benefits-title" class="section__title">{copy.whyChoose}</h2>
-            <p class="section__subtitle" itemProp="audience">{item.audience}</p>
-            {benefitIcons ? (
-              <ul class="about-columns" classList={{ 'about-columns--four': item.benefits.length === 4 }} role="list">
-                <For each={item.benefits}>{(benefit, index) => {
-                  const Icon = benefitIcons[index()] ?? Checkmark
-                  return <li><Icon size={24} class="support-icon" /><p class="about-columns__lead">{benefit}</p></li>
-                }}</For>
-              </ul>
+            {newTop ? (
+              <div class="service-why">
+                <WhyIntro />
+                <ServiceBenefits slug={props.item.slug} benefits={item.benefits} label={`${item.name} benefits`} />
+              </div>
             ) : (
-              <ul class="catalog-checklist catalog-checklist--benefits" aria-label={`${item.name} benefits`}>
-                <For each={item.benefits}>{(benefit) => (
-                  <li class="catalog-checklist__item">
-                    <Checkmark size={20} aria-hidden="true" class="catalog-checklist__icon" />
-                    <span>{benefit}</span>
-                  </li>
-                )}</For>
-              </ul>
+              <>
+                <WhyIntro />
+                {benefitIcons ? (
+                  <ul class="about-columns" classList={{ 'about-columns--four': item.benefits.length === 4 }} role="list">
+                    <For each={item.benefits}>{(benefit, index) => {
+                      const Icon = benefitIcons[index()] ?? Checkmark
+                      return <li><Icon size={24} class="support-icon" /><p class="about-columns__lead">{benefit}</p></li>
+                    }}</For>
+                  </ul>
+                ) : (
+                  <ul class="catalog-checklist catalog-checklist--benefits" aria-label={`${item.name} benefits`}>
+                    <For each={item.benefits}>{(benefit) => (
+                      <li class="catalog-checklist__item">
+                        <Checkmark size={20} aria-hidden="true" class="catalog-checklist__icon" />
+                        <span>{benefit}</span>
+                      </li>
+                    )}</For>
+                  </ul>
+                )}
+              </>
             )}
           </Column>
         </Grid>

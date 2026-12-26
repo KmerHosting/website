@@ -1,7 +1,8 @@
 {
   "es": {
     "title": "Sobre KmerHosting.",
-    "intro": "KmerHosting es un proveedor de hosting independiente con sede en Yaundé, Camerún. Ofrecemos hosting web, VPS, dominios y correo para particulares, desarrolladores y empresas.",
+    "intro": "KmerHosting es un proveedor de hosting independiente con sede en Yaundé, Camerún.",
+    "scope": "Ofrecemos hosting web, VPS, dominios y correo para particulares, desarrolladores y empresas.",
     "offerTitle": "Lo que ofrecemos",
     "offerIntro": "Todo se contrata, se paga y se gestiona desde una sola cuenta de KmerHosting.",
     "services[0].title": "Hosting compartido",
@@ -31,7 +32,8 @@
   },
   "pt": {
     "title": "Sobre a KmerHosting.",
-    "intro": "A KmerHosting é um fornecedor de alojamento independente sediado em Iaundé, Camarões. Disponibilizamos alojamento web, VPS, domínios e email para particulares, programadores e empresas.",
+    "intro": "A KmerHosting é um fornecedor de alojamento independente sediado em Iaundé, Camarões.",
+    "scope": "Disponibilizamos alojamento web, VPS, domínios e email para particulares, programadores e empresas.",
     "offerTitle": "O que oferecemos",
     "offerIntro": "Tudo é encomendado, pago e gerido a partir de uma só conta KmerHosting.",
     "services[0].title": "Alojamento partilhado",
@@ -61,7 +63,8 @@
   },
   "de": {
     "title": "Über KmerHosting.",
-    "intro": "KmerHosting ist ein unabhängiger Hosting-Anbieter mit Sitz in Yaoundé, Kamerun. Wir betreiben Webhosting, VPS, Domains und E-Mail für Privatpersonen, Entwickler und Unternehmen.",
+    "intro": "KmerHosting ist ein unabhängiger Hosting-Anbieter mit Sitz in Yaoundé, Kamerun.",
+    "scope": "Wir betreiben Webhosting, VPS, Domains und E-Mail für Privatpersonen, Entwickler und Unternehmen.",
     "offerTitle": "Unser Angebot",
     "offerIntro": "Alles wird über ein einziges KmerHosting-Konto bestellt, bezahlt und verwaltet.",
     "services[0].title": "Shared Hosting",
@@ -91,7 +94,8 @@
   },
   "zh-Hans": {
     "title": "关于 KmerHosting。",
-    "intro": "KmerHosting 是一家位于喀麦隆雅温得的独立主机服务商，为个人、开发者和企业提供网站主机、VPS、域名和邮箱服务。",
+    "intro": "KmerHosting 是一家位于喀麦隆雅温得的独立主机服务商。",
+    "scope": "我们为个人、开发者和企业提供网站主机、VPS、域名和邮箱服务。",
     "offerTitle": "我们提供的服务",
     "offerIntro": "所有服务都在一个 KmerHosting 账户中订购、支付和管理。",
     "services[0].title": "共享主机",
@@ -121,7 +125,8 @@
   },
   "zh-Hant": {
     "title": "關於 KmerHosting。",
-    "intro": "KmerHosting 是一家位於喀麥隆雅溫得的獨立主機供應商，為個人、開發者和企業提供網站主機、VPS、網域和電子郵件服務。",
+    "intro": "KmerHosting 是一家位於喀麥隆雅溫得的獨立主機供應商。",
+    "scope": "我們為個人、開發者和企業提供網站主機、VPS、網域和電子郵件服務。",
     "offerTitle": "我們提供的服務",
     "offerIntro": "所有服務都在一個 KmerHosting 帳戶中訂購、支付和管理。",
     "services[0].title": "共享主機",
@@ -151,7 +156,8 @@
   },
   "ar": {
     "title": "عن KmerHosting.",
-    "intro": "KmerHosting مزوّد استضافة مستقل مقره ياوندي، الكاميرون. نقدم استضافة المواقع وخوادم VPS والنطاقات والبريد للأفراد والمطورين والشركات.",
+    "intro": "KmerHosting مزوّد استضافة مستقل مقره ياوندي، الكاميرون.",
+    "scope": "نقدم استضافة المواقع وخوادم VPS والنطاقات والبريد للأفراد والمطورين والشركات.",
     "offerTitle": "ما نقدمه",
     "offerIntro": "كل شيء يُطلب ويُدفع ويُدار من حساب KmerHosting واحد.",
     "services[0].title": "الاستضافة المشتركة",
@@ -181,7 +187,8 @@
   },
   "hi": {
     "title": "KmerHosting के बारे में।",
-    "intro": "KmerHosting याउंडे, कैमरून में स्थित एक स्वतंत्र होस्टिंग प्रदाता है। हम व्यक्तियों, डेवलपर्स और व्यवसायों के लिए वेब होस्टिंग, VPS, डोमेन और ईमेल चलाते हैं।",
+    "intro": "KmerHosting याउंडे, कैमरून में स्थित एक स्वतंत्र होस्टिंग प्रदाता है।",
+    "scope": "हम व्यक्तियों, डेवलपर्स और व्यवसायों के लिए वेब होस्टिंग, VPS, डोमेन और ईमेल चलाते हैं।",
     "offerTitle": "हम क्या देते हैं",
     "offerIntro": "सब कुछ एक KmerHosting खाते से ऑर्डर, भुगतान और प्रबंधित होता है।",
     "services[0].title": "शेयर्ड होस्टिंग",
@@ -211,7 +218,8 @@
   },
   "bn": {
     "title": "KmerHosting সম্পর্কে।",
-    "intro": "KmerHosting ইয়াউন্ডে, ক্যামেরুনে অবস্থিত একটি স্বাধীন হোস্টিং প্রদানকারী। আমরা ব্যক্তি, ডেভেলপার ও ব্যবসার জন্য ওয়েব হোস্টিং, VPS, ডোমেইন ও ইমেল পরিচালনা করি।",
+    "intro": "KmerHosting ইয়াউন্ডে, ক্যামেরুনে অবস্থিত একটি স্বাধীন হোস্টিং প্রদানকারী।",
+    "scope": "আমরা ব্যক্তি, ডেভেলপার ও ব্যবসার জন্য ওয়েব হোস্টিং, VPS, ডোমেইন ও ইমেল পরিচালনা করি।",
     "offerTitle": "আমরা যা দিই",
     "offerIntro": "সবকিছু একটি KmerHosting অ্যাকাউন্ট থেকে অর্ডার, পেমেন্ট ও পরিচালনা করা হয়।",
     "services[0].title": "শেয়ার্ড হোস্টিং",
@@ -241,7 +249,8 @@
   },
   "id": {
     "title": "Tentang KmerHosting.",
-    "intro": "KmerHosting adalah penyedia hosting independen yang berbasis di Yaoundé, Kamerun. Kami menjalankan web hosting, VPS, domain, dan email untuk perorangan, pengembang, dan bisnis.",
+    "intro": "KmerHosting adalah penyedia hosting independen yang berbasis di Yaoundé, Kamerun.",
+    "scope": "Kami menjalankan web hosting, VPS, domain, dan email untuk perorangan, pengembang, dan bisnis.",
     "offerTitle": "Yang kami tawarkan",
     "offerIntro": "Semuanya dipesan, dibayar, dan dikelola dari satu akun KmerHosting.",
     "services[0].title": "Shared Hosting",
@@ -271,7 +280,8 @@
   },
   "ja": {
     "title": "KmerHosting について。",
-    "intro": "KmerHosting はカメルーンのヤウンデを拠点とする独立系ホスティング事業者です。個人、開発者、企業向けに Web ホスティング、VPS、ドメイン、メールを提供しています。",
+    "intro": "KmerHosting はカメルーンのヤウンデを拠点とする独立系ホスティング事業者です。",
+    "scope": "個人、開発者、企業向けに Web ホスティング、VPS、ドメイン、メールを提供しています。",
     "offerTitle": "提供サービス",
     "offerIntro": "すべて 1 つの KmerHosting アカウントで注文、支払い、管理できます。",
     "services[0].title": "共有ホスティング",
@@ -301,7 +311,8 @@
   },
   "ru": {
     "title": "О KmerHosting.",
-    "intro": "KmerHosting — независимый хостинг-провайдер из Яунде, Камерун. Мы предоставляем веб-хостинг, VPS, домены и почту частным лицам, разработчикам и компаниям.",
+    "intro": "KmerHosting — независимый хостинг-провайдер из Яунде, Камерун.",
+    "scope": "Мы предоставляем веб-хостинг, VPS, домены и почту частным лицам, разработчикам и компаниям.",
     "offerTitle": "Что мы предлагаем",
     "offerIntro": "Всё заказывается, оплачивается и управляется из одного аккаунта KmerHosting.",
     "services[0].title": "Виртуальный хостинг",
@@ -331,7 +342,8 @@
   },
   "it": {
     "title": "Chi è KmerHosting.",
-    "intro": "KmerHosting è un provider di hosting indipendente con sede a Yaoundé, Camerun. Gestiamo web hosting, VPS, domini ed email per privati, sviluppatori e aziende.",
+    "intro": "KmerHosting è un provider di hosting indipendente con sede a Yaoundé, Camerun.",
+    "scope": "Gestiamo web hosting, VPS, domini ed email per privati, sviluppatori e aziende.",
     "offerTitle": "Cosa offriamo",
     "offerIntro": "Tutto si ordina, si paga e si gestisce da un solo account KmerHosting.",
     "services[0].title": "Hosting condiviso",
@@ -361,7 +373,8 @@
   },
   "ko": {
     "title": "KmerHosting 소개.",
-    "intro": "KmerHosting는 카메룬 야운데에 본사를 둔 독립 호스팅 업체입니다. 개인, 개발자, 기업을 위해 웹 호스팅, VPS, 도메인, 이메일을 운영합니다.",
+    "intro": "KmerHosting는 카메룬 야운데에 본사를 둔 독립 호스팅 업체입니다.",
+    "scope": "개인, 개발자, 기업을 위해 웹 호스팅, VPS, 도메인, 이메일을 운영합니다.",
     "offerTitle": "제공 서비스",
     "offerIntro": "모든 서비스를 하나의 KmerHosting 계정에서 주문하고 결제하고 관리합니다.",
     "services[0].title": "공유 호스팅",
@@ -391,7 +404,8 @@
   },
   "tr": {
     "title": "KmerHosting hakkında.",
-    "intro": "KmerHosting, Kamerun'un Yaoundé kentinde bulunan bağımsız bir hosting sağlayıcısıdır. Bireyler, geliştiriciler ve işletmeler için web hosting, VPS, alan adı ve e-posta hizmetleri sunuyoruz.",
+    "intro": "KmerHosting, Kamerun'un Yaoundé kentinde bulunan bağımsız bir hosting sağlayıcısıdır.",
+    "scope": "Bireyler, geliştiriciler ve işletmeler için web hosting, VPS, alan adı ve e-posta hizmetleri sunuyoruz.",
     "offerTitle": "Sunduklarımız",
     "offerIntro": "Her şey tek bir KmerHosting hesabından sipariş edilir, ödenir ve yönetilir.",
     "services[0].title": "Paylaşımlı hosting",
@@ -421,7 +435,8 @@
   },
   "vi": {
     "title": "Về KmerHosting.",
-    "intro": "KmerHosting là nhà cung cấp hosting độc lập có trụ sở tại Yaoundé, Cameroon. Chúng tôi vận hành web hosting, VPS, tên miền và email cho cá nhân, lập trình viên và doanh nghiệp.",
+    "intro": "KmerHosting là nhà cung cấp hosting độc lập có trụ sở tại Yaoundé, Cameroon.",
+    "scope": "Chúng tôi vận hành web hosting, VPS, tên miền và email cho cá nhân, lập trình viên và doanh nghiệp.",
     "offerTitle": "Chúng tôi cung cấp gì",
     "offerIntro": "Mọi thứ được đặt mua, thanh toán và quản lý từ một tài khoản KmerHosting.",
     "services[0].title": "Hosting dùng chung",
@@ -451,7 +466,8 @@
   },
   "ur": {
     "title": "KmerHosting کے بارے میں۔",
-    "intro": "KmerHosting یاؤنڈے، کیمرون میں قائم ایک آزاد ہوسٹنگ فراہم کنندہ ہے۔ ہم افراد، ڈویلپرز اور کاروباروں کے لیے ویب ہوسٹنگ، VPS، ڈومینز اور ای میل چلاتے ہیں۔",
+    "intro": "KmerHosting یاؤنڈے، کیمرون میں قائم ایک آزاد ہوسٹنگ فراہم کنندہ ہے۔",
+    "scope": "ہم افراد، ڈویلپرز اور کاروباروں کے لیے ویب ہوسٹنگ، VPS، ڈومینز اور ای میل چلاتے ہیں۔",
     "offerTitle": "ہم کیا پیش کرتے ہیں",
     "offerIntro": "سب کچھ ایک KmerHosting اکاؤنٹ سے آرڈر، ادا اور منظم کیا جاتا ہے۔",
     "services[0].title": "شیئرڈ ہوسٹنگ",
@@ -481,7 +497,8 @@
   },
   "nl": {
     "title": "Over KmerHosting.",
-    "intro": "KmerHosting is een onafhankelijke hostingaanbieder gevestigd in Yaoundé, Kameroen. Wij verzorgen webhosting, VPS, domeinen en e-mail voor particulieren, ontwikkelaars en bedrijven.",
+    "intro": "KmerHosting is een onafhankelijke hostingaanbieder gevestigd in Yaoundé, Kameroen.",
+    "scope": "Wij verzorgen webhosting, VPS, domeinen en e-mail voor particulieren, ontwikkelaars en bedrijven.",
     "offerTitle": "Wat we bieden",
     "offerIntro": "Alles wordt besteld, betaald en beheerd vanuit één KmerHosting-account.",
     "services[0].title": "Shared hosting",
@@ -511,7 +528,8 @@
   },
   "pl": {
     "title": "O KmerHosting.",
-    "intro": "KmerHosting to niezależny dostawca hostingu z siedzibą w Jaunde w Kamerunie. Zapewniamy hosting stron, VPS, domeny i pocztę dla osób prywatnych, programistów i firm.",
+    "intro": "KmerHosting to niezależny dostawca hostingu z siedzibą w Jaunde w Kamerunie.",
+    "scope": "Zapewniamy hosting stron, VPS, domeny i pocztę dla osób prywatnych, programistów i firm.",
     "offerTitle": "Co oferujemy",
     "offerIntro": "Wszystko zamawiasz, opłacasz i zarządzasz z jednego konta KmerHosting.",
     "services[0].title": "Hosting współdzielony",
@@ -541,7 +559,8 @@
   },
   "fa": {
     "title": "درباره KmerHosting.",
-    "intro": "KmerHosting یک ارائه‌دهنده مستقل هاستینگ مستقر در یائونده، کامرون است. ما هاست وب، VPS، دامنه و ایمیل را برای افراد، توسعه‌دهندگان و کسب‌وکارها ارائه می‌کنیم.",
+    "intro": "KmerHosting یک ارائه‌دهنده مستقل هاستینگ مستقر در یائونده، کامرون است.",
+    "scope": "ما هاست وب، VPS، دامنه و ایمیل را برای افراد، توسعه‌دهندگان و کسب‌وکارها ارائه می‌کنیم.",
     "offerTitle": "آنچه ارائه می‌دهیم",
     "offerIntro": "همه‌چیز از یک حساب KmerHosting سفارش، پرداخت و مدیریت می‌شود.",
     "services[0].title": "هاست اشتراکی",
@@ -571,7 +590,8 @@
   },
   "ta": {
     "title": "KmerHosting பற்றி.",
-    "intro": "KmerHosting என்பது கேமரூனின் யாவுண்டேயில் உள்ள ஒரு சுதந்திர ஹோஸ்டிங் வழங்குநர். தனிநபர்கள், டெவலப்பர்கள் மற்றும் வணிகங்களுக்காக வலை ஹோஸ்டிங், VPS, டொமைன் மற்றும் மின்னஞ்சலை நாங்கள் இயக்குகிறோம்.",
+    "intro": "KmerHosting என்பது கேமரூனின் யாவுண்டேயில் உள்ள ஒரு சுதந்திர ஹோஸ்டிங் வழங்குநர்.",
+    "scope": "தனிநபர்கள், டெவலப்பர்கள் மற்றும் வணிகங்களுக்காக வலை ஹோஸ்டிங், VPS, டொமைன் மற்றும் மின்னஞ்சலை நாங்கள் இயக்குகிறோம்.",
     "offerTitle": "நாங்கள் வழங்குவது",
     "offerIntro": "அனைத்தும் ஒரே KmerHosting கணக்கிலிருந்து ஆர்டர் செய்யப்பட்டு, செலுத்தப்பட்டு, நிர்வகிக்கப்படுகின்றன.",
     "services[0].title": "பகிர்வு ஹோஸ்டிங்",
@@ -601,7 +621,8 @@
   },
   "te": {
     "title": "KmerHosting గురించి.",
-    "intro": "KmerHosting కామెరూన్‌లోని యౌండేలో ఉన్న స్వతంత్ర హోస్టింగ్ ప్రొవైడర్. వ్యక్తులు, డెవలపర్‌లు, వ్యాపారాల కోసం వెబ్ హోస్టింగ్, VPS, డొమైన్‌లు, ఈమెయిల్ నడుపుతాం.",
+    "intro": "KmerHosting కామెరూన్‌లోని యౌండేలో ఉన్న స్వతంత్ర హోస్టింగ్ ప్రొవైడర్.",
+    "scope": "వ్యక్తులు, డెవలపర్‌లు, వ్యాపారాల కోసం వెబ్ హోస్టింగ్, VPS, డొమైన్‌లు, ఈమెయిల్ నడుపుతాం.",
     "offerTitle": "మేము ఏమి అందిస్తాం",
     "offerIntro": "అన్నీ ఒకే KmerHosting ఖాతా నుంచి ఆర్డర్ చేసి, చెల్లించి, నిర్వహించవచ్చు.",
     "services[0].title": "షేర్డ్ హోస్టింగ్",
@@ -631,7 +652,8 @@
   },
   "mr": {
     "title": "KmerHosting बद्दल.",
-    "intro": "KmerHosting ही याउंडे, कॅमेरूनमधील एक स्वतंत्र होस्टिंग प्रदाता आहे. आम्ही व्यक्ती, डेव्हलपर आणि व्यवसायांसाठी वेब होस्टिंग, VPS, डोमेन आणि ईमेल चालवतो.",
+    "intro": "KmerHosting ही याउंडे, कॅमेरूनमधील एक स्वतंत्र होस्टिंग प्रदाता आहे.",
+    "scope": "आम्ही व्यक्ती, डेव्हलपर आणि व्यवसायांसाठी वेब होस्टिंग, VPS, डोमेन आणि ईमेल चालवतो.",
     "offerTitle": "आम्ही काय देतो",
     "offerIntro": "सर्व काही एकाच KmerHosting खात्यातून ऑर्डर, पेमेंट आणि व्यवस्थापित होते.",
     "services[0].title": "शेअर्ड होस्टिंग",
@@ -661,7 +683,8 @@
   },
   "gu": {
     "title": "KmerHosting વિશે.",
-    "intro": "KmerHosting કેમરૂનના યાઉન્ડે સ્થિત એક સ્વતંત્ર હોસ્ટિંગ પ્રદાતા છે. અમે વ્યક્તિઓ, ડેવલપર્સ અને વ્યવસાયો માટે વેબ હોસ્ટિંગ, VPS, ડોમેન અને ઇમેઇલ ચલાવીએ છીએ.",
+    "intro": "KmerHosting કેમરૂનના યાઉન્ડે સ્થિત એક સ્વતંત્ર હોસ્ટિંગ પ્રદાતા છે.",
+    "scope": "અમે વ્યક્તિઓ, ડેવલપર્સ અને વ્યવસાયો માટે વેબ હોસ્ટિંગ, VPS, ડોમેન અને ઇમેઇલ ચલાવીએ છીએ.",
     "offerTitle": "અમે શું આપીએ છીએ",
     "offerIntro": "બધું એક KmerHosting ખાતાથી ઓર્ડર, ચુકવણી અને મેનેજ થાય છે.",
     "services[0].title": "શેર્ડ હોસ્ટિંગ",
@@ -691,7 +714,8 @@
   },
   "pa": {
     "title": "KmerHosting ਬਾਰੇ.",
-    "intro": "KmerHosting ਯਾਊਂਡੇ, ਕੈਮਰੂਨ ਵਿੱਚ ਸਥਿਤ ਇੱਕ ਸੁਤੰਤਰ ਹੋਸਟਿੰਗ ਪ੍ਰਦਾਤਾ ਹੈ. ਅਸੀਂ ਵਿਅਕਤੀਆਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਕਾਰੋਬਾਰਾਂ ਲਈ ਵੈੱਬ ਹੋਸਟਿੰਗ, VPS, ਡੋਮੇਨ ਅਤੇ ਈਮੇਲ ਚਲਾਉਂਦੇ ਹਾਂ.",
+    "intro": "KmerHosting ਯਾਊਂਡੇ, ਕੈਮਰੂਨ ਵਿੱਚ ਸਥਿਤ ਇੱਕ ਸੁਤੰਤਰ ਹੋਸਟਿੰਗ ਪ੍ਰਦਾਤਾ ਹੈ.",
+    "scope": "ਅਸੀਂ ਵਿਅਕਤੀਆਂ, ਡਿਵੈਲਪਰਾਂ ਅਤੇ ਕਾਰੋਬਾਰਾਂ ਲਈ ਵੈੱਬ ਹੋਸਟਿੰਗ, VPS, ਡੋਮੇਨ ਅਤੇ ਈਮੇਲ ਚਲਾਉਂਦੇ ਹਾਂ.",
     "offerTitle": "ਅਸੀਂ ਕੀ ਦਿੰਦੇ ਹਾਂ",
     "offerIntro": "ਸਭ ਕੁਝ ਇੱਕ KmerHosting ਖਾਤੇ ਤੋਂ ਆਰਡਰ, ਭੁਗਤਾਨ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਹੁੰਦਾ ਹੈ.",
     "services[0].title": "ਸ਼ੇਅਰਡ ਹੋਸਟਿੰਗ",

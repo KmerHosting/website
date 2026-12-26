@@ -18,6 +18,7 @@ use tower::ServiceExt;
 use tower_http::compression::CompressionLayer;
 use tower_http::services::ServeFile;
 
+use crate::abuse::{self, AbuseReports};
 use crate::agents;
 use crate::clicks::{self, Clicks};
 use crate::dates;
@@ -32,6 +33,7 @@ pub struct AppState {
     pub status: PlatformStatus,
     pub live: LiveCatalog,
     pub clicks: Clicks,
+    pub abuse: AbuseReports,
 }
 
 impl AppState {
@@ -282,6 +284,39 @@ async fn clicks(state: &AppState, visit: &Visit<'_>, request: Request) -> Respon
     done
 }
 
+/// The form of /abuse. Answers 201 with a reference, 422 for a field to correct, 429, or a general
+/// failure for which the page gives the support address.
+async fn abuse_report(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
+    let answer = |status: StatusCode, body: String| {
+        reply(status, Body::from(body), "application/json", "no-store")
+    };
+    let refuse = |status: StatusCode, code: &str| {
+        answer(status, format!(r#"{{"error":{{"code":"{code}"}}}}"#))
+    };
+    if request.method() != Method::POST {
+        let mut response = refuse(StatusCode::METHOD_NOT_ALLOWED, "method_not_allowed");
+        response
+            .headers_mut()
+            .insert(ALLOW, HeaderValue::from_static("POST"));
+        return response;
+    }
+    // Browsers say when another site sends the request.
+    if header(visit.headers, "sec-fetch-site").is_some_and(|site| site != "same-origin") {
+        return refuse(StatusCode::FORBIDDEN, "forbidden");
+    }
+    let Ok(body) = axum::body::to_bytes(request.into_body(), abuse::MAX_BODY).await else {
+        return refuse(StatusCode::PAYLOAD_TOO_LARGE, "too_large");
+    };
+    let Ok(report) = serde_json::from_slice::<abuse::Report>(&body) else {
+        return refuse(StatusCode::BAD_REQUEST, "invalid_request");
+    };
+    let (status, body) = state
+        .abuse
+        .submit(&report, abuse::client_ip(visit.headers))
+        .await;
+    answer(status, body.to_string())
+}
+
 /// After the locale rewrite: route handlers, metadata routes, static files, then pages.
 async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
     let inner = locale::strip_prefix(visit.path).unwrap_or(visit.path);
@@ -328,6 +363,10 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
 
     if inner == "/api/clicks" {
         return clicks(state, visit, request).await;
+    }
+
+    if inner == "/api/abuse-reports" {
+        return abuse_report(state, visit, request).await;
     }
 
     if inner == "/api/platform-status" {
@@ -665,6 +704,9 @@ fn configured_redirect(path: &str) -> Option<(StatusCode, String)> {
         if lower == "/roadmap" || lower == "/products" || lower.starts_with("/products/") {
             return Some((permanent, format!("/{code}/services")));
         }
+        if lower == "/report-abuse" {
+            return Some((permanent, format!("/{code}/abuse")));
+        }
     }
     let lower = path.to_ascii_lowercase();
     let target = match lower.as_str() {
@@ -675,6 +717,7 @@ fn configured_redirect(path: &str) -> Option<(StatusCode, String)> {
                 "https://dash.kmerhosting.com/login/".into(),
             ));
         }
+        "/report-abuse" => "/abuse",
         "/products" => "/services",
         products if products.starts_with("/products/") => "/services",
         "/cart" | "/checkout" => "/",

@@ -3,6 +3,7 @@ import { requestLocale } from '@/request'
 import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
 import sitemapLabels from '@/lib/i18n/sitemap-labels.json'
+import { abuseCopy } from '@/lib/abuse-i18n'
 import type { Metadata } from '@/seo/metadata'
 import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
@@ -123,7 +124,7 @@ export default function SitemapPage() {
             <div class="site-map__grid">
               <LinkGroup title={text.main} links={primaryPages} locale={locale} />
               <LinkGroup title={shell.company} links={companyPages} locale={locale} />
-              <LinkGroup title={shell.legal} links={legalPages} locale={locale} />
+              <LinkGroup title={shell.legal} links={[...legalPages, [abuseCopy(locale).title, '/abuse']]} locale={locale} />
               <LinkGroup title={shell.resources} links={resourcePages} locale={locale} />
 
               <Tile class="site-map__group site-map__group--wide">

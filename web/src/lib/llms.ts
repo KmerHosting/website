@@ -218,7 +218,8 @@ The live dashboard and website prices are authoritative if a PDF differs.
 - [Cookie Policy](${site}/cookies)
 - [AI Usage Policy](${site}/ai-usage)
 - [Trademark Guidelines](${site}/trademark-guidelines)
-- [Third-party notices](${site}/third-party-notices)`
+- [Third-party notices](${site}/third-party-notices)
+- [Report abuse](${site}/abuse): form to report phishing, malware, spam, fraud, copyright or other abuse on a service hosted by KmerHosting. No account needed.`
 
 const languagesNote = `The site is available in ${SUPPORTED_LOCALES.length} languages. English pages have no prefix (for example ${site}/pricing); other languages use a prefix such as ${site}/fr/pricing, and each page lists its language versions with hreflang. Prefer the unprefixed English URLs when citing. Technical terms and product names stay in English in every language.`
 
