@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.2](https://github.com/KmerHosting/website/compare/v1.81.1...v1.81.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* same company description and UTC support hours everywhere ([#132](https://github.com/KmerHosting/website/issues/132)) ([112da68](https://github.com/KmerHosting/website/commit/112da68d0f60215a518d015825c15998ae9afbda))
+
 ## [1.81.1](https://github.com/KmerHosting/website/compare/v1.81.0...v1.81.1) (2026-12-26)
 
 
