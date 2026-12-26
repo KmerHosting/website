@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.3](https://github.com/KmerHosting/website/compare/v1.81.2...v1.81.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* remove an outdated sentence about the Free VPS ([#135](https://github.com/KmerHosting/website/issues/135)) ([887c7f9](https://github.com/KmerHosting/website/commit/887c7f9d7875fcad2c858e1325766d136583addc))
+
 ## [1.81.2](https://github.com/KmerHosting/website/compare/v1.81.1...v1.81.2) (2026-12-26)
 
 
