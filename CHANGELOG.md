@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.0](https://github.com/KmerHosting/website/compare/v1.80.0...v1.81.0) (2026-12-26)
+
+
+### Features
+
+* report abuse page, new About page and service page header ([#126](https://github.com/KmerHosting/website/issues/126)) ([6e2f060](https://github.com/KmerHosting/website/commit/6e2f0608f00cced2392a63061e9434af60633aee))
+
 ## [1.80.0](https://github.com/KmerHosting/website/compare/v1.79.2...v1.80.0) (2026-12-26)
 
 
