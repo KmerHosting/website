@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.1](https://github.com/KmerHosting/website/compare/v1.81.0...v1.81.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* clearer company, payment and support hours on the About page ([#129](https://github.com/KmerHosting/website/issues/129)) ([c990dd4](https://github.com/KmerHosting/website/commit/c990dd4c349404a2db3345cdc0df43c2e1fdd19a))
+
 ## [1.81.0](https://github.com/KmerHosting/website/compare/v1.80.0...v1.81.0) (2026-12-26)
 
 
