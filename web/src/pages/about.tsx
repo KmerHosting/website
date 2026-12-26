@@ -12,11 +12,11 @@ import { localizedMetadata } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'About us',
-  description: 'KmerHosting is an independent hosting provider based in Yaoundé, Cameroon: web hosting, VPS, domains and email in one account.',
+  description: 'KmerHosting is a cloud computing and web hosting company based in Yaoundé, Cameroon: web hosting, VPS, domains and email in one account.',
   alternates: { canonical: 'https://kmerhosting.com/about' },
   openGraph: {
     title: 'About us',
-    description: 'KmerHosting is an independent hosting provider based in Yaoundé, Cameroon: web hosting, VPS, domains and email in one account.',
+    description: 'KmerHosting is a cloud computing and web hosting company based in Yaoundé, Cameroon: web hosting, VPS, domains and email in one account.',
     url: 'https://kmerhosting.com/about',
     type: 'website',
   },
@@ -55,12 +55,13 @@ type AboutPageCopy = {
   emailLabel: string
   supportLabel: string
   supportValue: string
+  supportSunday: string
   contactSupport: string
 }
 
 const en: AboutPageCopy = {
   title: 'About KmerHosting.',
-  intro: 'KmerHosting is an independent hosting provider based in Yaoundé, Cameroon.',
+  intro: 'KmerHosting is a cloud computing and web hosting company based in Yaoundé, Cameroon.',
   scope: 'We run web hosting, VPS, domains and email for individuals, developers and businesses.',
   offerTitle: 'What we offer',
   offerIntro: 'Everything is ordered, paid and managed from one KmerHosting account.',
@@ -74,7 +75,7 @@ const en: AboutPageCopy = {
   workTitle: 'How we work',
   principles: [
     ['One account', 'Billing, renewals and every service in the same dashboard.'],
-    ['Clear prices', 'Prices in USD, published on the website, with no surprise at renewal.'],
+    ['Clear prices', 'Prices are in USD. We accept Stripe (Visa, Mastercard, Apple Pay, Google Pay), PayPal and Mobile Money.'],
     ['Real support', 'Our team answers by email and live chat, Monday to Saturday.'],
   ],
   contactTitle: 'Contact',
@@ -82,13 +83,14 @@ const en: AboutPageCopy = {
   addressLabel: 'Postal address',
   emailLabel: 'Email',
   supportLabel: 'Support',
-  supportValue: 'Email and live chat, Monday to Saturday, 9:00 to 22:00 (UTC+1)',
+  supportValue: 'Email and live chat, Monday to Saturday, 8 AM to 9 PM (UTC)',
+  supportSunday: 'On Sundays, we reply by email only. Live chat may be unavailable.',
   contactSupport: 'Contact support',
 }
 
 const fr: AboutPageCopy = {
   title: 'À propos de KmerHosting.',
-  intro: 'KmerHosting est un hébergeur indépendant basé à Yaoundé, au Cameroun.',
+  intro: 'KmerHosting est une entreprise de cloud computing et d’hébergement web basée à Yaoundé, au Cameroun.',
   scope: 'Nous proposons hébergement web, VPS, domaines et e-mail aux particuliers, développeurs et entreprises.',
   offerTitle: 'Nos services',
   offerIntro: 'Tout se commande, se paie et se gère depuis un seul compte KmerHosting.',
@@ -102,7 +104,7 @@ const fr: AboutPageCopy = {
   workTitle: 'Notre façon de travailler',
   principles: [
     ['Un seul compte', 'Facturation, renouvellements et tous vos services dans le même tableau de bord.'],
-    ['Des prix clairs', 'Prix en USD, publiés sur le site, sans surprise au renouvellement.'],
+    ['Des prix clairs', 'Les prix sont en USD. Nous acceptons Stripe (Visa, Mastercard, Apple Pay, Google Pay), PayPal et Mobile Money.'],
     ['Un vrai support', 'Notre équipe répond par e-mail et chat en direct, du lundi au samedi.'],
   ],
   contactTitle: 'Contact',
@@ -110,7 +112,8 @@ const fr: AboutPageCopy = {
   addressLabel: 'Adresse postale',
   emailLabel: 'E-mail',
   supportLabel: 'Support',
-  supportValue: 'E-mail et chat en direct, du lundi au samedi, 9 h à 22 h (UTC+1)',
+  supportValue: 'E-mail et chat en direct, du lundi au samedi, de 8 AM à 9 PM (UTC)',
+  supportSunday: 'Le dimanche, nous répondons uniquement par e-mail. Le chat en direct peut être indisponible.',
   contactSupport: 'Contacter le support',
 }
 
@@ -119,7 +122,7 @@ const serviceIcons = [Application, Partnership, VirtualMachine, Wikis, Email]
 
 // The fact behind each principle, in large type. Same order as `principles`: one account, prices
 // in USD, support hours.
-const principleFigures = (locale: string) => ['1', 'USD', locale === 'fr' ? '9 h – 22 h' : '9:00–22:00']
+const principleFigures = ['1', 'USD', '8 AM – 9 PM UTC']
 
 const addressLines = ['KmerHosting', 'P.O. Box 19901', 'Bastos, Yaoundé', 'Centre Region, Cameroon']
 
@@ -128,7 +131,6 @@ export default function AboutPage() {
   const copy = locale === 'fr' ? fr : applyOverlay(en, (aboutTranslations as Record<string, Overlay>)[locale])
   const prefix = locale === 'en' ? '' : `/${locale}`
   const page = planPageCopy(locale)
-  const figures = principleFigures(locale)
   const mail = (address: string) => (
     <span class="about-contact__mail">
       <a class="cds--link" href={`mailto:${address}`}>{address}</a>
@@ -179,8 +181,8 @@ export default function AboutPage() {
           <For each={copy.principles}>{([title, description], index) => (
             <li>
               <h3>{title}</h3>
-              <p class="about-work__figure"><bdi dir="ltr">{figures[index()]}</bdi></p>
-              <p>{description}</p>
+              <p class="about-work__figure"><bdi dir="ltr">{principleFigures[index()]}</bdi></p>
+              <p>{description}{index() === 2 ? ` ${copy.supportSunday}` : ''}</p>
             </li>
           )}</For>
         </ul>
@@ -203,6 +205,7 @@ export default function AboutPage() {
                 <dd>
                   {mail('support@kmerhosting.com')}
                   <p>{copy.supportValue}</p>
+                  <p>{copy.supportSunday}</p>
                   <Link href={`${prefix}/support`} renderIcon={Headset}>{copy.contactSupport}</Link>
                 </dd>
               </div>
