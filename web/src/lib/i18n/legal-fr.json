@@ -163,6 +163,8 @@
         "bullets": [
           "Utiliser un service pour commettre, faciliter ou dissimuler une fraude, un abus, du harcèlement, une usurpation d’identité, un vol ou tout autre acte illégal.",
           "Diffuser des logiciels malveillants, rançongiciels, logiciels espions, pages d’hameçonnage, outils de collecte d’identifiants, messages de masse non sollicités ou contenus conçus pour contourner les contrôles de sécurité.",
+          "Créer, héberger ou dissimuler une page qui imite une page de paiement, de connexion, de banque, d’entreprise ou d’administration afin de recueillir des données d’identité, des mots de passe ou des données de carte.",
+          "Payer avec une carte volée ou le moyen de paiement d’une autre personne, utiliser une fausse identité ou ouvrir un autre compte pour contourner une suspension.",
           "Tenter un accès non autorisé, une analyse, une exploitation, une attaque par déni de service, une interception de trafic ou une interférence avec un autre système, compte ou réseau.",
           "Héberger des contenus qui portent atteinte aux droits de propriété intellectuelle, à la vie privée, au droit à l’image, à la confidentialité ou à d’autres droits de tiers.",
           "Exploiter un service d’une manière qui entraîne une consommation de ressources déraisonnable, un risque de sécurité, une atteinte à la réputation ou une perturbation pour d’autres clients ou pour KmerHosting.",
@@ -200,7 +202,15 @@
         "title": "9. Suspension et résiliation",
         "paragraphs": [
           "Nous pouvons suspendre ou restreindre un service pour protéger la plateforme, réagir à un abus ou à un incident de sécurité, respecter la loi, traiter un défaut de paiement ou faire appliquer les présentes conditions. Nous vous prévenons et vous donnons l’occasion de régler le problème lorsque c’est possible et légalement permis. Nous pouvons résilier un service lorsque le problème ne peut raisonnablement pas être résolu, qu’un prestataire ou un registre rend le service indisponible ou que la relation de service prend fin.",
-          "Vous pouvez cesser d’utiliser un service ou demander sa résiliation selon la procédure indiquée pour ce service. La résiliation n’efface pas automatiquement les données, ne met pas fin aux obligations de paiement déjà nées et n’annule pas une opération de domaine ou une transaction avec un tiers."
+          "Vous pouvez cesser d’utiliser un service ou demander sa résiliation selon la procédure indiquée pour ce service. La résiliation n’efface pas automatiquement les données, ne met pas fin aux obligations de paiement déjà nées et n’annule pas une opération de domaine ou une transaction avec un tiers.",
+          "L’hameçonnage, la fraude, les logiciels malveillants, l’usurpation d’identité, le vol de données personnelles ou de paiement, les moyens de paiement volés et tout autre contenu ou activité illégal sont des violations graves. Lorsque nous en constatons une ou la soupçonnons raisonnablement :"
+        ],
+        "bullets": [
+          "Nous pouvons, immédiatement et sans préavis, mettre le contenu hors ligne et suspendre le service, l’ensemble du compte et tout autre compte que nous relions raisonnablement à la même personne.",
+          "Les paiements ne sont pas remboursés et aucune garantie de remboursement ne s’applique. Le crédit restant du compte est gelé : il ne peut être ni utilisé ni versé, sauf si une loi impérative l’exige.",
+          "Pour demander à réutiliser le compte, son titulaire doit nous envoyer une explication, une preuve d’identité, une preuve de propriété du domaine et la preuve que le moyen de paiement lui appartient. L’envoi de ces preuves ne garantit pas la réactivation, et nous pouvons fermer définitivement le compte.",
+          "Nous pouvons conserver les données correspondantes et signaler l’activité aux bureaux d’enregistrement de domaines, aux prestataires de paiement, aux organismes de sécurité, à l’organisation imitée et aux autorités, dans les limites permises par la loi.",
+          "Si notre examen montre qu’il n’y a pas eu de violation, nous rétablissons le compte, ses services et son crédit."
         ]
       },
       {
@@ -499,6 +509,7 @@
           "Les travaux sur mesure, d’installation, de migration, de conseil, urgents ou autres déjà effectués.",
           "Les montants payés directement à un prestataire externe ou relevant de la politique de remboursement de ce prestataire.",
           "Les demandes découlant d’une violation des conditions d’utilisation ou des règles d’usage acceptable, d’une fraude, d’une utilisation non autorisée ou de l’absence des informations requises.",
+          "Les paiements et le crédit de compte liés à l’hameçonnage, à la fraude, à un contenu illégal ou à une autre violation grave décrite à la section 9 des Conditions. La garantie de 30 jours et le remboursement VPS de 72 heures ne s’appliquent pas.",
           "Les frais bancaires, de conversion de devises, fiscaux, de rétrofacturation et de traitement par des tiers lorsque le prestataire concerné ne les restitue pas."
         ]
       },

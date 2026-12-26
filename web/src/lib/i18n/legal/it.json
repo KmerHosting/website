@@ -164,6 +164,8 @@
         "bullets": [
           "Utilizzare un servizio per commettere, agevolare o occultare frodi, abusi, molestie, furti di identità, furti o altri atti illeciti.",
           "Distribuire malware, ransomware, spyware, pagine di phishing, strumenti di raccolta di credenziali, messaggi di massa non richiesti o contenuti progettati per eludere i controlli di sicurezza.",
+          "Creare, ospitare o nascondere una pagina che imita una pagina di pagamento, di accesso, di una banca, di un’azienda o di un ente pubblico per raccogliere dati di identità, password o dati di carte.",
+          "Pagare con una carta rubata o con il metodo di pagamento di un’altra persona, usare una falsa identità o aprire un altro account per aggirare una sospensione.",
           "Tentare accessi non autorizzati, scansioni, sfruttamento, attività di denial-of-service, intercettazione del traffico o interferenze con un altro sistema, account o rete.",
           "Ospitare contenuti che violano diritti di proprietà intellettuale, riservatezza, immagine, confidenzialità o altri diritti di terzi.",
           "Gestire un servizio in modo da creare un consumo irragionevole di risorse, rischi per la sicurezza, danni reputazionali o interruzioni per altri clienti o per KmerHosting.",
@@ -201,7 +203,15 @@
         "title": "9. Sospensione e cessazione",
         "paragraphs": [
           "Possiamo sospendere o limitare un servizio per proteggere la piattaforma, rispondere ad abusi o incidenti di sicurezza, rispettare la legge, affrontare il mancato pagamento o far rispettare i presenti Termini. Forniremo un preavviso e un'opportunità di risolvere il problema ove praticabile e legalmente consentito. Possiamo terminare un servizio quando il problema non può essere ragionevolmente risolto, un fornitore o un registro rende il servizio non disponibile o il rapporto di servizio termina.",
-          "Puoi smettere di utilizzare un servizio o richiederne la cancellazione seguendo la procedura indicata per tale servizio. La cancellazione non cancella automaticamente i dati, non pone fine agli obblighi di pagamento già maturati e non annulla una transazione relativa a un dominio o a terzi."
+          "Puoi smettere di utilizzare un servizio o richiederne la cancellazione seguendo la procedura indicata per tale servizio. La cancellazione non cancella automaticamente i dati, non pone fine agli obblighi di pagamento già maturati e non annulla una transazione relativa a un dominio o a terzi.",
+          "Phishing, frode, malware, furto d’identità, furto di dati personali o di pagamento, metodi di pagamento rubati e qualsiasi altro contenuto o attività illegale sono violazioni gravi. Quando ne rileviamo una o la sospettiamo ragionevolmente:"
+        ],
+        "bullets": [
+          "Possiamo, immediatamente e senza preavviso, mettere offline il contenuto e sospendere il servizio, l’intero account e qualsiasi altro account che colleghiamo ragionevolmente alla stessa persona.",
+          "I pagamenti non vengono rimborsati e non si applica alcuna garanzia di rimborso. Il credito residuo dell’account viene congelato: non può essere usato né versato, salvo quando la legge inderogabile lo richiede.",
+          "Per chiedere di usare di nuovo l’account, il titolare deve inviarci una spiegazione, una prova di identità, una prova di proprietà del dominio e una prova che il metodo di pagamento è suo. L’invio delle prove non garantisce la riattivazione e possiamo chiudere l’account in modo permanente.",
+          "Possiamo conservare i relativi dati e segnalare l’attività a registrar di domini, fornitori di pagamento, organizzazioni di sicurezza, all’organizzazione imitata e alle autorità, nei limiti consentiti dalla legge.",
+          "Se la nostra verifica dimostra che non c’è stata alcuna violazione, ripristiniamo l’account, i suoi servizi e il suo credito."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Lavori personalizzati, configurazione, migrazione, consulenza, lavori urgenti o altri lavori già eseguiti.",
           "Addebiti pagati direttamente a un fornitore esterno o addebiti regolati dalla politica di rimborso di tale fornitore.",
           "Richieste derivanti da una violazione dei Termini, delle regole di uso accettabile, da frode, uso non autorizzato o mancata fornitura delle informazioni richieste.",
+          "Pagamenti e credito dell’account legati a phishing, frode, contenuti illegali o a un’altra violazione grave descritta nella sezione 9 dei Termini. La garanzia di 30 giorni e il rimborso VPS di 72 ore non si applicano.",
           "Commissioni bancarie, di conversione valutaria, imposte, storni (chargeback) e commissioni di elaborazione di terzi quando il fornitore applicabile non le restituisce."
         ]
       },

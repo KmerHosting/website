@@ -164,6 +164,8 @@
         "bullets": [
           "Einen Dienst nutzen, um Betrug, Missbrauch, Belästigung, Identitätsvortäuschung, Diebstahl oder eine andere rechtswidrige Handlung zu begehen, zu erleichtern oder zu verschleiern.",
           "Malware, Ransomware, Spyware, Phishing-Seiten, Werkzeuge zum Abgreifen von Zugangsdaten, unerwünschte Massennachrichten oder Inhalte verbreiten, die darauf ausgelegt sind, Sicherheitskontrollen zu umgehen.",
+          "Eine Seite zu erstellen, zu hosten oder zu verstecken, die eine Zahlungs-, Anmelde-, Bank-, Unternehmens- oder Behördenseite nachahmt, um Identitätsdaten, Passwörter oder Kartendaten zu sammeln.",
+          "Mit einer gestohlenen Karte oder dem Zahlungsmittel einer anderen Person zu bezahlen, eine falsche Identität zu verwenden oder ein weiteres Konto zu eröffnen, um eine Sperrung zu umgehen.",
           "Unbefugten Zugriff, Scanning, Ausnutzung von Schwachstellen, Denial-of-Service-Aktivitäten, das Abfangen von Datenverkehr oder die Störung eines anderen Systems, Kontos oder Netzwerks versuchen.",
           "Inhalte hosten, die Rechte des geistigen Eigentums, Datenschutz-, Persönlichkeits-, Vertraulichkeitsrechte oder andere Rechte Dritter verletzen.",
           "Einen Dienst so betreiben, dass ein unangemessener Ressourcenverbrauch, ein Sicherheitsrisiko, ein Reputationsschaden oder eine Störung für andere Kunden oder für KmerHosting entsteht.",
@@ -201,7 +203,15 @@
         "title": "9. Sperrung und Beendigung",
         "paragraphs": [
           "Wir können einen Dienst sperren oder einschränken, um die Plattform zu schützen, auf Missbrauch oder Sicherheitsvorfälle zu reagieren, Gesetze einzuhalten, Zahlungsverzug zu behandeln oder diese Bedingungen durchzusetzen. Wir werden Sie benachrichtigen und Ihnen Gelegenheit geben, das Problem zu beheben, soweit dies praktikabel und rechtlich zulässig ist. Wir können einen Dienst beenden, wenn das Problem nicht vernünftigerweise behoben werden kann, ein Anbieter oder eine Registry den Dienst nicht mehr verfügbar macht oder das Dienstverhältnis endet.",
-          "Sie können die Nutzung eines Dienstes einstellen oder die Kündigung über das für diesen Dienst angezeigte Verfahren beantragen. Die Kündigung löscht nicht automatisch Daten, beendet nicht bereits entstandene Zahlungspflichten und macht keine Domain- oder Drittanbieter-Transaktion rückgängig."
+          "Sie können die Nutzung eines Dienstes einstellen oder die Kündigung über das für diesen Dienst angezeigte Verfahren beantragen. Die Kündigung löscht nicht automatisch Daten, beendet nicht bereits entstandene Zahlungspflichten und macht keine Domain- oder Drittanbieter-Transaktion rückgängig.",
+          "Phishing, Betrug, Malware, Identitätsvortäuschung, Diebstahl von personenbezogenen Daten oder Zahlungsdaten, gestohlene Zahlungsmittel und alle anderen illegalen Inhalte oder Aktivitäten sind schwere Verstöße. Wenn wir einen solchen Verstoß feststellen oder begründet vermuten:"
+        ],
+        "bullets": [
+          "Wir können sofort und ohne Vorankündigung den Inhalt offline nehmen und den Dienst, das gesamte Konto sowie jedes andere Konto sperren, das wir begründet derselben Person zuordnen.",
+          "Zahlungen werden nicht erstattet, und es gilt keine Geld-zurück-Garantie. Das verbleibende Kontoguthaben wird eingefroren: Es kann weder verwendet noch ausgezahlt werden, sofern zwingendes Recht nichts anderes verlangt.",
+          "Um das Konto wieder nutzen zu können, muss der Kontoinhaber uns eine Erklärung, einen Identitätsnachweis, einen Nachweis über die Inhaberschaft der Domain und einen Nachweis senden, dass das Zahlungsmittel ihm gehört. Nachweise garantieren keine Reaktivierung, und wir können das Konto dauerhaft schließen.",
+          "Wir können die zugehörigen Aufzeichnungen aufbewahren und die Aktivität an Domain-Registrare, Zahlungsanbieter, Sicherheitsorganisationen, die nachgeahmte Organisation und die Behörden melden, soweit gesetzlich zulässig.",
+          "Ergibt unsere Prüfung, dass kein Verstoß vorlag, stellen wir das Konto, seine Dienste und sein Guthaben wieder her."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Individuelle Arbeiten, Einrichtung, Migration, Beratung, beschleunigte Arbeiten oder andere bereits ausgeführte Arbeiten.",
           "Entgelte, die direkt an einen externen Anbieter gezahlt wurden, oder Entgelte, die der Rückerstattungsrichtlinie dieses Anbieters unterliegen.",
           "Anfragen, die aus einem Verstoß gegen die Bedingungen oder die Regeln zur zulässigen Nutzung, aus Betrug, unbefugter Nutzung oder dem Versäumnis, erforderliche Angaben zu machen, resultieren.",
+          "Zahlungen und Kontoguthaben im Zusammenhang mit Phishing, Betrug, illegalen Inhalten oder einem anderen schweren Verstoß nach Abschnitt 9 der Nutzungsbedingungen. Die 30-Tage-Garantie und die 72-Stunden-Erstattung für VPS gelten nicht.",
           "Bank-, Währungsumrechnungs-, Steuer-, Rückbuchungs- und Verarbeitungsgebühren Dritter, wenn der jeweilige Anbieter sie nicht erstattet."
         ]
       },

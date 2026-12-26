@@ -164,6 +164,8 @@
         "bullets": [
           "Menggunakan layanan untuk melakukan, memfasilitasi, atau menyembunyikan penipuan, penyalahgunaan, pelecehan, peniruan identitas, pencurian, atau tindakan melanggar hukum lainnya.",
           "Mendistribusikan malware, ransomware, spyware, halaman phishing, alat pengumpul kredensial, pesan massal yang tidak diminta, atau konten yang dirancang untuk menghindari kontrol keamanan.",
+          "Membuat, meng-host, atau menyembunyikan halaman yang meniru halaman pembayaran, login, bank, perusahaan, atau pemerintah untuk mengumpulkan data identitas, kata sandi, atau data kartu.",
+          "Membayar dengan kartu curian atau metode pembayaran milik orang lain, menggunakan identitas palsu, atau membuka akun lain untuk menghindari penangguhan.",
           "Mencoba akses tidak sah, pemindaian, eksploitasi, aktivitas denial-of-service, penyadapan lalu lintas, atau gangguan terhadap sistem, akun, atau jaringan lain.",
           "Menghosting konten yang melanggar hak kekayaan intelektual, privasi, publisitas, kerahasiaan, atau hak pihak ketiga lainnya.",
           "Mengoperasikan layanan dengan cara yang menimbulkan konsumsi sumber daya yang tidak wajar, risiko keamanan, kerugian reputasi, atau gangguan bagi pelanggan lain atau KmerHosting.",
@@ -201,7 +203,15 @@
         "title": "9. Penangguhan dan penghentian",
         "paragraphs": [
           "Kami dapat menangguhkan atau membatasi layanan untuk melindungi platform, menanggapi penyalahgunaan atau insiden keamanan, mematuhi hukum, menangani tunggakan pembayaran, atau menegakkan Ketentuan ini. Kami akan memberikan pemberitahuan dan kesempatan untuk menyelesaikan masalah jika praktis dan diizinkan secara hukum. Kami dapat menghentikan layanan ketika masalah tidak dapat diselesaikan secara wajar, penyedia atau registri membuat layanan tidak tersedia, atau hubungan layanan berakhir.",
-          "Anda dapat berhenti menggunakan layanan atau meminta pembatalan menggunakan proses yang ditampilkan untuk layanan tersebut. Pembatalan tidak secara otomatis menghapus data, mengakhiri kewajiban pembayaran yang sudah timbul, atau membatalkan transaksi domain atau pihak ketiga."
+          "Anda dapat berhenti menggunakan layanan atau meminta pembatalan menggunakan proses yang ditampilkan untuk layanan tersebut. Pembatalan tidak secara otomatis menghapus data, mengakhiri kewajiban pembayaran yang sudah timbul, atau membatalkan transaksi domain atau pihak ketiga.",
+          "Phishing, penipuan, malware, peniruan identitas, pencurian data pribadi atau data pembayaran, metode pembayaran curian, serta konten atau aktivitas ilegal lainnya adalah pelanggaran serius. Jika kami menemukan atau secara wajar mencurigainya:"
+        ],
+        "bullets": [
+          "Kami dapat segera dan tanpa pemberitahuan sebelumnya menonaktifkan konten serta menangguhkan layanan, seluruh akun, dan akun lain yang secara wajar kami kaitkan dengan orang yang sama.",
+          "Pembayaran tidak dikembalikan dan tidak ada garansi uang kembali yang berlaku. Sisa kredit akun dibekukan: tidak dapat digunakan atau dicairkan, kecuali diwajibkan oleh hukum yang bersifat memaksa.",
+          "Untuk meminta menggunakan akun kembali, pemilik akun harus mengirimkan penjelasan, bukti identitas, bukti kepemilikan domain, dan bukti bahwa metode pembayaran adalah miliknya. Mengirim bukti tidak menjamin pengaktifan kembali, dan kami dapat menutup akun secara permanen.",
+          "Kami dapat menyimpan catatan terkait dan melaporkan aktivitas tersebut kepada registrar domain, penyedia pembayaran, organisasi keamanan, organisasi yang ditiru, dan pihak berwenang, sejauh diizinkan oleh hukum.",
+          "Jika peninjauan kami menunjukkan tidak ada pelanggaran, kami memulihkan akun, layanan, dan kreditnya."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Pekerjaan kustom, penyiapan, migrasi, konsultasi, pekerjaan dipercepat, atau pekerjaan lain yang telah dilakukan.",
           "Biaya yang dibayarkan langsung kepada penyedia eksternal atau biaya yang diatur oleh kebijakan pengembalian dana penyedia tersebut.",
           "Permintaan yang timbul dari pelanggaran Ketentuan, aturan penggunaan yang dapat diterima, penipuan, penggunaan tidak sah, atau kegagalan memberikan informasi yang diperlukan.",
+          "Pembayaran dan kredit akun yang terkait dengan phishing, penipuan, konten ilegal, atau pelanggaran serius lain yang dijelaskan di bagian 9 Ketentuan. Garansi 30 hari dan pengembalian dana VPS 72 jam tidak berlaku.",
           "Biaya bank, konversi mata uang, pajak, chargeback, dan pemrosesan pihak ketiga jika penyedia yang berlaku tidak mengembalikannya."
         ]
       },

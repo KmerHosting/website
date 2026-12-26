@@ -164,6 +164,8 @@
         "bullets": [
           "Een dienst gebruiken om fraude, misbruik, intimidatie, imitatie, diefstal of een andere onrechtmatige handeling te plegen, te vergemakkelijken of te verbergen.",
           "Malware, ransomware, spyware, phishingpagina's, hulpmiddelen voor het oogsten van inloggegevens, ongevraagde massaberichten of inhoud die is ontworpen om beveiligingscontroles te omzeilen verspreiden.",
+          "Een pagina maken, hosten of verbergen die een betaal-, inlog-, bank-, bedrijfs- of overheidspagina nabootst om identiteitsgegevens, wachtwoorden of kaartgegevens te verzamelen.",
+          "Betalen met een gestolen kaart of de betaalmethode van iemand anders, een valse identiteit gebruiken of een ander account openen om een opschorting te omzeilen.",
           "Proberen ongeautoriseerde toegang te verkrijgen, te scannen, te exploiteren, denial-of-service-activiteit uit te voeren, verkeer te onderscheppen of een ander systeem, account of netwerk te verstoren.",
           "Inhoud hosten die inbreuk maakt op intellectuele eigendomsrechten, privacy-, publiciteits- of vertrouwelijkheidsrechten of andere rechten van derden.",
           "Een dienst gebruiken op een manier die onredelijk grote hoeveelheden middelen verbruikt of beveiligingsrisico's, reputatieschade of verstoring veroorzaakt voor andere klanten of KmerHosting.",
@@ -201,7 +203,15 @@
         "title": "9. Opschorting en beëindiging",
         "paragraphs": [
           "Wij kunnen een dienst opschorten of beperken om het platform te beschermen, te reageren op misbruik of beveiligingsincidenten, aan de wet te voldoen, niet-betaling aan te pakken of deze Voorwaarden te handhaven. Wij geven kennisgeving en de gelegenheid het probleem op te lossen wanneer dat praktisch haalbaar en wettelijk toegestaan is. Wij kunnen een dienst beëindigen wanneer het probleem redelijkerwijs niet kan worden opgelost, een provider of registry de dienst onbeschikbaar maakt, of de dienstverhouding eindigt.",
-          "U kunt een dienst niet langer gebruiken of annulering aanvragen via het voor die dienst getoonde proces. Annulering wist niet automatisch gegevens, beëindigt reeds ontstane betalingsverplichtingen niet en maakt een domein- of derdentransactie niet ongedaan."
+          "U kunt een dienst niet langer gebruiken of annulering aanvragen via het voor die dienst getoonde proces. Annulering wist niet automatisch gegevens, beëindigt reeds ontstane betalingsverplichtingen niet en maakt een domein- of derdentransactie niet ongedaan.",
+          "Phishing, fraude, malware, imitatie van anderen, diefstal van persoons- of betaalgegevens, gestolen betaalmethoden en alle andere illegale inhoud of activiteiten zijn ernstige overtredingen. Wanneer we er een vaststellen of redelijkerwijs vermoeden:"
+        ],
+        "bullets": [
+          "We kunnen onmiddellijk en zonder voorafgaande kennisgeving de inhoud offline halen en de dienst, het hele account en elk ander account dat we redelijkerwijs aan dezelfde persoon koppelen, opschorten.",
+          "Betalingen worden niet terugbetaald en er geldt geen niet-goed-geld-terug-garantie. Het resterende accounttegoed wordt bevroren: het kan niet worden gebruikt of uitbetaald, tenzij dwingend recht dit vereist.",
+          "Om het account weer te mogen gebruiken, moet de accounthouder ons een uitleg, een identiteitsbewijs, een bewijs van eigendom van het domein en een bewijs dat de betaalmethode van hem of haar is, sturen. Bewijs sturen garandeert geen heractivering en we kunnen het account permanent sluiten.",
+          "We kunnen de bijbehorende gegevens bewaren en de activiteit melden aan domeinregistrars, betaalproviders, beveiligingsorganisaties, de nagebootste organisatie en de autoriteiten, voor zover de wet dit toestaat.",
+          "Als uit ons onderzoek blijkt dat er geen overtreding was, herstellen we het account, de diensten en het tegoed."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Maatwerk, installatie, migratie, advies, spoedwerk of ander werk dat reeds is uitgevoerd.",
           "Kosten die rechtstreeks aan een externe provider zijn betaald of kosten die onder het terugbetalingsbeleid van die provider vallen.",
           "Verzoeken die voortvloeien uit een schending van de Voorwaarden, regels voor aanvaardbaar gebruik, fraude, ongeautoriseerd gebruik of het niet verstrekken van vereiste informatie.",
+          "Betalingen en accounttegoed die verband houden met phishing, fraude, illegale inhoud of een andere ernstige overtreding zoals beschreven in sectie 9 van de Voorwaarden. De garantie van 30 dagen en de VPS-terugbetaling binnen 72 uur gelden niet.",
           "Bank-, valutaomrekenings-, belasting-, chargeback- en verwerkingskosten van derden wanneer de toepasselijke provider ze niet terugbetaalt."
         ]
       },

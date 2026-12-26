@@ -1,7 +1,8 @@
 import type { PolicySection } from '@/components/legal-policy-page'
 
 export const legalEffectiveDate = 'December 24, 2026'
-export const termsEffectiveDate = 'December 24, 2026'
+export const termsEffectiveDate = 'December 26, 2026'
+export const refundEffectiveDate = 'December 26, 2026'
 
 export const privacySections: PolicySection[] = [
   {
@@ -129,6 +130,8 @@ export const termsSections: PolicySection[] = [
     bullets: [
       'Use a service to commit, facilitate, or conceal fraud, abuse, harassment, impersonation, theft, or another unlawful act.',
       'Distribute malware, ransomware, spyware, phishing pages, credential-harvesting tools, unsolicited bulk messages, or content designed to evade security controls.',
+      'Create, host, or hide a page that imitates a payment, sign-in, bank, company, or government page to collect identity, password, or card details.',
+      'Pay with a stolen card or someone else’s payment method, use a false identity, or open another account to avoid a suspension.',
       'Attempt unauthorized access, scanning, exploitation, denial-of-service activity, traffic interception, or interference with another system, account, or network.',
       'Host content that infringes intellectual-property, privacy, publicity, confidentiality, or other third-party rights.',
       'Operate a service in a way that creates unreasonable resource consumption, security risk, reputational harm, or disruption for other customers or KmerHosting.',
@@ -153,7 +156,14 @@ export const termsSections: PolicySection[] = [
   {
     id: 'suspension',
     title: '9. Suspension and termination',
-    paragraphs: [`We may suspend or restrict a service to protect the platform, respond to abuse or security incidents, comply with law, address non-payment, or enforce these Terms. We will provide notice and an opportunity to resolve the issue where practical and legally permitted. We may terminate a service when the issue cannot reasonably be resolved, a provider or registry makes the service unavailable, or the service relationship ends.`, `You may stop using a service or request cancellation using the process shown for that service. Cancellation does not automatically erase data, end payment obligations already incurred, or reverse a domain or third-party transaction.`],
+    paragraphs: [`We may suspend or restrict a service to protect the platform, respond to abuse or security incidents, comply with law, address non-payment, or enforce these Terms. We will provide notice and an opportunity to resolve the issue where practical and legally permitted. We may terminate a service when the issue cannot reasonably be resolved, a provider or registry makes the service unavailable, or the service relationship ends.`, `You may stop using a service or request cancellation using the process shown for that service. Cancellation does not automatically erase data, end payment obligations already incurred, or reverse a domain or third-party transaction.`, `Phishing, fraud, malware, impersonation, theft of personal or payment data, stolen payment methods, and any other illegal content or activity are serious violations. When we find or reasonably suspect one:`],
+    bullets: [
+      'We may immediately, and without prior notice, take the content offline and suspend the service, the whole account, and any other account that we reasonably link to the same person.',
+      'Payments are not refunded, and no money-back guarantee applies. The remaining account credit is frozen: it cannot be used or paid out, except where mandatory law requires it.',
+      'To ask to use the account again, the account holder must send us an explanation, proof of identity, proof of ownership of the domain, and proof that the payment method is theirs. Sending proof does not guarantee reactivation, and we may close the account permanently.',
+      'We may keep the related records and report the activity to domain registrars, payment providers, security organizations, the organization that was imitated, and the authorities, as permitted by law.',
+      'If our review shows that there was no violation, we restore the account, its services, and its credit.',
+    ],
   },
   {
     id: 'maintenance',

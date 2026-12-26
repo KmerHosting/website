@@ -1,9 +1,7 @@
 import type { Metadata } from '@/seo/metadata'
 import type { PolicySection } from '@/components/legal-policy-page'
 import { LegalPolicyPage } from '@/components/legal-policy-page'
-import { commitmentsCopy } from '@/lib/commitments-i18n'
-import { requestLocale } from '@/request'
-import { legalEffectiveDate } from '@/lib/legal-policies'
+import { refundEffectiveDate } from '@/lib/legal-policies'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
@@ -55,6 +53,7 @@ const refundSections: PolicySection[] = [
       'Custom work, setup, migration, consulting, expedited work, or other work that has already been performed.',
       'Charges paid directly to an external provider or charges controlled by that provider’s refund policy.',
       'Requests arising from a violation of the Terms, acceptable-use rules, fraud, unauthorized use, or failure to provide required information.',
+      'Payments and account credit linked to phishing, fraud, illegal content, or another serious violation described in section 9 of the Terms. The 30-day guarantee and the 72-hour VPS refund do not apply.',
       'Bank, currency-conversion, tax, chargeback, and third-party processing charges where the applicable provider does not return them.',
     ],
   },
@@ -103,8 +102,7 @@ export default function RefundPage() {
       eyebrow="REFUND"
       title="Refund Policy"
       description="Automatic account-credit refunds, eligibility rules, and supported external refund methods."
-      effectiveDate={legalEffectiveDate}
-      updated={commitmentsCopy(requestLocale()).updated}
+      effectiveDate={refundEffectiveDate}
       sections={refundSections}
       contactEmail="billing@kmerhosting.com"
     />

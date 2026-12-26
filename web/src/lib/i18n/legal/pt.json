@@ -164,6 +164,8 @@
         "bullets": [
           "Utilizar um serviço para cometer, facilitar ou ocultar fraude, abuso, assédio, usurpação de identidade, furto ou outro ato ilícito.",
           "Distribuir malware, ransomware, spyware, páginas de phishing, ferramentas de recolha de credenciais, mensagens em massa não solicitadas ou conteúdo concebido para contornar controlos de segurança.",
+          "Criar, alojar ou ocultar uma página que imite uma página de pagamento, de início de sessão, de um banco, de uma empresa ou de um organismo público para recolher dados de identidade, palavras-passe ou dados de cartões.",
+          "Pagar com um cartão roubado ou com o método de pagamento de outra pessoa, usar uma identidade falsa ou abrir outra conta para contornar uma suspensão.",
           "Tentar acesso não autorizado, análise, exploração, atividade de negação de serviço, interceção de tráfego ou interferência com outro sistema, conta ou rede.",
           "Alojar conteúdo que viole direitos de propriedade intelectual, de privacidade, de imagem, de confidencialidade ou outros direitos de terceiros.",
           "Operar um serviço de forma que crie consumo irrazoável de recursos, risco de segurança, dano reputacional ou perturbação para outros clientes ou para a KmerHosting.",
@@ -201,7 +203,15 @@
         "title": "9. Suspensão e cessação",
         "paragraphs": [
           "Podemos suspender ou restringir um serviço para proteger a plataforma, responder a abusos ou incidentes de segurança, cumprir a lei, tratar situações de incumprimento de pagamento ou fazer cumprir estes Termos. Daremos aviso e oportunidade de resolver a questão quando for viável e legalmente permitido. Podemos cessar um serviço quando a questão não possa ser razoavelmente resolvida, um prestador ou registo tornar o serviço indisponível ou a relação de serviço terminar.",
-          "Pode deixar de utilizar um serviço ou solicitar o cancelamento através do processo indicado para esse serviço. O cancelamento não apaga automaticamente os dados, não põe termo às obrigações de pagamento já assumidas nem reverte uma transação de domínio ou de terceiros."
+          "Pode deixar de utilizar um serviço ou solicitar o cancelamento através do processo indicado para esse serviço. O cancelamento não apaga automaticamente os dados, não põe termo às obrigações de pagamento já assumidas nem reverte uma transação de domínio ou de terceiros.",
+          "Phishing, fraude, malware, usurpação de identidade, roubo de dados pessoais ou de pagamento, métodos de pagamento roubados e qualquer outro conteúdo ou atividade ilegal são violações graves. Quando detetamos uma ou suspeitamos dela com motivos razoáveis:"
+        ],
+        "bullets": [
+          "Podemos, de imediato e sem aviso prévio, retirar o conteúdo e suspender o serviço, toda a conta e qualquer outra conta que associemos razoavelmente à mesma pessoa.",
+          "Os pagamentos não são reembolsados e não se aplica nenhuma garantia de reembolso. O crédito restante da conta fica congelado: não pode ser usado nem pago, exceto quando a lei imperativa o exigir.",
+          "Para pedir para voltar a usar a conta, o titular deve enviar-nos uma explicação, uma prova de identidade, uma prova de propriedade do domínio e uma prova de que o método de pagamento é seu. O envio de provas não garante a reativação, e podemos encerrar a conta definitivamente.",
+          "Podemos conservar os registos relacionados e comunicar a atividade a agentes de registo de domínios, prestadores de pagamento, organizações de segurança, à organização imitada e às autoridades, conforme permitido por lei.",
+          "Se a nossa análise mostrar que não houve violação, restauramos a conta, os seus serviços e o seu crédito."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Os trabalhos personalizados, a configuração, a migração, a consultoria, os trabalhos urgentes ou outros trabalhos já realizados.",
           "Os encargos pagos diretamente a um prestador externo ou os encargos regidos pela política de reembolso desse prestador.",
           "Os pedidos decorrentes de uma violação dos Termos, das regras de utilização aceitável, de fraude, de utilização não autorizada ou da falta de fornecimento das informações exigidas.",
+          "Pagamentos e crédito de conta ligados a phishing, fraude, conteúdo ilegal ou outra violação grave descrita na secção 9 dos Termos. A garantia de 30 dias e o reembolso de VPS de 72 horas não se aplicam.",
           "Os encargos bancários, de conversão de moeda, de impostos, de estorno e de processamento de terceiros quando o prestador aplicável não os devolva."
         ]
       },
