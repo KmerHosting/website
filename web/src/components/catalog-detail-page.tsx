@@ -221,7 +221,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
         </>
       )}
 
-      {props.item.slug === 'lxc-vps-hosting' ? <VpsPortsSection locale={stripLocale} localePrefix={localePrefix} /> : null}
+      {props.item.slug === 'lxc-vps-hosting' ? <VpsPortsSection locale={stripLocale} /> : null}
 
       {item.serviceNote ? (
         <section class="section catalog-detail__service-note" aria-label={copy.serviceNote}>

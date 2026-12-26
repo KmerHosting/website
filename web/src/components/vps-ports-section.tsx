@@ -5,7 +5,7 @@ import { docsHref } from '@/components/localized-href'
 import { commitmentsCopy, extraPortsByPlan } from '@/lib/commitments-i18n'
 
 /** VPS Hosting (LXC): how many ports each plan has on the shared public IPv4. */
-export function VpsPortsSection(props: { locale: KmerLocale; localePrefix: string }) {
+export function VpsPortsSection(props: { locale: KmerLocale }) {
   const copy = commitmentsCopy(props.locale).ports
   return (
     <section class="section" id="ports" aria-labelledby="ports-title">
@@ -33,8 +33,6 @@ export function VpsPortsSection(props: { locale: KmerLocale; localePrefix: strin
           </Layer>
           <div class="hero__actions">
             <Button href={docsHref('/docs/services/vps-network', props.locale)} kind="tertiary">{copy.docs}</Button>
-            {/* The topic tells this link apart in the click statistics (behaviors/clicks.ts). */}
-            <Button href={`${props.localePrefix}/support?topic=dedicated-ipv4`} kind="ghost">{copy.dedicated}</Button>
           </div>
         </Column>
       </Grid>

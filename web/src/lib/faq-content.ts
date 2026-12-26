@@ -32,7 +32,7 @@ export const faqGroups = [
     items: [
       ['What is an LXC VPS?', 'A lightweight Linux server with full root and SSH access, AMD EPYC CPUs, NVMe-backed storage, snapshots and a browser terminal. Plans start at $1.00 a month and servers are hosted in France, Europe. You deploy and manage them from lxc.kmerhosting.com with your KmerHosting account.'],
       ['What is the difference between VPS Hosting (LXC) and VPS Hosting (KVM)?', 'LXC uses lightweight Linux containers that start fast and cost less, which suits most web apps, bots and APIs. KVM provides full virtual-machine isolation with your own kernel; it is currently out of stock and existing KVM services remain manageable from the dashboard.'],
-      ['Does my VPS have its own IPv4 address?', 'VPS Hosting (LXC) uses a public IPv4 shared with other servers, with ports reserved for your VPS. Every VPS has one port for SSH, and paid plans add 5 to 30 extra ports. Your websites stay reachable on ports 80 and 443 through your domain. Need a dedicated IPv4? Contact us.'],
+      ['Does my VPS have its own IPv4 address?', 'VPS Hosting (LXC) uses a public IPv4 shared with other servers, with ports reserved for your VPS. Every VPS has one port for SSH, and paid plans add 5 to 30 extra ports. Your websites stay reachable on ports 80 and 443 through your domain. We do not sell dedicated IPv4 addresses at the moment.'],
     ],
   },
   {
