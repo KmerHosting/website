@@ -126,9 +126,12 @@ const principleFigures = ['1', 'USD', '8 AM – 9 PM UTC']
 
 const addressLines = ['KmerHosting', 'P.O. Box 19901', 'Bastos, Yaoundé', 'Centre Region, Cameroon']
 
+const aboutCopy = (locale: string) =>
+  locale === 'fr' ? fr : applyOverlay(en, (aboutTranslations as Record<string, Overlay>)[locale])
+
 export default function AboutPage() {
   const locale = requestLocale()
-  const copy = locale === 'fr' ? fr : applyOverlay(en, (aboutTranslations as Record<string, Overlay>)[locale])
+  const copy = aboutCopy(locale)
   const prefix = locale === 'en' ? '' : `/${locale}`
   const page = planPageCopy(locale)
   const mail = (address: string) => (
@@ -223,5 +226,9 @@ export default function AboutPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => {
+    if (locale === 'en') return undefined
+    const copy = aboutCopy(locale)
+    return { description: `${copy.intro} ${copy.scope}` }
+  })
 }
