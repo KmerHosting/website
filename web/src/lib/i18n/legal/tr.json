@@ -164,6 +164,8 @@
         "bullets": [
           "Bir hizmeti dolandırıcılık, kötüye kullanım, taciz, kimliğe bürünme, hırsızlık veya başka bir hukuka aykırı eylemi işlemek, kolaylaştırmak veya gizlemek için kullanmak.",
           "Kötü amaçlı yazılım, fidye yazılımı, casus yazılım, kimlik avı sayfaları, kimlik bilgisi toplama araçları, istenmeyen toplu iletiler veya güvenlik kontrollerini atlatmak üzere tasarlanmış içerik dağıtmak.",
+          "Kimlik, parola veya kart bilgilerini toplamak için bir ödeme, oturum açma, banka, şirket veya devlet sayfasını taklit eden bir sayfa oluşturmak, barındırmak veya gizlemek.",
+          "Çalıntı bir kartla veya başkasının ödeme yöntemiyle ödeme yapmak, sahte kimlik kullanmak ya da askıya alma işleminden kaçınmak için başka bir hesap açmak.",
           "Yetkisiz erişim, tarama, istismar, hizmet reddi faaliyeti, trafik dinleme veya başka bir sistemin, hesabın ya da ağın işleyişine müdahale girişiminde bulunmak.",
           "Fikri mülkiyet, gizlilik, kişilik hakları, gizlilik yükümlülüğü veya diğer üçüncü taraf haklarını ihlal eden içerik barındırmak.",
           "Bir hizmeti, diğer müşteriler veya KmerHosting için makul olmayan kaynak tüketimi, güvenlik riski, itibar zararı veya aksama yaratacak şekilde işletmek.",
@@ -201,7 +203,15 @@
         "title": "9. Askıya alma ve sonlandırma",
         "paragraphs": [
           "Platformu korumak, kötüye kullanıma veya güvenlik olaylarına yanıt vermek, hukuka uymak, ödeme yapılmamasını ele almak veya bu Şartları uygulamak için bir hizmeti askıya alabilir veya kısıtlayabiliriz. Uygulanabilir ve hukuken izin verilen durumlarda, sorunu çözmeniz için bildirim yapacağız ve fırsat tanıyacağız. Sorun makul şekilde çözülemediğinde, bir sağlayıcı veya sicil hizmeti kullanılamaz hale getirdiğinde ya da hizmet ilişkisi sona erdiğinde bir hizmeti sonlandırabiliriz.",
-          "Bir hizmeti kullanmayı bırakabilir veya o hizmet için gösterilen süreci kullanarak iptal talep edebilirsiniz. İptal, verileri otomatik olarak silmez, halihazırda doğmuş ödeme yükümlülüklerini sona erdirmez ve bir alan adı veya üçüncü taraf işlemini geri almaz."
+          "Bir hizmeti kullanmayı bırakabilir veya o hizmet için gösterilen süreci kullanarak iptal talep edebilirsiniz. İptal, verileri otomatik olarak silmez, halihazırda doğmuş ödeme yükümlülüklerini sona erdirmez ve bir alan adı veya üçüncü taraf işlemini geri almaz.",
+          "Kimlik avı, dolandırıcılık, kötü amaçlı yazılım, başkasının kimliğine bürünme, kişisel verilerin veya ödeme verilerinin çalınması, çalıntı ödeme yöntemleri ve diğer her türlü yasa dışı içerik veya faaliyet ciddi ihlallerdir. Böyle bir ihlal tespit ettiğimizde veya makul olarak şüphelendiğimizde:"
+        ],
+        "bullets": [
+          "İçeriği derhal ve önceden bildirimde bulunmadan yayından kaldırabilir; hizmeti, hesabın tamamını ve makul olarak aynı kişiyle ilişkilendirdiğimiz diğer hesapları askıya alabiliriz.",
+          "Ödemeler iade edilmez ve hiçbir para iade garantisi geçerli olmaz. Kalan hesap kredisi dondurulur: emredici hukuk gerektirmedikçe kullanılamaz veya ödenemez.",
+          "Hesabı yeniden kullanmayı talep etmek için hesap sahibi bize bir açıklama, kimlik kanıtı, alan adının sahipliğine dair kanıt ve ödeme yönteminin kendisine ait olduğuna dair kanıt göndermelidir. Kanıt göndermek yeniden etkinleştirmeyi garanti etmez ve hesabı kalıcı olarak kapatabiliriz.",
+          "İlgili kayıtları saklayabilir ve faaliyeti yasaların izin verdiği ölçüde alan adı kayıt kuruluşlarına, ödeme sağlayıcılarına, güvenlik kuruluşlarına, taklit edilen kuruluşa ve yetkili makamlara bildirebiliriz.",
+          "İncelememiz bir ihlal olmadığını gösterirse hesabı, hizmetlerini ve kredisini geri yükleriz."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Özel çalışmalar, kurulum, taşıma, danışmanlık, hızlandırılmış işler veya halihazırda gerçekleştirilmiş diğer işler.",
           "Doğrudan harici bir sağlayıcıya ödenen ücretler veya o sağlayıcının iade politikası tarafından kontrol edilen ücretler.",
           "Şartların, kabul edilebilir kullanım kurallarının ihlalinden, dolandırıcılıktan, yetkisiz kullanımdan veya gerekli bilgileri sağlamamaktan kaynaklanan talepler.",
+          "Kimlik avı, dolandırıcılık, yasa dışı içerik veya Şartların 9. bölümünde açıklanan başka bir ciddi ihlalle bağlantılı ödemeler ve hesap kredisi. 30 günlük garanti ve 72 saatlik VPS iadesi geçerli değildir.",
           "Geçerli sağlayıcının iade etmediği banka, döviz dönüşümü, vergi, ters ibraz (chargeback) ve üçüncü taraf işleme ücretleri."
         ]
       },

@@ -164,6 +164,8 @@
         "bullets": [
           "Sử dụng dịch vụ để thực hiện, tạo điều kiện hoặc che giấu hành vi gian lận, lạm dụng, quấy rối, mạo danh, trộm cắp hoặc hành vi bất hợp pháp khác.",
           "Phát tán phần mềm độc hại, mã độc tống tiền, phần mềm gián điệp, trang lừa đảo (phishing), công cụ thu thập thông tin xác thực, thư hàng loạt không mong muốn hoặc nội dung được thiết kế để né tránh các biện pháp kiểm soát bảo mật.",
+          "Tạo, lưu trữ hoặc che giấu một trang giả mạo trang thanh toán, đăng nhập, ngân hàng, công ty hoặc cơ quan nhà nước để thu thập thông tin danh tính, mật khẩu hoặc thông tin thẻ.",
+          "Thanh toán bằng thẻ bị đánh cắp hoặc phương thức thanh toán của người khác, sử dụng danh tính giả, hoặc mở tài khoản khác để né tránh việc bị tạm ngưng.",
           "Cố gắng truy cập trái phép, quét, khai thác lỗ hổng, tấn công từ chối dịch vụ, chặn lưu lượng hoặc can thiệp vào hệ thống, tài khoản hoặc mạng khác.",
           "Lưu trữ nội dung xâm phạm quyền sở hữu trí tuệ, quyền riêng tư, quyền công khai, quyền bảo mật hoặc các quyền khác của bên thứ ba.",
           "Vận hành dịch vụ theo cách gây tiêu thụ tài nguyên không hợp lý, rủi ro bảo mật, tổn hại danh tiếng hoặc gián đoạn cho các khách hàng khác hoặc KmerHosting.",
@@ -201,7 +203,15 @@
         "title": "9. Đình chỉ và chấm dứt",
         "paragraphs": [
           "Chúng tôi có thể đình chỉ hoặc hạn chế một dịch vụ để bảo vệ nền tảng, ứng phó với lạm dụng hoặc sự cố bảo mật, tuân thủ pháp luật, xử lý việc không thanh toán hoặc thực thi các Điều khoản này. Chúng tôi sẽ thông báo và tạo cơ hội để bạn giải quyết vấn đề khi khả thi và được pháp luật cho phép. Chúng tôi có thể chấm dứt một dịch vụ khi vấn đề không thể được giải quyết một cách hợp lý, khi nhà cung cấp hoặc cơ quan đăng ký khiến dịch vụ không khả dụng, hoặc khi mối quan hệ dịch vụ kết thúc.",
-          "Bạn có thể ngừng sử dụng một dịch vụ hoặc yêu cầu hủy bằng quy trình được hiển thị cho dịch vụ đó. Việc hủy không tự động xóa dữ liệu, chấm dứt các nghĩa vụ thanh toán đã phát sinh hoặc đảo ngược một giao dịch tên miền hay giao dịch của bên thứ ba."
+          "Bạn có thể ngừng sử dụng một dịch vụ hoặc yêu cầu hủy bằng quy trình được hiển thị cho dịch vụ đó. Việc hủy không tự động xóa dữ liệu, chấm dứt các nghĩa vụ thanh toán đã phát sinh hoặc đảo ngược một giao dịch tên miền hay giao dịch của bên thứ ba.",
+          "Lừa đảo giả mạo (phishing), gian lận, phần mềm độc hại, mạo danh, đánh cắp dữ liệu cá nhân hoặc dữ liệu thanh toán, phương thức thanh toán bị đánh cắp và mọi nội dung hoặc hoạt động bất hợp pháp khác là vi phạm nghiêm trọng. Khi chúng tôi phát hiện hoặc có lý do hợp lý để nghi ngờ:"
+        ],
+        "bullets": [
+          "Chúng tôi có thể ngay lập tức và không cần báo trước gỡ nội dung và tạm ngưng dịch vụ, toàn bộ tài khoản cùng mọi tài khoản khác mà chúng tôi có cơ sở hợp lý để cho là của cùng một người.",
+          "Các khoản thanh toán không được hoàn lại và không áp dụng bất kỳ bảo đảm hoàn tiền nào. Số dư tín dụng còn lại bị đóng băng: không thể sử dụng hoặc chi trả, trừ khi luật bắt buộc yêu cầu.",
+          "Để yêu cầu sử dụng lại tài khoản, chủ tài khoản phải gửi cho chúng tôi lời giải thích, bằng chứng danh tính, bằng chứng sở hữu tên miền và bằng chứng phương thức thanh toán là của mình. Việc gửi bằng chứng không bảo đảm tài khoản được kích hoạt lại, và chúng tôi có thể đóng tài khoản vĩnh viễn.",
+          "Chúng tôi có thể lưu giữ hồ sơ liên quan và báo cáo hoạt động này cho nhà đăng ký tên miền, nhà cung cấp thanh toán, tổ chức bảo mật, tổ chức bị giả mạo và cơ quan chức năng, trong phạm vi pháp luật cho phép.",
+          "Nếu quá trình xem xét cho thấy không có vi phạm, chúng tôi khôi phục tài khoản, các dịch vụ và tín dụng."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Công việc tùy chỉnh, thiết lập, di chuyển, tư vấn, công việc gấp hoặc công việc khác đã được thực hiện.",
           "Các khoản phí thanh toán trực tiếp cho nhà cung cấp bên ngoài hoặc các khoản phí chịu sự điều chỉnh của chính sách hoàn tiền của nhà cung cấp đó.",
           "Các yêu cầu phát sinh từ việc vi phạm Điều khoản, quy tắc sử dụng chấp nhận được, gian lận, sử dụng trái phép hoặc không cung cấp thông tin bắt buộc.",
+          "Các khoản thanh toán và tín dụng tài khoản liên quan đến lừa đảo giả mạo, gian lận, nội dung bất hợp pháp hoặc vi phạm nghiêm trọng khác được mô tả trong mục 9 của Điều khoản. Bảo đảm 30 ngày và khoản hoàn tiền VPS trong 72 giờ không áp dụng.",
           "Phí ngân hàng, quy đổi tiền tệ, thuế, tranh chấp thanh toán (chargeback) và phí xử lý của bên thứ ba khi nhà cung cấp áp dụng không hoàn lại các khoản này."
         ]
       },

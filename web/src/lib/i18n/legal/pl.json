@@ -164,6 +164,8 @@
         "bullets": [
           "Używać usługi do popełniania, ułatwiania lub ukrywania oszustwa, nadużycia, nękania, podszywania się, kradzieży lub innego czynu niezgodnego z prawem.",
           "Rozpowszechniać złośliwego oprogramowania, ransomware, oprogramowania szpiegującego, stron phishingowych, narzędzi do zbierania danych uwierzytelniających, niezamawianych wiadomości masowych ani treści zaprojektowanych do omijania zabezpieczeń.",
+          "Tworzenie, hostowanie lub ukrywanie strony, która podszywa się pod stronę płatności, logowania, banku, firmy lub urzędu w celu zbierania danych tożsamości, haseł lub danych kart.",
+          "Płacenie skradzioną kartą lub metodą płatności innej osoby, używanie fałszywej tożsamości lub zakładanie kolejnego konta w celu obejścia zawieszenia.",
           "Próbować uzyskać nieautoryzowany dostęp, skanować, wykorzystywać luki, przeprowadzać ataków typu denial-of-service, przechwytywać ruchu ani zakłócać działania innego systemu, konta lub sieci.",
           "Hostować treści naruszających prawa własności intelektualnej, prywatności, wizerunku, poufności lub inne prawa osób trzecich.",
           "Eksploatować usługi w sposób powodujący nadmierne zużycie zasobów, ryzyko dla bezpieczeństwa, szkodę dla reputacji lub zakłócenia dla innych klientów lub KmerHosting.",
@@ -201,7 +203,15 @@
         "title": "9. Zawieszenie i zakończenie",
         "paragraphs": [
           "Możemy zawiesić lub ograniczyć usługę, aby chronić platformę, reagować na nadużycia lub incydenty bezpieczeństwa, przestrzegać prawa, zaradzić brakowi płatności lub egzekwować niniejszy Regulamin. Jeśli jest to praktycznie możliwe i prawnie dopuszczalne, powiadomimy Cię i damy możliwość rozwiązania problemu. Możemy zakończyć świadczenie usługi, gdy problemu nie można racjonalnie rozwiązać, dostawca lub rejestr uniemożliwia świadczenie usługi albo relacja usługowa dobiega końca.",
-          "Możesz przestać korzystać z usługi lub zażądać jej anulowania za pomocą procesu wskazanego dla tej usługi. Anulowanie nie powoduje automatycznego usunięcia danych, nie kończy zobowiązań płatniczych, które już powstały, ani nie cofa transakcji dotyczącej domeny lub osoby trzeciej."
+          "Możesz przestać korzystać z usługi lub zażądać jej anulowania za pomocą procesu wskazanego dla tej usługi. Anulowanie nie powoduje automatycznego usunięcia danych, nie kończy zobowiązań płatniczych, które już powstały, ani nie cofa transakcji dotyczącej domeny lub osoby trzeciej.",
+          "Phishing, oszustwa, złośliwe oprogramowanie, podszywanie się, kradzież danych osobowych lub płatniczych, skradzione metody płatności oraz wszelkie inne nielegalne treści lub działania są poważnymi naruszeniami. Gdy stwierdzimy takie naruszenie lub mamy uzasadnione podejrzenie:"
+        ],
+        "bullets": [
+          "Możemy natychmiast i bez uprzedzenia wyłączyć treść oraz zawiesić usługę, całe konto i każde inne konto, które w uzasadniony sposób powiążemy z tą samą osobą.",
+          "Płatności nie podlegają zwrotowi i nie obowiązuje żadna gwarancja zwrotu pieniędzy. Pozostałe środki na koncie zostają zamrożone: nie można ich użyć ani wypłacić, chyba że wymagają tego bezwzględnie obowiązujące przepisy.",
+          "Aby poprosić o ponowne korzystanie z konta, jego posiadacz musi przesłać nam wyjaśnienie, dowód tożsamości, dowód własności domeny oraz dowód, że metoda płatności należy do niego. Przesłanie dowodów nie gwarantuje reaktywacji, a my możemy trwale zamknąć konto.",
+          "Możemy zachować powiązane dane i zgłosić działalność rejestratorom domen, dostawcom płatności, organizacjom zajmującym się bezpieczeństwem, organizacji, pod którą się podszywano, oraz organom władzy, w zakresie dozwolonym przez prawo.",
+          "Jeśli nasza weryfikacja wykaże, że nie doszło do naruszenia, przywracamy konto, jego usługi i środki."
         ]
       },
       {
@@ -500,6 +510,7 @@
           "Prace niestandardowe, instalacja, migracja, doradztwo, prace przyspieszone lub inne prace, które zostały już wykonane.",
           "Opłaty wniesione bezpośrednio do zewnętrznego dostawcy lub opłaty podlegające polityce zwrotów tego dostawcy.",
           "Wnioski wynikające z naruszenia Regulaminu, zasad dopuszczalnego użytkowania, oszustwa, nieautoryzowanego użycia lub niepodania wymaganych informacji.",
+          "Płatności i środki na koncie związane z phishingiem, oszustwem, nielegalnymi treściami lub innym poważnym naruszeniem opisanym w sekcji 9 Regulaminu. Gwarancja 30 dni i zwrot za VPS w ciągu 72 godzin nie mają zastosowania.",
           "Opłaty bankowe, przewalutowania, podatki, opłaty za chargeback i opłaty za przetwarzanie przez osoby trzecie, gdy odpowiedni dostawca ich nie zwraca."
         ]
       },
