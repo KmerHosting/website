@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.6](https://github.com/KmerHosting/website/compare/v1.81.5...v1.81.6) (2026-12-26)
+
+
+### Bug Fixes
+
+* Free VPS is by invitation since December 26 ([#144](https://github.com/KmerHosting/website/issues/144)) ([11ab969](https://github.com/KmerHosting/website/commit/11ab9690fbfc0f1e495f4ea74c6995414e92fe09))
+
 ## [1.81.5](https://github.com/KmerHosting/website/compare/v1.81.4...v1.81.5) (2026-12-26)
 
 
