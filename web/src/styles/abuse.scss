@@ -1,0 +1,138 @@
+@use 'carbon-fonts';
+@use '@carbon/styles/scss/spacing' as spacing;
+@use '@carbon/styles/scss/breakpoint' as breakpoint;
+
+// kmerhosting.com/abuse: the form straight on the page, one flat panel for the advice beside it.
+
+.page-main .abuse-page__body { padding-block: spacing.$spacing-05 spacing.$spacing-10; }
+
+.abuse-page h2 {
+  margin: 0;
+  color: var(--cds-text-primary);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.abuse-form { display: grid; gap: spacing.$spacing-08; }
+
+.abuse-form__step {
+  display: grid;
+  gap: spacing.$spacing-05;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  > legend { margin-block-end: spacing.$spacing-05; padding: 0; }
+  > [role='status']:empty { display: none; }
+}
+
+.abuse-form__tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: spacing.$spacing-03;
+
+  @include breakpoint.breakpoint('md') { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.kh-radio-tile {
+  position: relative;
+  display: grid;
+
+  > input {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  > label {
+    display: flex;
+    flex-direction: column;
+    gap: spacing.$spacing-03;
+    padding: spacing.$spacing-05;
+    border-radius: var(--kh-radius);
+    background: var(--cds-layer-01);
+    color: var(--cds-text-primary);
+    font-size: 0.875rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  > input:hover + label { background: var(--cds-layer-hover-01); }
+  > input:checked + label { background: var(--cds-layer-selected-01); box-shadow: inset 0 0 0 2px var(--cds-link-primary); }
+  > input:focus-visible + label { outline: 2px solid var(--cds-focus); outline-offset: 2px; }
+}
+
+.abuse-form__icon { flex: none; fill: var(--cds-link-primary); }
+
+.abuse-form__note,
+.abuse-form__error { margin: 0; font-size: 0.875rem; line-height: 1.45; }
+.abuse-form__note { color: var(--cds-text-primary); font-weight: 600; }
+.abuse-form__error { color: var(--cds-text-error); }
+
+.abuse-form__pair {
+  display: grid;
+  gap: spacing.$spacing-05;
+
+  @include breakpoint.breakpoint('md') { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+// Without a width a text area keeps the browser's 20 columns.
+.abuse-form .cds--text-area { inline-size: 100%; }
+
+// Web and email addresses read left to right in every language.
+.abuse-form__ltr :is(input, textarea) { direction: ltr; }
+[dir='rtl'] .abuse-form__ltr :is(input, textarea) { text-align: right; }
+
+.abuse-form__send {
+  display: grid;
+  justify-items: start;
+  gap: spacing.$spacing-05;
+
+  .cds--inline-notification { max-inline-size: 100%; margin: 0; }
+}
+
+.abuse-form__trap {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.abuse-help {
+  display: grid;
+  gap: spacing.$spacing-04;
+  padding: spacing.$spacing-06;
+  border-radius: var(--kh-radius-lg);
+  background: var(--cds-layer-01);
+
+  p { margin: 0; color: var(--cds-text-secondary); font-size: 0.875rem; line-height: 1.5; }
+
+  @include breakpoint.breakpoint-down('lg') { margin-block-start: spacing.$spacing-08; }
+}
+
+.abuse-done {
+  display: grid;
+  justify-items: start;
+  gap: spacing.$spacing-05;
+
+  p { margin: 0; color: var(--cds-text-secondary); }
+  h2:focus { outline: none; }
+}
+
+.abuse-done__icon { fill: var(--cds-support-success); }
+
+.abuse-done__reference {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: spacing.$spacing-03;
+
+  strong { font-family: var(--font-mono); font-size: 1.125rem; font-weight: 600; }
+}

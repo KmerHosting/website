@@ -3,8 +3,8 @@ import { requestLocale } from '@/request'
 import type { Metadata } from '@/seo/metadata'
 import { applyOverlay, type Overlay } from '@/lib/i18n-overlay'
 import aboutTranslations from '@/lib/i18n/about.json'
-import { ClickableTile, Column, CopyButton, Grid, Link } from '@/carbon'
-import { Application, CurrencyDollar, Email, Headset, Launch, Location, Partnership, User, VirtualMachine, Wikis } from '@/carbon/icons'
+import { Column, CopyButton, Grid, Link } from '@/carbon'
+import { Application, Email, Headset, Partnership, VirtualMachine, Wikis } from '@/carbon/icons'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
 import { planPageCopy } from '@/lib/plan-page-i18n'
@@ -43,6 +43,7 @@ const organizationStructuredData = {
 type AboutPageCopy = {
   title: string
   intro: string
+  scope: string
   offerTitle: string
   offerIntro: string
   services: Array<{ title: string; description: string; href: string }>
@@ -59,7 +60,8 @@ type AboutPageCopy = {
 
 const en: AboutPageCopy = {
   title: 'About KmerHosting.',
-  intro: 'KmerHosting is an independent hosting provider based in Yaoundé, Cameroon. We run web hosting, VPS, domains and email for individuals, developers and businesses.',
+  intro: 'KmerHosting is an independent hosting provider based in Yaoundé, Cameroon.',
+  scope: 'We run web hosting, VPS, domains and email for individuals, developers and businesses.',
   offerTitle: 'What we offer',
   offerIntro: 'Everything is ordered, paid and managed from one KmerHosting account.',
   services: [
@@ -86,7 +88,8 @@ const en: AboutPageCopy = {
 
 const fr: AboutPageCopy = {
   title: 'À propos de KmerHosting.',
-  intro: 'KmerHosting est un hébergeur indépendant basé à Yaoundé, au Cameroun. Nous proposons hébergement web, VPS, domaines et e-mail aux particuliers, développeurs et entreprises.',
+  intro: 'KmerHosting est un hébergeur indépendant basé à Yaoundé, au Cameroun.',
+  scope: 'Nous proposons hébergement web, VPS, domaines et e-mail aux particuliers, développeurs et entreprises.',
   offerTitle: 'Nos services',
   offerIntro: 'Tout se commande, se paie et se gère depuis un seul compte KmerHosting.',
   services: [
@@ -111,9 +114,12 @@ const fr: AboutPageCopy = {
   contactSupport: 'Contacter le support',
 }
 
-// Same order as `services` and `principles` in the texts above.
+// Same order as `services` in the texts above.
 const serviceIcons = [Application, Partnership, VirtualMachine, Wikis, Email]
-const principleIcons = [User, CurrencyDollar, Headset]
+
+// The fact behind each principle, in large type. Same order as `principles`: one account, prices
+// in USD, support hours.
+const principleFigures = (locale: string) => ['1', 'USD', locale === 'fr' ? '9 h – 22 h' : '9:00–22:00']
 
 const addressLines = ['KmerHosting', 'P.O. Box 19901', 'Bastos, Yaoundé', 'Centre Region, Cameroon']
 
@@ -122,6 +128,7 @@ export default function AboutPage() {
   const copy = locale === 'fr' ? fr : applyOverlay(en, (aboutTranslations as Record<string, Overlay>)[locale])
   const prefix = locale === 'en' ? '' : `/${locale}`
   const page = planPageCopy(locale)
+  const figures = principleFigures(locale)
   const mail = (address: string) => (
     <span class="about-contact__mail">
       <a class="cds--link" href={`mailto:${address}`}>{address}</a>
@@ -132,33 +139,32 @@ export default function AboutPage() {
     <main id="main-content" class="page-main about-page">
       <script type="application/ld+json" innerHTML={JSON.stringify(organizationStructuredData)} />
 
-      <section class="page-hero catalog-detail__hero" aria-labelledby="about-title">
-        <Grid>
-          <Column sm={4} md={8} lg={12}>
-            <h1 id="about-title" class="catalog-detail__title">{copy.title}</h1>
-            <p class="catalog-detail__subtitle">{copy.intro}</p>
-          </Column>
-        </Grid>
+      <section class="about-opening" aria-labelledby="about-title">
+        <div class="about-opening__text">
+          <h1 id="about-title">{copy.title}</h1>
+          <p class="about-opening__lead">{copy.intro}</p>
+          <p class="about-opening__scope">{copy.scope}</p>
+        </div>
+        <img class="about-opening__mark" src="/brand/logo-mark-white.svg" alt="" width="591" height="550" />
       </section>
 
-      <section class="section" aria-labelledby="about-offer-title">
+      <section class="section about-offer" aria-labelledby="about-offer-title">
         <Grid>
-          <Column sm={4} md={8} lg={16}>
-            <h2 id="about-offer-title" class="section__title">{copy.offerTitle}</h2>
-            <p class="section__subtitle">{copy.offerIntro}</p>
-            <ul class="support-grid support-grid--five" role="list">
+          <Column sm={4} md={8} lg={5}>
+            <h2 id="about-offer-title">{copy.offerTitle}</h2>
+            <p class="about-lead">{copy.offerIntro}</p>
+          </Column>
+          <Column sm={4} md={8} lg={11}>
+            <ul class="about-services" role="list">
               <For each={copy.services}>{({ title, description, href }, index) => {
                 const Icon = serviceIcons[index()] ?? Application
                 return (
-                  <li class="support-channel">
-                    <ClickableTile href={`${prefix}${href}`} class="support-channel__link">
-                      <span class="support-channel__head">
-                        <Icon size={24} class="support-icon" />
-                        <Launch size={16} class="support-channel__go" />
-                      </span>
+                  <li>
+                    <a href={`${prefix}${href}`}>
+                      <Icon size={32} />
                       <h3>{title}</h3>
                       <p>{description}</p>
-                    </ClickableTile>
+                    </a>
                   </li>
                 )
               }}</For>
@@ -167,50 +173,44 @@ export default function AboutPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="about-work-title">
-        <Grid>
-          <Column sm={4} md={8} lg={16}>
-            <h2 id="about-work-title" class="section__title">{copy.workTitle}</h2>
-            <ul class="about-columns" role="list">
-              <For each={copy.principles}>{([title, description], index) => {
-                const Icon = principleIcons[index()] ?? User
-                return (
-                  <li>
-                    <Icon size={24} class="support-icon" />
-                    <h3>{title}</h3>
-                    <p>{description}</p>
-                  </li>
-                )
-              }}</For>
-            </ul>
-          </Column>
-        </Grid>
+      <section class="about-work" aria-labelledby="about-work-title">
+        <h2 id="about-work-title">{copy.workTitle}</h2>
+        <ul role="list">
+          <For each={copy.principles}>{([title, description], index) => (
+            <li>
+              <h3>{title}</h3>
+              <p class="about-work__figure"><bdi dir="ltr">{figures[index()]}</bdi></p>
+              <p>{description}</p>
+            </li>
+          )}</For>
+        </ul>
       </section>
 
-      <section class="section" aria-labelledby="about-contact-title">
+      <section class="section about-contact" aria-labelledby="about-contact-title">
         <Grid>
-          <Column sm={4} md={8} lg={16}>
-            <h2 id="about-contact-title" class="section__title">{copy.contactTitle}</h2>
-            <p class="section__subtitle">{copy.contactIntro}</p>
-            <ul class="about-columns" role="list">
-              <li>
-                <Location size={24} class="support-icon" />
-                <h3>{copy.addressLabel}</h3>
-                <address><For each={addressLines}>{(line) => <span>{line}</span>}</For></address>
-              </li>
-              <li>
-                <Email size={24} class="support-icon" />
-                <h3>{copy.emailLabel}</h3>
-                {mail('hello@kmerhosting.com')}
-              </li>
-              <li>
-                <Headset size={24} class="support-icon" />
-                <h3>{copy.supportLabel}</h3>
-                {mail('support@kmerhosting.com')}
-                <p>{copy.supportValue}</p>
-                <Link href={`${prefix}/support`} renderIcon={Launch}>{copy.contactSupport}</Link>
-              </li>
-            </ul>
+          <Column sm={4} md={8} lg={5}>
+            <h2 id="about-contact-title">{copy.contactTitle}</h2>
+            <p class="about-lead">{copy.contactIntro}</p>
+          </Column>
+          <Column sm={4} md={8} lg={11}>
+            <dl>
+              <div>
+                <dt>{copy.emailLabel}</dt>
+                <dd>{mail('hello@kmerhosting.com')}</dd>
+              </div>
+              <div>
+                <dt>{copy.supportLabel}</dt>
+                <dd>
+                  {mail('support@kmerhosting.com')}
+                  <p>{copy.supportValue}</p>
+                  <Link href={`${prefix}/support`} renderIcon={Headset}>{copy.contactSupport}</Link>
+                </dd>
+              </div>
+              <div>
+                <dt>{copy.addressLabel}</dt>
+                <dd><address dir="ltr"><For each={addressLines}>{(line) => <span>{line}</span>}</For></address></dd>
+              </div>
+            </dl>
           </Column>
         </Grid>
       </section>

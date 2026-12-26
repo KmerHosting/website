@@ -16,8 +16,9 @@
     "test:i18n": "bun scripts/test-public-pages-i18n.ts",
     "test:live-catalog": "bun scripts/test-live-catalog.ts",
     "test:islands": "bun scripts/test-islands.ts",
+    "test:abuse": "bun scripts/test-abuse.ts",
     "check:live-catalog": "bun scripts/check-live-catalog.ts",
-    "check": "bun run audit:carbon && bun run audit:catalog && bun run test:i18n && bun run test:live-catalog && bun run test:islands && bun run typecheck && bun run build"
+    "check": "bun run audit:carbon && bun run audit:catalog && bun run test:i18n && bun run test:live-catalog && bun run test:islands && bun run test:abuse && bun run typecheck && bun run build"
   },
   "dependencies": {
     "@carbon/styles": "1.121.0",

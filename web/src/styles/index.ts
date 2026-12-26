@@ -21,13 +21,17 @@ import './smooth-ui.scss'
 import './promo-banner.scss'
 import './partners.scss'
 import './support.scss'
+import './abuse.scss'
 import './plan-page.scss'
 import './verify-invoice.scss'
 import './manual-download.scss'
 import './language-suggestion.scss'
 // Same look as the dashboard and the LXC panel: flat rounded panels, small type, pill switchers.
 import './dash-look.scss'
+// Top section of the service pages.
+import './service-top.scss'
 // 90 % scale from 672 px, like the dashboard's public screens (rollback: drop data-density).
 import './dash-density.scss'
+import './about-page.scss'
 // Last: no focus outline after a mouse click (keyboard focus keeps its ring).
 import './no-click-focus.scss'

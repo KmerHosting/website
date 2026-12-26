@@ -1,6 +1,7 @@
 //! kmerhosting.com, served by Rust: the pages prerendered by the Solid build in web/, with the
 //! behaviour of the Next.js site (proxy.ts, next.config.mjs, app/api) in front of them.
 
+pub mod abuse;
 pub mod agents;
 pub mod app;
 pub mod clicks;
@@ -15,6 +16,7 @@ pub mod site;
 
 use std::sync::Arc;
 
+use abuse::AbuseReports;
 use app::AppState;
 use clicks::Clicks;
 use config::Config;
@@ -35,6 +37,12 @@ pub fn state(config: &Config) -> Result<Arc<AppState>, Error> {
         Some(url) => LiveCatalog::remote(client.clone(), url.clone()),
         None => LiveCatalog::fixed(None),
     };
+    let abuse = match &config.clicks_ingest_secret {
+        Some(secret) => {
+            AbuseReports::remote(client.clone(), &config.clicks_ingest_url, secret.clone())
+        }
+        None => AbuseReports::off(),
+    };
     let clicks = match &config.clicks_ingest_secret {
         Some(secret) => Clicks::remote(client, config.clicks_ingest_url.clone(), secret.clone()),
         None => Clicks::off(),
@@ -44,6 +52,7 @@ pub fn state(config: &Config) -> Result<Arc<AppState>, Error> {
         status,
         live,
         clicks,
+        abuse,
     }))
 }
 

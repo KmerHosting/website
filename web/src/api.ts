@@ -61,3 +61,23 @@ export async function verifyDocument(documentId: string, signal: AbortSignal) {
   })
   return { status: response.status, ok: response.ok, body: await response.json() }
 }
+
+/**
+ * Abuse report of /abuse, through this site's own server. Never throws: the reference when it was
+ * received, or the status (0 without an answer) and the field to correct.
+ */
+export async function sendAbuseReport(report: Record<string, unknown>): Promise<{ status: number; reference?: string; field?: string }> {
+  try {
+    const response = await fetch('/api/abuse-reports', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(report),
+      signal: AbortSignal.timeout(30_000),
+    })
+    const body = (await response.json().catch(() => null)) as { reference?: string; error?: { field?: string } } | null
+    if (response.status === 201 && body?.reference) return { status: 201, reference: body.reference }
+    return { status: response.status, field: response.status === 422 ? body?.error?.field : undefined }
+  } catch {
+    return { status: 0 }
+  }
+}
