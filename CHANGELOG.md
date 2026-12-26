@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.4](https://github.com/KmerHosting/website/compare/v1.81.3...v1.81.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* Free VPS usually ready in 1 to 24 hours ([#138](https://github.com/KmerHosting/website/issues/138)) ([2a17672](https://github.com/KmerHosting/website/commit/2a17672ef2f26c718d5a5738117a4f044e6253f6))
+
 ## [1.81.3](https://github.com/KmerHosting/website/compare/v1.81.2...v1.81.3) (2026-12-26)
 
 
