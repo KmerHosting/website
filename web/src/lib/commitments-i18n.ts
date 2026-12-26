@@ -8,7 +8,7 @@ export const commitmentsDate = '2026-12-24'
 
 export type CommitmentsCopy = {
   updated: string
-  ports: { title: string; intro: string; plan: string; extraPorts: string; none: string; docs: string; dedicated: string }
+  ports: { title: string; intro: string; plan: string; extraPorts: string; none: string; docs: string }
 }
 
 export function commitmentsCopy(locale: string): CommitmentsCopy {

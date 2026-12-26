@@ -160,7 +160,7 @@ These rules replace older versions found in cached pages or third-party articles
 - Serious violations: phishing, fraud, malware, impersonation, stolen payment methods and other illegal content lead to immediate suspension of the service and the whole account, without prior notice. Payments are not refunded and the remaining account credit is frozen, except where mandatory law requires otherwise. The account holder can ask for a review with proof of identity, domain ownership and payment method; reactivation is not guaranteed. Details: [Terms of Service](${site}/terms#suspension).
 - Support first-response targets (targets, not guarantees): 4 hours when a paid service is down, 12 hours for technical and billing questions, 24 hours for other requests and free offers. Time is counted Monday to Saturday, 8 AM to 9 PM (UTC). Support is not advertised as 24/7.
 - Free VPS: free indefinitely, by invitation from the waitlist and after approval. For personal use only; commercial use needs a paid VPS plan. Inactive after 30 days without use, reactivated with one click, deleted after 30 more days (60 in total). It can move to a paid plan.
-- IPv4: VPS Hosting (LXC) uses a shared public IPv4 with reserved ports: one for SSH, plus 5 to 30 extra ports on paid plans (TCP and UDP). No dedicated IPv4 is sold; customers who need one can [contact support](${site}/support).
+- IPv4: VPS Hosting (LXC) uses a shared public IPv4 with reserved ports: one for SSH, plus 5 to 30 extra ports on paid plans (TCP and UDP). No dedicated IPv4 is sold at the moment. A customer who needs one can use one from another provider, delivered through a tunnel such as WireGuard, and connect it to the VPS.
 
 ## VPS Hosting (LXC) and Free VPS
 

@@ -7,8 +7,7 @@
       "plan": "Plan",
       "extraPorts": "Extra ports",
       "none": "None (SSH port only)",
-      "docs": "How the network works",
-      "dedicated": "Need a dedicated IPv4? Contact us"
+      "docs": "How the network works"
     }
   },
   "fr": {
@@ -19,8 +18,7 @@
       "plan": "Offre",
       "extraPorts": "Ports supplémentaires",
       "none": "Aucun (port SSH uniquement)",
-      "docs": "Comment fonctionne le réseau",
-      "dedicated": "Besoin d’une IPv4 dédiée ? Contactez-nous"
+      "docs": "Comment fonctionne le réseau"
     }
   },
   "es": {
@@ -31,8 +29,7 @@
       "plan": "Plan",
       "extraPorts": "Puertos adicionales",
       "none": "Ninguno (solo el puerto SSH)",
-      "docs": "Cómo funciona la red",
-      "dedicated": "¿Necesitas una IPv4 dedicada? Contáctanos"
+      "docs": "Cómo funciona la red"
     }
   },
   "pt": {
@@ -43,8 +40,7 @@
       "plan": "Plano",
       "extraPorts": "Portas adicionais",
       "none": "Nenhuma (apenas a porta SSH)",
-      "docs": "Como funciona a rede",
-      "dedicated": "Precisa de um IPv4 dedicado? Contacte-nos"
+      "docs": "Como funciona a rede"
     }
   },
   "de": {
@@ -55,8 +51,7 @@
       "plan": "Tarif",
       "extraPorts": "Zusätzliche Ports",
       "none": "Keine (nur SSH-Port)",
-      "docs": "So funktioniert das Netzwerk",
-      "dedicated": "Sie brauchen eine dedizierte IPv4? Kontaktieren Sie uns"
+      "docs": "So funktioniert das Netzwerk"
     }
   },
   "zh-Hans": {
@@ -67,8 +62,7 @@
       "plan": "套餐",
       "extraPorts": "额外端口",
       "none": "无（仅 SSH 端口）",
-      "docs": "网络的工作方式",
-      "dedicated": "需要独立 IPv4？请联系我们"
+      "docs": "网络的工作方式"
     }
   },
   "zh-Hant": {
@@ -79,8 +73,7 @@
       "plan": "方案",
       "extraPorts": "額外連接埠",
       "none": "無（僅 SSH 連接埠）",
-      "docs": "網路的運作方式",
-      "dedicated": "需要獨立 IPv4？請聯絡我們"
+      "docs": "網路的運作方式"
     }
   },
   "ar": {
@@ -91,8 +84,7 @@
       "plan": "الخطة",
       "extraPorts": "المنافذ الإضافية",
       "none": "لا يوجد (منفذ SSH فقط)",
-      "docs": "كيف تعمل الشبكة",
-      "dedicated": "هل تحتاج إلى IPv4 مخصص؟ تواصل معنا"
+      "docs": "كيف تعمل الشبكة"
     }
   },
   "hi": {
@@ -103,8 +95,7 @@
       "plan": "प्लान",
       "extraPorts": "अतिरिक्त पोर्ट",
       "none": "कोई नहीं (केवल SSH पोर्ट)",
-      "docs": "नेटवर्क कैसे काम करता है",
-      "dedicated": "अलग IPv4 चाहिए? हमसे संपर्क करें"
+      "docs": "नेटवर्क कैसे काम करता है"
     }
   },
   "bn": {
@@ -115,8 +106,7 @@
       "plan": "প্ল্যান",
       "extraPorts": "অতিরিক্ত পোর্ট",
       "none": "নেই (শুধু SSH পোর্ট)",
-      "docs": "নেটওয়ার্ক কীভাবে কাজ করে",
-      "dedicated": "ডেডিকেটেড IPv4 দরকার? আমাদের সঙ্গে যোগাযোগ করুন"
+      "docs": "নেটওয়ার্ক কীভাবে কাজ করে"
     }
   },
   "id": {
@@ -127,8 +117,7 @@
       "plan": "Paket",
       "extraPorts": "Port tambahan",
       "none": "Tidak ada (hanya port SSH)",
-      "docs": "Cara kerja jaringan",
-      "dedicated": "Butuh IPv4 khusus? Hubungi kami"
+      "docs": "Cara kerja jaringan"
     }
   },
   "ja": {
@@ -139,8 +128,7 @@
       "plan": "プラン",
       "extraPorts": "追加ポート",
       "none": "なし（SSH ポートのみ）",
-      "docs": "ネットワークの仕組み",
-      "dedicated": "専用 IPv4 が必要ですか？お問い合わせください"
+      "docs": "ネットワークの仕組み"
     }
   },
   "ru": {
@@ -151,8 +139,7 @@
       "plan": "Тариф",
       "extraPorts": "Дополнительные порты",
       "none": "Нет (только порт SSH)",
-      "docs": "Как устроена сеть",
-      "dedicated": "Нужен выделенный IPv4? Свяжитесь с нами"
+      "docs": "Как устроена сеть"
     }
   },
   "it": {
@@ -163,8 +150,7 @@
       "plan": "Piano",
       "extraPorts": "Porte aggiuntive",
       "none": "Nessuna (solo la porta SSH)",
-      "docs": "Come funziona la rete",
-      "dedicated": "Ti serve un IPv4 dedicato? Contattaci"
+      "docs": "Come funziona la rete"
     }
   },
   "ko": {
@@ -175,8 +161,7 @@
       "plan": "플랜",
       "extraPorts": "추가 포트",
       "none": "없음 (SSH 포트만)",
-      "docs": "네트워크 작동 방식",
-      "dedicated": "전용 IPv4가 필요하신가요? 문의해 주세요"
+      "docs": "네트워크 작동 방식"
     }
   },
   "tr": {
@@ -187,8 +172,7 @@
       "plan": "Plan",
       "extraPorts": "Ek portlar",
       "none": "Yok (yalnızca SSH portu)",
-      "docs": "Ağ nasıl çalışır",
-      "dedicated": "Özel bir IPv4 mü gerekiyor? Bize ulaşın"
+      "docs": "Ağ nasıl çalışır"
     }
   },
   "vi": {
@@ -199,8 +183,7 @@
       "plan": "Gói",
       "extraPorts": "Cổng bổ sung",
       "none": "Không có (chỉ cổng SSH)",
-      "docs": "Cách mạng hoạt động",
-      "dedicated": "Cần IPv4 riêng? Liên hệ với chúng tôi"
+      "docs": "Cách mạng hoạt động"
     }
   },
   "ur": {
@@ -211,8 +194,7 @@
       "plan": "پلان",
       "extraPorts": "اضافی پورٹس",
       "none": "کوئی نہیں (صرف SSH پورٹ)",
-      "docs": "نیٹ ورک کیسے کام کرتا ہے",
-      "dedicated": "مخصوص IPv4 چاہیے؟ ہم سے رابطہ کریں"
+      "docs": "نیٹ ورک کیسے کام کرتا ہے"
     }
   },
   "nl": {
@@ -223,8 +205,7 @@
       "plan": "Pakket",
       "extraPorts": "Extra poorten",
       "none": "Geen (alleen de SSH-poort)",
-      "docs": "Hoe het netwerk werkt",
-      "dedicated": "Een eigen IPv4-adres nodig? Neem contact op"
+      "docs": "Hoe het netwerk werkt"
     }
   },
   "pl": {
@@ -235,8 +216,7 @@
       "plan": "Plan",
       "extraPorts": "Dodatkowe porty",
       "none": "Brak (tylko port SSH)",
-      "docs": "Jak działa sieć",
-      "dedicated": "Potrzebujesz dedykowanego IPv4? Skontaktuj się z nami"
+      "docs": "Jak działa sieć"
     }
   },
   "fa": {
@@ -247,8 +227,7 @@
       "plan": "طرح",
       "extraPorts": "پورت‌های اضافی",
       "none": "ندارد (فقط پورت SSH)",
-      "docs": "شبکه چگونه کار می‌کند",
-      "dedicated": "به IPv4 اختصاصی نیاز دارید؟ با ما تماس بگیرید"
+      "docs": "شبکه چگونه کار می‌کند"
     }
   },
   "ta": {
@@ -259,8 +238,7 @@
       "plan": "திட்டம்",
       "extraPorts": "கூடுதல் போர்ட்கள்",
       "none": "இல்லை (SSH போர்ட் மட்டும்)",
-      "docs": "நெட்வொர்க் எப்படிச் செயல்படுகிறது",
-      "dedicated": "பிரத்யேக IPv4 தேவையா? எங்களைத் தொடர்புகொள்ளுங்கள்"
+      "docs": "நெட்வொர்க் எப்படிச் செயல்படுகிறது"
     }
   },
   "te": {
@@ -271,8 +249,7 @@
       "plan": "ప్లాన్",
       "extraPorts": "అదనపు పోర్ట్‌లు",
       "none": "లేవు (SSH పోర్ట్ మాత్రమే)",
-      "docs": "నెట్‌వర్క్ ఎలా పనిచేస్తుంది",
-      "dedicated": "ప్రత్యేక IPv4 కావాలా? మమ్మల్ని సంప్రదించండి"
+      "docs": "నెట్‌వర్క్ ఎలా పనిచేస్తుంది"
     }
   },
   "mr": {
@@ -283,8 +260,7 @@
       "plan": "प्लॅन",
       "extraPorts": "अतिरिक्त पोर्ट",
       "none": "नाही (फक्त SSH पोर्ट)",
-      "docs": "नेटवर्क कसे काम करते",
-      "dedicated": "स्वतंत्र IPv4 हवा आहे का? आमच्याशी संपर्क साधा"
+      "docs": "नेटवर्क कसे काम करते"
     }
   },
   "gu": {
@@ -295,8 +271,7 @@
       "plan": "પ્લાન",
       "extraPorts": "વધારાના પોર્ટ",
       "none": "કોઈ નહીં (ફક્ત SSH પોર્ટ)",
-      "docs": "નેટવર્ક કેવી રીતે કામ કરે છે",
-      "dedicated": "અલગ IPv4 જોઈએ છે? અમારો સંપર્ક કરો"
+      "docs": "નેટવર્ક કેવી રીતે કામ કરે છે"
     }
   },
   "pa": {
@@ -307,8 +282,7 @@
       "plan": "ਪਲਾਨ",
       "extraPorts": "ਵਾਧੂ ਪੋਰਟ",
       "none": "ਕੋਈ ਨਹੀਂ (ਸਿਰਫ਼ SSH ਪੋਰਟ)",
-      "docs": "ਨੈੱਟਵਰਕ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ",
-      "dedicated": "ਵੱਖਰਾ IPv4 ਚਾਹੀਦਾ ਹੈ? ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ"
+      "docs": "ਨੈੱਟਵਰਕ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
     }
   }
 }
