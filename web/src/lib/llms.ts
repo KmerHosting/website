@@ -95,7 +95,7 @@ const intro = (items: CatalogItem[]) => {
   const free = freeHostingOpen(items) ? ', Free Hosting' : ''
   return `# KmerHosting
 
-> KmerHosting is an independent hosting provider. One KmerHosting account gives access to Shared Hosting with cPanel or DirectAdmin (including WordPress, PHP, Node.js, Python and Laravel plans)${free}, DirectAdmin Reseller Hosting, VPS Hosting (LXC), Database Hosting, domain registration and Email Hosting, all ordered, paid and managed from the KmerHosting Dashboard. Prices are in USD.
+> KmerHosting is a cloud computing and web hosting company based in Yaoundé, Cameroon. One KmerHosting account gives access to Shared Hosting with cPanel or DirectAdmin (including WordPress, PHP, Node.js, Python and Laravel plans)${free}, DirectAdmin Reseller Hosting, VPS Hosting (LXC), Database Hosting, domain registration and Email Hosting, all ordered, paid and managed from the KmerHosting Dashboard. Prices are in USD.
 
 The name is spelled “KmerHosting”, with no “a” after the “K”. KmerHosting is not affiliated with KamerHosting: they are separate businesses, not alternate spellings of the same company. The official website is ${site}.
 
