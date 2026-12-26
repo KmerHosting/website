@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.80.0](https://github.com/KmerHosting/website/compare/v1.79.2...v1.80.0) (2026-12-26)
+
+
+### Features
+
+* stricter rules on fraud, phishing and illegal content ([#123](https://github.com/KmerHosting/website/issues/123)) ([fecc5db](https://github.com/KmerHosting/website/commit/fecc5db17e33f836afbb8fffad63d51bddff5a32))
+
 ## [1.79.2](https://github.com/KmerHosting/website/compare/v1.79.1...v1.79.2) (2026-12-25)
 
 
