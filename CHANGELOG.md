@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.5](https://github.com/KmerHosting/website/compare/v1.81.4...v1.81.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* say that commercial use needs a paid VPS plan ([#141](https://github.com/KmerHosting/website/issues/141)) ([f04d9d5](https://github.com/KmerHosting/website/commit/f04d9d5bcc740f96844153b5e565c5b08ce3fc27))
+
 ## [1.81.4](https://github.com/KmerHosting/website/compare/v1.81.3...v1.81.4) (2026-12-26)
 
 
