@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.7](https://github.com/KmerHosting/website/compare/v1.81.6...v1.81.7) (2026-12-26)
+
+
+### Bug Fixes
+
+* say that no dedicated IPv4 is sold ([#147](https://github.com/KmerHosting/website/issues/147)) ([2695fbd](https://github.com/KmerHosting/website/commit/2695fbdb4d52a62d3d7d1512185e2e7e6caa2da1))
+
 ## [1.81.6](https://github.com/KmerHosting/website/compare/v1.81.5...v1.81.6) (2026-12-26)
 
 
