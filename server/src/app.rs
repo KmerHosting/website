@@ -266,7 +266,9 @@ async fn clicks(state: &AppState, visit: &Visit<'_>, request: Request) -> Respon
     // Browsers say when another site sends the request: only the dashboard and the portal may.
     let origin = header(visit.headers, "origin").unwrap_or_default();
     if header(visit.headers, "sec-fetch-site").is_some_and(|site| site != "same-origin")
-        && !clicks::OTHER_SITES.iter().any(|(address, _)| *address == origin)
+        && !clicks::OTHER_SITES
+            .iter()
+            .any(|(address, _)| *address == origin)
     {
         return done;
     }
