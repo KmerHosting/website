@@ -629,7 +629,7 @@ mod tests {
         clicks.record(visit("/"), "", "192.0.2.1", "", "");
         clicks.record(visit("https://evil.example/"), "", "192.0.2.1", "", LAPTOP);
         clicks.record(visit("//evil.example/"), "", "192.0.2.1", "", LAPTOP);
-        clicks.record(Sent::default(), "192.0.2.1", "", LAPTOP);
+        clicks.record(Sent::default(), "", "192.0.2.1", "", LAPTOP);
         assert!(clicks.waiting().is_empty());
         for _ in 0..100 {
             clicks.record(visit("/"), "", "192.0.2.1", "", LAPTOP);
