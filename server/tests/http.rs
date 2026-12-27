@@ -734,8 +734,28 @@ async fn clicks_are_kept_with_the_address_given_by_cloudflare() {
         answer.await.unwrap().status(),
         StatusCode::METHOD_NOT_ALLOWED
     );
+    // The dashboard and the portal may send their visits; no other site may.
+    for origin in ["https://dash.kmerhosting.com", "https://evil.example"] {
+        let mut request = post("same-site", Method::POST);
+        request
+            .headers_mut()
+            .insert("origin", origin.parse().unwrap());
+        *request.body_mut() = Body::from(
+            r#"{"kind":"visit","page":"/register","utm":"facebook","medium":"cpc","campaign":"holiday50"}"#,
+        );
+        let answer = f.app.clone().oneshot(request).await.unwrap();
+        assert_eq!(answer.status(), StatusCode::NO_CONTENT);
+    }
     let kept = f.clicks.waiting();
-    assert_eq!(kept.len(), 1);
+    assert_eq!(kept.len(), 2);
+    assert_eq!(
+        (
+            kept[1].site,
+            kept[1].source.as_str(),
+            kept[1].campaign.as_str()
+        ),
+        ("dashboard", "Facebook", "holiday50")
+    );
     assert_eq!(kept[0].page, "/pricing");
     assert_eq!(kept[0].source, "Google");
     assert_eq!(

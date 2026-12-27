@@ -1,26 +1,37 @@
-// Click statistics of the website: the first page of a visit and every link click are sent to
+// Click statistics of the website, the blog and the documentation (all under kmerhosting.com; the
+// last two load it as /visits.js, built from src/visits.ts): the first page of a visit and every link click are sent to
 // POST /api/clicks (server/src/clicks.rs), which the Admin Console shows. No cookie: where the
 // visit comes from and its random number stay in sessionStorage and go away with the tab.
 const KEY = 'kh_visit'
 
-type Visit = { visit: string; referrer: string; utm: string }
+type Visit = { visit: string; referrer: string; utm: string; medium: string; campaign: string; term: string; content: string }
+
+/** The UTM parameters of an address, or null when it has none. */
+export function utmOf(search: string) {
+  const query = new URLSearchParams(search)
+  const read = (name: string, max: number) => (query.get(`utm_${name}`) || '').trim().slice(0, max)
+  const utm = { utm: read('source', 60), medium: read('medium', 60), campaign: read('campaign', 100), term: read('term', 100), content: read('content', 100) }
+  return Object.values(utm).some(Boolean) ? utm : null
+}
 
 function send(event: Record<string, string>) {
   // A beacon still leaves when the click opens another page.
   navigator.sendBeacon?.('/api/clicks', JSON.stringify(event))
 }
 
-/** The visit of this tab; a new one starts on its first page. */
+/** The visit of this tab; a new one starts on its first page, or when a link with other UTM parameters is opened. */
 function currentVisit(): { visit: Visit; isNew: boolean } {
+  const utm = utmOf(window.location.search)
   try {
     const saved = JSON.parse(sessionStorage.getItem(KEY) || 'null') as Visit | null
-    if (saved?.visit) return { visit: saved, isNew: false }
+    const same = !utm || (Object.keys(utm) as (keyof typeof utm)[]).every((name) => (saved?.[name] || '') === utm[name])
+    if (saved?.visit && same) return { visit: saved, isNew: false }
   } catch { /* storage blocked or unreadable: count this page as a visit */ }
   const visit: Visit = {
     visit: Math.random().toString(36).slice(2, 12),
     // Without the query: only the site it comes from is used.
     referrer: document.referrer.split('?')[0].slice(0, 300),
-    utm: (new URLSearchParams(window.location.search).get('utm_source') || '').slice(0, 60),
+    ...(utm ?? { utm: '', medium: '', campaign: '', term: '', content: '' }),
   }
   try { sessionStorage.setItem(KEY, JSON.stringify(visit)) } catch { /* storage blocked */ }
   return { visit, isNew: true }
@@ -50,8 +61,7 @@ export function installClicks() {
   // The invoice check page holds private links and has no statistics at all.
   if (/\/verify-invoice\/?$/.test(window.location.pathname)) return
   const { visit, isNew } = currentVisit()
-  const page = window.location.pathname
-  if (isNew) send({ kind: 'visit', page, ...visit })
+  if (isNew) send({ kind: 'visit', page: window.location.pathname, ...visit })
   const onClick = (event: MouseEvent) => {
     // auxclick also fires for the right button, which only opens a menu.
     if (event.type === 'auxclick' && event.button !== 1) return
@@ -60,7 +70,8 @@ export function installClicks() {
     const target = linkTarget(anchor.href, window.location.href)
     if (!target) return
     const label = (anchor.getAttribute('aria-label') || anchor.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80)
-    send({ kind: 'click', page, target, label, ...visit })
+    // Read now: the blog and the documentation change page without a reload.
+    send({ kind: 'click', page: window.location.pathname, target, label, ...visit })
   }
   document.addEventListener('click', onClick, { capture: true, passive: true })
   document.addEventListener('auxclick', onClick, { capture: true, passive: true })
