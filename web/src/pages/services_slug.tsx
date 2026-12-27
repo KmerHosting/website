@@ -17,7 +17,10 @@ export function meta(): Metadata {
   const item = getCatalogDisplayItem(catalogItem)
   const locale = requestLocale()
   const name = homeCatalogName(locale, item.slug, item.name)
-  const description = homeCatalogDescription(locale, item.slug, item.description)
+  // The Free VPS states its price and limits in every language.
+  const description = item.slug === 'free-vps'
+    ? localizeCatalogItem(item, locale).description
+    : homeCatalogDescription(locale, item.slug, item.description)
   const landing = canonicalLandingFor(item.slug)
   // A single-entry family is canonical at its top-level landing page (for example /email-hosting).
   return localizedMetadata(
