@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.82.1](https://github.com/KmerHosting/website/compare/v1.82.0...v1.82.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* stop redirecting /&lt;language&gt;/blog to /blog ([#161](https://github.com/KmerHosting/website/issues/161)) ([c06d769](https://github.com/KmerHosting/website/commit/c06d769205796ec5dcbae1190454443e987ab3a3))
+
 ## [1.82.0](https://github.com/KmerHosting/website/compare/v1.81.10...v1.82.0) (2026-12-27)
 
 
