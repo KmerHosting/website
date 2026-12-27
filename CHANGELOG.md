@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.8](https://github.com/KmerHosting/website/compare/v1.81.7...v1.81.8) (2026-12-27)
+
+
+### Bug Fixes
+
+* clearer Free VPS description, About page and support hours ([#150](https://github.com/KmerHosting/website/issues/150)) ([a9438c0](https://github.com/KmerHosting/website/commit/a9438c040f9c6e605733d9748dbca85d02e70fd6))
+
 ## [1.81.7](https://github.com/KmerHosting/website/compare/v1.81.6...v1.81.7) (2026-12-26)
 
 
