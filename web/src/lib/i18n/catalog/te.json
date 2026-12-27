@@ -1,7 +1,7 @@
 {
   "exact": {
-    "Free VPS": "Free VPS",
-    "Free VPS (LXC)": "Free VPS (LXC)",
+    "Free VPS": "ఉచిత VPS",
+    "Free VPS (LXC)": "ఉచిత VPS (LXC)",
     "A small LXC server with root access. No credit card or payment needed.": "root యాక్సెస్ ఉన్న ఒక చిన్న LXC సర్వర్. క్రెడిట్ కార్డ్ లేదా చెల్లింపు అవసరం లేదు.",
     "3 GB disk": "3 GB డిస్క్",
     "3 GB traffic per month": "నెలకు 3 GB ట్రాఫిక్",

@@ -534,7 +534,7 @@
     "vpsFeatures[1]": "可选 Linux 发行版",
     "vpsFeatures[2]": "Root 密码",
     "vpsFeatures[3]": "网页终端",
-    "vpsFeatures[4]": "快照",
+    "vpsFeatures[4]": "snapshot",
     "vpsNote": "每 1、3、6 或 12 个月计费一次。3、6 和 12 个月的周期在应用合作伙伴折扣前分别可节省 5%、10% 和 15%。",
     "termsTitle": "须知",
     "terms[0]": "合作伙伴折扣在购买时按净价应用，适用于 Reseller Hosting DirectAdmin 和 Reseller VPS Server 的新订单和续费。",
