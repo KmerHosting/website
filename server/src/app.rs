@@ -700,13 +700,7 @@ fn configured_redirect(path: &str) -> Option<(StatusCode, String)> {
         if lower.starts_with("/docs/") {
             return Some((permanent, format!("/docs{}", &rest[5..])));
         }
-        // The blog is only in English.
-        if lower == "/blog" {
-            return Some((permanent, "/blog".into()));
-        }
-        if lower.starts_with("/blog/") {
-            return Some((permanent, format!("/blog{}", &rest[5..])));
-        }
+        // `/<language>/blog` belongs to the blog (nginx sends it there): it is never redirected here.
         if lower == "/roadmap" || lower == "/products" || lower.starts_with("/products/") {
             return Some((permanent, format!("/{code}/services")));
         }
@@ -987,6 +981,9 @@ mod tests {
             Some((308, "/services/reseller-hosting-directadmin".into()))
         );
         assert_eq!(check("/fr/services/vps-hosting"), None);
+        // The translated blog is served by the blog itself.
+        assert_eq!(check("/fr/blog"), None);
+        assert_eq!(check("/fr/blog/articles/x"), None);
         assert_eq!(check("/productsx"), None);
         assert_eq!(check("/fr"), None);
         assert_eq!(check("/pricing"), None);

@@ -277,8 +277,6 @@ async fn redirects() {
         ("/en/pricing/?a=1", 308, "/en/pricing?a=1"),
         ("/api/health/", 308, "/api/health"),
         ("/fr/docs/x", 308, "/docs/x"),
-        ("/fr/blog", 308, "/blog"),
-        ("/fr/blog/articles/x", 308, "/blog/articles/x"),
         ("/ROADMAP", 308, "/services"),
         ("/FR/roadmap", 308, "/FR/services"),
         ("/report-abuse", 308, "/abuse"),
