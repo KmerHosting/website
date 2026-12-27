@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.9](https://github.com/KmerHosting/website/compare/v1.81.8...v1.81.9) (2026-12-27)
+
+
+### Bug Fixes
+
+* complete the translations in every language ([#153](https://github.com/KmerHosting/website/issues/153)) ([5190fe8](https://github.com/KmerHosting/website/commit/5190fe8187a401cacb71501854840c3e695cdb72)), closes [#152](https://github.com/KmerHosting/website/issues/152)
+
 ## [1.81.8](https://github.com/KmerHosting/website/compare/v1.81.7...v1.81.8) (2026-12-27)
 
 
