@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.82.0](https://github.com/KmerHosting/website/compare/v1.81.10...v1.82.0) (2026-12-27)
+
+
+### Features
+
+* visit statistics with UTM parameters ([#159](https://github.com/KmerHosting/website/issues/159)) ([e0f5ec8](https://github.com/KmerHosting/website/commit/e0f5ec83d0c309be6b15ce29e68188673dbc9ad4))
+
 ## [1.81.10](https://github.com/KmerHosting/website/compare/v1.81.9...v1.81.10) (2026-12-27)
 
 
