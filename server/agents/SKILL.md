@@ -5,7 +5,7 @@ description: Check domain names, read KmerHosting plans and prices, and manage a
 
 # Use KmerHosting
 
-KmerHosting is an independent hosting provider. All prices are in USD.
+KmerHosting is a cloud computing and web hosting company. All prices are in USD.
 
 ## Without an account
 

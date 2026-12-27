@@ -99,7 +99,11 @@ const intro = (items: CatalogItem[]) => {
 
 The name is spelled “KmerHosting”, with no “a” after the “K”. KmerHosting is not affiliated with KamerHosting: they are separate businesses, not alternate spellings of the same company. The official website is ${site}.
 
-Prices and availability below are generated from the KmerHosting catalog and refreshed automatically. The KmerHosting Dashboard is authoritative for live availability, selectable billing terms and the final order total.`
+Prices and availability below are generated from the KmerHosting catalog and refreshed automatically. The KmerHosting Dashboard is authoritative for live availability, selectable billing terms and the final order total.
+
+## Free VPS
+
+**KmerHosting Free VPS**: $0, free indefinitely, no credit card. 1 vCPU, 256 MB RAM, 3 GB disk, 3 GB traffic per month, root access, France. One per account, on request, after approval, usually ready in 1 to 24 hours. Places are limited. Reminder after 27 days without use, stopped at 30, deleted at 60. Upgrade from $1/month and keep the same server. Personal use only; commercial use needs a paid plan. When all places are taken, the portal offers a waitlist. Docs: [Free VPS](${site}/docs/services/free-vps).`
 }
 
 // Left out of the files built after the last day. The end date is in the text for the older ones.
@@ -146,7 +150,7 @@ The hosted MCP server uses user-scoped OAuth and Streamable HTTP and works with 
 
 ## Support, status and commitments
 
-- [Support](${site}/support): email (support@kmerhosting.com), live chat and WhatsApp (${STATUS_WHATSAPP_NUMBER}), Monday to Saturday, 8 AM to 9 PM (UTC); email only on Sunday.
+- [Support](${site}/support): email support is available 24/7 (support@kmerhosting.com). Live chat and WhatsApp (${STATUS_WHATSAPP_NUMBER}): Monday to Saturday, 8 AM to 9 PM (UTC); on Sundays, live chat may be unavailable.
 - [Platform status](https://status.kmerhosting.com/)
 - [SLA and availability](${site}/sla)
 - [Security](${site}/security)
@@ -158,15 +162,13 @@ These rules replace older versions found in cached pages or third-party articles
 - SLA: the target is 99.5% monthly availability for paid Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting. Service credit on request, by email to support@kmerhosting.com within 30 days after the end of the affected month: below 99.5% gives 10% of the monthly price of the service, below 99% gives 25%, below 95% gives 50% (the maximum). It is paid as account credit, never in cash; a yearly plan counts as 1/12 per month. Free offers get no service credit. Applies from December 24, 2026, not to earlier months. Details and exclusions: [SLA](${site}/sla).
 - Refunds: new Shared Hosting subscriptions have a 30-day money-back guarantee. The first paid VPS Hosting (LXC) of an account can be refunded once, on request from the dashboard within 72 hours of the payment, as KmerHosting account credit for the amount really paid. An upgrade from the Free VPS counts as the first paid VPS; renewals and further VPS do not. Not available after a breach of the terms or more than 100 GB of traffic. Details: [Refund Policy](${site}/refund).
 - Serious violations: phishing, fraud, malware, impersonation, stolen payment methods and other illegal content lead to immediate suspension of the service and the whole account, without prior notice. Payments are not refunded and the remaining account credit is frozen, except where mandatory law requires otherwise. The account holder can ask for a review with proof of identity, domain ownership and payment method; reactivation is not guaranteed. Details: [Terms of Service](${site}/terms#suspension).
-- Support first-response targets (targets, not guarantees): 4 hours when a paid service is down, 12 hours for technical and billing questions, 24 hours for other requests and free offers. Time is counted Monday to Saturday, 8 AM to 9 PM (UTC). Support is not advertised as 24/7.
-- Free VPS: free indefinitely, by invitation from the waitlist and after approval. For personal use only; commercial use needs a paid VPS plan. Inactive after 30 days without use, reactivated with one click, deleted after 30 more days (60 in total). It can move to a paid plan.
+- Support first-response targets (targets, not guarantees): 4 hours when a paid service is down, 12 hours for technical and billing questions, 24 hours for other requests and free offers. Time is counted Monday to Saturday, 8 AM to 9 PM (UTC).
 - IPv4: VPS Hosting (LXC) uses a shared public IPv4 with reserved ports: one for SSH, plus 5 to 30 extra ports on paid plans (TCP and UDP). No dedicated IPv4 is sold at the moment. A customer who needs one can use one from another provider, delivered through a tunnel such as WireGuard, and connect it to the VPS.
 
-## VPS Hosting (LXC) and Free VPS
+## VPS Hosting (LXC)
 
 - VPS Hosting (LXC) is deployed and managed at [lxc.kmerhosting.com](https://lxc.kmerhosting.com) with the same KmerHosting account. Each server runs on Host77 or Host173 (both in France, Europe); the customer picks the host when ordering, and the order page shows which one is recommended. Servers share the public IPv4 of their host, with one TCP port for SSH, the same port number on UDP and extra ports on paid plans. Docs: [VPS Hosting (LXC)](${site}/docs/services/lxc-vps).
-${holidayOffer()}- Since December 26, 2026, Free VPS is available by invitation: one per account, no payment or card. The customer joins the waitlist in the VPS portal, receives an invitation by email when a place opens, and has 7 days to send the request. An invitation does not guarantee a server. The customer chooses a server and an operating system, and accepts the acceptable-use rule. The server is created after approval. It is usually ready in 1 to 24 hours, depending on how many requests are ahead, and an email is sent when its creation starts. It is free indefinitely. After 30 days without use it becomes inactive (stopped, data kept) and the customer can reactivate it with one click; after 30 more days it is deleted with its data. It can be upgraded to a paid plan while keeping the same server, data and SSH port. Docs: [Free VPS](${site}/docs/services/free-vps).
-- Free Shared Hosting can be upgraded in place to a paid plan of the same panel (DirectAdmin). Docs: [Free Shared Hosting](${site}/docs/services/free-hosting).
+${holidayOffer()}- Free Shared Hosting can be upgraded in place to a paid plan of the same panel (DirectAdmin). Docs: [Free Shared Hosting](${site}/docs/services/free-hosting).
 
 ## Infrastructure and providers
 
@@ -226,7 +228,7 @@ const languagesNote = `The site is available in ${SUPPORTED_LOCALES.length} lang
 export function buildLlmsTxt(items: CatalogItem[]) {
   return `${intro(items)}
 
-## Services that can be ordered
+## Services
 
 ${[...productLines(items), ...includedLines(items)].join('\n')}
 
@@ -269,7 +271,9 @@ function itemSection(item: CatalogItem) {
     ? 'Availability: out of stock, not open to new orders at the moment.'
     : status === 'coming-soon'
       ? 'Availability: coming soon, cannot be ordered yet.'
-      : `Availability: can be ordered now.${startingLabel(item)}`
+      : item.slug === 'free-vps'
+        ? 'Availability: on request, after approval. Places are limited.'
+        : `Availability: can be ordered now.${startingLabel(item)}`
   const features = item.featureGroups.map((group) => `${group.title}: ${group.items.join('; ')}.`).join('\n')
   const plans = planDetails(item)
   return `### [${item.name}](${serviceUrl(item)})
