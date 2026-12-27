@@ -95,7 +95,7 @@ const descriptions: Partial<Record<KmerLocale, Record<string, string>>> = {
     'free-vps': "VPS LXC مجاني مع صلاحية root و1 vCPU و256 MB RAM وقرص بسعة 3 GB.",
     'domain-registration': 'سجّل النطاقات وأدرها مع DNS والتحويلات والتجديدات.',
     'email-hosting': 'صناديق بريد احترافية مع Roundcube وIMAP/SMTP والتصفية والنسخ الاحتياطية.',
-    'lxc-vps-hosting': 'VPS Hosting (LXC) بمعالجات AMD EPYC وRAM DDR4 وصلاحيات root ولقطات وتخزين NVMe SSD.',
+    'lxc-vps-hosting': 'VPS Hosting (LXC) بمعالجات AMD EPYC وRAM DDR4 وصلاحيات root وsnapshots وتخزين NVMe SSD.',
     'kvm-vps-hosting': 'أجهزة KVM افتراضية معزولة بالكامل وموارد مخصصة، وهي غير متوفرة حاليًا.',
     'shared-hosting-directadmin': 'استضافة DirectAdmin مع NVMe وLiteSpeed وSSL مجاني ونسخ احتياطية وبيئات تشغيل للمطورين.',
     'shared-hosting-cpanel': 'استضافة cPanel مع NVMe وLiteSpeed وSSL مجاني ونسخ احتياطية وبيئات تشغيل للمطورين.',
