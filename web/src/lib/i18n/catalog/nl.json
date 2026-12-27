@@ -476,7 +476,15 @@
   "IP allowlist to choose who can connect": "Lijst met toegestane IP’s om te bepalen wie verbinding mag maken",
   "7 daily backups kept, 3 manual backups and restore": "7 dagelijkse back-ups bewaard, 3 handmatige back-ups en herstellen",
   "Start, stop, restart, password reset and plan upgrades from your dashboard": "Starten, stoppen, herstarten, wachtwoord resetten en upgraden van je pakket via je dashboard",
-  "Paid from your KmerHosting account credit, in USD": "Betaald met het tegoed van je KmerHosting-account, in USD"
+  "Paid from your KmerHosting account credit, in USD": "Betaald met het tegoed van je KmerHosting-account, in USD",
+  "Open-source apps": "Opensource-apps",
+  "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "Optionele app die bij de uitrol wordt geïnstalleerd: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur en meer",
+  "Publisher, estimated disk space and plan fit shown before you install": "Uitgever, geschatte schijfruimte en geschiktheid voor je pakket zichtbaar vóór de installatie",
+  "Your own domains with HTTPS, for apps or any port": "Je eigen domeinen met HTTPS, voor apps of elke poort",
+  "Install, open and uninstall apps from the dashboard": "Installeer, open en verwijder apps vanuit het dashboard",
+  "One-click open-source apps, with HTTPS on your own domain": "Opensource-apps met één klik, met HTTPS op je eigen domein",
+  "Choose your server (host77 or host173) when you order": "Kies je server (host77 of host173) bij het bestellen",
+  "Shared IPv4 per server with reserved ports and shared IPv6": "Gedeeld IPv4 per server met gereserveerde poorten en gedeeld IPv6"
  },
  "patterns": {
   "^\\$([\\d.]+) renewal$": "Verlenging $$1",

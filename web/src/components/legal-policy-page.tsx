@@ -7,6 +7,7 @@ import {
   Grid,
   Link,
 } from '@/carbon'
+import { fixedLabels } from '@/lib/fixed-labels'
 import { COMMON_MESSAGES } from '@/lib/locales'
 import { legalUiCopy } from '@/lib/public-pages-i18n'
 import legalFrench from '@/lib/i18n/legal-fr.json'
@@ -37,6 +38,16 @@ function localDate(value: string, locale: string) {
   return Number.isNaN(date.getTime()) ? value : new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date)
 }
 
+const policyTable = (locale: string) => (locale === 'fr' ? (legalFrench as Record<string, unknown>) : legalByLocale[locale])
+
+/** Title and description of a policy page in the language of the page. */
+export function policySeo(policy: keyof typeof legalFrench) {
+  return (locale: string) => {
+    const translated = policyTable(locale)?.[policy] as { title: string; description: string } | undefined
+    return translated && { title: translated.title, description: translated.description }
+  }
+}
+
 export function LegalPolicyPage(props: LegalPolicyPageProps) {
   const contactEmail = props.contactEmail ?? 'hello@kmerhosting.com'
   const policy = props.policy
@@ -45,7 +56,7 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
   const prefix = locale === 'en' ? '' : `/${locale}`
   // English is the source. Every other language has a translation and a note that English prevails.
   type Translated = { title: string; description: string; sections: PolicySection[] }
-  const table = locale === 'fr' ? (legalFrench as Record<string, unknown>) : legalByLocale[locale]
+  const table = policyTable(locale)
   const french = policy && table?.[policy] ? (table[policy] as Translated) : null
   const title = french?.title ?? props.title
   const description = french?.description ?? props.description
@@ -57,7 +68,7 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
       <section class="catalog-detail__hero" aria-labelledby="policy-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
-            <Breadcrumb noTrailingSlash class="catalog-detail__breadcrumb page-breadcrumb">
+            <Breadcrumb noTrailingSlash aria-label={fixedLabels(locale).breadcrumb} class="catalog-detail__breadcrumb page-breadcrumb">
               <BreadcrumbItem href={`${prefix}/`}>{COMMON_MESSAGES[locale].home}</BreadcrumbItem>
               <BreadcrumbItem href={`${prefix}/legal`}>{copy.legal}</BreadcrumbItem>
               <BreadcrumbItem isCurrentPage>{title}</BreadcrumbItem>

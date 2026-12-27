@@ -3,7 +3,7 @@ import type { Metadata } from '@/seo/metadata'
 import { Column, Grid } from '@/carbon'
 import { AffiliateForm } from '@/components/sections/islands'
 import { affiliatesCopy } from '@/lib/affiliates-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Apply to the Affiliate program',
@@ -35,5 +35,5 @@ export default function AffiliateApplyPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = affiliatesCopy(locale as never); return pageSeo(locale, copy.apply.title, copy.apply.intro) })
 }

@@ -62,7 +62,7 @@ const en: ReferralCopy = {
   partnersTitle: 'Running a business?',
   partnersText: 'Resellers can join the Partner Program: a signed agreement and a 15% to 30% discount on Reseller DirectAdmin and Reseller VPS.',
   partnersCta: 'Discover the Partner Program',
-  faqTitle: 'Questions',
+  faqTitle: 'Frequently asked questions',
   faq: [
     { question: 'Who can join?', answer: 'Every KmerHosting customer. There is nothing to sign and no fee: your referral link is in your Dashboard.' },
     { question: 'What does the person I refer get?', answer: '$15 of KmerHosting credit, added automatically after their first paid purchase. It is not a discount on that purchase: they pay the normal price, then the credit arrives.' },
@@ -104,7 +104,7 @@ const fr: ReferralCopy = {
   partnersTitle: 'Vous avez une entreprise ?',
   partnersText: 'Les revendeurs peuvent rejoindre le programme partenaires : un contrat signé et 15 % à 30 % de remise sur Reseller DirectAdmin et Reseller VPS.',
   partnersCta: 'Découvrir le programme partenaires',
-  faqTitle: 'Questions',
+  faqTitle: 'Questions fréquentes',
   faq: [
     { question: 'Qui peut participer ?', answer: 'Tous les clients KmerHosting. Rien à signer, aucun frais : votre lien de parrainage est dans votre tableau de bord.' },
     { question: 'Que reçoit la personne que je parraine ?', answer: '15 $ de crédit KmerHosting, ajoutés automatiquement après son premier achat payant. Ce n’est pas une réduction sur cet achat : elle paie le prix normal, puis le crédit arrive.' },

@@ -476,7 +476,15 @@
   "IP allowlist to choose who can connect": "Danh sách IP cho phép để chọn ai được kết nối",
   "7 daily backups kept, 3 manual backups and restore": "Lưu 7 bản sao lưu hằng ngày, 3 bản sao lưu thủ công và khôi phục",
   "Start, stop, restart, password reset and plan upgrades from your dashboard": "Khởi động, dừng, khởi động lại, đặt lại mật khẩu và nâng cấp gói từ bảng điều khiển",
-  "Paid from your KmerHosting account credit, in USD": "Thanh toán bằng số dư tài khoản KmerHosting của bạn, tính bằng USD"
+  "Paid from your KmerHosting account credit, in USD": "Thanh toán bằng số dư tài khoản KmerHosting của bạn, tính bằng USD",
+  "Open-source apps": "Ứng dụng mã nguồn mở",
+  "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "Ứng dụng tùy chọn được cài khi triển khai: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur và nhiều ứng dụng khác",
+  "Publisher, estimated disk space and plan fit shown before you install": "Hiển thị nhà phát hành, dung lượng ổ đĩa ước tính và mức phù hợp với gói trước khi cài đặt",
+  "Your own domains with HTTPS, for apps or any port": "Tên miền riêng của bạn với HTTPS, cho ứng dụng hoặc bất kỳ cổng nào",
+  "Install, open and uninstall apps from the dashboard": "Cài đặt, mở và gỡ ứng dụng từ bảng điều khiển",
+  "One-click open-source apps, with HTTPS on your own domain": "Ứng dụng mã nguồn mở chỉ với một cú nhấp, có HTTPS trên tên miền riêng",
+  "Choose your server (host77 or host173) when you order": "Chọn máy chủ (host77 hoặc host173) khi đặt hàng",
+  "Shared IPv4 per server with reserved ports and shared IPv6": "IPv4 dùng chung cho mỗi máy chủ với các cổng dành riêng và IPv6 dùng chung"
  },
  "patterns": {
   "^\\$([\\d.]+) renewal$": "Gia hạn $$1",

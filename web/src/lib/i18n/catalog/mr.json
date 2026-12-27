@@ -476,7 +476,15 @@
     "IP allowlist to choose who can connect": "कोण कनेक्ट करू शकेल ते निवडण्यासाठी IP अलाउलिस्ट",
     "7 daily backups kept, 3 manual backups and restore": "7 दैनिक बॅकअप जतन, 3 मॅन्युअल बॅकअप आणि रिस्टोर",
     "Start, stop, restart, password reset and plan upgrades from your dashboard": "तुमच्या डॅशबोर्डवरून स्टार्ट, स्टॉप, रीस्टार्ट, पासवर्ड रीसेट आणि प्लॅन अपग्रेड",
-    "Paid from your KmerHosting account credit, in USD": "तुमच्या KmerHosting अकाउंट क्रेडिटमधून USD मध्ये पेमेंट"
+    "Paid from your KmerHosting account credit, in USD": "तुमच्या KmerHosting अकाउंट क्रेडिटमधून USD मध्ये पेमेंट",
+    "Open-source apps": "ओपन-सोर्स अॅप्स",
+    "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "डिप्लॉयमेंटच्या वेळी इन्स्टॉल होणारे ऐच्छिक अॅप: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur आणि इतर",
+    "Publisher, estimated disk space and plan fit shown before you install": "इन्स्टॉल करण्यापूर्वी प्रकाशक, अंदाजे डिस्क स्पेस आणि प्लॅनची अनुकूलता दाखवली जाते",
+    "Your own domains with HTTPS, for apps or any port": "अॅप्स किंवा कोणत्याही पोर्टसाठी HTTPS सह तुमची स्वतःची डोमेन",
+    "Install, open and uninstall apps from the dashboard": "डॅशबोर्डवरून अॅप्स इन्स्टॉल करा, उघडा आणि काढा",
+    "One-click open-source apps, with HTTPS on your own domain": "एका क्लिकमध्ये ओपन-सोर्स अॅप्स, तुमच्या स्वतःच्या डोमेनवर HTTPS सह",
+    "Choose your server (host77 or host173) when you order": "ऑर्डर करताना तुमचा सर्व्हर (host77 किंवा host173) निवडा",
+    "Shared IPv4 per server with reserved ports and shared IPv6": "राखीव पोर्टसह प्रति सर्व्हर शेअर्ड IPv4 आणि शेअर्ड IPv6"
   },
   "patterns": {
     "^\\$([\\d.]+) renewal$": "नूतनीकरण $ $1",

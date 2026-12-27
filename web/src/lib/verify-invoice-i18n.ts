@@ -1,4 +1,6 @@
-// Copy of kmerhosting.com/verify-invoice. English and French are written; other locales use English.
+// Copy of kmerhosting.com/verify-invoice. Other languages: lib/i18n/verify-invoice.json.
+import { applyOverlay, type Overlay } from './i18n-overlay'
+import translations from './i18n/verify-invoice.json'
 
 const en = {
   metaTitle: 'Verify an invoice',
@@ -61,5 +63,5 @@ const fr: typeof en = {
 export type VerifyInvoiceCopy = typeof en
 
 export function verifyInvoiceCopy(locale: string): VerifyInvoiceCopy {
-  return locale === 'fr' ? fr : en
+  return locale === 'fr' ? fr : applyOverlay(en, (translations as Record<string, Overlay>)[locale])
 }

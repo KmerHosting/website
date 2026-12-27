@@ -9,6 +9,7 @@ import { CatalogPricingSections } from '@/components/catalog-pricing-sections'
 import type { CatalogItem } from '@/lib/catalog'
 import { isCatalogUnavailable } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
+import { fixedLabels } from '@/lib/fixed-labels'
 import { catalogUiCopy } from '@/lib/catalog-ui-i18n'
 import { orderCopy } from '@/lib/order-i18n'
 import { ProductWaitlistForm } from '@/components/product-waitlist-form'
@@ -47,7 +48,7 @@ export function CatalogPricing(props: { item: CatalogItem; locale: string }) {
       slug={props.item.slug}
       pricing={props.item.pricing}
       locale={props.locale}
-      copy={{ openServicePortal: copy.openServicePortal, talkSupport: copy.talkSupport, billedFor: copy.billedFor, save: copy.save }}
+      copy={{ openServicePortal: copy.openServicePortal, talkSupport: copy.talkSupport, billedFor: copy.billedFor, save: copy.save, outOfStock: fixedLabels(props.locale).outOfStock, comingSoon: fixedLabels(props.locale).comingSoon }}
       order={orderCopy(props.locale)}
     />
   )

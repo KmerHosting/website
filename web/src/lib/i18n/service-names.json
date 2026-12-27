@@ -1,0 +1,127 @@
+{
+  "fr": {
+    "ssl-certificates": "Certificats SSL",
+    "bare-metal-server": "Serveurs Bare Metal",
+    "reseller-hosting-directadmin": "Hébergement revendeur DirectAdmin"
+  },
+  "es": {
+    "ssl-certificates": "Certificados SSL",
+    "bare-metal-server": "Servidores bare metal",
+    "reseller-hosting-directadmin": "Hosting reseller DirectAdmin"
+  },
+  "pt": {
+    "ssl-certificates": "Certificados SSL",
+    "bare-metal-server": "Servidores bare metal",
+    "reseller-hosting-directadmin": "Alojamento reseller DirectAdmin"
+  },
+  "de": {
+    "ssl-certificates": "SSL-Zertifikate",
+    "bare-metal-server": "Bare-Metal-Server",
+    "reseller-hosting-directadmin": "DirectAdmin Reseller-Hosting"
+  },
+  "zh-Hans": {
+    "ssl-certificates": "SSL 证书",
+    "bare-metal-server": "裸金属服务器",
+    "reseller-hosting-directadmin": "DirectAdmin 分销主机"
+  },
+  "zh-Hant": {
+    "ssl-certificates": "SSL 憑證",
+    "bare-metal-server": "裸機伺服器",
+    "reseller-hosting-directadmin": "DirectAdmin 經銷主機"
+  },
+  "ar": {
+    "ssl-certificates": "شهادات SSL",
+    "bare-metal-server": "خوادم Bare Metal",
+    "reseller-hosting-directadmin": "استضافة DirectAdmin للموزعين"
+  },
+  "hi": {
+    "ssl-certificates": "SSL सर्टिफ़िकेट",
+    "bare-metal-server": "Bare Metal सर्वर",
+    "reseller-hosting-directadmin": "DirectAdmin रीसेलर होस्टिंग"
+  },
+  "bn": {
+    "ssl-certificates": "SSL সার্টিফিকেট",
+    "bare-metal-server": "Bare Metal সার্ভার",
+    "reseller-hosting-directadmin": "DirectAdmin রিসেলার হোস্টিং"
+  },
+  "id": {
+    "ssl-certificates": "Sertifikat SSL",
+    "bare-metal-server": "Server Bare Metal",
+    "reseller-hosting-directadmin": "Hosting Reseller DirectAdmin"
+  },
+  "ja": {
+    "ssl-certificates": "SSL 証明書",
+    "bare-metal-server": "ベアメタルサーバー",
+    "reseller-hosting-directadmin": "DirectAdminリセラーホスティング"
+  },
+  "ru": {
+    "ssl-certificates": "SSL-сертификаты",
+    "bare-metal-server": "Серверы Bare Metal",
+    "reseller-hosting-directadmin": "Реселлерский хостинг DirectAdmin"
+  },
+  "it": {
+    "ssl-certificates": "Certificati SSL",
+    "bare-metal-server": "Server bare metal",
+    "reseller-hosting-directadmin": "Hosting rivenditori DirectAdmin"
+  },
+  "ko": {
+    "ssl-certificates": "SSL 인증서",
+    "bare-metal-server": "베어메탈 서버",
+    "reseller-hosting-directadmin": "DirectAdmin 리셀러 호스팅"
+  },
+  "tr": {
+    "ssl-certificates": "SSL sertifikaları",
+    "bare-metal-server": "Bare metal sunucular",
+    "reseller-hosting-directadmin": "DirectAdmin Bayi Hosting"
+  },
+  "vi": {
+    "ssl-certificates": "Chứng chỉ SSL",
+    "bare-metal-server": "Máy chủ Bare Metal",
+    "reseller-hosting-directadmin": "Hosting đại lý DirectAdmin"
+  },
+  "ur": {
+    "ssl-certificates": "SSL سرٹیفکیٹس",
+    "bare-metal-server": "Bare Metal سرورز",
+    "reseller-hosting-directadmin": "DirectAdmin ری سیلر ہوسٹنگ"
+  },
+  "nl": {
+    "ssl-certificates": "SSL-certificaten",
+    "bare-metal-server": "Bare-metalservers",
+    "reseller-hosting-directadmin": "DirectAdmin-resellerhosting"
+  },
+  "pl": {
+    "ssl-certificates": "Certyfikaty SSL",
+    "bare-metal-server": "Serwery bare metal",
+    "reseller-hosting-directadmin": "Hosting reseller DirectAdmin"
+  },
+  "fa": {
+    "ssl-certificates": "گواهی‌های SSL",
+    "bare-metal-server": "سرورهای Bare Metal",
+    "reseller-hosting-directadmin": "میزبانی نمایندگی DirectAdmin"
+  },
+  "pa": {
+    "ssl-certificates": "SSL ਸਰਟੀਫਿਕੇਟ",
+    "bare-metal-server": "Bare Metal ਸਰਵਰ",
+    "reseller-hosting-directadmin": "DirectAdmin ਰੀਸੈਲਰ ਹੋਸਟਿੰਗ"
+  },
+  "gu": {
+    "ssl-certificates": "SSL પ્રમાણપત્રો",
+    "bare-metal-server": "Bare Metal સર્વર",
+    "reseller-hosting-directadmin": "DirectAdmin રિસેલર હોસ્ટિંગ"
+  },
+  "mr": {
+    "ssl-certificates": "SSL प्रमाणपत्रे",
+    "bare-metal-server": "Bare Metal सर्व्हर",
+    "reseller-hosting-directadmin": "DirectAdmin रिसेलर होस्टिंग"
+  },
+  "te": {
+    "ssl-certificates": "SSL సర్టిఫికెట్లు",
+    "bare-metal-server": "Bare Metal సర్వర్లు",
+    "reseller-hosting-directadmin": "DirectAdmin రీసెల్లర్ హోస్టింగ్"
+  },
+  "ta": {
+    "ssl-certificates": "SSL சான்றிதழ்கள்",
+    "bare-metal-server": "Bare Metal சர்வர்கள்",
+    "reseller-hosting-directadmin": "DirectAdmin ரீசெல்லர் ஹோஸ்டிங்"
+  }
+}

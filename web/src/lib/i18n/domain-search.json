@@ -33,7 +33,10 @@
     "available": "Disponible",
     "taken": "Ocupado",
     "unknown": "Desconocido",
-    "register": "Registrar"
+    "register": "Registrar",
+    "placeholderTemplate": "Encuentra tu dominio {tld}, p. ej. mimarca",
+    "bulkTemplate": "{count} / {limit} dominios",
+    "rateTemplate": "Demasiadas búsquedas. Vuelve a intentarlo en {seconds} s."
   },
   "pt": {
     "bulkSearch": "Pesquisa múltipla",
@@ -69,7 +72,10 @@
     "available": "Disponível",
     "taken": "Ocupado",
     "unknown": "Desconhecido",
-    "register": "Registar"
+    "register": "Registar",
+    "placeholderTemplate": "Encontre o seu domínio {tld}, por ex. minhamarca",
+    "bulkTemplate": "{count} / {limit} domínios",
+    "rateTemplate": "Demasiadas pesquisas. Tente novamente dentro de {seconds} s."
   },
   "de": {
     "bulkSearch": "Mehrfachsuche",
@@ -105,7 +111,10 @@
     "available": "Verfügbar",
     "taken": "Vergeben",
     "unknown": "Unbekannt",
-    "register": "Registrieren"
+    "register": "Registrieren",
+    "placeholderTemplate": "Finden Sie Ihre {tld}-Domain, z. B. meinemarke",
+    "bulkTemplate": "{count} / {limit} Domains",
+    "rateTemplate": "Zu viele Suchanfragen. Versuchen Sie es in {seconds} s erneut."
   },
   "zh-Hans": {
     "bulkSearch": "批量搜索",
@@ -141,7 +150,10 @@
     "available": "可注册",
     "taken": "已被注册",
     "unknown": "未知",
-    "register": "注册"
+    "register": "注册",
+    "placeholderTemplate": "查找您的 {tld} 域名，例如 mybrand",
+    "bulkTemplate": "{count} / {limit} 个域名",
+    "rateTemplate": "搜索次数过多，请在 {seconds} 秒后重试。"
   },
   "zh-Hant": {
     "bulkSearch": "批次搜尋",
@@ -177,7 +189,10 @@
     "available": "可註冊",
     "taken": "已被註冊",
     "unknown": "未知",
-    "register": "註冊"
+    "register": "註冊",
+    "placeholderTemplate": "尋找您的 {tld} 網域，例如 mybrand",
+    "bulkTemplate": "{count} / {limit} 個網域",
+    "rateTemplate": "搜尋次數過多，請在 {seconds} 秒後重試。"
   },
   "ar": {
     "bulkSearch": "بحث متعدد",
@@ -213,7 +228,10 @@
     "available": "متاح",
     "taken": "محجوز",
     "unknown": "غير معروف",
-    "register": "تسجيل"
+    "register": "تسجيل",
+    "placeholderTemplate": "ابحث عن نطاقك {tld}، مثل mybrand",
+    "bulkTemplate": "{count} / {limit} نطاقات",
+    "rateTemplate": "عمليات بحث كثيرة جدًا. أعد المحاولة بعد {seconds} ثانية."
   },
   "hi": {
     "bulkSearch": "एक साथ कई खोजें",
@@ -249,7 +267,10 @@
     "available": "उपलब्ध",
     "taken": "पहले से पंजीकृत",
     "unknown": "अज्ञात",
-    "register": "रजिस्टर करें"
+    "register": "रजिस्टर करें",
+    "placeholderTemplate": "अपना {tld} डोमेन खोजें, जैसे mybrand",
+    "bulkTemplate": "{count} / {limit} डोमेन",
+    "rateTemplate": "बहुत अधिक खोजें। {seconds} सेकंड बाद फिर कोशिश करें।"
   },
   "bn": {
     "bulkSearch": "একসঙ্গে অনেক খোঁজ",
@@ -285,7 +306,10 @@
     "available": "পাওয়া যাচ্ছে",
     "taken": "আগেই নিবন্ধিত",
     "unknown": "অজানা",
-    "register": "রেজিস্টার করুন"
+    "register": "রেজিস্টার করুন",
+    "placeholderTemplate": "আপনার {tld} ডোমেইন খুঁজুন, যেমন mybrand",
+    "bulkTemplate": "{count} / {limit}টি ডোমেইন",
+    "rateTemplate": "অনেক বেশি অনুসন্ধান হয়েছে। {seconds} সেকেন্ড পরে আবার চেষ্টা করুন।"
   },
   "id": {
     "bulkSearch": "Pencarian massal",
@@ -321,7 +345,10 @@
     "available": "Tersedia",
     "taken": "Sudah terdaftar",
     "unknown": "Tidak diketahui",
-    "register": "Daftarkan"
+    "register": "Daftarkan",
+    "placeholderTemplate": "Cari domain {tld} Anda, misalnya mybrand",
+    "bulkTemplate": "{count} / {limit} domain",
+    "rateTemplate": "Terlalu banyak pencarian. Coba lagi dalam {seconds} detik."
   },
   "ja": {
     "bulkSearch": "一括検索",
@@ -357,7 +384,10 @@
     "available": "取得可能",
     "taken": "取得済み",
     "unknown": "不明",
-    "register": "登録する"
+    "register": "登録する",
+    "placeholderTemplate": "{tld} ドメインを検索（例：mybrand）",
+    "bulkTemplate": "{count} / {limit} ドメイン",
+    "rateTemplate": "検索回数が多すぎます。{seconds} 秒後にもう一度お試しください。"
   },
   "ru": {
     "bulkSearch": "Массовый поиск",
@@ -393,7 +423,10 @@
     "available": "Доступен",
     "taken": "Занят",
     "unknown": "Неизвестно",
-    "register": "Зарегистрировать"
+    "register": "Зарегистрировать",
+    "placeholderTemplate": "Найдите свой домен {tld}, например mybrand",
+    "bulkTemplate": "Доменов: {count} / {limit}",
+    "rateTemplate": "Слишком много запросов. Повторите через {seconds} с."
   },
   "it": {
     "bulkSearch": "Ricerca multipla",
@@ -429,7 +462,10 @@
     "available": "Disponibile",
     "taken": "Occupato",
     "unknown": "Sconosciuto",
-    "register": "Registra"
+    "register": "Registra",
+    "placeholderTemplate": "Trova il tuo dominio {tld}, ad es. miomarchio",
+    "bulkTemplate": "{count} / {limit} domini",
+    "rateTemplate": "Troppe ricerche. Riprova tra {seconds} s."
   },
   "ko": {
     "bulkSearch": "일괄 검색",
@@ -465,7 +501,10 @@
     "available": "등록 가능",
     "taken": "이미 등록됨",
     "unknown": "알 수 없음",
-    "register": "등록"
+    "register": "등록",
+    "placeholderTemplate": "{tld} 도메인 찾기, 예: mybrand",
+    "bulkTemplate": "{count} / {limit}개 도메인",
+    "rateTemplate": "검색 횟수가 너무 많습니다. {seconds}초 후 다시 시도하세요."
   },
   "tr": {
     "bulkSearch": "Toplu arama",
@@ -501,7 +540,10 @@
     "available": "Uygun",
     "taken": "Alınmış",
     "unknown": "Bilinmiyor",
-    "register": "Kaydet"
+    "register": "Kaydet",
+    "placeholderTemplate": "{tld} alan adınızı bulun, örn. markam",
+    "bulkTemplate": "{count} / {limit} alan adı",
+    "rateTemplate": "Çok fazla arama yapıldı. {seconds} saniye sonra tekrar deneyin."
   },
   "vi": {
     "bulkSearch": "Tìm hàng loạt",
@@ -537,7 +579,10 @@
     "available": "Còn trống",
     "taken": "Đã được đăng ký",
     "unknown": "Không xác định",
-    "register": "Đăng ký"
+    "register": "Đăng ký",
+    "placeholderTemplate": "Tìm tên miền {tld} của bạn, ví dụ mybrand",
+    "bulkTemplate": "{count} / {limit} tên miền",
+    "rateTemplate": "Quá nhiều lượt tìm kiếm. Hãy thử lại sau {seconds} giây."
   },
   "ur": {
     "bulkSearch": "ایک ساتھ کئی تلاشیں",
@@ -573,7 +618,10 @@
     "available": "دستیاب",
     "taken": "پہلے سے رجسٹرڈ",
     "unknown": "نامعلوم",
-    "register": "رجسٹر کریں"
+    "register": "رجسٹر کریں",
+    "placeholderTemplate": "اپنا {tld} ڈومین تلاش کریں، مثلاً mybrand",
+    "bulkTemplate": "{count} / {limit} ڈومینز",
+    "rateTemplate": "بہت زیادہ تلاشیں ہو گئیں۔ {seconds} سیکنڈ بعد دوبارہ کوشش کریں۔"
   },
   "nl": {
     "bulkSearch": "Bulkzoeken",
@@ -609,7 +657,10 @@
     "available": "Beschikbaar",
     "taken": "Bezet",
     "unknown": "Onbekend",
-    "register": "Registreren"
+    "register": "Registreren",
+    "placeholderTemplate": "Vind je {tld}-domein, bijv. mijnmerk",
+    "bulkTemplate": "{count} / {limit} domeinen",
+    "rateTemplate": "Te veel zoekopdrachten. Probeer het over {seconds} s opnieuw."
   },
   "pl": {
     "bulkSearch": "Wyszukiwanie zbiorcze",
@@ -645,7 +696,10 @@
     "available": "Dostępna",
     "taken": "Zajęta",
     "unknown": "Nieznany",
-    "register": "Zarejestruj"
+    "register": "Zarejestruj",
+    "placeholderTemplate": "Znajdź swoją domenę {tld}, np. mojamarka",
+    "bulkTemplate": "Domeny: {count} / {limit}",
+    "rateTemplate": "Zbyt wiele wyszukiwań. Spróbuj ponownie za {seconds} s."
   },
   "fa": {
     "bulkSearch": "جست‌وجوی گروهی",
@@ -681,7 +735,10 @@
     "available": "موجود",
     "taken": "ثبت‌شده",
     "unknown": "نامشخص",
-    "register": "ثبت"
+    "register": "ثبت",
+    "placeholderTemplate": "دامنهٔ {tld} خود را پیدا کنید، مثلاً mybrand",
+    "bulkTemplate": "{count} / {limit} دامنه",
+    "rateTemplate": "جست‌وجوهای بیش از حد. {seconds} ثانیهٔ دیگر دوباره تلاش کنید."
   },
   "ta": {
     "bulkSearch": "ஒரே நேரத்தில் பல தேடல்",
@@ -717,7 +774,10 @@
     "available": "கிடைக்கிறது",
     "taken": "ஏற்கனவே பதிவானது",
     "unknown": "தெரியவில்லை",
-    "register": "பதிவு செய்"
+    "register": "பதிவு செய்",
+    "placeholderTemplate": "உங்கள் {tld} டொமைனைத் தேடுங்கள், எ.கா. mybrand",
+    "bulkTemplate": "{count} / {limit} டொமைன்கள்",
+    "rateTemplate": "அதிகமான தேடல்கள். {seconds} வினாடிகளுக்குப் பிறகு மீண்டும் முயலவும்."
   },
   "te": {
     "bulkSearch": "ఒకేసారి అనేక శోధనలు",
@@ -753,7 +813,10 @@
     "available": "అందుబాటులో ఉంది",
     "taken": "ఇప్పటికే నమోదైంది",
     "unknown": "తెలియదు",
-    "register": "నమోదు చేయండి"
+    "register": "నమోదు చేయండి",
+    "placeholderTemplate": "మీ {tld} డొమైన్‌ను వెతకండి, ఉదా. mybrand",
+    "bulkTemplate": "{count} / {limit} డొమైన్‌లు",
+    "rateTemplate": "చాలా ఎక్కువ శోధనలు జరిగాయి. {seconds} సెకన్ల తర్వాత మళ్లీ ప్రయత్నించండి."
   },
   "mr": {
     "bulkSearch": "एकाच वेळी अनेक शोध",
@@ -789,7 +852,10 @@
     "available": "उपलब्ध",
     "taken": "आधीच नोंदणीकृत",
     "unknown": "अज्ञात",
-    "register": "नोंदणी करा"
+    "register": "नोंदणी करा",
+    "placeholderTemplate": "तुमचे {tld} डोमेन शोधा, उदा. mybrand",
+    "bulkTemplate": "{count} / {limit} डोमेन",
+    "rateTemplate": "खूप जास्त शोध झाले. {seconds} सेकंदांनी पुन्हा प्रयत्न करा."
   },
   "gu": {
     "bulkSearch": "એકસાથે ઘણી શોધ",
@@ -825,7 +891,10 @@
     "available": "ઉપલબ્ધ",
     "taken": "પહેલેથી નોંધાયેલ",
     "unknown": "અજ્ઞાત",
-    "register": "નોંધણી કરો"
+    "register": "નોંધણી કરો",
+    "placeholderTemplate": "તમારું {tld} ડોમેન શોધો, દા.ત. mybrand",
+    "bulkTemplate": "{count} / {limit} ડોમેન",
+    "rateTemplate": "ઘણી બધી શોધ થઈ. {seconds} સેકન્ડ પછી ફરી પ્રયાસ કરો."
   },
   "pa": {
     "bulkSearch": "ਇੱਕ ਵਾਰ ਵਿੱਚ ਕਈ ਖੋਜਾਂ",
@@ -861,6 +930,9 @@
     "available": "ਉਪਲਬਧ",
     "taken": "ਪਹਿਲਾਂ ਹੀ ਰਜਿਸਟਰਡ",
     "unknown": "ਅਣਜਾਣ",
-    "register": "ਰਜਿਸਟਰ ਕਰੋ"
+    "register": "ਰਜਿਸਟਰ ਕਰੋ",
+    "placeholderTemplate": "ਆਪਣਾ {tld} ਡੋਮੇਨ ਲੱਭੋ, ਜਿਵੇਂ mybrand",
+    "bulkTemplate": "{count} / {limit} ਡੋਮੇਨ",
+    "rateTemplate": "ਬਹੁਤ ਜ਼ਿਆਦਾ ਖੋਜਾਂ। {seconds} ਸਕਿੰਟ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
   }
 }

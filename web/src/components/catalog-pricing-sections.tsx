@@ -5,7 +5,7 @@ import { createStore } from 'solid-js/store'
 import { Button, Column, ContentSwitcher, Grid, Layer, Link, Tag } from '@/carbon'
 import { Checkmark, Launch } from '@/carbon/icons'
 import type { PricingGroup } from '@/lib/catalog'
-import { catalogStatusLabel, isCatalogUnavailable } from '@/lib/catalog'
+import { isCatalogUnavailable } from '@/lib/catalog'
 import { getVisiblePricingNote } from '@/lib/pricing'
 import { registrationLabel } from '@/lib/cadence'
 import type { OrderCopy } from '@/lib/order-i18n'
@@ -14,7 +14,7 @@ import { BrevoChatButton } from '@/components/brevo-chat'
 import { PricingCard } from '@/components/pricing-card'
 import { fetchLivePrices, priceChanges } from '@/lib/live-prices'
 
-export type CatalogPricingCopy = { openServicePortal: string; talkSupport: string; billedFor: string; save: string }
+export type CatalogPricingCopy = { openServicePortal: string; talkSupport: string; billedFor: string; save: string; outOfStock: string; comingSoon: string }
 
 export type CatalogPricingProps = {
   slug: string
@@ -51,7 +51,7 @@ function PricingGroupSection(props: { slug: string; group: PricingGroup; first: 
                 </Show>
               }
             >
-              <Tag class="kh-dot" type={group().status === 'out-of-stock' ? 'red' : 'blue'}>{catalogStatusLabel(group().status) ?? ''}</Tag>
+              <Tag class="kh-dot" type={group().status === 'out-of-stock' ? 'red' : 'blue'}>{group().status === 'out-of-stock' ? props.copy.outOfStock : props.copy.comingSoon}</Tag>
             </Show>
           </div>
           <Show when={note() || group().noteLink}>

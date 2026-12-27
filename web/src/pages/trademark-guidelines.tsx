@@ -1,5 +1,5 @@
 import type { Metadata } from '@/seo/metadata'
-import { LegalPolicyPage, type PolicySection } from '@/components/legal-policy-page'
+import { policySeo, LegalPolicyPage, type PolicySection } from '@/components/legal-policy-page'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
@@ -106,5 +106,5 @@ export default function TrademarkGuidelinesPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, policySeo('trademark'))
 }

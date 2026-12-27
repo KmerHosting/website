@@ -4,6 +4,7 @@ import { serviceLandingName } from '@/lib/service-landing-i18n'
 import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata } from '@/lib/seo-metadata'
 import { catalogItemStructuredData } from '@/lib/structured-data'
+import { fixedLabels } from '@/lib/fixed-labels'
 import { COMMON_MESSAGES, type KmerLocale } from '@/lib/locales'
 import { liveFrom, lowestPrice } from '@/lib/starting-price'
 import { compareCopy } from '@/lib/trust-pages-i18n'
@@ -110,7 +111,7 @@ export function ServiceLandingPage(props: { path: string }) {
       <section class="page-hero catalog-detail__hero" aria-labelledby="service-landing-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
-            <Breadcrumb noTrailingSlash class="catalog-detail__breadcrumb page-breadcrumb">
+            <Breadcrumb noTrailingSlash aria-label={fixedLabels(locale).breadcrumb} class="catalog-detail__breadcrumb page-breadcrumb">
               <BreadcrumbItem href={localizedPath('/', locale)}>{COMMON_MESSAGES[locale].home}</BreadcrumbItem>
               <BreadcrumbItem isCurrentPage>{name}</BreadcrumbItem>
             </Breadcrumb>

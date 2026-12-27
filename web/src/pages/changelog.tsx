@@ -6,7 +6,9 @@ import type { Metadata } from '@/seo/metadata'
 import { publicPagesCopy } from '@/lib/public-pages-i18n'
 import changelogSource from '../../../CHANGELOG.md?raw'
 import { Accordion, AccordionItem, Column, Grid } from '@/carbon'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
+import { fixedLabels } from '@/lib/fixed-labels'
+import { siteShellCopy } from '@/lib/site-i18n'
 import { InfoSection } from '@/components/info-section'
 import { PRODUCT_UPDATES } from '@/lib/trust-pages-i18n'
 
@@ -124,7 +126,7 @@ export default function ChangelogPage() {
                 >
                   <For each={release.sections}>{(entry) => (
                     <div>
-                      <h3>{entry.title}</h3>
+                      <h3>{entry.title === 'Features' ? fixedLabels(locale).features : entry.title === 'Bug Fixes' ? fixedLabels(locale).bugFixes : entry.title}</h3>
                       <ul>
                         <For each={entry.items}>{(item) => <li>{item}</li>}</For>
                       </ul>
@@ -141,5 +143,5 @@ export default function ChangelogPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = publicPagesCopy(locale); return pageSeo(locale, siteShellCopy(locale).changelog, copy.changelogIntro) })
 }

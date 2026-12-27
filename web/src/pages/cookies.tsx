@@ -1,5 +1,5 @@
 import type { Metadata } from '@/seo/metadata'
-import { LegalPolicyPage } from '@/components/legal-policy-page'
+import { policySeo, LegalPolicyPage } from '@/components/legal-policy-page'
 import { cookiesSections, legalEffectiveDate } from '@/lib/legal-policies'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
@@ -8,5 +8,5 @@ const baseMetadata: Metadata = { title: 'Cookie Policy', description: 'The essen
 export default function CookiesPage() { return <LegalPolicyPage policy="cookies" eyebrow="COOKIES" title="Cookie Policy" description="The essential cookies and browser storage used to operate KmerHosting websites and services." effectiveDate={legalEffectiveDate} sections={cookiesSections} /> }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, policySeo('cookies'))
 }

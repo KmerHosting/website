@@ -476,7 +476,15 @@
   "IP allowlist to choose who can connect": "Daftar IP yang diizinkan untuk menentukan siapa yang bisa terhubung",
   "7 daily backups kept, 3 manual backups and restore": "7 backup harian disimpan, 3 backup manual, dan pemulihan",
   "Start, stop, restart, password reset and plan upgrades from your dashboard": "Mulai, hentikan, restart, reset kata sandi, dan upgrade paket dari dasbor Anda",
-  "Paid from your KmerHosting account credit, in USD": "Dibayar dari kredit akun KmerHosting Anda, dalam USD"
+  "Paid from your KmerHosting account credit, in USD": "Dibayar dari kredit akun KmerHosting Anda, dalam USD",
+  "Open-source apps": "Aplikasi sumber terbuka",
+  "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "Aplikasi opsional yang dipasang saat deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur, dan lainnya",
+  "Publisher, estimated disk space and plan fit shown before you install": "Penerbit, perkiraan ruang disk, dan kecocokan paket ditampilkan sebelum pemasangan",
+  "Your own domains with HTTPS, for apps or any port": "Domain Anda sendiri dengan HTTPS, untuk aplikasi atau port apa pun",
+  "Install, open and uninstall apps from the dashboard": "Pasang, buka, dan copot aplikasi dari dasbor",
+  "One-click open-source apps, with HTTPS on your own domain": "Aplikasi sumber terbuka sekali klik, dengan HTTPS di domain Anda sendiri",
+  "Choose your server (host77 or host173) when you order": "Pilih server Anda (host77 atau host173) saat memesan",
+  "Shared IPv4 per server with reserved ports and shared IPv6": "IPv4 bersama per server dengan port khusus dan IPv6 bersama"
  },
  "patterns": {
   "^\\$([\\d.]+) renewal$": "Perpanjangan $ $1",

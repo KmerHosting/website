@@ -2,7 +2,7 @@ import { requestLocale } from '@/request'
 import type { Metadata } from '@/seo/metadata'
 import { IntegrationsClient } from '@/components/integrations-client'
 import { integrationsCopy } from '@/lib/integrations-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Developer integrations',
@@ -16,5 +16,5 @@ export default function IntegrationsPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = integrationsCopy(locale); return pageSeo(locale, copy.title, copy.intro) })
 }

@@ -61,6 +61,7 @@ export function FaqExplorer(props: { groups: FaqGroup[]; labels: FaqExplorerLabe
                 size="lg"
                 labelText={props.labels.searchLabel}
                 placeholder={props.labels.searchPlaceholder}
+                closeButtonLabelText={props.labels.clearSearch}
                 value={query()}
                 onInput={setQuery}
               />

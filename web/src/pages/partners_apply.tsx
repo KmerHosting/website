@@ -3,7 +3,7 @@ import type { Metadata } from '@/seo/metadata'
 import { Column, Grid } from '@/carbon'
 import { PartnerForm } from '@/components/sections/islands'
 import { partnersCopy } from '@/lib/partners-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Apply to the Partner Program',
@@ -35,5 +35,5 @@ export default function PartnerApplyPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = partnersCopy(locale as never); return pageSeo(locale, copy.applyTitle, copy.applyIntro) })
 }

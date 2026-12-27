@@ -4,7 +4,7 @@ import type { Metadata } from '@/seo/metadata'
 import { Accordion, AccordionItem, Button, Column, Grid, Tile } from '@/carbon'
 import { Checkmark } from '@/carbon/icons'
 import { affiliatesCopy } from '@/lib/affiliates-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 import { affiliatesCopy as seoCopy } from '@/lib/affiliates-i18n'
 
 const baseMetadata: Metadata = {
@@ -137,5 +137,5 @@ export default function AffiliatesPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata, (locale) => { const copy = seoCopy(locale as never); return { title: `${copy.title}` } })
+  return localizedMetadata(baseMetadata, (locale) => { const copy = seoCopy(locale as never); return pageSeo(locale, copy.title, copy.intro) })
 }

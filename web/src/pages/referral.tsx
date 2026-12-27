@@ -4,7 +4,8 @@ import type { Metadata } from '@/seo/metadata'
 import { Accordion, AccordionItem, Button, Column, Grid, Tile } from '@/carbon'
 import { Checkmark } from '@/carbon/icons'
 import { REFERRAL_DASH_URL, referralCopy } from '@/lib/referral-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { publicPagesCopy } from '@/lib/public-pages-i18n'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 import { referralCopy as seoCopy } from '@/lib/referral-i18n'
 
 const baseMetadata: Metadata = {
@@ -95,7 +96,7 @@ export default function ReferralPage() {
       <section class="section products-section" aria-labelledby="referral-faq-title">
         <Grid>
           <Column sm={4} md={8} lg={5}>
-            <h2 id="referral-faq-title" class="section__title">{copy.faqTitle}</h2>
+            <h2 id="referral-faq-title" class="section__title">{publicPagesCopy(locale).faqTitle}</h2>
           </Column>
           <Column sm={4} md={8} lg={{ span: 10, offset: 6 }}>
             <Accordion align="start">
@@ -123,5 +124,5 @@ export default function ReferralPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata, (locale) => { const copy = seoCopy(locale as never); return { title: `${copy.title}` } })
+  return localizedMetadata(baseMetadata, (locale) => { const copy = seoCopy(locale as never); return pageSeo(locale, copy.title, copy.intro) })
 }

@@ -20,6 +20,7 @@ import { CatalogPricing, DomainSearchBox, WaitlistForm } from '@/components/sect
 import { PanelDemoSection } from '@/components/panel-demo-section'
 import { PaymentMethodsStrip } from '@/components/payment-methods-strip'
 import { homeCopy } from '@/lib/home-i18n'
+import { fixedLabels } from '@/lib/fixed-labels'
 import { COMMON_MESSAGES, normalizeLocale, type KmerLocale } from '@/lib/locales'
 import { VpsPortsSection } from '@/components/vps-ports-section'
 import { commitmentsCopy } from '@/lib/commitments-i18n'
@@ -89,7 +90,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
 
   // The parts of the page header, laid out by one of the two tops below.
   const Trail = () => (
-    <Breadcrumb noTrailingSlash class="catalog-detail__breadcrumb page-breadcrumb">
+    <Breadcrumb noTrailingSlash aria-label={fixedLabels(stripLocale).breadcrumb} class="catalog-detail__breadcrumb page-breadcrumb">
       <BreadcrumbItem href={`${localePrefix}/`}>{COMMON_MESSAGES[stripLocale].home}</BreadcrumbItem>
       {underServices ? <BreadcrumbItem href={`${localePrefix}/services`}>{copy.services}</BreadcrumbItem> : null}
       <BreadcrumbItem isCurrentPage>{item.name}</BreadcrumbItem>
@@ -161,7 +162,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
             {newTop ? (
               <div class="service-why">
                 <WhyIntro />
-                <ServiceBenefits slug={props.item.slug} benefits={item.benefits} label={`${item.name} benefits`} />
+                <ServiceBenefits slug={props.item.slug} benefits={item.benefits} label={item.name} />
               </div>
             ) : (
               <>
@@ -174,7 +175,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
                     }}</For>
                   </ul>
                 ) : (
-                  <ul class="catalog-checklist catalog-checklist--benefits" aria-label={`${item.name} benefits`}>
+                  <ul class="catalog-checklist catalog-checklist--benefits" aria-label={item.name}>
                     <For each={item.benefits}>{(benefit) => (
                       <li class="catalog-checklist__item">
                         <Checkmark size={20} aria-hidden="true" class="catalog-checklist__icon" />
@@ -201,7 +202,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
                 <div class="catalog-features__group" classList={{ 'catalog-features__group--icon': Boolean(Icon) }}>
                   {Icon ? <Icon size={24} class="support-icon" /> : null}
                   <h3 class="catalog-features__group-title">{group.title}</h3>
-                  <ul class="catalog-checklist" aria-label={`${group.title} features`}>
+                  <ul class="catalog-checklist" aria-label={group.title}>
                     <For each={group.items}>{(feature) => (
                       <li class="catalog-checklist__item">
                         <Checkmark size={16} aria-hidden="true" class="catalog-checklist__icon" />

@@ -12,7 +12,7 @@ import { localizedHref, stripLocale } from '@/components/localized-href'
 import { SiteAccountState } from '@/components/site-account-state'
 import type { SiteShellCopy } from '@/lib/site-i18n'
 
-export type HeaderCopy = SiteShellCopy & Pick<CommonMessages, 'language' | 'createAccount'>
+export type HeaderCopy = SiteShellCopy & { skip: string } & Pick<CommonMessages, 'language' | 'createAccount'>
 
 // The same links, in the same order, on desktop and in the small screen menu.
 const navLinks = [
@@ -240,7 +240,7 @@ export function SiteHeader(props: { locale: KmerLocale; copy: HeaderCopy; pathna
 
   return (
     <header aria-label="KmerHosting" class={`cds--header site-header${fold() ? ' site-header--fold' : ''}`}>
-      <a class="cds--skip-to-content" href="#main-content" tabIndex={0}>Skip to main content</a>
+      <a class="cds--skip-to-content" href="#main-content" tabIndex={0}>{props.copy.skip}</a>
       <button
         aria-expanded={expanded() ? 'true' : 'false'}
         aria-label={expanded() ? props.copy.closeNavigation : props.copy.openNavigation}

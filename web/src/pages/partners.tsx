@@ -4,7 +4,7 @@ import type { Metadata } from '@/seo/metadata'
 import { Accordion, AccordionItem, Button, Column, Grid, Tile } from '@/carbon'
 import { ChevronRight, Checkmark, VirtualMachine, Store } from '@/carbon/icons'
 import { RESELLER_TIERS, RESELLER_VPS_PLANS, formatNumber, formatUsd, partnersCopy } from '@/lib/partners-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 import { ManualDownloadButton } from '@/components/sections/islands'
 import { partnersCopy as seoCopy } from '@/lib/partners-i18n'
 
@@ -186,5 +186,5 @@ export default function PartnersPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata, (locale) => { const copy = seoCopy(locale as never); return { title: `${copy.title}` } })
+  return localizedMetadata(baseMetadata, (locale) => { const copy = seoCopy(locale as never); return pageSeo(locale, copy.title, copy.intro) })
 }

@@ -476,7 +476,15 @@
   "IP allowlist to choose who can connect": "Kimin bağlanabileceğini seçmek için IP izin listesi",
   "7 daily backups kept, 3 manual backups and restore": "7 günlük yedek saklanır, 3 manuel yedek ve geri yükleme",
   "Start, stop, restart, password reset and plan upgrades from your dashboard": "Panelinizden başlatma, durdurma, yeniden başlatma, parola sıfırlama ve plan yükseltme",
-  "Paid from your KmerHosting account credit, in USD": "KmerHosting hesap kredinizden USD olarak ödenir"
+  "Paid from your KmerHosting account credit, in USD": "KmerHosting hesap kredinizden USD olarak ödenir",
+  "Open-source apps": "Açık kaynak uygulamalar",
+  "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "Dağıtım sırasında isteğe bağlı kurulan uygulama: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur ve daha fazlası",
+  "Publisher, estimated disk space and plan fit shown before you install": "Yayıncı, tahmini disk alanı ve pakete uygunluk kurulumdan önce gösterilir",
+  "Your own domains with HTTPS, for apps or any port": "Uygulamalar veya herhangi bir port için HTTPS’li kendi alan adlarınız",
+  "Install, open and uninstall apps from the dashboard": "Uygulamaları panelden kurun, açın ve kaldırın",
+  "One-click open-source apps, with HTTPS on your own domain": "Tek tıkla açık kaynak uygulamalar, kendi alan adınızda HTTPS ile",
+  "Choose your server (host77 or host173) when you order": "Sipariş verirken sunucunuzu (host77 veya host173) seçin",
+  "Shared IPv4 per server with reserved ports and shared IPv6": "Sunucu başına ayrılmış portlarla paylaşımlı IPv4 ve paylaşımlı IPv6"
  },
  "patterns": {
   "^\\$([\\d.]+) renewal$": "Yenileme $$1",
