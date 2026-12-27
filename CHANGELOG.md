@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.81.10](https://github.com/KmerHosting/website/compare/v1.81.9...v1.81.10) (2026-12-27)
+
+
+### Bug Fixes
+
+* correct a few product names and technical words ([#156](https://github.com/KmerHosting/website/issues/156)) ([9d8b3d7](https://github.com/KmerHosting/website/commit/9d8b3d7923bd2906bf96a082feb9bcb04ea31ab9))
+
 ## [1.81.9](https://github.com/KmerHosting/website/compare/v1.81.8...v1.81.9) (2026-12-27)
 
 
