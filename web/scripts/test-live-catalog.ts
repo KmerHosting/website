@@ -32,7 +32,7 @@ assert(get('email-hosting', 'Mail Plus').price === plan('email-hosting', 'Mail P
 assert(get('lxc-vps-hosting', 'Tiny 512').price === '$1.99', 'lxc price must override')
 assert(get('lxc-vps-hosting', 'Tiny 1G').price === plan('lxc-vps-hosting', 'Tiny 1G').price, 'negative must not override')
 assert(out.find((s) => s.slug === 'free-hosting')!.status === 'out-of-stock', 'closed free hosting must be out of stock')
-assert(out.find((s) => s.slug === 'free-vps')!.status === 'out-of-stock', 'closed free vps must be out of stock')
+assert(out.find((s) => s.slug === 'free-vps')!.status === undefined, 'a full free vps stays available on request')
 assert(get('free-vps', 'Free VPS').price === '$0.00', 'free vps price must stay')
 const openVps = applyLivePayload(services, { ...payload, lxc: [{ code: 'free', price: 0, open: true }] })
 assert(openVps.find((s) => s.slug === 'free-vps')!.status === undefined, 'open free vps must stay available')
@@ -87,7 +87,7 @@ assert(closed.find((s) => s.slug === 'free-hosting')!.status === 'out-of-stock',
 assert(closed.find((s) => s.slug === 'free-vps')!.status === undefined, 'forced open vps')
 assert(get('lxc-vps-hosting', 'Tiny 512').price === closed.find((s) => s.slug === 'lxc-vps-hosting')!.pricing![0].plans.find((p) => p.name === 'Tiny 512')!.price, 'withAvailability keeps prices')
 const onlyFlags = applyLivePayload(services, withAvailability(null, true, false))
-assert(onlyFlags.find((s) => s.slug === 'free-vps')!.status === 'out-of-stock', 'flags without a payload')
+assert(onlyFlags.find((s) => s.slug === 'free-vps')!.status === undefined, 'flags without a payload')
 assert(JSON.stringify(onlyFlags.find((s) => s.slug === 'lxc-vps-hosting')) === JSON.stringify(services.find((s) => s.slug === 'lxc-vps-hosting')), 'no payload keeps static prices')
 
 const prices = parseLivePrices({ prices: { 'lxc:t1g': 2.49, 'lxc:t512': 1, bad: -1, nan: 'x' } })!

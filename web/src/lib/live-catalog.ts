@@ -223,10 +223,7 @@ export function applyLivePayload(base: CatalogItem[], payload: unknown): Catalog
         const status: CatalogStatus | undefined = live.freeOpen ? undefined : 'out-of-stock'
         next = { ...next, status }
       }
-      if (item.slug === 'free-vps' && live.freeVpsOpen !== null) {
-        const status: CatalogStatus | undefined = live.freeVpsOpen ? undefined : 'out-of-stock'
-        next = { ...next, status }
-      }
+      // The Free VPS stays available on request when every place is taken: the portal offers a waitlist.
       return next
     })
   } catch {

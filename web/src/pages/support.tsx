@@ -5,6 +5,7 @@ import { isRtl } from '@/lib/locales'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { publicPagesCopy, supportRows } from '@/lib/public-pages-i18n'
 import { supportPageCopy } from '@/lib/support-page-i18n'
+import { supportHours } from '@/lib/support-hours'
 import { STATUS_PAGE_URL, STATUS_SUPPORT_EMAIL, STATUS_WHATSAPP_NUMBER, STATUS_WHATSAPP_URL } from '@/lib/status-support'
 import { ClickableTile, Column, CopyButton, Grid, Link, Tile } from '@/carbon'
 import { Chat, Checkmark, Email, Headset, Help, Launch, Migrate, MisuseOutline, Phone, Receipt, Security, ShoppingCatalog, WarningAlt } from '@/carbon/icons'
@@ -30,6 +31,7 @@ export default function SupportPage() {
   const shell = siteShellCopy(locale)
   const copy = publicPagesCopy(locale)
   const page = supportPageCopy(locale)
+  const hours = supportHours(locale)
   const { supportScope, requestChecklist } = supportRows(locale)
   const channels = [
     { title: copy.email, line: STATUS_SUPPORT_EMAIL, href: `mailto:${STATUS_SUPPORT_EMAIL}`, icon: Email, kind: 'email' },
@@ -49,7 +51,7 @@ export default function SupportPage() {
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h1 id="support-title" class="catalog-detail__title">{copy.supportTitle}</h1>
-            <p class="catalog-detail__subtitle">{page.lead}</p>
+            <p class="catalog-detail__subtitle">{hours.email} {hours.chat} {hours.sunday}</p>
             <p class="support-page__meta">
               <Link href={STATUS_PAGE_URL} target="_blank" renderIcon={Launch}>{shell.systemStatus}</Link>
             </p>

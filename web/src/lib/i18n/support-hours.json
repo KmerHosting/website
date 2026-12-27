@@ -1,0 +1,132 @@
+{
+  "en": {
+    "email": "Email support is available 24/7.",
+    "chat": "Live chat is available Monday to Saturday, 8 AM to 9 PM (UTC).",
+    "sunday": "On Sundays, live chat may be unavailable."
+  },
+  "fr": {
+    "email": "Le support par e-mail est disponible 24 h/24 et 7 j/7.",
+    "chat": "Le chat en direct est disponible du lundi au samedi, de 8 AM à 9 PM (UTC).",
+    "sunday": "Le dimanche, le chat en direct peut être indisponible."
+  },
+  "es": {
+    "email": "El soporte por correo está disponible las 24 horas, los 7 días de la semana.",
+    "chat": "El chat en vivo está disponible de lunes a sábado, de 8 AM a 9 PM (UTC).",
+    "sunday": "Los domingos, el chat en vivo puede no estar disponible."
+  },
+  "pt": {
+    "email": "O suporte por e-mail está disponível 24 horas por dia, 7 dias por semana.",
+    "chat": "O chat ao vivo está disponível de segunda a sábado, das 8 AM às 9 PM (UTC).",
+    "sunday": "Aos domingos, o chat ao vivo pode não estar disponível."
+  },
+  "de": {
+    "email": "Der E-Mail-Support ist rund um die Uhr an 7 Tagen pro Woche verfügbar.",
+    "chat": "Der Live-Chat ist von Montag bis Samstag, 8 AM bis 9 PM (UTC), verfügbar.",
+    "sunday": "Sonntags ist der Live-Chat möglicherweise nicht verfügbar."
+  },
+  "zh-Hans": {
+    "email": "电子邮件支持 24/7 全天候提供。",
+    "chat": "在线聊天服务时间为周一至周六 8 AM 至 9 PM（UTC）。",
+    "sunday": "周日在线聊天可能无法使用。"
+  },
+  "zh-Hant": {
+    "email": "電子郵件支援 24/7 全天候提供。",
+    "chat": "線上聊天服務時間為週一至週六 8 AM 至 9 PM（UTC）。",
+    "sunday": "週日線上聊天可能無法使用。"
+  },
+  "ar": {
+    "email": "الدعم عبر البريد الإلكتروني متاح على مدار الساعة طوال أيام الأسبوع.",
+    "chat": "الدردشة المباشرة متاحة من الاثنين إلى السبت، من 8 AM إلى 9 PM (UTC).",
+    "sunday": "في أيام الأحد، قد لا تكون الدردشة المباشرة متاحة."
+  },
+  "hi": {
+    "email": "ईमेल सहायता 24/7 उपलब्ध है।",
+    "chat": "लाइव चैट सोमवार से शनिवार, 8 AM से 9 PM (UTC) तक उपलब्ध है।",
+    "sunday": "रविवार को लाइव चैट उपलब्ध नहीं हो सकती है।"
+  },
+  "bn": {
+    "email": "ইমেইল সাপোর্ট 24/7 পাওয়া যায়।",
+    "chat": "লাইভ চ্যাট সোমবার থেকে শনিবার, 8 AM থেকে 9 PM (UTC) পর্যন্ত পাওয়া যায়।",
+    "sunday": "রবিবার লাইভ চ্যাট নাও পাওয়া যেতে পারে।"
+  },
+  "id": {
+    "email": "Dukungan email tersedia 24/7.",
+    "chat": "Live chat tersedia Senin sampai Sabtu, 8 AM hingga 9 PM (UTC).",
+    "sunday": "Pada hari Minggu, live chat mungkin tidak tersedia."
+  },
+  "ja": {
+    "email": "メールサポートは 24 時間年中無休でご利用いただけます。",
+    "chat": "ライブチャットは月曜から土曜の 8 AM～9 PM（UTC）にご利用いただけます。",
+    "sunday": "日曜はライブチャットをご利用いただけない場合があります。"
+  },
+  "ru": {
+    "email": "Поддержка по электронной почте доступна 24/7.",
+    "chat": "Онлайн-чат доступен с понедельника по субботу, с 8 AM до 9 PM (UTC).",
+    "sunday": "По воскресеньям онлайн-чат может быть недоступен."
+  },
+  "it": {
+    "email": "Il supporto via e-mail è disponibile 24 ore su 24, 7 giorni su 7.",
+    "chat": "La chat dal vivo è disponibile dal lunedì al sabato, dalle 8 AM alle 9 PM (UTC).",
+    "sunday": "La domenica la chat dal vivo potrebbe non essere disponibile."
+  },
+  "ko": {
+    "email": "이메일 지원은 연중무휴 24시간 이용할 수 있습니다.",
+    "chat": "실시간 채팅은 월요일부터 토요일까지 8 AM~9 PM(UTC)에 이용할 수 있습니다.",
+    "sunday": "일요일에는 실시간 채팅을 이용하지 못할 수 있습니다."
+  },
+  "tr": {
+    "email": "E-posta desteği 7/24 kullanılabilir.",
+    "chat": "Canlı sohbet pazartesiden cumartesiye 8 AM ile 9 PM (UTC) arasında kullanılabilir.",
+    "sunday": "Pazar günleri canlı sohbet kullanılamayabilir."
+  },
+  "vi": {
+    "email": "Hỗ trợ qua email hoạt động 24/7.",
+    "chat": "Chat trực tiếp hoạt động từ thứ Hai đến thứ Bảy, 8 AM đến 9 PM (UTC).",
+    "sunday": "Vào Chủ nhật, chat trực tiếp có thể không hoạt động."
+  },
+  "ur": {
+    "email": "ای میل سپورٹ 24/7 دستیاب ہے۔",
+    "chat": "لائیو چیٹ پیر سے ہفتہ، 8 AM سے 9 PM (UTC) تک دستیاب ہے۔",
+    "sunday": "اتوار کو لائیو چیٹ دستیاب نہ ہونے کا امکان ہے۔"
+  },
+  "nl": {
+    "email": "E-mailondersteuning is 24/7 beschikbaar.",
+    "chat": "Livechat is beschikbaar van maandag tot en met zaterdag, 8 AM tot 9 PM (UTC).",
+    "sunday": "Op zondag is livechat mogelijk niet beschikbaar."
+  },
+  "pl": {
+    "email": "Wsparcie e-mailowe jest dostępne 24/7.",
+    "chat": "Czat na żywo jest dostępny od poniedziałku do soboty, od 8 AM do 9 PM (UTC).",
+    "sunday": "W niedziele czat na żywo może być niedostępny."
+  },
+  "fa": {
+    "email": "پشتیبانی ایمیلی به‌صورت 24/7 در دسترس است.",
+    "chat": "گفت‌وگوی زنده از دوشنبه تا شنبه، از 8 AM تا 9 PM (UTC) در دسترس است.",
+    "sunday": "یکشنبه‌ها ممکن است گفت‌وگوی زنده در دسترس نباشد."
+  },
+  "ta": {
+    "email": "மின்னஞ்சல் ஆதரவு 24/7 கிடைக்கும்.",
+    "chat": "நேரலை அரட்டை திங்கள் முதல் சனி வரை, 8 AM முதல் 9 PM (UTC) வரை கிடைக்கும்.",
+    "sunday": "ஞாயிற்றுக்கிழமைகளில் நேரலை அரட்டை கிடைக்காமல் போகலாம்."
+  },
+  "te": {
+    "email": "ఈమెయిల్ సపోర్ట్ 24/7 అందుబాటులో ఉంటుంది.",
+    "chat": "లైవ్ చాట్ సోమవారం నుంచి శనివారం వరకు, 8 AM నుంచి 9 PM (UTC) వరకు అందుబాటులో ఉంటుంది.",
+    "sunday": "ఆదివారాల్లో లైవ్ చాట్ అందుబాటులో ఉండకపోవచ్చు."
+  },
+  "mr": {
+    "email": "ईमेल सपोर्ट 24/7 उपलब्ध आहे.",
+    "chat": "लाइव्ह चॅट सोमवार ते शनिवार, 8 AM ते 9 PM (UTC) उपलब्ध आहे.",
+    "sunday": "रविवारी लाइव्ह चॅट उपलब्ध नसू शकते."
+  },
+  "gu": {
+    "email": "ઇમેઇલ સપોર્ટ 24/7 ઉપલબ્ધ છે.",
+    "chat": "લાઇવ ચેટ સોમવારથી શનિવાર, 8 AM થી 9 PM (UTC) સુધી ઉપલબ્ધ છે.",
+    "sunday": "રવિવારે લાઇવ ચેટ ઉપલબ્ધ ન પણ હોય."
+  },
+  "pa": {
+    "email": "ਈਮੇਲ ਸਹਾਇਤਾ 24/7 ਉਪਲਬਧ ਹੈ।",
+    "chat": "ਲਾਈਵ ਚੈਟ ਸੋਮਵਾਰ ਤੋਂ ਸ਼ਨੀਵਾਰ, 8 AM ਤੋਂ 9 PM (UTC) ਤੱਕ ਉਪਲਬਧ ਹੈ।",
+    "sunday": "ਐਤਵਾਰ ਨੂੰ ਲਾਈਵ ਚੈਟ ਸ਼ਾਇਦ ਉਪਲਬਧ ਨਾ ਹੋਵੇ।"
+  }
+}

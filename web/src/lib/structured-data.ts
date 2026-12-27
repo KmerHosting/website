@@ -46,6 +46,8 @@ export function catalogItemStructuredData(item: CatalogItem, url: string, name =
     }
   }
   const prices = plans.map(({ plan }) => Number(plan.priceValue))
+  // Free VPS places are limited and given on request.
+  const availability = `https://schema.org/${item.slug === 'free-vps' ? 'LimitedAvailability' : 'InStock'}`
   return {
     '@type': 'Product',
     '@id': `${url}#product`,
@@ -60,7 +62,7 @@ export function catalogItemStructuredData(item: CatalogItem, url: string, name =
       lowPrice: money(Math.min(...prices)),
       highPrice: money(Math.max(...prices)),
       offerCount: plans.length,
-      availability: 'https://schema.org/InStock',
+      availability,
       seller: { '@id': organizationId },
       offers: plans.map(({ group, plan, orderUrl }) => ({
         '@type': 'Offer',
@@ -70,7 +72,7 @@ export function catalogItemStructuredData(item: CatalogItem, url: string, name =
         ...(plan.cadence === '/month'
           ? { priceSpecification: { '@type': 'UnitPriceSpecification', price: money(Number(plan.priceValue)), priceCurrency: 'USD', unitCode: 'MON', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' } } }
           : {}),
-        availability: 'https://schema.org/InStock',
+        availability,
         url: orderUrl,
       })),
     },
