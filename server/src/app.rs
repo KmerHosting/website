@@ -263,8 +263,13 @@ async fn clicks(state: &AppState, visit: &Visit<'_>, request: Request) -> Respon
         return response;
     }
     let done = StatusCode::NO_CONTENT.into_response();
-    // Browsers say when another site sends the request.
-    if header(visit.headers, "sec-fetch-site").is_some_and(|site| site != "same-origin") {
+    // Browsers say when another site sends the request: only the dashboard and the portal may.
+    let origin = header(visit.headers, "origin").unwrap_or_default();
+    if header(visit.headers, "sec-fetch-site").is_some_and(|site| site != "same-origin")
+        && !clicks::OTHER_SITES
+            .iter()
+            .any(|(address, _)| *address == origin)
+    {
         return done;
     }
     let Ok(body) = axum::body::to_bytes(request.into_body(), clicks::MAX_BODY).await else {
@@ -274,6 +279,7 @@ async fn clicks(state: &AppState, visit: &Visit<'_>, request: Request) -> Respon
         let forwarded = header(visit.headers, "x-forwarded-for").and_then(|v| v.split(',').next());
         state.clicks.record(
             sent,
+            origin,
             header(visit.headers, "cf-connecting-ip")
                 .or(forwarded)
                 .unwrap_or_default(),

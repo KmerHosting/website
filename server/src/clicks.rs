@@ -39,8 +39,12 @@ pub struct Sent {
     pub label: String,
     /// address the visitor came from (document.referrer), kept for the whole visit
     pub referrer: String,
-    /// utm_source of the first page
+    /// utm_source of the first page, then the four other UTM parameters
     pub utm: String,
+    pub medium: String,
+    pub campaign: String,
+    pub term: String,
+    pub content: String,
     /// random number of the visit, forgotten when the tab is closed
     pub visit: String,
 }
@@ -53,6 +57,11 @@ pub struct Click {
     pub target: String,
     pub label: String,
     pub source: String,
+    pub site: &'static str,
+    pub medium: String,
+    pub campaign: String,
+    pub term: String,
+    pub content: String,
     pub visit: String,
     pub ip: String,
     pub country: String,
@@ -88,11 +97,18 @@ impl Clicks {
     }
 
     /// Keeps one click until the next batch. Robots, unusable data and floods are ignored.
-    pub fn record(&self, sent: Sent, ip: &str, country: &str, user_agent: &str) {
+    pub fn record(&self, sent: Sent, origin: &str, ip: &str, country: &str, user_agent: &str) {
         if self.target.is_none() || is_robot(user_agent) {
             return;
         }
-        let Some(click) = click(sent, ip, country, user_agent, OffsetDateTime::now_utc()) else {
+        let Some(click) = click(
+            sent,
+            origin,
+            ip,
+            country,
+            user_agent,
+            OffsetDateTime::now_utc(),
+        ) else {
             return;
         };
         let mut waiting = self.lock();
@@ -166,6 +182,7 @@ impl Clicks {
 
 fn click(
     sent: Sent,
+    origin: &str,
     ip: &str,
     country: &str,
     user_agent: &str,
@@ -175,6 +192,16 @@ fn click(
         return None;
     }
     let page = own_path(&sent.page)?;
+    let site = site(origin, &page);
+    let page = if matches!(site, "dashboard" | "portal") {
+        // Their pages belong to one customer: only how they were reached is kept.
+        if sent.kind != "visit" {
+            return None;
+        }
+        without_ids(&page)
+    } else {
+        page
+    };
     let target = if sent.kind == "visit" {
         String::new()
     } else {
@@ -188,6 +215,11 @@ fn click(
     Some(Click {
         at: now.format(&Rfc3339).ok()?,
         source: source(&sent.referrer, &sent.utm),
+        site,
+        medium: short(&sent.medium, 60).to_lowercase(),
+        campaign: short(&sent.campaign, 100),
+        term: short(&sent.term, 100),
+        content: short(&sent.content, 100),
         kind: sent.kind,
         page,
         target,
@@ -201,6 +233,40 @@ fn click(
         },
         device: device(user_agent),
     })
+}
+
+/// The two other addresses that send their visits here (web/src/lib/visits.ts of dash and lxc-hosting).
+pub const OTHER_SITES: [(&str, &str); 2] = [
+    ("https://dash.kmerhosting.com", "dashboard"),
+    ("https://lxc.kmerhosting.com", "portal"),
+];
+
+/// The part of KmerHosting a page belongs to.
+fn site(origin: &str, page: &str) -> &'static str {
+    let under = |root: &str| page == root || page.starts_with(&format!("{root}/"));
+    if let Some((_, name)) = OTHER_SITES.iter().find(|(address, _)| *address == origin) {
+        name
+    } else if under("/blog") {
+        "blog"
+    } else if under("/docs") {
+        "docs"
+    } else {
+        "website"
+    }
+}
+
+/// `/services/8f1c…/dns` becomes `/services/:id/dns`.
+fn without_ids(path: &str) -> String {
+    path.split('/')
+        .map(|part| {
+            if part.len() >= 6 && part.bytes().any(|b| b.is_ascii_digit()) || part.len() > 40 {
+                ":id"
+            } else {
+                part
+            }
+        })
+        .collect::<Vec<_>>()
+        .join("/")
 }
 
 /// A path of this site without its language, so that `/fr/pricing` and `/pricing` count together.
@@ -229,40 +295,96 @@ fn short(value: &str, max: usize) -> String {
 
 /// Names of the places visitors come from. A name ending with a dot matches every country domain
 /// (`google.` for google.cm, google.com).
-const SOURCES: [(&str, &str); 34] = [
+const SOURCES: [(&str, &str); 90] = [
     ("gemini.google.com", "Gemini"),
+    ("notebooklm.google.com", "NotebookLM"),
+    ("aistudio.google.com", "Google AI Studio"),
     ("mail.google.com", "Gmail"),
     ("com.google.android.gm", "Gmail"),
     ("google.", "Google"),
     ("com.google.android.googlequicksearchbox", "Google"),
     ("copilot.microsoft.com", "Copilot"),
+    ("copilot.com", "Copilot"),
     ("bing.com", "Bing"),
     ("duckduckgo.com", "DuckDuckGo"),
+    ("mail.yahoo.", "Yahoo Mail"),
     ("yahoo.", "Yahoo"),
+    ("mail.yandex.", "Yandex Mail"),
     ("yandex.", "Yandex"),
     ("ya.ru", "Yandex"),
     ("baidu.com", "Baidu"),
     ("ecosia.org", "Ecosia"),
     ("search.brave.com", "Brave Search"),
     ("qwant.com", "Qwant"),
+    ("startpage.com", "Startpage"),
+    ("naver.com", "Naver"),
+    ("seznam.cz", "Seznam"),
+    ("sogou.com", "Sogou"),
+    ("so.com", "360 Search"),
+    ("kagi.com", "Kagi"),
+    ("petalsearch.com", "Petal Search"),
+    ("swisscows.com", "Swisscows"),
+    ("mojeek.com", "Mojeek"),
+    ("search.aol.com", "AOL"),
     ("chatgpt.com", "ChatGPT"),
-    ("chat.openai.com", "ChatGPT"),
+    ("openai.com", "ChatGPT"),
+    ("openai", "ChatGPT"),
     ("claude.ai", "Claude"),
     ("perplexity.ai", "Perplexity"),
     ("deepseek.com", "DeepSeek"),
+    ("meta.ai", "Meta AI"),
+    ("grok.com", "Grok"),
+    ("x.ai", "Grok"),
+    ("mistral.ai", "Mistral"),
+    ("poe.com", "Poe"),
+    ("you.com", "You.com"),
+    ("kimi.com", "Kimi"),
+    ("moonshot.cn", "Kimi"),
+    ("qwen.ai", "Qwen"),
+    ("doubao.com", "Doubao"),
+    ("phind.com", "Phind"),
+    ("genspark.ai", "Genspark"),
+    ("manus.im", "Manus"),
+    ("z.ai", "Z.ai"),
+    ("huggingface.co", "Hugging Face"),
     ("facebook.com", "Facebook"),
+    ("com.facebook.katana", "Facebook"),
     ("fb.com", "Facebook"),
+    ("fb", "Facebook"),
+    ("messenger.com", "Messenger"),
     ("instagram.com", "Instagram"),
+    ("ig", "Instagram"),
+    ("threads.net", "Threads"),
+    ("threads.com", "Threads"),
     ("whatsapp.com", "WhatsApp"),
+    ("wa.me", "WhatsApp"),
+    ("com.whatsapp", "WhatsApp"),
     ("linkedin.com", "LinkedIn"),
     ("lnkd.in", "LinkedIn"),
     ("twitter.com", "X"),
+    ("twitter", "X"),
     ("x.com", "X"),
     ("t.co", "X"),
     ("youtube.com", "YouTube"),
+    ("youtu.be", "YouTube"),
     ("reddit.com", "Reddit"),
     ("tiktok.com", "TikTok"),
+    ("telegram.org", "Telegram"),
     ("t.me", "Telegram"),
+    ("org.telegram.messenger", "Telegram"),
+    ("org.telegram.plus", "Telegram"),
+    ("discord.com", "Discord"),
+    ("pinterest.", "Pinterest"),
+    ("snapchat.com", "Snapchat"),
+    ("quora.com", "Quora"),
+    ("vk.com", "VK"),
+    ("bsky.app", "Bluesky"),
+    ("news.ycombinator.com", "Hacker News"),
+    ("outlook.live.com", "Outlook"),
+    ("outlook.office.com", "Outlook"),
+    ("mail.proton.me", "Proton Mail"),
+    ("serlist.com", "Serlist"),
+    ("serlist.tech", "Serlist"),
     ("github.com", "GitHub"),
 ];
 
@@ -398,6 +520,12 @@ mod tests {
             ("https://dash.kmerhosting.com/login", "", "KmerHosting"),
             ("https://ai.jishu5.com/p/9688", "", "ai.jishu5.com"),
             ("", "Newsletter May", "Newsletter May"),
+            ("https://l.meta.ai/?u=x", "", "Meta AI"),
+            ("https://web.telegram.org/", "", "Telegram"),
+            ("android-app://org.telegram.plus/", "", "Telegram"),
+            ("", "fb", "Facebook"),
+            ("", "openai", "ChatGPT"),
+            ("https://netflix.com/", "serlist", "Serlist"),
         ] {
             assert_eq!(source(referrer, utm), name, "{referrer} {utm}");
         }
@@ -416,6 +544,7 @@ mod tests {
                 visit: "v1".into(),
                 ..Sent::default()
             },
+            "",
             "192.0.2.1",
             "cm",
             PHONE,
@@ -427,6 +556,7 @@ mod tests {
                 target: "https://dash.kmerhosting.com/login".into(),
                 ..Sent::default()
             },
+            "",
             "192.0.2.1",
             "",
             LAPTOP,
@@ -442,35 +572,81 @@ mod tests {
     }
 
     #[test]
+    fn keeps_the_utm_parameters_and_the_site() {
+        let clicks = on();
+        let sent = |kind: &str, page: &str| Sent {
+            kind: kind.into(),
+            page: page.into(),
+            target: "/x".into(),
+            utm: "chatgpt.com".into(),
+            medium: " Email ".into(),
+            campaign: "holiday50".into(),
+            term: "free vps".into(),
+            content: "button".into(),
+            ..Sent::default()
+        };
+        let dash = "https://dash.kmerhosting.com";
+        for (kind, origin, page) in [
+            ("visit", "", "/pricing"),
+            ("click", "https://kmerhosting.com", "/blog/a-story"),
+            ("visit", "", "/docs"),
+            ("visit", dash, "/fr/services/8f1c2d3e/dns"),
+            ("click", dash, "/services"),
+            ("visit", "https://lxc.kmerhosting.com", "/deploy"),
+        ] {
+            clicks.record(sent(kind, page), origin, "192.0.2.1", "", LAPTOP);
+        }
+        let rows = clicks.waiting();
+        let places: Vec<_> = rows.iter().map(|c| (c.site, c.page.as_str())).collect();
+        assert_eq!(
+            places,
+            [
+                ("website", "/pricing"),
+                ("blog", "/blog/a-story"),
+                ("docs", "/docs"),
+                ("dashboard", "/services/:id/dns"),
+                ("portal", "/deploy"),
+            ]
+        );
+        let first = &rows[0];
+        assert_eq!(first.source, "ChatGPT");
+        assert_eq!(
+            [&first.medium, &first.campaign, &first.term, &first.content],
+            ["email", "holiday50", "free vps", "button"]
+        );
+    }
+
+    #[test]
     fn ignores_robots_bad_data_and_floods() {
         let clicks = on();
         clicks.record(
             visit("/"),
+            "",
             "192.0.2.1",
             "",
             "Mozilla/5.0 (compatible; Googlebot/2.1)",
         );
-        clicks.record(visit("/"), "192.0.2.1", "", "");
-        clicks.record(visit("https://evil.example/"), "192.0.2.1", "", LAPTOP);
-        clicks.record(visit("//evil.example/"), "192.0.2.1", "", LAPTOP);
-        clicks.record(Sent::default(), "192.0.2.1", "", LAPTOP);
+        clicks.record(visit("/"), "", "192.0.2.1", "", "");
+        clicks.record(visit("https://evil.example/"), "", "192.0.2.1", "", LAPTOP);
+        clicks.record(visit("//evil.example/"), "", "192.0.2.1", "", LAPTOP);
+        clicks.record(Sent::default(), "", "192.0.2.1", "", LAPTOP);
         assert!(clicks.waiting().is_empty());
         for _ in 0..100 {
-            clicks.record(visit("/"), "192.0.2.1", "", LAPTOP);
+            clicks.record(visit("/"), "", "192.0.2.1", "", LAPTOP);
         }
-        clicks.record(visit("/"), "192.0.2.2", "", LAPTOP);
+        clicks.record(visit("/"), "", "192.0.2.2", "", LAPTOP);
         assert_eq!(clicks.waiting().len(), 61);
         let off = Clicks::off();
-        off.record(visit("/"), "192.0.2.1", "", LAPTOP);
+        off.record(visit("/"), "", "192.0.2.1", "", LAPTOP);
         assert!(off.waiting().is_empty());
     }
 
     #[tokio::test]
     async fn keeps_the_clicks_when_they_cannot_be_sent() {
         let clicks = on();
-        clicks.record(visit("/"), "192.0.2.1", "", LAPTOP);
+        clicks.record(visit("/"), "", "192.0.2.1", "", LAPTOP);
         clicks.flush().await;
-        clicks.record(visit("/about"), "192.0.2.1", "", LAPTOP);
+        clicks.record(visit("/about"), "", "192.0.2.1", "", LAPTOP);
         let pages: Vec<_> = clicks.waiting().into_iter().map(|c| c.page).collect();
         assert_eq!(pages, ["/", "/about"]);
     }
