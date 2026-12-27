@@ -42,7 +42,7 @@ export function PanelDemoSection(props: { item: CatalogItem; locale?: string }) 
             <>
               <dl class="panel-try__logins" aria-label={copy.demoCredentials}>
                 <For each={demo.credentials}>{({ label, value }, index) => {
-                  const name = demo.key === 'directadmin' ? panelDemoText(locale, (index() + 2) as 2 | 3 | 4, label) : label
+                  const name = demo.key === 'directadmin' ? panelDemoText(locale, (index() + 2) as 2 | 3 | 4, label) : label === 'Password' ? orderCopy(locale).password : label
                   return (
                     <div>
                       <dt>{name}</dt>

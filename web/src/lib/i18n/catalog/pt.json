@@ -476,7 +476,15 @@
   "IP allowlist to choose who can connect": "Lista de IPs permitidos para escolher quem se pode ligar",
   "7 daily backups kept, 3 manual backups and restore": "São guardados 7 backups diários, 3 backups manuais e restauro",
   "Start, stop, restart, password reset and plan upgrades from your dashboard": "Iniciar, parar, reiniciar, repor a palavra-passe e mudar para um plano superior no seu painel",
-  "Paid from your KmerHosting account credit, in USD": "Pago com o crédito da sua conta KmerHosting, em USD"
+  "Paid from your KmerHosting account credit, in USD": "Pago com o crédito da sua conta KmerHosting, em USD",
+  "Open-source apps": "Aplicações de código aberto",
+  "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "Aplicação opcional instalada na implementação: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur e mais",
+  "Publisher, estimated disk space and plan fit shown before you install": "Editor, espaço em disco estimado e compatibilidade com o plano visíveis antes de instalar",
+  "Your own domains with HTTPS, for apps or any port": "Os seus próprios domínios com HTTPS, para aplicações ou qualquer porta",
+  "Install, open and uninstall apps from the dashboard": "Instale, abra e desinstale aplicações a partir do painel",
+  "One-click open-source apps, with HTTPS on your own domain": "Aplicações de código aberto num clique, com HTTPS no seu próprio domínio",
+  "Choose your server (host77 or host173) when you order": "Escolha o seu servidor (host77 ou host173) ao encomendar",
+  "Shared IPv4 per server with reserved ports and shared IPv6": "IPv4 partilhado por servidor com portas reservadas e IPv6 partilhado"
  },
  "patterns": {
   "^\\$([\\d.]+) renewal$": "Renovação US$ $1",

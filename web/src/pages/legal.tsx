@@ -6,7 +6,7 @@ import { publicPagesCopy } from '@/lib/public-pages-i18n'
 import { Document } from '@/carbon/icons'
 import { ClickableTile, Column, Grid, Layer } from '@/carbon'
 import { legalEffectiveDate } from '@/lib/legal-policies'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Legal policies',
@@ -65,5 +65,5 @@ export default function LegalIndexPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = publicPagesCopy(locale); return pageSeo(locale, copy.legalTitle, copy.legalIntro) })
 }

@@ -98,7 +98,7 @@ const en: AffiliatesCopy = {
     { name: 'Affiliate program', who: 'Bloggers, creators, communities and comparison sites with an audience.', reward: '20% of every purchase and renewal paid in the 12 months after the customer signs up.', how: 'Application reviewed by our team, then a tracking link and code.', cta: 'Apply as an affiliate', href: '/affiliates/apply' },
     { name: 'Partner Program', who: 'Agencies, resellers and IT companies that resell or manage hosting for clients.', reward: '15% to 30% discount on Reseller DirectAdmin and Reseller VPS.', how: 'Signed agreement, $50 available balance and activation in your Dashboard.', cta: 'Discover the Partner Program', href: '/partners' },
   ],
-  faqTitle: 'Questions',
+  faqTitle: 'Frequently asked questions',
   faq: [
     { question: 'Who can become an affiliate?', answer: 'Anyone with a public audience: a blog, a YouTube or social channel, a newsletter, a community or a comparison site. You need a KmerHosting account to see your stats; you can create it after you are approved.' },
     { question: 'How long does a customer count for me?', answer: 'For 12 months from the day they sign up with your link. Every purchase and renewal they pay during that time earns you 20%, whatever the plan length: a 1-month plan renewed every month counts each month, a 1-year plan bought in month 3 counts in full. Payments after the 12 months do not earn commission.' },
@@ -188,7 +188,7 @@ const fr: AffiliatesCopy = {
     { name: 'Programme d’affiliation', who: 'Blogueurs, créateurs, communautés et comparateurs qui ont une audience.', reward: '20 % de chaque achat et renouvellement payé dans les 12 mois qui suivent l’inscription du client.', how: 'Candidature étudiée par notre équipe, puis lien de suivi et code.', cta: 'Candidater comme affilié', href: '/affiliates/apply' },
     { name: 'Programme partenaires', who: 'Agences, revendeurs et entreprises IT qui revendent ou gèrent de l’hébergement pour leurs clients.', reward: '15 % à 30 % de remise sur Reseller DirectAdmin et Reseller VPS.', how: 'Contrat signé, 50 $ de solde disponible et activation dans votre tableau de bord.', cta: 'Découvrir le programme partenaires', href: '/partners' },
   ],
-  faqTitle: 'Questions',
+  faqTitle: 'Questions fréquentes',
   faq: [
     { question: 'Qui peut devenir affilié ?', answer: 'Toute personne qui a une audience publique : un blog, une chaîne YouTube ou de réseaux sociaux, une newsletter, une communauté ou un comparateur. Il faut un compte KmerHosting pour voir vos statistiques ; vous pouvez le créer après votre approbation.' },
     { question: 'Combien de temps un client compte-t-il pour moi ?', answer: 'Pendant 12 mois à partir du jour où il s’inscrit avec votre lien. Chaque achat et renouvellement qu’il paie pendant cette période vous rapporte 20 %, quelle que soit la durée de l’offre : une offre mensuelle renouvelée chaque mois compte chaque mois, une offre d’un an achetée au 3e mois compte en entier. Les paiements après ces 12 mois ne donnent pas de commission.' },

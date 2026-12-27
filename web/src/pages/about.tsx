@@ -176,6 +176,6 @@ export function meta(): Metadata {
   return localizedMetadata(baseMetadata, (locale) => {
     if (locale === 'en') return undefined
     const copy = aboutCopy(locale)
-    return { description: `${copy.intro} ${copy.scope}` }
+    return { title: copy.title, description: `${copy.intro} ${copy.scope}` }
   })
 }

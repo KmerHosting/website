@@ -9,7 +9,7 @@ import { supportHours } from '@/lib/support-hours'
 import { STATUS_PAGE_URL, STATUS_SUPPORT_EMAIL, STATUS_WHATSAPP_NUMBER, STATUS_WHATSAPP_URL } from '@/lib/status-support'
 import { ClickableTile, Column, CopyButton, Grid, Link, Tile } from '@/carbon'
 import { Chat, Checkmark, Email, Headset, Help, Launch, Migrate, MisuseOutline, Phone, Receipt, Security, ShoppingCatalog, WarningAlt } from '@/carbon/icons'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Support',
@@ -161,5 +161,5 @@ export default function SupportPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = publicPagesCopy(locale); return pageSeo(locale, siteShellCopy(locale).support, copy.supportIntro) })
 }

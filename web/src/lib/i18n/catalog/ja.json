@@ -476,7 +476,15 @@
   "IP allowlist to choose who can connect": "接続元を指定できる IP 許可リスト",
   "7 daily backups kept, 3 manual backups and restore": "毎日のバックアップを 7 件保持、手動バックアップ 3 件と復元",
   "Start, stop, restart, password reset and plan upgrades from your dashboard": "ダッシュボードから起動、停止、再起動、パスワードのリセット、プランのアップグレード",
-  "Paid from your KmerHosting account credit, in USD": "お支払いは KmerHosting のアカウントクレジットから、USD 建て"
+  "Paid from your KmerHosting account credit, in USD": "お支払いは KmerHosting のアカウントクレジットから、USD 建て",
+  "Open-source apps": "オープンソースアプリ",
+  "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "デプロイ時に任意でインストールできるアプリ：WordPress、Nextcloud、n8n、Supabase、Uptime Kuma、Classeur など",
+  "Publisher, estimated disk space and plan fit shown before you install": "インストール前に提供元、推定ディスク容量、プランとの適合を表示",
+  "Your own domains with HTTPS, for apps or any port": "アプリや任意のポートで使える、HTTPS 対応の独自ドメイン",
+  "Install, open and uninstall apps from the dashboard": "ダッシュボードからアプリをインストール、起動、アンインストール",
+  "One-click open-source apps, with HTTPS on your own domain": "ワンクリックで使えるオープンソースアプリ。独自ドメインで HTTPS に対応",
+  "Choose your server (host77 or host173) when you order": "ご注文時にサーバー（host77 または host173）を選択",
+  "Shared IPv4 per server with reserved ports and shared IPv6": "サーバーごとに予約ポート付きの共有 IPv4 と共有 IPv6"
  },
  "patterns": {
   "^\\$([\\d.]+) renewal$": "更新 $$1",

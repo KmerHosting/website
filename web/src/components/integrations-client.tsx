@@ -122,7 +122,7 @@ export function IntegrationsClient(props: { copy: IntegrationsCopy }) {
                             width="26"
                             height="26"
                           />
-                          <span>{label}</span>
+                          <span>{label === 'Others' ? copy.others : label}</span>
                         </span>
                       )}</For>
                     </div>

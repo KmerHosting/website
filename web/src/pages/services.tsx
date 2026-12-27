@@ -17,7 +17,7 @@ export function meta(): Metadata {
   const locale = requestLocale()
   return localizedMetadata({
     title: siteShellCopy(locale).products,
-    description: 'All KmerHosting services: Shared Hosting with cPanel or DirectAdmin, Reseller Hosting, VPS Hosting (LXC), Database Hosting, domain registration and Email Hosting, with prices in USD.',
+    description: locale === 'en' ? 'All KmerHosting services: Shared Hosting with cPanel or DirectAdmin, Reseller Hosting, VPS Hosting (LXC), Database Hosting, domain registration and Email Hosting, with prices in USD.' : homeCopy(locale).servicesSubtitle,
     robots: { index: true, follow: true },
   })
 }

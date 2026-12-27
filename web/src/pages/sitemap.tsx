@@ -5,13 +5,17 @@ import { pageOverlay } from '@/lib/page-overlay'
 import sitemapLabels from '@/lib/i18n/sitemap-labels.json'
 import { abuseCopy } from '@/lib/abuse-i18n'
 import type { Metadata } from '@/seo/metadata'
-import type { KmerLocale } from '@/lib/locales'
+import { COMMON_MESSAGES, type KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
 import { docsHref } from '@/components/localized-href'
 import { services } from '@/lib/catalog'
 import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { siteShellCopy } from '@/lib/site-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { homeCopy } from '@/lib/home-i18n'
+import { partnersCopy } from '@/lib/partners-i18n'
+import { affiliatesCopy } from '@/lib/affiliates-i18n'
+import { legalUiCopy } from '@/lib/public-pages-i18n'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Site map',
@@ -24,39 +28,6 @@ function localizedHref(pathname: string, locale: KmerLocale) {
   if (pathname === '/docs' || pathname.startsWith('/docs/')) return docsHref(pathname, locale)
   return locale === 'en' ? pathname : `/${locale}${pathname === '/' ? '' : pathname}`
 }
-
-const primaryPages = [
-  ['Home', '/'],
-  ['Pricing', '/pricing'],
-  ['Services', '/services'],
-  ['Integrations', '/integrations'],
-  ['Help center', '/help'],
-  ['FAQ', '/faq'],
-] as const
-
-const companyPages = [
-  ['About us', '/about'],
-  ['Partner Program', '/partners'],
-  ['Become a partner', '/partners/apply'],
-  ['Affiliate program', '/affiliates'],
-  ['Become an affiliate', '/affiliates/apply'],
-  ['Referral program', '/referral'],
-  ['Infrastructure', '/infrastructure'],
-  ['Changelog', '/changelog'],
-  ['Support', '/support'],
-  ['SLA & availability', '/sla'],
-] as const
-
-const legalPages = [
-  ['Legal overview', '/legal'],
-  ['Privacy', '/privacy'],
-  ['Terms', '/terms'],
-  ['Refund policy', '/refund'],
-  ['Cookies', '/cookies'],
-  ['AI usage', '/ai-usage'],
-  ['Trademark guidelines', '/trademark-guidelines'],
-  ['Third-party notices', '/third-party-notices'],
-] as const
 
 function LinkGroup(props: {
   title: string
@@ -77,10 +48,8 @@ function LinkGroup(props: {
   )
 }
 
-export default function SitemapPage() {
-  const locale = requestLocale()
-  const shell = siteShellCopy(locale)
-  const text = locale === 'fr'
+function sitemapCopy(locale: KmerLocale) {
+  return locale === 'fr'
     ? {
         eyebrow: 'Navigation',
         title: 'Plan du site',
@@ -97,6 +66,43 @@ export default function SitemapPage() {
         ...(sitemapLabels as Record<string, Record<string, string>>)[locale],
         ...pageOverlay('sitemap', locale),
       }
+}
+
+export default function SitemapPage() {
+  const locale = requestLocale()
+  const shell = siteShellCopy(locale)
+  const text = sitemapCopy(locale)
+  const home = homeCopy(locale)
+  const primaryPages = [
+    [COMMON_MESSAGES[locale].home, '/'],
+    [shell.pricing, '/pricing'],
+    [home.services, '/services'],
+    [shell.integrations, '/integrations'],
+    [shell.helpCenter, '/help'],
+    [shell.faq, '/faq'],
+  ] as const
+  const companyPages = [
+    [shell.aboutUs, '/about'],
+    [shell.partners, '/partners'],
+    [partnersCopy(locale).applyTitle, '/partners/apply'],
+    [shell.affiliateProgram, '/affiliates'],
+    [affiliatesCopy(locale).apply.title, '/affiliates/apply'],
+    [shell.referralProgram, '/referral'],
+    [shell.infrastructureProviders, '/infrastructure'],
+    [shell.changelog, '/changelog'],
+    [shell.support, '/support'],
+    [shell.slaAvailability, '/sla'],
+  ] as const
+  const legalPages = [
+    [legalUiCopy(locale).legal, '/legal'],
+    [shell.privacy, '/privacy'],
+    [shell.terms, '/terms'],
+    [shell.refund, '/refund'],
+    [shell.cookie, '/cookies'],
+    [shell.aiUsage, '/ai-usage'],
+    [shell.trademarkGuidelines, '/trademark-guidelines'],
+    [shell.thirdPartyNotices, '/third-party-notices'],
+  ] as const
 
   const resourcePages = [
     [benchmarksCopy(locale).title, '/benchmarks'],
@@ -148,5 +154,5 @@ export default function SitemapPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = sitemapCopy(locale as KmerLocale); return pageSeo(locale, copy.title, copy.subtitle) })
 }

@@ -93,7 +93,7 @@ export type DomainSearchProps = {
 }
 
 export function DomainSearch(props: DomainSearchProps) {
-  const copy = () => ({ ...props.copy, ...domainSearchFormat(props.locale) })
+  const copy = () => ({ ...props.copy, ...domainSearchFormat(props.copy) })
   const searchId = uid('search-input')
   const [value, setValue] = createSignal('')
   const [bulk, setBulk] = createSignal(false)

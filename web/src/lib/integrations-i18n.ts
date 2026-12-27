@@ -1,8 +1,10 @@
 import { normalizeLocale, type KmerLocale } from '@/lib/locales'
+import { fixedLabels } from './fixed-labels'
 import { applyOverlay, type Overlay } from './i18n-overlay'
 import integrationsTranslations from './i18n/integrations.json'
 
 export type IntegrationsCopy = {
+  others: string
   title: string
   intro: string
   sectionTitle: string
@@ -26,7 +28,7 @@ export type IntegrationsCopy = {
   cliBestFor: string
 }
 
-const en: IntegrationsCopy = {
+const en: IntegrationsCopy = { others: 'Others',
   title: 'Developer integrations',
   intro: 'Choose the KmerHosting interface that matches how you build: AI clients, application code, direct HTTP, or terminal automation.',
   sectionTitle: 'Four ways to integrate with KmerHosting',
@@ -74,5 +76,5 @@ const overrides: Partial<Record<KmerLocale, Partial<IntegrationsCopy>>> = {
 
 export function integrationsCopy(locale: unknown): IntegrationsCopy {
   const normalized = normalizeLocale(locale) || 'en'
-  return applyOverlay({ ...en, ...(overrides[normalized] ?? {}) }, (integrationsTranslations as Record<string, Overlay>)[normalized])
+  return applyOverlay({ ...en, ...(overrides[normalized] ?? {}), others: fixedLabels(normalized).others }, (integrationsTranslations as Record<string, Overlay>)[normalized])
 }

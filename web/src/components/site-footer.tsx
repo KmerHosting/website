@@ -7,7 +7,10 @@ import { Accordion, AccordionItem, Column, Grid, Link, Theme } from '@/carbon'
 import { LogoGithub, LogoLinkedin, LogoSlack, LogoX, LogoYoutube } from '@/carbon/icons'
 import type { KmerLocale } from '@/lib/locales'
 import { For } from 'solid-js'
-import { catalogStatusLabel, services as serviceCatalog } from '@/lib/catalog'
+import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
+import { sitemapTitle } from '@/lib/sitemap-i18n'
+import { fixedLabels } from '@/lib/fixed-labels'
+import { services as serviceCatalog } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { NewsletterSignup, newsletterCopy } from '@/components/newsletter-signup'
@@ -33,16 +36,16 @@ function localizedHref(href: string, locale: KmerLocale) {
   return `/${locale}${href === '/' ? '/' : href}`
 }
 
-function catalogLinkLabel(item: { slug: string; name: string; status?: 'available' | 'coming-soon' | 'out-of-stock' }) {
-  const statusLabel = catalogStatusLabel(getCatalogStatus(item))
-  return `${item.name}${statusLabel ? ` (${statusLabel})` : ''}`
+function catalogLinkLabel(item: { slug: string; name: string; status?: 'available' | 'coming-soon' | 'out-of-stock' }, locale: KmerLocale) {
+  const statusLabel = { available: null, 'coming-soon': fixedLabels(locale).comingSoon, 'out-of-stock': fixedLabels(locale).outOfStock }[getCatalogStatus(item) ?? 'available']
+  return `${homeCatalogName(locale, item.slug, item.name)}${statusLabel ? ` (${statusLabel})` : ''}`
 }
 
 function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
   const activeServiceLinks = serviceCatalog
     .filter((item) => getCatalogStatus(item) !== 'coming-soon')
     .filter((item) => !['domain-registration', 'reseller-hosting-directadmin'].includes(item.slug))
-    .map((item) => ({ label: catalogLinkLabel(item), href: localizedHref(`/services/${item.slug}`, locale) }))
+    .map((item) => ({ label: catalogLinkLabel(item, locale), href: localizedHref(`/services/${item.slug}`, locale) }))
 
   return [
     {
@@ -84,7 +87,7 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
         { label: copy.infrastructureProviders, href: localizedHref('/infrastructure', locale) },
         { label: copy.slaAvailability, href: localizedHref('/sla', locale) },
         { label: copy.systemStatus, href: 'https://status.kmerhosting.com', statusIndicator: true },
-        { label: 'Sitemap', href: 'https://kmerhosting.com/sitemap' },
+        { label: sitemapTitle(locale), href: localizedHref('/sitemap', locale) },
         { label: copy.changelog, href: localizedHref('/changelog', locale) },
         { label: copy.contact, href: 'mailto:hello@kmerhosting.com' },
         { label: copy.contactSales, href: 'mailto:sales@kmerhosting.com?subject=Sales%20inquiry' },

@@ -136,7 +136,7 @@ const en: PartnersCopy = {
     { title: 'Keep $50 available', text: 'Keep at least $50 of available balance in your account. It stays your credit and is not a fee.' },
     { title: 'Activate in the dashboard', text: 'Open the Reseller menu in your dashboard and activate your partner account. You start at Bronze.' },
   ],
-  faqTitle: 'Questions',
+  faqTitle: 'Frequently asked questions',
   faq: [
     { question: 'Does it cost anything to become a partner?', answer: 'No. There is no fee to join and no minimum order. To activate your account you need at least $50 of available balance, which stays your credit.' },
     { question: 'How is this different from the Referral and Affiliate programs?', answer: 'The Referral program is open to every customer: share your link and earn a commission on the first 5 purchases of each person you refer. The Affiliate program is for people who promote KmerHosting to an audience and earn 20% for 12 months. The Partner Program is for resellers: you buy Reseller Hosting DirectAdmin and Reseller VPS Server at a 15% to 30% discount and sell to your own customers.' },
@@ -248,7 +248,7 @@ const fr: PartnersCopy = {
     { title: 'Gardez 50 $ disponibles', text: 'Gardez au moins 50 $ de solde disponible sur votre compte. Cette somme reste votre crédit et n’est pas un frais.' },
     { title: 'Activation dans le tableau de bord', text: 'Ouvrez le menu Revente de votre tableau de bord et activez votre compte partenaire. Vous démarrez au niveau Bronze.' },
   ],
-  faqTitle: 'Questions',
+  faqTitle: 'Questions fréquentes',
   faq: [
     { question: 'Devenir partenaire est-il payant ?', answer: 'Non. Aucun frais d’adhésion et aucune commande minimum. Pour activer votre compte, il faut au moins 50 $ de solde disponible, qui reste votre crédit.' },
     { question: 'Quelle différence avec les programmes de parrainage et d’affiliation ?', answer: 'Le parrainage est ouvert à tous les clients : partagez votre lien et touchez une commission sur les 5 premiers achats de chaque filleul. L’affiliation s’adresse à ceux qui promeuvent KmerHosting auprès d’une audience et touchent 20 % pendant 12 mois. Le programme partenaires s’adresse aux revendeurs : vous achetez Reseller Hosting DirectAdmin et Reseller VPS Server avec 15 % à 30 % de remise et vous vendez à vos propres clients.' },

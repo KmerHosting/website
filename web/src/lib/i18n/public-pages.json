@@ -60,7 +60,10 @@
     "policiesIntro": "Lee estas páginas junto con el pedido, la factura, las condiciones específicas del servicio, tus opciones de consentimiento y cualquier acuerdo de tratamiento de datos aplicable a tu uso de KmerHosting.",
     "tryPanel": "Prueba {{panel}} antes de elegir un plan.",
     "openPanelDemo": "Abre el entorno de demostración y explora el panel de control antes de elegir un plan de alojamiento.",
-    "demoPasswordNote": "La contraseña demo funciona para las dos cuentas de demostración."
+    "demoPasswordNote": "La contraseña demo funciona para las dos cuentas de demostración.",
+    "newsletter": "Boletín",
+    "subscribe": "Suscribirse",
+    "demo": "Demo"
   },
   "pt": {
     "supportTitle": "Suporte e disponibilidade.",
@@ -136,7 +139,10 @@
     "tryPanel": "Experimente o {{panel}} antes de escolher um plano.",
     "openPanelDemo": "Abra o ambiente de demonstração e explore o painel de controlo antes de escolher um plano de alojamento.",
     "demoCredentials": "Credenciais de acesso à demonstração",
-    "demoPasswordNote": "A palavra-passe demo funciona nas duas contas de demonstração."
+    "demoPasswordNote": "A palavra-passe demo funciona nas duas contas de demonstração.",
+    "newsletter": "Boletim informativo",
+    "subscribe": "Subscrever",
+    "demo": "Demo"
   },
   "de": {
     "responseBody": "Unser Team ist von Montag bis Samstag per Live-Chat und E-Mail erreichbar. Sonntags ist der Support nur per E-Mail verfügbar.",
@@ -187,7 +193,10 @@
     "policiesIntro": "Lesen Sie diese Seiten zusammen mit der jeweiligen Bestellung, Rechnung, den dienstspezifischen Bedingungen, Ihren Einwilligungen und einer etwaigen Auftragsverarbeitungsvereinbarung für Ihre Nutzung von KmerHosting.",
     "tryPanel": "Testen Sie {{panel}}, bevor Sie einen Tarif wählen.",
     "openPanelDemo": "Öffnen Sie die Demoumgebung und erkunden Sie das Control Panel, bevor Sie einen Hosting-Tarif wählen.",
-    "demoPasswordNote": "Das Passwort demo funktioniert für beide Demokonten."
+    "demoPasswordNote": "Das Passwort demo funktioniert für beide Demokonten.",
+    "newsletter": "Newsletter",
+    "subscribe": "Abonnieren",
+    "demo": "Demo"
   },
   "zh-Hans": {
     "responseBody": "我们的团队周一至周六通过在线聊天和电子邮件提供服务。周日仅提供电子邮件支持。",
@@ -340,7 +349,10 @@
     "policiesIntro": "اقرأ هذه الصفحات مع الطلب والفاتورة والشروط الخاصة بالخدمة وخيارات الموافقة وأي اتفاقية لمعالجة البيانات تنطبق على استخدامك لـ KmerHosting.",
     "tryPanel": "جرّب {{panel}} قبل اختيار الخطة.",
     "openPanelDemo": "افتح بيئة العرض التجريبي واستكشف لوحة التحكم قبل اختيار خطة الاستضافة.",
-    "demoPasswordNote": "كلمة المرور demo تعمل مع حسابي العرض التجريبي."
+    "demoPasswordNote": "كلمة المرور demo تعمل مع حسابي العرض التجريبي.",
+    "newsletter": "النشرة البريدية",
+    "subscribe": "اشترك",
+    "demo": "تجربة"
   },
   "hi": {
     "supportTitle": "सहायता और उपलब्धता।",
@@ -416,7 +428,10 @@
     "tryPanel": "प्लान चुनने से पहले {{panel}} आज़माएँ।",
     "openPanelDemo": "होस्टिंग प्लान चुनने से पहले डेमो वातावरण खोलें और कंट्रोल पैनल देखें।",
     "demoCredentials": "डेमो लॉगिन विवरण",
-    "demoPasswordNote": "पासवर्ड demo दोनों डेमो खातों के लिए काम करता है।"
+    "demoPasswordNote": "पासवर्ड demo दोनों डेमो खातों के लिए काम करता है।",
+    "newsletter": "न्यूज़लेटर",
+    "subscribe": "सदस्यता लें",
+    "demo": "डेमो"
   },
   "bn": {
     "supportTitle": "সহায়তা ও প্রাপ্যতা।",
@@ -492,7 +507,10 @@
     "tryPanel": "প্ল্যান বেছে নেওয়ার আগে {{panel}} চেষ্টা করুন।",
     "openPanelDemo": "হোস্টিং প্ল্যান বেছে নেওয়ার আগে ডেমো পরিবেশ খুলে কন্ট্রোল প্যানেল ঘুরে দেখুন।",
     "demoCredentials": "ডেমো লগইন তথ্য",
-    "demoPasswordNote": "পাসওয়ার্ড demo দুটি ডেমো অ্যাকাউন্টেই কাজ করে।"
+    "demoPasswordNote": "পাসওয়ার্ড demo দুটি ডেমো অ্যাকাউন্টেই কাজ করে।",
+    "newsletter": "নিউজলেটার",
+    "subscribe": "সাবস্ক্রাইব করুন",
+    "demo": "ডেমো"
   },
   "id": {
     "supportTitle": "Dukungan dan ketersediaan.",
@@ -568,7 +586,10 @@
     "tryPanel": "Coba {{panel}} sebelum memilih paket.",
     "openPanelDemo": "Buka lingkungan demo dan jelajahi panel kontrol sebelum memilih paket hosting.",
     "demoCredentials": "Kredensial login demo",
-    "demoPasswordNote": "Kata sandi demo berlaku untuk kedua akun demo."
+    "demoPasswordNote": "Kata sandi demo berlaku untuk kedua akun demo.",
+    "newsletter": "Buletin",
+    "subscribe": "Berlangganan",
+    "demo": "Demo"
   },
   "ja": {
     "supportTitle": "サポートと対応時間。",
@@ -644,7 +665,10 @@
     "tryPanel": "プランを選ぶ前に {{panel}} をお試しください。",
     "openPanelDemo": "ホスティングプランを選ぶ前に、デモ環境を開いてコントロールパネルをご確認ください。",
     "demoCredentials": "デモのログイン情報",
-    "demoPasswordNote": "パスワード demo は両方のデモアカウントで使えます。"
+    "demoPasswordNote": "パスワード demo は両方のデモアカウントで使えます。",
+    "newsletter": "ニュースレター",
+    "subscribe": "登録する",
+    "demo": "デモ"
   },
   "ru": {
     "supportTitle": "Поддержка и часы работы.",
@@ -720,7 +744,10 @@
     "tryPanel": "Попробуйте {{panel}}, прежде чем выбрать тариф.",
     "openPanelDemo": "Откройте демо-среду и изучите панель управления, прежде чем выбрать тариф хостинга.",
     "demoCredentials": "Данные для входа в демо",
-    "demoPasswordNote": "Пароль demo подходит для обоих демо-аккаунтов."
+    "demoPasswordNote": "Пароль demo подходит для обоих демо-аккаунтов.",
+    "newsletter": "Рассылка",
+    "subscribe": "Подписаться",
+    "demo": "Демо"
   },
   "it": {
     "supportTitle": "Assistenza e disponibilità.",
@@ -796,7 +823,10 @@
     "tryPanel": "Prova {{panel}} prima di scegliere un piano.",
     "openPanelDemo": "Apri l’ambiente demo ed esplora il pannello di controllo prima di scegliere un piano di hosting.",
     "demoCredentials": "Credenziali di accesso alla demo",
-    "demoPasswordNote": "La password demo funziona per entrambi gli account demo."
+    "demoPasswordNote": "La password demo funziona per entrambi gli account demo.",
+    "newsletter": "Newsletter",
+    "subscribe": "Iscriviti",
+    "demo": "Demo"
   },
   "ko": {
     "supportTitle": "지원 및 운영 시간.",
@@ -872,7 +902,10 @@
     "tryPanel": "요금제를 선택하기 전에 {{panel}}을 사용해 보세요.",
     "openPanelDemo": "호스팅 요금제를 선택하기 전에 데모 환경을 열어 컨트롤 패널을 살펴보세요.",
     "demoCredentials": "데모 로그인 정보",
-    "demoPasswordNote": "비밀번호 demo는 두 데모 계정 모두에 사용할 수 있습니다."
+    "demoPasswordNote": "비밀번호 demo는 두 데모 계정 모두에 사용할 수 있습니다.",
+    "newsletter": "뉴스레터",
+    "subscribe": "구독하기",
+    "demo": "데모"
   },
   "tr": {
     "supportTitle": "Destek ve erişilebilirlik.",
@@ -948,7 +981,10 @@
     "tryPanel": "Paket seçmeden önce {{panel}} panelini deneyin.",
     "openPanelDemo": "Hosting paketi seçmeden önce demo ortamını açın ve kontrol panelini keşfedin.",
     "demoCredentials": "Demo giriş bilgileri",
-    "demoPasswordNote": "demo şifresi iki demo hesabında da çalışır."
+    "demoPasswordNote": "demo şifresi iki demo hesabında da çalışır.",
+    "newsletter": "Bülten",
+    "subscribe": "Abone ol",
+    "demo": "Demo"
   },
   "vi": {
     "supportTitle": "Hỗ trợ và thời gian phục vụ.",
@@ -1024,7 +1060,10 @@
     "tryPanel": "Dùng thử {{panel}} trước khi chọn gói.",
     "openPanelDemo": "Mở môi trường dùng thử và khám phá bảng điều khiển trước khi chọn gói hosting.",
     "demoCredentials": "Thông tin đăng nhập bản dùng thử",
-    "demoPasswordNote": "Mật khẩu demo dùng được cho cả hai tài khoản dùng thử."
+    "demoPasswordNote": "Mật khẩu demo dùng được cho cả hai tài khoản dùng thử.",
+    "newsletter": "Bản tin",
+    "subscribe": "Đăng ký",
+    "demo": "Demo"
   },
   "ur": {
     "supportTitle": "سپورٹ اور دستیابی۔",
@@ -1100,7 +1139,10 @@
     "tryPanel": "پلان منتخب کرنے سے پہلے {{panel}} آزمائیں۔",
     "openPanelDemo": "ہوسٹنگ پلان منتخب کرنے سے پہلے ڈیمو ماحول کھولیں اور کنٹرول پینل دیکھیں۔",
     "demoCredentials": "ڈیمو لاگ اِن کی تفصیلات",
-    "demoPasswordNote": "پاس ورڈ demo دونوں ڈیمو اکاؤنٹس کے لیے کام کرتا ہے۔"
+    "demoPasswordNote": "پاس ورڈ demo دونوں ڈیمو اکاؤنٹس کے لیے کام کرتا ہے۔",
+    "newsletter": "نیوز لیٹر",
+    "subscribe": "سبسکرائب کریں",
+    "demo": "ڈیمو"
   },
   "nl": {
     "supportTitle": "Ondersteuning en beschikbaarheid.",
@@ -1176,7 +1218,10 @@
     "tryPanel": "Probeer {{panel}} voordat u een pakket kiest.",
     "openPanelDemo": "Open de demo-omgeving en verken het configuratiepaneel voordat u een hostingpakket kiest.",
     "demoCredentials": "Inloggegevens voor de demo",
-    "demoPasswordNote": "Het wachtwoord demo werkt voor beide demo-accounts."
+    "demoPasswordNote": "Het wachtwoord demo werkt voor beide demo-accounts.",
+    "newsletter": "Nieuwsbrief",
+    "subscribe": "Abonneren",
+    "demo": "Demo"
   },
   "pl": {
     "supportTitle": "Wsparcie i dostępność.",
@@ -1252,7 +1297,10 @@
     "tryPanel": "Wypróbuj {{panel}}, zanim wybierzesz plan.",
     "openPanelDemo": "Otwórz środowisko demo i poznaj panel sterowania, zanim wybierzesz plan hostingowy.",
     "demoCredentials": "Dane logowania do demo",
-    "demoPasswordNote": "Hasło demo działa dla obu kont demo."
+    "demoPasswordNote": "Hasło demo działa dla obu kont demo.",
+    "newsletter": "Newsletter",
+    "subscribe": "Zapisz się",
+    "demo": "Demo"
   },
   "fa": {
     "supportTitle": "پشتیبانی و ساعات دسترسی.",
@@ -1328,7 +1376,10 @@
     "tryPanel": "پیش از انتخاب طرح، {{panel}} را امتحان کنید.",
     "openPanelDemo": "پیش از انتخاب طرح میزبانی، محیط نمایشی را باز کنید و کنترل پنل را ببینید.",
     "demoCredentials": "اطلاعات ورود نسخه نمایشی",
-    "demoPasswordNote": "رمز عبور demo برای هر دو حساب نمایشی کار می‌کند."
+    "demoPasswordNote": "رمز عبور demo برای هر دو حساب نمایشی کار می‌کند.",
+    "newsletter": "خبرنامه",
+    "subscribe": "اشتراک",
+    "demo": "نسخهٔ نمایشی"
   },
   "ta": {
     "supportTitle": "ஆதரவும் கிடைக்கும் தன்மையும்.",
@@ -1404,7 +1455,10 @@
     "tryPanel": "திட்டத்தைத் தேர்ந்தெடுக்கும் முன் {{panel}}-ஐ முயற்சியுங்கள்.",
     "openPanelDemo": "ஹோஸ்டிங் திட்டத்தைத் தேர்ந்தெடுக்கும் முன் டெமோ சூழலைத் திறந்து கட்டுப்பாட்டுப் பலகத்தைப் பாருங்கள்.",
     "demoCredentials": "டெமோ உள்நுழைவு விவரங்கள்",
-    "demoPasswordNote": "இரு டெமோ கணக்குகளுக்கும் demo என்ற கடவுச்சொல் செயல்படும்."
+    "demoPasswordNote": "இரு டெமோ கணக்குகளுக்கும் demo என்ற கடவுச்சொல் செயல்படும்.",
+    "newsletter": "செய்திமடல்",
+    "subscribe": "குழுசேரவும்",
+    "demo": "டெமோ"
   },
   "te": {
     "supportTitle": "సహాయం, అందుబాటు.",
@@ -1480,7 +1534,10 @@
     "tryPanel": "ప్లాన్ ఎంచుకునే ముందు {{panel}} ప్రయత్నించండి.",
     "openPanelDemo": "హోస్టింగ్ ప్లాన్ ఎంచుకునే ముందు డెమో వాతావరణాన్ని తెరిచి కంట్రోల్ ప్యానెల్‌ను చూడండి.",
     "demoCredentials": "డెమో లాగిన్ వివరాలు",
-    "demoPasswordNote": "demo పాస్‌వర్డ్ రెండు డెమో ఖాతాలకూ పని చేస్తుంది."
+    "demoPasswordNote": "demo పాస్‌వర్డ్ రెండు డెమో ఖాతాలకూ పని చేస్తుంది.",
+    "newsletter": "న్యూస్‌లెటర్",
+    "subscribe": "సబ్‌స్క్రైబ్ చేయండి",
+    "demo": "డెమో"
   },
   "mr": {
     "supportTitle": "सपोर्ट आणि उपलब्धता.",
@@ -1556,7 +1613,10 @@
     "tryPanel": "प्लॅन निवडण्यापूर्वी {{panel}} वापरून पहा.",
     "openPanelDemo": "होस्टिंग प्लॅन निवडण्यापूर्वी डेमो वातावरण उघडा आणि कंट्रोल पॅनेल पहा.",
     "demoCredentials": "डेमो लॉगिन तपशील",
-    "demoPasswordNote": "पासवर्ड demo दोन्ही डेमो खात्यांसाठी चालतो."
+    "demoPasswordNote": "पासवर्ड demo दोन्ही डेमो खात्यांसाठी चालतो.",
+    "newsletter": "वृत्तपत्र",
+    "subscribe": "सदस्यता घ्या",
+    "demo": "डेमो"
   },
   "gu": {
     "supportTitle": "સપોર્ટ અને ઉપલબ્ધતા.",
@@ -1632,7 +1692,10 @@
     "tryPanel": "પ્લાન પસંદ કરતા પહેલાં {{panel}} અજમાવો.",
     "openPanelDemo": "હોસ્ટિંગ પ્લાન પસંદ કરતા પહેલાં ડેમો પરિવેશ ખોલો અને કંટ્રોલ પેનલ જુઓ.",
     "demoCredentials": "ડેમો લૉગિન વિગતો",
-    "demoPasswordNote": "પાસવર્ડ demo બંને ડેમો ખાતા માટે કામ કરે છે."
+    "demoPasswordNote": "પાસવર્ડ demo બંને ડેમો ખાતા માટે કામ કરે છે.",
+    "newsletter": "ન્યૂઝલેટર",
+    "subscribe": "સબ્સ્ક્રાઇબ કરો",
+    "demo": "ડેમો"
   },
   "pa": {
     "supportTitle": "ਸਹਾਇਤਾ ਅਤੇ ਉਪਲਬਧਤਾ.",
@@ -1708,6 +1771,9 @@
     "tryPanel": "ਪਲਾਨ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ {{panel}} ਅਜ਼ਮਾਓ.",
     "openPanelDemo": "ਹੋਸਟਿੰਗ ਪਲਾਨ ਚੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਡੈਮੋ ਵਾਤਾਵਰਣ ਖੋਲ੍ਹੋ ਅਤੇ ਕੰਟਰੋਲ ਪੈਨਲ ਵੇਖੋ.",
     "demoCredentials": "ਡੈਮੋ ਲੌਗਇਨ ਵੇਰਵੇ",
-    "demoPasswordNote": "ਪਾਸਵਰਡ demo ਦੋਵਾਂ ਡੈਮੋ ਖਾਤਿਆਂ ਲਈ ਕੰਮ ਕਰਦਾ ਹੈ."
+    "demoPasswordNote": "ਪਾਸਵਰਡ demo ਦੋਵਾਂ ਡੈਮੋ ਖਾਤਿਆਂ ਲਈ ਕੰਮ ਕਰਦਾ ਹੈ.",
+    "newsletter": "ਨਿਊਜ਼ਲੈਟਰ",
+    "subscribe": "ਸਬਸਕ੍ਰਾਈਬ ਕਰੋ",
+    "demo": "ਡੈਮੋ"
   }
 }

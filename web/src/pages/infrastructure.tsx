@@ -15,7 +15,7 @@ import {
 } from '@/carbon'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Infrastructure',
@@ -75,7 +75,7 @@ const fr: InfrastructureCopy = {
   stackTitle: 'Technologie',
   stack: [
     ['Hébergement mutualisé et revendeur', 'CloudLinux, LiteSpeed Enterprise, DirectAdmin ou cPanel, SSL gratuit.'],
-    ['VPS Hosting (LXC)', 'Processeurs AMD EPYC, stockage NVMe, instantanés et terminal dans le navigateur.'],
+    ['VPS Hosting (LXC)', 'Processeurs AMD EPYC, stockage NVMe, snapshots et terminal dans le navigateur.'],
     ['Hébergement e-mail', 'IMAP, SMTP et webmail Roundcube sur votre propre domaine.'],
     ['Tableau de bord et API', 'Un seul compte pour tous les services, avec API REST, SDK et serveur MCP.'],
   ],
@@ -122,9 +122,11 @@ function InfoSection(props: { id: string; title: string; intro?: string; rows: A
   )
 }
 
+const pageCopy = (locale: string) => (locale === 'fr' ? fr : applyOverlay(en, (infrastructureTranslations as Record<string, Overlay>)[locale]))
+
 export default function InfrastructurePage() {
   const locale = requestLocale()
-  const copy = locale === 'fr' ? fr : applyOverlay(en, (infrastructureTranslations as Record<string, Overlay>)[locale])
+  const copy = pageCopy(locale)
   const prefix = locale === 'en' ? '' : `/${locale}`
   return (
     <main id="main-content" class="page-main">
@@ -149,5 +151,5 @@ export default function InfrastructurePage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = pageCopy(locale); return pageSeo(locale, copy.title, copy.intro) })
 }

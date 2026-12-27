@@ -300,7 +300,7 @@ export function InlineNotification(props: {
       class={cx('cds--inline-notification', props.lowContrast && 'cds--inline-notification--low-contrast', `cds--inline-notification--${kind()}`, props.hideCloseButton && 'cds--inline-notification--hide-close-button', props.class)}
     >
       <div class="cds--inline-notification__details">
-        <Icon size={20} aria-label={`${kind()} icon`} class="cds--inline-notification__icon" />
+        <Icon size={20} aria-hidden="true" class="cds--inline-notification__icon" />
         <div class="cds--inline-notification__text-wrapper">
           <Show when={props.title}><div class="cds--inline-notification__title" dir="auto">{props.title}</div></Show>
           <Show when={props.subtitle}><div class="cds--inline-notification__subtitle" dir="auto">{props.subtitle}</div></Show>
@@ -321,7 +321,7 @@ export function ToastNotification(props: { kind?: NotificationKind; title?: JSX.
   const Icon = notificationIcons[props.kind ?? 'error']
   return (
     <div role={props.role ?? 'status'} class={cx('cds--toast-notification', `cds--toast-notification--${kind()}`, props.class)}>
-      <Icon size={20} aria-label={`${kind()} icon`} class="cds--toast-notification__icon" />
+      <Icon size={20} aria-hidden="true" class="cds--toast-notification__icon" />
       <div class="cds--toast-notification__details">
         <Show when={props.title}><div class="cds--toast-notification__title" dir="auto">{props.title}</div></Show>
         <Show when={props.subtitle}><div class="cds--toast-notification__subtitle" dir="auto">{props.subtitle}</div></Show>

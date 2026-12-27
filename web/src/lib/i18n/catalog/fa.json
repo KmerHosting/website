@@ -476,7 +476,15 @@
   "IP allowlist to choose who can connect": "فهرست IP مجاز برای تعیین اینکه چه کسی می‌تواند متصل شود",
   "7 daily backups kept, 3 manual backups and restore": "نگهداری 7 پشتیبان روزانه، 3 پشتیبان دستی و بازیابی",
   "Start, stop, restart, password reset and plan upgrades from your dashboard": "شروع، توقف، راه‌اندازی مجدد، بازنشانی گذرواژه و ارتقای طرح از داشبورد شما",
-  "Paid from your KmerHosting account credit, in USD": "پرداخت از اعتبار حساب KmerHosting شما، به USD"
+  "Paid from your KmerHosting account credit, in USD": "پرداخت از اعتبار حساب KmerHosting شما، به USD",
+  "Open-source apps": "برنامه‌های متن‌باز",
+  "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "برنامهٔ اختیاری که هنگام استقرار نصب می‌شود: WordPress، Nextcloud، n8n، Supabase، Uptime Kuma، Classeur و موارد دیگر",
+  "Publisher, estimated disk space and plan fit shown before you install": "ناشر، فضای دیسک تخمینی و تناسب با پلن پیش از نصب نمایش داده می‌شود",
+  "Your own domains with HTTPS, for apps or any port": "دامنه‌های خودتان با HTTPS، برای برنامه‌ها یا هر پورتی",
+  "Install, open and uninstall apps from the dashboard": "برنامه‌ها را از داشبورد نصب، باز و حذف کنید",
+  "One-click open-source apps, with HTTPS on your own domain": "برنامه‌های متن‌باز با یک کلیک، همراه با HTTPS روی دامنهٔ خودتان",
+  "Choose your server (host77 or host173) when you order": "هنگام سفارش سرور خود (host77 یا host173) را انتخاب کنید",
+  "Shared IPv4 per server with reserved ports and shared IPv6": "IPv4 اشتراکی برای هر سرور با پورت‌های رزروشده و IPv6 اشتراکی"
  },
  "patterns": {
   "^\\$([\\d.]+) renewal$": "تمدید $1$",

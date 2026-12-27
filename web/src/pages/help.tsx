@@ -24,7 +24,7 @@ import {
 } from '@/carbon/icons'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 import { ManualDownloadButton } from '@/components/sections/islands'
 
 const baseMetadata: Metadata = {
@@ -160,5 +160,5 @@ export default function HelpPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => pageSeo(locale, siteShellCopy(locale).helpCenter, helpCopy(locale).intro))
 }

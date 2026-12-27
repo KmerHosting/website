@@ -28,7 +28,7 @@ export function PanelDemoDetails(props: { demo: PanelDemo; copy: OrderCopy }) {
             <For each={credentials()}>
               {(credential) => (
                 <div>
-                  <dt>{credential.label}</dt>
+                  <dt>{credential.label === 'Password' ? props.copy.password : credential.label}</dt>
                   <dd><CodeSnippet type="inline" feedback="✓">{credential.value}</CodeSnippet></dd>
                 </div>
               )}

@@ -17,17 +17,18 @@ export type DomainSearchCopy = {
   renewal: string
   register: string
   invalidInput: string
-  rateLimited: (seconds: number) => string
+  rateTemplate: string
   serviceUnavailable: string
   networkError: string
   searchHint: string
-  placeholderFor: (tld: string) => string
+  /** Sentences with a value; lib/domain-search-format.ts fills them. */
+  placeholderTemplate: string
   clear: string
   bulkSearch: string
   singleSearch: string
   bulkLabel: string
   bulkPlaceholder: string
-  bulkCount: (count: number, limit: number) => string
+  bulkTemplate: string
   extensionsLabel: string
   apiEyebrow: string
   apiTitle: string
@@ -42,13 +43,13 @@ export type DomainSearchCopy = {
 }
 
 const en: DomainSearchCopy = {
-  placeholderFor: (tld) => `Find your ${tld} domain, e.g. mybrand`,
+  placeholderTemplate: 'Find your {tld} domain, e.g. mybrand',
   clear: 'Clear',
   bulkSearch: 'Bulk search',
   singleSearch: 'Single search',
   bulkLabel: 'Domain names to check',
   bulkPlaceholder: 'One name per line, e.g.\nmybrand.com\nmyshop.net\nmyproject',
-  bulkCount: (count, limit) => `${count} / ${limit} domains`,
+  bulkTemplate: '{count} / {limit} domains',
   extensionsLabel: 'Popular extensions',
   searchLabel: 'Search for a domain name',
   placeholder: 'Find your domain, e.g. mybrand or mybrand.com',
@@ -64,7 +65,7 @@ const en: DomainSearchCopy = {
   renewal: 'renews at',
   register: 'Register',
   invalidInput: 'Enter a valid domain name, such as mybrand or mybrand.com.',
-  rateLimited: (seconds) => `Too many searches. Try again in ${seconds} second${seconds === 1 ? '' : 's'}.`,
+  rateTemplate: 'Too many searches. Try again in {seconds} s.',
   serviceUnavailable: 'Domain search is temporarily unavailable. Please try again shortly.',
   networkError: 'Could not reach the domain search service. Check your connection and try again.',
   searchHint: 'Prices are live. Registration is completed in the KmerHosting dashboard.',
@@ -86,13 +87,13 @@ const en: DomainSearchCopy = {
 }
 
 const fr: DomainSearchCopy = {
-  placeholderFor: (tld) => `Trouvez votre domaine ${tld}, par ex. mamarque`,
+  placeholderTemplate: 'Trouvez votre domaine {tld}, par ex. mamarque',
   clear: 'Effacer',
   bulkSearch: 'Recherche groupée',
   singleSearch: 'Recherche simple',
   bulkLabel: 'Noms de domaine à vérifier',
   bulkPlaceholder: 'Un nom par ligne, par ex.\nmamarque.com\nmaboutique.net\nmonprojet',
-  bulkCount: (count, limit) => `${count} / ${limit} domaines`,
+  bulkTemplate: '{count} / {limit} domaines',
   extensionsLabel: 'Extensions populaires',
   searchLabel: 'Rechercher un nom de domaine',
   placeholder: 'Trouvez votre domaine, ex. mamarque ou mamarque.com',
@@ -108,7 +109,7 @@ const fr: DomainSearchCopy = {
   renewal: 'renouvellement à',
   register: 'Enregistrer',
   invalidInput: 'Saisissez un nom de domaine valide, comme mamarque ou mamarque.com.',
-  rateLimited: (seconds) => `Trop de recherches. Réessayez dans ${seconds} seconde${seconds === 1 ? '' : 's'}.`,
+  rateTemplate: 'Trop de recherches. Réessayez dans {seconds} s.',
   serviceUnavailable: 'La recherche de domaine est momentanément indisponible. Réessayez dans un instant.',
   networkError: 'Impossible de joindre le service de recherche. Vérifiez votre connexion et réessayez.',
   searchHint: 'Les prix sont en temps réel. L’enregistrement se termine dans le tableau de bord KmerHosting.',

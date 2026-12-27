@@ -476,7 +476,15 @@
     "IP allowlist to choose who can connect": "ఎవరు కనెక్ట్ కావచ్చో ఎంచుకోవడానికి IP అలౌలిస్ట్",
     "7 daily backups kept, 3 manual backups and restore": "7 రోజువారీ బ్యాకప్‌లు భద్రం, 3 మాన్యువల్ బ్యాకప్‌లు మరియు రీస్టోర్",
     "Start, stop, restart, password reset and plan upgrades from your dashboard": "మీ డ్యాష్‌బోర్డ్ నుంచి స్టార్ట్, స్టాప్, రీస్టార్ట్, పాస్‌వర్డ్ రీసెట్, ప్లాన్ అప్‌గ్రేడ్",
-    "Paid from your KmerHosting account credit, in USD": "మీ KmerHosting అకౌంట్ క్రెడిట్ నుంచి USDలో చెల్లింపు"
+    "Paid from your KmerHosting account credit, in USD": "మీ KmerHosting అకౌంట్ క్రెడిట్ నుంచి USDలో చెల్లింపు",
+    "Open-source apps": "ఓపెన్ సోర్స్ యాప్‌లు",
+    "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "డిప్లాయ్‌మెంట్ సమయంలో ఇన్‌స్టాల్ అయ్యే ఐచ్ఛిక యాప్: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur మరియు మరిన్ని",
+    "Publisher, estimated disk space and plan fit shown before you install": "ఇన్‌స్టాల్ చేసే ముందు ప్రచురణకర్త, అంచనా డిస్క్ స్పేస్ మరియు ప్లాన్‌కు అనుకూలత చూపబడతాయి",
+    "Your own domains with HTTPS, for apps or any port": "యాప్‌లు లేదా ఏ పోర్ట్‌కైనా HTTPSతో మీ స్వంత డొమైన్‌లు",
+    "Install, open and uninstall apps from the dashboard": "డాష్‌బోర్డ్ నుండి యాప్‌లను ఇన్‌స్టాల్ చేయండి, తెరవండి, తొలగించండి",
+    "One-click open-source apps, with HTTPS on your own domain": "ఒక్క క్లిక్‌తో ఓపెన్ సోర్స్ యాప్‌లు, మీ స్వంత డొమైన్‌పై HTTPSతో",
+    "Choose your server (host77 or host173) when you order": "ఆర్డర్ చేసేటప్పుడు మీ సర్వర్‌ను (host77 లేదా host173) ఎంచుకోండి",
+    "Shared IPv4 per server with reserved ports and shared IPv6": "రిజర్వ్ చేసిన పోర్ట్‌లతో ప్రతి సర్వర్‌కు షేర్డ్ IPv4 మరియు షేర్డ్ IPv6"
   },
   "patterns": {
     "^\\$([\\d.]+) renewal$": "రెన్యువల్ $ $1",

@@ -15,7 +15,7 @@ import {
   StructuredListRow,
   StructuredListWrapper,
 } from '@/carbon'
-import { localizedMetadata } from '@/lib/seo-metadata'
+import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Service Level Agreement',
@@ -95,9 +95,11 @@ const fr: SlaCopy = {
 // Service credits have their own section with a table; the other terms stay in one list.
 const CREDITS = 5
 
+const pageCopy = (locale: string) => (locale === 'fr' ? fr : applyOverlay(en, (slaTranslations as Record<string, Overlay>)[locale]))
+
 export default function SlaPage() {
   const locale = requestLocale()
-  const copy = locale === 'fr' ? fr : applyOverlay(en, (slaTranslations as Record<string, Overlay>)[locale])
+  const copy = pageCopy(locale)
   const prefix = locale === 'en' ? '' : `/${locale}`
   const [creditsTitle, creditsIntro] = copy.terms[CREDITS]
   const pageData = {
@@ -185,5 +187,5 @@ export default function SlaPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, (locale) => { const copy = pageCopy(locale); return pageSeo(locale, copy.title, copy.intro) })
 }

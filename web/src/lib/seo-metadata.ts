@@ -49,6 +49,12 @@ export function requestLocale() {
 
 export type SeoText = { title?: string; description?: string }
 
+/** Title and description of a translated page from the heading and introduction it already shows. */
+export function pageSeo(locale: string, title: string, description?: string): SeoText | undefined {
+  if (locale === 'en') return undefined
+  return { title: title.trim().replace(/[.。．।۔]+$/u, ''), description }
+}
+
 type LocalizedMetadataOptions = {
   /**
    * Unlocalized path that is the canonical address of this page, when it differs from the requested

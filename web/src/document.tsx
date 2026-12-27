@@ -8,6 +8,7 @@ import { siteShellCopy } from '@/lib/site-i18n'
 import { statusCopy } from '@/lib/status-copy'
 import type { Metadata } from '@/seo/metadata'
 import { SiteFooter } from '@/components/site-footer'
+import { fixedLabels } from '@/lib/fixed-labels'
 import { SiteHeader } from '@/components/site-header'
 import { PromoBanner } from '@/components/promo-banner'
 import { island } from '@/island'
@@ -143,7 +144,7 @@ export function Body(props: { locale: KmerLocale; pathname: string; children: JS
       <script type="application/ld+json" innerHTML={JSON.stringify(structuredData(props.locale))} />
       <PromoBannerIsland locale={props.locale} surface="website" />
       {thirdParty ? <kh-slot data-slot="language-suggestion" /> : null}
-      <SiteHeaderIsland locale={props.locale} copy={shell} pathname={props.pathname} />
+      <SiteHeaderIsland locale={props.locale} copy={{ ...shell, skip: fixedLabels(props.locale).skip }} pathname={props.pathname} />
       <div class="kh-scroll-progress" aria-hidden="true" />
       <div class="carbon-motion-page">{props.children}</div>
       <SiteFooter />
@@ -165,5 +166,5 @@ export function bodyAttributes(locale: KmerLocale, pathname: string) {
   const thirdParty = pathname.replace(/\/$/, '') !== '/verify-invoice'
   const status = statusCopy(locale)
   const esc = (value: string) => value.replace(/&/g, '&amp;').replace(/"/g, '&quot;')
-  return `${thirdParty ? 'data-kh-brevo="" ' : ''}data-kh-offline="${esc(status.offlineTitle)}" data-kh-online="${esc(status.backOnline)}"`
+  return `${thirdParty ? 'data-kh-brevo="" ' : ''}data-kh-offline="${esc(status.offlineTitle)}" data-kh-online="${esc(status.backOnline)}" data-kh-bot-check="${esc(fixedLabels(locale).botCheck)}"`
 }

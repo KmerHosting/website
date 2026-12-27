@@ -1,4 +1,5 @@
 import type { KmerLocale } from '@/lib/locales'
+import moreNames from '@/lib/i18n/service-names.json'
 import { translateCatalogText } from '@/lib/catalog-i18n'
 
 const names: Partial<Record<KmerLocale, Record<string, string>>> = {
@@ -25,5 +26,5 @@ const names: Partial<Record<KmerLocale, Record<string, string>>> = {
 
 export function homeCatalogName(locale: KmerLocale, slug: string, fallback: string) {
   if (locale === 'en') return fallback
-  return names[locale]?.[slug] ?? translateCatalogText(locale, fallback)
+  return names[locale]?.[slug] ?? (moreNames as Record<string, Record<string, string>>)[locale]?.[slug] ?? translateCatalogText(locale, fallback)
 }

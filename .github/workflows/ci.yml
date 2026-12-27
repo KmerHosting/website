@@ -116,6 +116,9 @@ jobs:
         env:
           KH_LIVE_CATALOG: "0"
 
+      - name: No English left in the translated pages
+        run: bun run test:translations
+
   e2e:
     name: End to end (server + build)
     runs-on: ubuntu-24.04

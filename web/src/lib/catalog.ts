@@ -15,12 +15,6 @@ export type PricingPlan = {
 export type CatalogStatus = 'available' | 'coming-soon' | 'out-of-stock'
 export type PricingCategory = 'Hosting' | 'Domains' | 'Email' | 'Other'
 
-export function catalogStatusLabel(status?: CatalogStatus) {
-  if (status === 'coming-soon') return 'Coming soon'
-  if (status === 'out-of-stock') return 'Out of stock'
-  return null
-}
-
 export function isCatalogUnavailable(status?: CatalogStatus) {
   return status === 'coming-soon' || status === 'out-of-stock'
 }

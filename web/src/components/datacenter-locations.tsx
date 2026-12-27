@@ -3,45 +3,46 @@
 import type { KmerLocale } from '@/lib/locales'
 import { For } from 'solid-js'
 import { Column, Grid, Tile } from '@/carbon'
+import { fixedLabels } from '@/lib/fixed-labels'
 import { homeCopy, type HomeCopy } from '@/lib/home-i18n'
 import { MAP_COLS, MAP_LAND, MAP_ROWS, mapPoint } from '@/lib/world-map'
 
 type RegionKey = 'americas' | 'europe' | 'asiaPacific'
 
-type Location = { id: string; label: string; country: string; lon: number; lat: number }
+type Location = { id: string; label: string; country: string; code: string; city?: boolean; lon: number; lat: number }
+
+function countryName(location: Location, locale: string) {
+  if (locale === 'en') return location.label
+  return new Intl.DisplayNames([locale], { type: 'region' }).of(location.code) ?? location.country
+}
 
 // Positions are approximate regional markers, not street addresses.
 const regions: { key: RegionKey; locations: Location[] }[] = [
   {
     key: 'americas',
     locations: [
-      { id: 'us-west', label: 'US West', country: 'United States', lon: -122.4, lat: 37.8 },
-      { id: 'us-central', label: 'US Central', country: 'United States', lon: -96.8, lat: 32.8 },
-      { id: 'us-east', label: 'US East', country: 'United States', lon: -77.5, lat: 39 },
+      { id: 'us-west', label: 'US West', country: 'United States', code: 'US', lon: -122.4, lat: 37.8 },
+      { id: 'us-central', label: 'US Central', country: 'United States', code: 'US', lon: -96.8, lat: 32.8 },
+      { id: 'us-east', label: 'US East', country: 'United States', code: 'US', lon: -77.5, lat: 39 },
     ],
   },
   {
     key: 'europe',
     locations: [
-      { id: 'uk', label: 'United Kingdom', country: 'United Kingdom', lon: -0.1, lat: 51.5 },
-      { id: 'eu', label: 'EU', country: 'European Union', lon: 8.7, lat: 50.1 },
+      { id: 'uk', label: 'United Kingdom', country: 'United Kingdom', code: 'GB', lon: -0.1, lat: 51.5 },
+      { id: 'eu', label: 'EU', country: 'European Union', code: 'EU', lon: 8.7, lat: 50.1 },
     ],
   },
   {
     key: 'asiaPacific',
     locations: [
-      { id: 'india', label: 'India', country: 'India', lon: 72.9, lat: 19.1 },
-      { id: 'singapore', label: 'Singapore', country: 'Singapore', lon: 103.8, lat: 1.35 },
-      { id: 'japan', label: 'Japan', country: 'Japan', lon: 139.7, lat: 35.7 },
-      { id: 'sydney', label: 'Sydney', country: 'Australia', lon: 151.2, lat: -33.9 },
+      { id: 'india', label: 'India', country: 'India', code: 'IN', lon: 72.9, lat: 19.1 },
+      { id: 'singapore', label: 'Singapore', country: 'Singapore', code: 'SG', lon: 103.8, lat: 1.35 },
+      { id: 'japan', label: 'Japan', country: 'Japan', code: 'JP', lon: 139.7, lat: 35.7 },
+      { id: 'sydney', label: 'Sydney', country: 'Australia', code: 'AU', city: true, lon: 151.2, lat: -33.9 },
     ],
   },
 ]
-
-const regionNames: Partial<Record<KmerLocale, Record<RegionKey, string>>> & { en: Record<RegionKey, string> } = {
-  en: { americas: 'Americas', europe: 'Europe', asiaPacific: 'Asia Pacific' },
-  fr: { americas: 'Amériques', europe: 'Europe', asiaPacific: 'Asie-Pacifique' },
-}
 
 // One cell of the dot grid is 10 drawing units wide, with a small margin around the map.
 const CELL = 10
@@ -61,7 +62,9 @@ const markers = regions.flatMap(({ locations }) => locations).map((location, ind
 
 export function DatacenterLocations(props: { copy?: HomeCopy; locale?: KmerLocale }) {
   const copy = () => props.copy ?? homeCopy('en')
-  const names = () => regionNames[props.locale ?? 'en'] ?? regionNames.en
+  const locale = () => props.locale ?? 'en'
+  const names = () => fixedLabels(locale())
+  const place = (location: Location) => location.city ? location.label : location.id in names() ? names()[location.id as 'us-west'] : countryName(location, locale())
 
   return (
     <section class="section datacenter-locations" aria-labelledby="datacenter-locations-title">
@@ -102,8 +105,8 @@ export function DatacenterLocations(props: { copy?: HomeCopy; locale?: KmerLocal
                         {(location) => (
                           <li class="datacenter-locations__place" data-place={location.id}>
                             <span class="datacenter-locations__number" aria-hidden="true">{markers.find((marker) => marker.id === location.id)?.number}</span>
-                            <span>{location.label}</span>
-                            <span class="sr-only">{location.country}</span>
+                            <span>{place(location)}</span>
+                            <span class="sr-only">{locale() === 'en' ? location.country : countryName(location, locale())}</span>
                           </li>
                         )}
                       </For>

@@ -1,6 +1,6 @@
 import type { Metadata } from '@/seo/metadata'
 import type { PolicySection } from '@/components/legal-policy-page'
-import { LegalPolicyPage } from '@/components/legal-policy-page'
+import { policySeo, LegalPolicyPage } from '@/components/legal-policy-page'
 import { refundEffectiveDate } from '@/lib/legal-policies'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
@@ -110,5 +110,5 @@ export default function RefundPage() {
 }
 
 export function meta(): Metadata {
-  return localizedMetadata(baseMetadata)
+  return localizedMetadata(baseMetadata, policySeo('refund'))
 }

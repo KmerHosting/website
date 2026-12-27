@@ -7,6 +7,7 @@ import type { IconComponent } from '@/carbon/icon'
 import { services as serviceCatalog, type CatalogStatus } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'
+import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { homeCatalogDescription } from '@/lib/home-catalog-i18n'
 import type { HomeCopy } from '@/lib/home-i18n'
 import type { HomeExtraCopy } from '@/lib/home-extra-i18n'
@@ -120,7 +121,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
                             {logo ? <img class="service-tile__logo" src={logo.src} alt={logo.alt} loading="lazy" decoding="async" /> : <Icon size={24} aria-hidden="true" />}
                           </div>
                           <div class="service-tile__content">
-                            <h3>{service.name}</h3>
+                            <h3>{homeCatalogName(locale, service.slug, service.name)}</h3>
                             <p>{service.shortDescription}</p>
                           </div>
                           <Show when={isUnavailable(service.status)}>

@@ -1,10 +1,11 @@
+import { panelDemoText } from './legal-index-i18n'
 import { normalizeLocale, type KmerLocale } from '@/lib/locales'
 import { applyOverlay, type Overlay } from './i18n-overlay'
 import orderTranslations from './i18n/order.json'
 
-export type OrderCopy = { order: string; demo: string; openDemo: string; credentials: string; sendingOff: string }
+export type OrderCopy = { order: string; demo: string; openDemo: string; credentials: string; password: string; sendingOff: string }
 
-const en: OrderCopy = { order: 'Order', demo: 'Demo', openDemo: 'Open the demo', credentials: 'Demo credentials', sendingOff: 'This demo mailbox cannot send email.' }
+const en: OrderCopy = { order: 'Order', demo: 'Demo', openDemo: 'Open the demo', credentials: 'Demo credentials', password: 'Password', sendingOff: 'This demo mailbox cannot send email.' }
 
 const copies: Partial<Record<KmerLocale, Partial<OrderCopy>>> = {
   fr: { order: 'Commander', demo: 'Démo', openDemo: 'Ouvrir la démo', credentials: 'Identifiants de démo', sendingOff: 'Cette boîte de démo ne peut pas envoyer d’e-mails.' },
@@ -30,5 +31,5 @@ const copies: Partial<Record<KmerLocale, Partial<OrderCopy>>> = {
 
 export function orderCopy(locale: unknown): OrderCopy {
   const code = normalizeLocale(locale) as KmerLocale
-  return applyOverlay({ ...en, ...(copies[code] ?? {}) }, (orderTranslations as Record<string, Overlay>)[code])
+  return applyOverlay({ ...en, ...(copies[code] ?? {}), password: panelDemoText(code, 4, 'Password') }, (orderTranslations as Record<string, Overlay>)[code])
 }

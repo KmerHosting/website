@@ -476,7 +476,15 @@
     "IP allowlist to choose who can connect": "யார் இணையலாம் என்பதைத் தேர்வுசெய்ய IP அனுமதிப்பட்டியல்",
     "7 daily backups kept, 3 manual backups and restore": "7 தினசரி காப்புப்பிரதிகள் சேமிக்கப்படும், 3 மேனுவல் காப்புப்பிரதிகள் மற்றும் மீட்டமைப்பு",
     "Start, stop, restart, password reset and plan upgrades from your dashboard": "உங்கள் டாஷ்போர்டிலிருந்து ஸ்டார்ட், ஸ்டாப், ரீஸ்டார்ட், கடவுச்சொல் ரீசெட் மற்றும் திட்ட அப்கிரேட்",
-    "Paid from your KmerHosting account credit, in USD": "உங்கள் KmerHosting கணக்கு கிரெடிட்டிலிருந்து USD-இல் கட்டணம்"
+    "Paid from your KmerHosting account credit, in USD": "உங்கள் KmerHosting கணக்கு கிரெடிட்டிலிருந்து USD-இல் கட்டணம்",
+    "Open-source apps": "திறந்த மூல செயலிகள்",
+    "Optional app installed at deployment: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur and more": "டிப்ளாய்மெண்ட் நேரத்தில் நிறுவப்படும் விருப்பச் செயலி: WordPress, Nextcloud, n8n, Supabase, Uptime Kuma, Classeur மற்றும் பல",
+    "Publisher, estimated disk space and plan fit shown before you install": "நிறுவுவதற்கு முன் வெளியீட்டாளர், மதிப்பிடப்பட்ட வட்டு இடம், திட்டப் பொருத்தம் ஆகியவை காட்டப்படும்",
+    "Your own domains with HTTPS, for apps or any port": "செயலிகள் அல்லது எந்தப் போர்ட்டுக்கும் HTTPS உடன் உங்கள் சொந்த டொமைன்கள்",
+    "Install, open and uninstall apps from the dashboard": "டாஷ்போர்டிலிருந்து செயலிகளை நிறுவவும், திறக்கவும், நீக்கவும்",
+    "One-click open-source apps, with HTTPS on your own domain": "ஒரே கிளிக்கில் திறந்த மூல செயலிகள், உங்கள் சொந்த டொமைனில் HTTPS உடன்",
+    "Choose your server (host77 or host173) when you order": "ஆர்டர் செய்யும்போது உங்கள் சர்வரை (host77 அல்லது host173) தேர்ந்தெடுக்கவும்",
+    "Shared IPv4 per server with reserved ports and shared IPv6": "ஒதுக்கப்பட்ட போர்ட்களுடன் ஒவ்வொரு சர்வருக்கும் பகிரப்பட்ட IPv4 மற்றும் பகிரப்பட்ட IPv6"
   },
   "patterns": {
     "^\\$([\\d.]+) renewal$": "புதுப்பித்தல் $ $1",

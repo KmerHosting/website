@@ -31,6 +31,8 @@ export function Turnstile(props: { onToken: (token: string | null) => void; rese
       props.onToken(null)
       return
     }
+    // The page carries this label in its own language (document.tsx).
+    container?.setAttribute('aria-label', document.body.dataset.khBotCheck || 'Bot verification')
     let active = true
     const render = () => {
       if (!active || !container || !window.turnstile || widgetId) return
@@ -72,7 +74,7 @@ export function Turnstile(props: { onToken: (token: string | null) => void; rese
 
   return (
     <Show when={siteKey}>
-      <div id={id} ref={container} aria-label="Bot verification" />
+      <div id={id} ref={container} />
     </Show>
   )
 }

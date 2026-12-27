@@ -53,15 +53,6 @@ export function pricingHref(href: string, locale: KmerLocale) {
   return `/${locale}${href}`
 }
 
-const monthly: Partial<Record<KmerLocale, string>> = {
-  fr: '/mois', es: '/mes', pt: '/mês', de: '/Monat', 'zh-Hans': '/月', 'zh-Hant': '/月', ar: '/شهر', hi: '/माह', pa: '/ਮਹੀਨਾ', gu: '/મહિને', mr: '/महिना', te: '/నెల', ta: '/மாதம்', bn: '/মাস', id: '/bulan', ja: '/月', ru: '/мес.', it: '/mese', ko: '/월', tr: '/ay', vi: '/tháng', ur: '/ماہ', nl: '/maand', pl: '/mies.', fa: '/ماه',
-}
-
-export function localizedCadence(cadence: string, locale: KmerLocale) {
-  if (cadence !== '/month') return registrationLabel(cadence, locale)
-  return monthly[locale] ?? cadence
-}
-
 function viewLabel(view: PricingView, copy: ClientPricingCopy) {
   if (view === 'All') return copy.all
   if (view === 'Hosting') return copy.hosting
@@ -121,7 +112,7 @@ function PriceGroup(props: { entry: PricingEntry; compact: boolean; locale: Kmer
                 return (
                   <PricingCard orderLabel={props.order.order} link={link()}>
                     <h4>{plan.name}</h4>
-                    <strong>{plan.price}<small>{localizedCadence(plan.cadence, props.locale)}</small></strong>
+                    <strong>{plan.price}<small>{registrationLabel(plan.cadence, props.locale)}</small></strong>
                     <Show when={english()}><p>{plan.description}</p></Show>
                     <Show when={english()}>
                       <ul class="pricing-card__features" aria-label={`${plan.name} ${props.compact ? props.copy.featurePreview : props.copy.features}`}>
