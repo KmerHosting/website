@@ -3,8 +3,7 @@
 import { For, Show } from 'solid-js'
 import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
-import { Application, Checkmark, DataBase, Partnership, Terminal } from '@/carbon/icons'
-import type { IconComponent } from '@/carbon/icon'
+import { Checkmark } from '@/carbon/icons'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { localizeCatalogValue } from '@/lib/catalog-i18n'
 import { liveServices } from '@/lib/live-catalog'
@@ -20,11 +19,19 @@ const vpsServer: Record<string, string> = {
 }
 
 type NavKey = 'navShared' | 'navDatabase' | 'navReseller'
-const main: Array<{ slug: string; path: string; icon: IconComponent; label?: NavKey }> = [
-  { slug: 'lxc-vps-hosting', path: '/vps-hosting', icon: Terminal },
-  { slug: 'shared-hosting-directadmin', path: '/shared-hosting', icon: Application, label: 'navShared' },
-  { slug: 'database-hosting', path: '/services/database-hosting', icon: DataBase, label: 'navDatabase' },
-  { slug: 'reseller-hosting-directadmin', path: '/reseller-hosting', icon: Partnership, label: 'navReseller' },
+// Sizes in px. The marks have different shapes, so each one gets the box that makes it look as large
+// as the others (about the same area), not the same height.
+const logos = {
+  linux: { src: '/platform-logos/linux.svg', width: 62, height: 73 },
+  cpanel: { src: '/platform-logos/cpanel.svg', width: 78, height: 52 },
+  postgresql: { src: '/platform-logos/postgresql.svg', width: 68, height: 70 },
+  directadmin: { src: '/platform-logos/directadmin.svg', width: 62, height: 72 },
+}
+const main: Array<{ slug: string; path: string; logo: keyof typeof logos; label?: NavKey }> = [
+  { slug: 'lxc-vps-hosting', path: '/vps-hosting', logo: 'linux' },
+  { slug: 'shared-hosting-directadmin', path: '/shared-hosting', logo: 'cpanel', label: 'navShared' },
+  { slug: 'database-hosting', path: '/services/database-hosting', logo: 'postgresql', label: 'navDatabase' },
+  { slug: 'reseller-hosting-directadmin', path: '/reseller-hosting', logo: 'directadmin', label: 'navReseller' },
 ]
 
 export function HeroServices(props: { locale: KmerLocale; label: string }) {
@@ -57,7 +64,7 @@ export function HeroServices(props: { locale: KmerLocale; label: string }) {
                 <li>
                   <Link href={locale === 'en' ? card.path : `/${locale}${card.path}`} class="hero-services__link">
                     <Tile class="hero-services__card">
-                      <h2 class="hero-services__name"><card.icon size={20} aria-hidden="true" />{card.name}</h2>
+                      <h2 class="hero-services__name">{card.name}</h2>
                       <p class="hero-services__price">
                         {words.from} <strong {...card.live}>{`$${card.price.toFixed(2)}`}</strong>{words.perMonth}
                       </p>
@@ -66,6 +73,8 @@ export function HeroServices(props: { locale: KmerLocale; label: string }) {
                           <For each={card.features}>{(feature) => <li><Checkmark size={16} aria-hidden="true" />{feature}</li>}</For>
                         </ul>
                       </Show>
+                      {/* Decorative: the title already names the service. */}
+                      <img class="hero-services__logo" {...logos[card.logo]} alt="" decoding="async" />
                     </Tile>
                   </Link>
                 </li>
