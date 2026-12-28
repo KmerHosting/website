@@ -188,7 +188,7 @@ ${holidayOffer()}- Free Shared Hosting can be upgraded in place to a paid plan o
 - [Partner Program](${site}/partners), [Affiliate program](${site}/affiliates) ([apply](${site}/affiliates/apply)) and [Referral program](${site}/referral) (details below)
 - [Careers](${site}/careers)
 - [Blog](${site}/blog)
-- [Community forum](https://forum.kmerhosting.com/)
+- [Community forum](https://forum.kmerhosting.com/): public questions, guides and ideas from customers and the KmerHosting team. Anyone can read it; writing uses the KmerHosting account. Billing and account questions go to a private support request instead. Topics and categories: [forum llms.txt](https://forum.kmerhosting.com/llms.txt). Docs: [Community forum](${site}/docs/troubleshooting/community).
 
 ## Partner Program (reseller)
 
