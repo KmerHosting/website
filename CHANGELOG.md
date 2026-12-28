@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.85.0](https://github.com/KmerHosting/website/compare/v1.84.0...v1.85.0) (2026-12-28)
+
+
+### Features
+
+* show product logos on the home offer cards ([#169](https://github.com/KmerHosting/website/issues/169)) ([e752d6a](https://github.com/KmerHosting/website/commit/e752d6a1a37fa45c15c60131f62532e5d8a4d2be))
+
 ## [1.84.0](https://github.com/KmerHosting/website/compare/v1.83.0...v1.84.0) (2026-12-28)
 
 
