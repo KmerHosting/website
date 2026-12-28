@@ -16,8 +16,8 @@ import { island } from '@/island'
 const SiteHeaderIsland = island('SiteHeader', SiteHeader)
 const PromoBannerIsland = island('PromoBanner', PromoBanner)
 
-const homepageTitle = 'Cloud Computing & Web Hosting | VPS, Reseller, Shared (cPanel, DirectAdmin) and More'
-const homepageDescription = 'We provide cPanel and DirectAdmin web hosting, reseller hosting, VPS Hosting (LXC) and VPS Hosting (KVM), domain registration, and professional email for websites, apps, and businesses.'
+const homepageTitle = 'Cloud Computing & Web Hosting | VPS, Reseller, cPanel'
+const homepageDescription = 'cPanel and DirectAdmin web hosting, reseller hosting, LXC and KVM VPS, domains and professional email for websites, apps and businesses.'
 const homepageSeo: Record<string, { title: string; description: string }> = {
   en: { title: homepageTitle, description: homepageDescription },
   fr: { title: 'Cloud computing et hébergement web | VPS, revendeur, mutualisé (cPanel, DirectAdmin) et plus', description: 'KmerHosting fournit l’hébergement web cPanel et DirectAdmin, l’hébergement revendeur, VPS Hosting (LXC) et VPS Hosting (KVM), l’enregistrement de domaines et des e-mails professionnels.' },

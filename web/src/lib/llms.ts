@@ -181,10 +181,11 @@ ${holidayOffer()}- Free Shared Hosting can be upgraded in place to a paid plan o
 ## Company and programs
 
 - [About KmerHosting](${site}/about)
+- [Shared Hosting overview](${site}/shared-hosting) and [VPS Hosting overview](${site}/vps-hosting)
 - [Compare hosting options](${site}/compare)
 - [VPS benchmark](${site}/benchmarks): official prices of seven large providers at the same memory, and speeds measured on KmerHosting VPS
 - [Changelog](${site}/changelog)
-- [Partner Program](${site}/partners), [Affiliate program](${site}/affiliates) and [Referral program](${site}/referral) (details below)
+- [Partner Program](${site}/partners), [Affiliate program](${site}/affiliates) ([apply](${site}/affiliates/apply)) and [Referral program](${site}/referral) (details below)
 - [Careers](${site}/careers)
 - [Blog](${site}/blog)
 - [Community forum](https://forum.kmerhosting.com/)
