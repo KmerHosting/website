@@ -71,6 +71,19 @@ function plainTitle(title: Metadata['title']): string | undefined {
   return undefined
 }
 
+// English search descriptions of the pages whose own introduction is too long for a results page.
+// The other languages keep their translated text.
+const searchDescriptions: Record<string, string> = {
+  '/services': 'Shared, Reseller, VPS (LXC), Database Hosting, domains and Email Hosting from KmerHosting, with prices in USD.',
+  '/reseller-hosting': 'Start your own hosting business with a white-label DirectAdmin reseller account, from Launch to Unlimited.',
+  '/partners': 'Resell DirectAdmin Reseller Hosting and Reseller VPS under your brand, with a 15% to 30% discount on every order and renewal.',
+  '/benchmarks': 'KmerHosting VPS next to seven large providers: official prices, what is included and speeds measured on our servers.',
+  '/services/php-hosting': 'PHP hosting with DirectAdmin or cPanel: PHP version selection, databases and application controls.',
+  '/services/python-hosting': 'Python hosting on cPanel: Python CLI, pip, the CloudLinux Python Selector and development tools.',
+  '/services/database-hosting': 'PostgreSQL, MariaDB, MongoDB, Redis or SQLite in an isolated container, with TLS, an IP allowlist and daily backups.',
+  '/services/ssl-certificates': 'Free SSL with every KmerHosting hosting plan and VPS: AutoSSL in cPanel and DirectAdmin, Let’s Encrypt on LXC VPS.',
+}
+
 /**
  * Metadata for a subpage with a canonical URL, hreflang alternates, Open Graph and Twitter card
  * tags that follow the page locale. Pass `translate` to replace the English title and description
@@ -90,10 +103,10 @@ export function localizedMetadata(
   const canonical = localizedUrl(locale, pathname)
   const text = translate?.(locale) || {}
   const title = text.title ?? base.title
-  const description = text.description ?? base.description ?? undefined
+  const description = text.description ?? (locale === 'en' ? searchDescriptions[pathname] : undefined) ?? base.description ?? undefined
   const baseOg = base.openGraph ?? {}
   const socialTitle = text.title ?? plainTitle(baseOg.title) ?? plainTitle(title)
-  const socialDescription = text.description ?? baseOg.description ?? description
+  const socialDescription = text.description ?? (locale === 'en' ? searchDescriptions[pathname] : undefined) ?? baseOg.description ?? description
   const images = baseOg.images ?? [defaultOgImage]
   return {
     ...base,
