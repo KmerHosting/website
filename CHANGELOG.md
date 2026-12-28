@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.83.0](https://github.com/KmerHosting/website/compare/v1.82.1...v1.83.0) (2026-12-28)
+
+
+### Features
+
+* shorter search result texts and more pages in llms.txt ([#164](https://github.com/KmerHosting/website/issues/164)) ([b1e8eaf](https://github.com/KmerHosting/website/commit/b1e8eaf0d9550e3c45ac09b53d3a033e634a8141))
+
 ## [1.82.1](https://github.com/KmerHosting/website/compare/v1.82.0...v1.82.1) (2026-12-27)
 
 
