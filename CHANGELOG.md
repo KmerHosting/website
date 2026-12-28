@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.84.0](https://github.com/KmerHosting/website/compare/v1.83.0...v1.84.0) (2026-12-28)
+
+
+### Features
+
+* describe the community forum in llms.txt ([#167](https://github.com/KmerHosting/website/issues/167)) ([3f13595](https://github.com/KmerHosting/website/commit/3f135954ced89feaeea4ccb6b7c40c1c6d1ac406))
+
 ## [1.83.0](https://github.com/KmerHosting/website/compare/v1.82.1...v1.83.0) (2026-12-28)
 
 
