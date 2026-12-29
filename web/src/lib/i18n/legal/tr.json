@@ -114,11 +114,86 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Mobil uygulama",
+        "paragraphs": [
+          "Android için KmerHosting uygulaması, web panosuyla aynı hesap verilerini aynı amaçlarla kullanır. Ayrıca kendi sürümünü, Android sürümünü ve telefon modelini gönderir; bunlar bağlı cihazlar listenizde görünür."
+        ],
+        "bullets": [
+          "Teknik raporlar: uygulama beklenmedik şekilde durduğunda kendi sürümünü, Android sürümünü, telefon modelini ve hatanın teknik izini, adınız ve e-posta adresiniz olmadan gönderir. Raporlar 90 gün saklanır.",
+          "Telefonunuzda: şifrelenmiş oturumunuz, dil, tema ve bildirim tercihleriniz ile hesap bilgilerinizin çıkış yaptığınızda silinen bir kopyası.",
+          "Parmak iziyle açma işlemini Android yapar: parmak iziniz bize hiçbir zaman ulaşmaz.",
+          "İstenen tek izin bildirim iznidir ve reddedebilirsiniz. Fotoğraflar, dosyalar ve kamera yalnızca bir görsel veya ek eklediğinizde kullanılır; bize yalnızca seçtikleriniz ulaşır.",
+          "Uygulamada reklam ve izleme yoktur, verilerinizi satmayız."
+        ],
+        "link": "Hesabınızı nasıl silersiniz"
+      },
+      {
         "id": "changes",
-        "title": "13. Değişiklikler ve iletişim",
+        "title": "14. Değişiklikler ve iletişim",
         "paragraphs": [
           "Hizmetlerimiz, sağlayıcılarımız, yasal yükümlülüklerimiz veya veri uygulamalarımız değiştiğinde bu politikayı güncelleyebiliriz. Bu sayfanın başındaki yürürlük tarihi, geçerli sürümü belirtir. Bir değişiklik önemliyse, dikkatinize sunmak için makul yollar kullanacağız. Sorular ve gizlilik talepleri hello@kmerhosting.com adresine gönderilebilir."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Hesap silme",
+    "description": "KmerHosting hesabınızı ve verilerini uygulamada veya web’de nasıl silersiniz.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. Uygulamada",
+        "bullets": [
+          "“Hesap”ı, ardından “Yardım ve yasal bilgiler”i açın.",
+          "“Hesabımı sil”i, ardından “Devam et”i seçin.",
+          "DELETE yazın ve onaylayın."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Web’de",
+        "paragraphs": [
+          "Hesap sayfanızı, ardından “Hesap silme” sekmesini açın. “Hesabımı sil”i seçin ve ekranda gösterilen onayı yazın."
+        ],
+        "link": "Hesap sayfamı aç"
+      },
+      {
+        "id": "services",
+        "title": "3. Önce hizmetlerinizi iptal edin",
+        "paragraphs": [
+          "Askıya alınmış olsa bile açık bir hosting, VPS, alan adı veya e-posta hizmeti bulunan hesap silinemez. Uygulama ve web, kalan hizmetleri gösterir."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Neler silinir",
+        "paragraphs": [
+          "Silme işlemi hemen gerçekleşir ve geri alınamaz."
+        ],
+        "bullets": [
+          "Profiliniz: ad, şirket, e-posta adresi, telefon numarası, posta adresi ve fotoğraf.",
+          "Giriş bilgileriniz. Tüm cihazlarınızdan çıkış yapılır ve API anahtarlarınız çalışmaz olur.",
+          "Destek talepleriniz ve ekleri.",
+          "Hesabınızda kalan ve kaybedilen kredi."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Neler saklanır ve neden",
+        "bullets": [
+          "Fatura kayıtları, yasaların gerektirdiği süre boyunca, adınız ve e-posta adresiniz olmadan.",
+          "Artık hesabınızla bağlantılı olmayan teknik kayıtlar ve güvenlik kayıtları.",
+          "E-posta adresinizin kodlanmış hâli, 90 gün boyunca. Bu sürede adres yeni bir hesap için kullanılamaz."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Hesabınıza erişemiyorsanız",
+        "paragraphs": [
+          "Hesabın e-posta adresinden bize yazın ve silinmesini isteyin. Silmeden önce hesabın size ait olduğunu doğrularız."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

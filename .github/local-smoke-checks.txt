@@ -18,6 +18,7 @@ GET http://127.0.0.1:5555/en/email-hosting 200
 GET http://127.0.0.1:5555/en/faq 200
 GET http://127.0.0.1:5555/en/services/lxc-vps-hosting 200
 GET http://127.0.0.1:5555/en/affiliates/apply 200 kh-island
+GET http://127.0.0.1:5555/en/account-deletion 200 Account deletion
 GET http://127.0.0.1:5555/en/verify-invoice 200 noindex
 GET http://127.0.0.1:5555/en/nope 404 404
 GET http://127.0.0.1:5555/services/unknown 404

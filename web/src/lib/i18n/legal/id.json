@@ -114,11 +114,86 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Aplikasi seluler",
+        "paragraphs": [
+          "Aplikasi KmerHosting untuk Android menggunakan data akun yang sama dengan dasbor web, untuk tujuan yang sama. Aplikasi ini juga mengirim versinya, versi Android, dan model ponsel, yang muncul di daftar perangkat terhubung Anda."
+        ],
+        "bullets": [
+          "Laporan teknis: ketika berhenti secara tidak terduga, aplikasi mengirim versinya, versi Android, model ponsel, dan jejak teknis kesalahan, tanpa nama atau alamat email Anda. Laporan disimpan selama 90 hari.",
+          "Di ponsel Anda: sesi terenkripsi Anda, pilihan bahasa, tema, dan notifikasi, serta salinan informasi akun Anda yang dihapus saat Anda keluar.",
+          "Buka kunci sidik jari dilakukan oleh Android: kami tidak pernah menerima sidik jari Anda.",
+          "Satu-satunya izin yang diminta adalah notifikasi, dan Anda dapat menolaknya. Foto, file, dan kamera hanya digunakan saat Anda menambahkan gambar atau lampiran, dan kami hanya menerima yang Anda pilih.",
+          "Aplikasi ini tidak memuat iklan maupun pelacakan, dan kami tidak menjual data Anda."
+        ],
+        "link": "Cara menghapus akun Anda"
+      },
+      {
         "id": "changes",
-        "title": "13. Perubahan dan kontak",
+        "title": "14. Perubahan dan kontak",
         "paragraphs": [
           "Kami dapat memperbarui kebijakan ini ketika layanan, penyedia, kewajiban hukum, atau praktik data kami berubah. Tanggal efektif di bagian atas halaman ini menunjukkan versi saat ini. Jika perubahan bersifat material, kami akan menggunakan cara yang wajar untuk menyampaikannya kepada Anda. Pertanyaan dan permintaan terkait privasi dapat dikirim ke hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Penghapusan akun",
+    "description": "Cara menghapus akun KmerHosting Anda beserta datanya, di aplikasi atau di web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. Di aplikasi",
+        "bullets": [
+          "Buka “Akun”, lalu “Bantuan dan legal”.",
+          "Pilih “Hapus akun saya”, lalu “Lanjutkan”.",
+          "Ketik DELETE dan konfirmasi."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Di web",
+        "paragraphs": [
+          "Buka halaman akun Anda, lalu tab “Penghapusan akun”. Pilih “Hapus akun saya” dan ketik konfirmasi yang ditampilkan di layar."
+        ],
+        "link": "Buka halaman akun saya"
+      },
+      {
+        "id": "services",
+        "title": "3. Batalkan layanan Anda terlebih dahulu",
+        "paragraphs": [
+          "Akun tidak dapat dihapus selama hosting, VPS, nama domain, atau layanan email masih terbuka, meskipun ditangguhkan. Aplikasi dan web menampilkan layanan yang tersisa."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Yang dihapus",
+        "paragraphs": [
+          "Penghapusan berlaku seketika dan tidak dapat dibatalkan."
+        ],
+        "bullets": [
+          "Profil Anda: nama, perusahaan, alamat email, nomor telepon, alamat pos, dan foto.",
+          "Data masuk Anda. Semua perangkat Anda dikeluarkan dan kunci API Anda berhenti berfungsi.",
+          "Permintaan dukungan Anda beserta lampirannya.",
+          "Sisa kredit akun Anda, yang akan hangus."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Yang disimpan dan alasannya",
+        "bullets": [
+          "Catatan penagihan, selama diwajibkan hukum, tanpa nama dan alamat email Anda.",
+          "Log teknis dan keamanan, yang tidak lagi terkait dengan akun Anda.",
+          "Bentuk tersandi dari alamat email Anda, selama 90 hari. Selama masa ini, alamat tersebut tidak dapat digunakan untuk akun baru."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Jika Anda tidak dapat mengakses akun",
+        "paragraphs": [
+          "Tulis kepada kami dari alamat email akun tersebut dan minta penghapusannya. Kami memastikan akun itu milik Anda sebelum menghapusnya."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

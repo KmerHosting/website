@@ -1,6 +1,7 @@
 import type { PolicySection } from '@/components/legal-policy-page'
 
 export const legalEffectiveDate = 'December 24, 2026'
+export const privacyEffectiveDate = 'December 29, 2026'
 export const termsEffectiveDate = 'December 26, 2026'
 export const refundEffectiveDate = 'December 26, 2026'
 
@@ -95,9 +96,71 @@ export const privacySections: PolicySection[] = [
     paragraphs: [`If you believe that your personal information has been misused or that a security incident may have occurred, contact hello@kmerhosting.com promptly with enough detail for us to investigate. KmerHosting operates from Yaoundé, Cameroon, and handles personal-data processing in accordance with applicable Cameroonian law, including Law No. 2024/017 of 23 December 2024 on the protection of personal data. You may also complain to a competent supervisory authority with jurisdiction over your situation. Where a Cameroonian data-protection authority is legally competent but not yet operational, the availability of that complaint route depends on its formal establishment and operating procedures.`],
   },
   {
+    id: 'mobile',
+    title: '13. Mobile application',
+    paragraphs: [`The KmerHosting application for Android uses the same account data as the web dashboard, for the same purposes. It also sends its version, the Android version and the phone model, which appear in your list of connected devices.`],
+    bullets: [
+      'Technical reports: when the application stops unexpectedly, it sends its version, the Android version, the phone model and a technical trace of the error, without your name or email address. Reports are kept for 90 days.',
+      'On your phone: your encrypted session, your language, theme and notification choices, and a copy of your account information that is erased when you sign out.',
+      'Fingerprint unlock is done by Android: we never receive your fingerprint.',
+      'The only permission requested is for notifications, and you can refuse it. Photos, files and the camera are used only when you add a picture or an attachment, and we receive only what you choose.',
+      'The application has no advertising and no tracking, and we do not sell your data.',
+    ],
+    link: 'How to delete your account',
+  },
+  {
     id: 'changes',
-    title: '13. Changes and contact',
+    title: '14. Changes and contact',
     paragraphs: [`We may update this policy when our services, providers, legal obligations, or data practices change. The effective date at the top of this page identifies the current version. If a change is material, we will use reasonable means to bring it to your attention. Questions and privacy requests can be sent to hello@kmerhosting.com.`],
+  },
+]
+
+export const accountDeletionSections: PolicySection[] = [
+  {
+    id: 'app',
+    title: '1. In the app',
+    bullets: [
+      'Open Account, then Help and legal.',
+      'Choose Delete my account, then Continue.',
+      'Type DELETE and confirm.',
+    ],
+  },
+  {
+    id: 'web',
+    title: '2. On the web',
+    paragraphs: ['Open your account page, then the Account deletion tab. Choose Delete my account and type the confirmation shown on the screen.'],
+    link: 'Open my account page',
+  },
+  {
+    id: 'services',
+    title: '3. Cancel your services first',
+    paragraphs: ['An account cannot be deleted while a hosting plan, a VPS, a domain name or an email service is still open, even if it is suspended. The app and the web show the services that remain.'],
+  },
+  {
+    id: 'erased',
+    title: '4. What is erased',
+    paragraphs: ['Deletion is immediate and cannot be undone.'],
+    bullets: [
+      'Your profile: name, company, email address, phone number, postal address and picture.',
+      'Your sign-in details. All your devices are signed out and your API keys stop working.',
+      'Your support requests and their attachments.',
+      'Your remaining account credit, which is lost.',
+    ],
+  },
+  {
+    id: 'kept',
+    title: '5. What is kept, and why',
+    bullets: [
+      'Billing records, for as long as the law requires, without your name or email address.',
+      'Technical and security logs, no longer linked to your account.',
+      'An encoded form of your email address, for 90 days. During this time, the address cannot be used for a new account.',
+    ],
+  },
+  {
+    id: 'no-access',
+    title: '6. If you cannot access your account',
+    paragraphs: ['Write to us from the email address of the account and ask for its deletion. We check that the account is yours before we delete it.'],
+    link: 'support@kmerhosting.com',
   },
 ]
 

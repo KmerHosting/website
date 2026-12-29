@@ -114,11 +114,86 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Mobile App",
+        "paragraphs": [
+          "Die KmerHosting-App für Android verwendet dieselben Kontodaten wie das Web-Dashboard, für dieselben Zwecke. Sie übermittelt außerdem ihre Version, die Android-Version und das Telefonmodell, die in Ihrer Liste der verbundenen Geräte erscheinen."
+        ],
+        "bullets": [
+          "Technische Berichte: Wenn die App unerwartet beendet wird, übermittelt sie ihre Version, die Android-Version, das Telefonmodell und ein technisches Fehlerprotokoll, ohne Ihren Namen und Ihre E-Mail-Adresse. Die Berichte werden 90 Tage aufbewahrt.",
+          "Auf Ihrem Telefon: Ihre verschlüsselte Sitzung, Ihre Einstellungen für Sprache, Design und Benachrichtigungen sowie eine Kopie Ihrer Kontoinformationen, die beim Abmelden gelöscht wird.",
+          "Das Entsperren per Fingerabdruck übernimmt Android: Wir erhalten Ihren Fingerabdruck nie.",
+          "Die einzige angefragte Berechtigung betrifft Benachrichtigungen, und Sie können sie ablehnen. Fotos, Dateien und die Kamera werden nur verwendet, wenn Sie ein Bild oder einen Anhang hinzufügen, und wir erhalten nur, was Sie auswählen.",
+          "Die App enthält keine Werbung und kein Tracking, und wir verkaufen Ihre Daten nicht."
+        ],
+        "link": "So löschen Sie Ihr Konto"
+      },
+      {
         "id": "changes",
-        "title": "13. Änderungen und Kontakt",
+        "title": "14. Änderungen und Kontakt",
         "paragraphs": [
           "Wir können diese Erklärung aktualisieren, wenn sich unsere Dienste, Anbieter, rechtlichen Pflichten oder Datenpraktiken ändern. Das Datum des Inkrafttretens am Anfang dieser Seite kennzeichnet die aktuelle Fassung. Bei wesentlichen Änderungen bringen wir diese Ihnen mit angemessenen Mitteln zur Kenntnis. Fragen und Datenschutzanfragen können an hello@kmerhosting.com gesendet werden."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Kontolöschung",
+    "description": "So löschen Sie Ihr KmerHosting-Konto und die zugehörigen Daten, in der App oder im Web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. In der App",
+        "bullets": [
+          "Öffnen Sie „Konto“ und dann „Hilfe und Rechtliches“.",
+          "Wählen Sie „Mein Konto löschen“ und dann „Weiter“.",
+          "Geben Sie DELETE ein und bestätigen Sie."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Im Web",
+        "paragraphs": [
+          "Öffnen Sie Ihre Kontoseite und dann den Reiter „Kontolöschung“. Wählen Sie „Mein Konto löschen“ und geben Sie die auf dem Bildschirm angezeigte Bestätigung ein."
+        ],
+        "link": "Meine Kontoseite öffnen"
+      },
+      {
+        "id": "services",
+        "title": "3. Kündigen Sie zuerst Ihre Dienste",
+        "paragraphs": [
+          "Ein Konto kann nicht gelöscht werden, solange ein Hosting, ein VPS, ein Domainname oder ein E-Mail-Dienst noch besteht, auch wenn er gesperrt ist. App und Web zeigen die verbleibenden Dienste an."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Was gelöscht wird",
+        "paragraphs": [
+          "Die Löschung erfolgt sofort und kann nicht rückgängig gemacht werden."
+        ],
+        "bullets": [
+          "Ihr Profil: Name, Firma, E-Mail-Adresse, Telefonnummer, Postanschrift und Bild.",
+          "Ihre Anmeldedaten. Alle Ihre Geräte werden abgemeldet und Ihre API-Schlüssel funktionieren nicht mehr.",
+          "Ihre Supportanfragen und deren Anhänge.",
+          "Ihr verbleibendes Kontoguthaben, das verfällt."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Was aufbewahrt wird und warum",
+        "bullets": [
+          "Abrechnungsunterlagen, so lange das Gesetz es verlangt, ohne Ihren Namen und Ihre E-Mail-Adresse.",
+          "Technische Protokolle und Sicherheitsprotokolle, die nicht mehr mit Ihrem Konto verknüpft sind.",
+          "Eine codierte Form Ihrer E-Mail-Adresse, 90 Tage lang. In dieser Zeit kann die Adresse nicht für ein neues Konto verwendet werden."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Wenn Sie keinen Zugriff auf Ihr Konto haben",
+        "paragraphs": [
+          "Schreiben Sie uns von der E-Mail-Adresse des Kontos aus und bitten Sie um die Löschung. Wir prüfen, ob das Konto Ihnen gehört, bevor wir es löschen."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

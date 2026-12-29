@@ -217,6 +217,7 @@ The live dashboard and website prices are authoritative if a PDF differs.
 - [Legal index](${site}/legal)
 - [Terms of Service](${site}/terms)
 - [Privacy Policy](${site}/privacy)
+- [Account deletion](${site}/account-deletion): how to delete an account in the app or on the web, what is erased and what is kept.
 - [Refund Policy](${site}/refund)
 - [Cookie Policy](${site}/cookies)
 - [AI Usage Policy](${site}/ai-usage)

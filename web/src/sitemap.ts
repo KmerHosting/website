@@ -55,6 +55,7 @@ export function sitemapEntries(): SitemapEntry[] {
     page('/abuse', 'yearly', 0.5, ['web/src/components/abuse-report-form.tsx', 'web/src/lib/abuse-i18n.ts', 'web/src/lib/i18n/abuse.json']),
     page('/legal', 'yearly', 0.6),
     page('/privacy', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
+    page('/account-deletion', 'yearly', 0.4, ['web/src/lib/legal-policies.ts']),
     page('/terms', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
     page('/refund', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
     page('/cookies', 'yearly', 0.4, ['web/src/lib/legal-policies.ts']),
