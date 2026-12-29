@@ -422,7 +422,7 @@ export const services: CatalogItem[] = [
     audience: 'Website owners and developers running PHP applications that need a focused shared hosting plan.',
     externalUrl: 'https://dash.kmerhosting.com/shared-hosting/',
     pricing: [directAdminPhpPricing, cpanelPhpPricing],
-    featureGroups: [{ title: 'PHP application tooling', items: ['Multiple PHP Selector', 'phpMyAdmin database management', 'Softaculous App Installer', 'CloudLinux account isolation', 'LiteSpeed Enterprise on DirectAdmin plans', 'Git Version Control and Web Terminal on applicable cPanel plans'] }, { title: 'Platform controls', items: ['Storage, email, database and FTP limits by plan', 'DNS management and SSL certificate controls', 'File Manager and FTP access', 'Resource-limit protection and monitoring', 'Live availability confirmed in the Customer Dashboard'] }],
+    featureGroups: [{ title: 'PHP application tooling', items: ['Multiple PHP Selector', 'phpMyAdmin database management', 'Softaculous App Installer', 'CloudLinux account isolation', 'LiteSpeed Enterprise', 'Git Version Control and Web Terminal on applicable cPanel plans'] }, { title: 'Platform controls', items: ['Storage, email, database and FTP limits by plan', 'DNS management and SSL certificate controls', 'File Manager and FTP access', 'Resource-limit protection and monitoring', 'Live availability confirmed in the Customer Dashboard'] }],
   },
   {
     slug: 'wordpress-hosting', name: 'WordPress Hosting',
@@ -433,7 +433,7 @@ export const services: CatalogItem[] = [
     audience: 'Creators, businesses and agencies building WordPress websites, stores and content portfolios.',
     externalUrl: 'https://dash.kmerhosting.com/shared-hosting/',
     pricing: [directAdminWordPressPricing, cpanelWordPressPricing],
-    featureGroups: [{ title: 'WordPress foundation', items: ['WordPress preinstalled', 'Softaculous WordPress installer', 'Multiple PHP Selector', 'phpMyAdmin database management', 'SSL certificate controls and DNS management', 'CloudLinux account isolation'] }, { title: 'Choose your panel', items: ['DirectAdmin plans with LiteSpeed Enterprise', 'cPanel plans with AutoSSL and resource monitoring', 'Jailed SSH, Web Terminal and Git Version Control on applicable higher cPanel tiers', 'Storage, mail, database and FTP limits shown per plan', 'Live availability confirmed in the Customer Dashboard'] }],
+    featureGroups: [{ title: 'WordPress foundation', items: ['WordPress preinstalled', 'Softaculous WordPress installer', 'Multiple PHP Selector', 'phpMyAdmin database management', 'SSL certificate controls and DNS management', 'CloudLinux account isolation'] }, { title: 'Choose your panel', items: ['DirectAdmin or cPanel plans with LiteSpeed Enterprise', 'cPanel plans with AutoSSL and resource monitoring', 'Jailed SSH, Web Terminal and Git Version Control on applicable higher cPanel tiers', 'Storage, mail, database and FTP limits shown per plan', 'Live availability confirmed in the Customer Dashboard'] }],
   },
   {
     slug: 'nodejs-hosting', name: 'Node.js Hosting',
