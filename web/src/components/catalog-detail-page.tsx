@@ -267,7 +267,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
       <section id="get-started" class="cta-section catalog-detail__cta" aria-labelledby="get-started-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
-          <h2 id="get-started-title">{isComingSoon ? `${item.name} ${copy.roadmapTitle}` : isOutOfStock ? `${item.name} ${copy.outOfStockTitle}` : `${copy.readyTitle} ${item.name}?`}</h2>
+            <h2 id="get-started-title">{isComingSoon ? `${item.name} ${copy.roadmapTitle}` : isOutOfStock ? `${item.name} ${copy.outOfStockTitle}` : copy.readyTitle.replace('{service}', item.name)}</h2>
             <p>{isComingSoon ? copy.roadmapBody : isOutOfStock ? copy.outOfStockBody : copy.serviceBody}</p>
             {isUnavailable && WAITLIST_PRODUCTS.includes(props.item.slug) ? (
               <WaitlistForm product={props.item.slug} locale={stripLocale} />

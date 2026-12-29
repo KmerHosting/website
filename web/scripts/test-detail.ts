@@ -1,6 +1,7 @@
 // Short texts of the service pages (lib/detail-content.ts): every language has all of them, and the
 // numbers, ranges and column rules still match the plan catalog.
 import translations from '../src/lib/i18n/detail.json'
+import { catalogUiCopy } from '../src/lib/catalog-ui-i18n'
 import { findCatalogItem, isCatalogUnavailable, services } from '../src/lib/catalog'
 import { getCatalogStatus } from '../src/lib/catalog-availability'
 import { getCatalogDisplayItem } from '../src/lib/catalog-display'
@@ -11,6 +12,8 @@ const problems: string[] = []
 const texts = detailTexts()
 const table = translations as Record<string, Record<string, string>>
 for (const locale of SUPPORTED_LOCALES) {
+  // The closing title is a whole sentence with the service name in it.
+  if (!catalogUiCopy(locale).readyTitle.includes('{service}')) problems.push(`${locale}: the closing title has no {service}`)
   if (locale === 'en') continue
   for (const text of texts) {
     const translated = table[locale]?.[text]
