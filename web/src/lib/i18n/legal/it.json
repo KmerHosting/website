@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Prima di eliminare",
         "paragraphs": [
-          "Un account può essere eliminato 60 giorni dopo la sua creazione.",
+          "Puoi richiedere l'eliminazione in qualsiasi momento. Un account viene eliminato non prima di 60 giorni dalla sua creazione. Fino ad allora la tua richiesta resta in attesa e puoi annullarla.",
           "Un account non può essere eliminato finché un hosting, un VPS, un nome di dominio o un servizio email è ancora aperto, anche se sospeso. L’app e il web mostrano i servizi rimanenti."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. Che cosa viene cancellato",
         "paragraphs": [
-          "L’eliminazione è immediata e non può essere annullata."
+          "L'eliminazione è irreversibile."
         ],
         "bullets": [
           "Il tuo profilo: nome, azienda, indirizzo email, numero di telefono, indirizzo postale e foto.",

@@ -134,12 +134,12 @@ export const accountDeletionSections: PolicySection[] = [
   {
     id: 'services',
     title: '3. Before you delete',
-    paragraphs: ['An account can be deleted 60 days after it was created.', 'An account cannot be deleted while a hosting plan, a VPS, a domain name or an email service is still open, even if it is suspended. The app and the web show the services that remain.'],
+    paragraphs: ['You can request the deletion at any time. An account is deleted 60 days after it was created at the earliest. Until then, your request waits and you can cancel it.', 'An account cannot be deleted while a hosting plan, a VPS, a domain name or an email service is still open, even if it is suspended. The app and the web show the services that remain.'],
   },
   {
     id: 'erased',
     title: '4. What is erased',
-    paragraphs: ['Deletion is immediate and cannot be undone.'],
+    paragraphs: ['Deletion cannot be undone.'],
     bullets: [
       'Your profile: name, company, email address, phone number, postal address and picture.',
       'Your sign-in details. All your devices are signed out and your API keys stop working.',

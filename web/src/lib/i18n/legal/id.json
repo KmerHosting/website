@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Sebelum menghapus",
         "paragraphs": [
-          "Akun dapat dihapus 60 hari setelah dibuat.",
+          "Anda dapat meminta penghapusan kapan saja. Akun dihapus paling cepat 60 hari setelah dibuat. Sampai saat itu, permintaan Anda menunggu dan dapat Anda batalkan.",
           "Akun tidak dapat dihapus selama hosting, VPS, nama domain, atau layanan email masih terbuka, meskipun ditangguhkan. Aplikasi dan web menampilkan layanan yang tersisa."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. Yang dihapus",
         "paragraphs": [
-          "Penghapusan berlaku seketika dan tidak dapat dibatalkan."
+          "Penghapusan tidak dapat dibatalkan setelah dilakukan."
         ],
         "bullets": [
           "Profil Anda: nama, perusahaan, alamat email, nomor telepon, alamat pos, dan foto.",

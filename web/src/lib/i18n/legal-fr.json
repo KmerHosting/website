@@ -161,7 +161,7 @@
         "id": "services",
         "title": "3. Avant de supprimer",
         "paragraphs": [
-          "Un compte peut être supprimé 60 jours après sa création.",
+          "Vous pouvez demander la suppression à tout moment. Un compte est supprimé au plus tôt 60 jours après sa création. D'ici là, votre demande reste en attente et vous pouvez l'annuler.",
           "Un compte ne peut pas être supprimé tant qu’un hébergement, un VPS, un nom de domaine ou un service e-mail est encore ouvert, même suspendu. L’application et le web affichent les services restants."
         ]
       },
@@ -169,7 +169,7 @@
         "id": "erased",
         "title": "4. Ce qui est effacé",
         "paragraphs": [
-          "La suppression est immédiate et définitive."
+          "La suppression est irréversible."
         ],
         "bullets": [
           "Votre profil : nom, entreprise, adresse e-mail, numéro de téléphone, adresse postale et photo.",

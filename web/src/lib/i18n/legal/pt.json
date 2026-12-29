@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Antes de eliminar",
         "paragraphs": [
-          "Uma conta pode ser eliminada 60 dias após a sua criação.",
+          "Pode pedir a eliminação a qualquer momento. Uma conta é eliminada, no mínimo, 60 dias após a sua criação. Até lá, o seu pedido fica em espera e pode cancelá-lo.",
           "Uma conta não pode ser eliminada enquanto tiver um alojamento, um VPS, um nome de domínio ou um serviço de e-mail ainda aberto, mesmo suspenso. A aplicação e a web mostram os serviços restantes."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. O que é apagado",
         "paragraphs": [
-          "A eliminação é imediata e não pode ser anulada."
+          "A eliminação não pode ser anulada."
         ],
         "bullets": [
           "O seu perfil: nome, empresa, endereço de e-mail, número de telefone, morada e fotografia.",

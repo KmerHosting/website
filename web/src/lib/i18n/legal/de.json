@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Vor dem Löschen",
         "paragraphs": [
-          "Ein Konto kann 60 Tage nach seiner Erstellung gelöscht werden.",
+          "Sie können die Löschung jederzeit anfordern. Ein Konto wird frühestens 60 Tage nach seiner Erstellung gelöscht. Bis dahin wartet Ihre Anfrage, und Sie können sie zurückziehen.",
           "Ein Konto kann nicht gelöscht werden, solange ein Hosting, ein VPS, ein Domainname oder ein E-Mail-Dienst noch besteht, auch wenn er gesperrt ist. App und Web zeigen die verbleibenden Dienste an."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. Was gelöscht wird",
         "paragraphs": [
-          "Die Löschung erfolgt sofort und kann nicht rückgängig gemacht werden."
+          "Die Löschung kann nicht rückgängig gemacht werden."
         ],
         "bullets": [
           "Ihr Profil: Name, Firma, E-Mail-Adresse, Telefonnummer, Postanschrift und Bild.",

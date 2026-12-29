@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Przed usunięciem",
         "paragraphs": [
-          "Konto można usunąć 60 dni po jego utworzeniu.",
+          "O usunięcie możesz poprosić w każdej chwili. Konto jest usuwane najwcześniej 60 dni po utworzeniu. Do tego czasu Twoja prośba czeka i możesz ją anulować.",
           "Konta nie można usunąć, dopóki hosting, VPS, domena lub usługa e-mail są nadal otwarte, nawet jeśli są zawieszone. Aplikacja i strona pokazują pozostałe usługi."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. Co zostaje usunięte",
         "paragraphs": [
-          "Usunięcie jest natychmiastowe i nie można go cofnąć."
+          "Usunięcia nie można cofnąć."
         ],
         "bullets": [
           "Twój profil: imię i nazwisko, firma, adres e-mail, numer telefonu, adres pocztowy i zdjęcie.",

@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Silmeden önce",
         "paragraphs": [
-          "Bir hesap, oluşturulmasından 60 gün sonra silinebilir.",
+          "Silme talebinde istediğiniz zaman bulunabilirsiniz. Bir hesap, oluşturulmasından en erken 60 gün sonra silinir. O zamana kadar talebiniz bekler ve iptal edebilirsiniz.",
           "Askıya alınmış olsa bile açık bir hosting, VPS, alan adı veya e-posta hizmeti bulunan hesap silinemez. Uygulama ve web, kalan hizmetleri gösterir."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. Neler silinir",
         "paragraphs": [
-          "Silme işlemi hemen gerçekleşir ve geri alınamaz."
+          "Silme işlemi geri alınamaz."
         ],
         "bullets": [
           "Profiliniz: ad, şirket, e-posta adresi, telefon numarası, posta adresi ve fotoğraf.",

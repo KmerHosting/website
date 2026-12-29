@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Trước khi xóa",
         "paragraphs": [
-          "Có thể xóa tài khoản sau 60 ngày kể từ khi tạo.",
+          "Bạn có thể yêu cầu xóa bất cứ lúc nào. Tài khoản bị xóa sớm nhất 60 ngày sau khi tạo. Cho đến lúc đó, yêu cầu của bạn được giữ chờ và bạn có thể hủy.",
           "Không thể xóa tài khoản khi còn hosting, VPS, tên miền hoặc dịch vụ email đang mở, kể cả khi đã bị tạm ngưng. Ứng dụng và trang web hiển thị các dịch vụ còn lại."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. Những gì bị xóa",
         "paragraphs": [
-          "Việc xóa có hiệu lực ngay và không thể hoàn tác."
+          "Không thể hoàn tác việc xóa."
         ],
         "bullets": [
           "Hồ sơ của bạn: tên, công ty, địa chỉ email, số điện thoại, địa chỉ bưu chính và ảnh.",

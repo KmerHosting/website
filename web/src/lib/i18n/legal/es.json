@@ -162,7 +162,7 @@
         "id": "services",
         "title": "3. Antes de eliminar",
         "paragraphs": [
-          "Una cuenta se puede eliminar 60 días después de su creación.",
+          "Puedes solicitar la eliminación en cualquier momento. Una cuenta se elimina como pronto 60 días después de su creación. Hasta entonces, tu solicitud queda en espera y puedes cancelarla.",
           "Una cuenta no se puede eliminar mientras tenga un hosting, un VPS, un nombre de dominio o un servicio de correo abierto, aunque esté suspendido. La aplicación y la web muestran los servicios pendientes."
         ]
       },
@@ -170,7 +170,7 @@
         "id": "erased",
         "title": "4. Qué se borra",
         "paragraphs": [
-          "La eliminación es inmediata y no se puede deshacer."
+          "La eliminación no se puede deshacer."
         ],
         "bullets": [
           "Tu perfil: nombre, empresa, dirección de correo, número de teléfono, dirección postal y foto.",
