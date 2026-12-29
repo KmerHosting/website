@@ -1,6 +1,5 @@
 # Builds and switches to the commit checked out in /opt/kmerhosting.com. Started (without waiting)
-# by /usr/local/sbin/kmerhosting.com-deploy, which the "Deploy website release" workflow runs over
-# SSH; the workflow then waits for /var/lib/kmerhosting.com/deployed-sha and /api/health.
+# by /usr/local/sbin/kmerhosting.com-deploy.
 # Installed as /etc/systemd/system/kmerhosting.com-auto-deploy.service.
 
 [Unit]
