@@ -1,0 +1,23 @@
+name: Page pictures
+on:
+  push:
+    branches: [capture-deletion-page]
+permissions:
+  contents: read
+jobs:
+  pictures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.0
+      - run: bun install --frozen-lockfile
+      - run: bun run build
+        env:
+          KH_LIVE_CATALOG: "0"
+      - run: bun ../capture/run.ts
