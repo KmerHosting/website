@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.86.1](https://github.com/KmerHosting/website/compare/v1.86.0...v1.86.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* align the closing panel with the page columns and reword its title ([#174](https://github.com/KmerHosting/website/issues/174)) ([3a88f19](https://github.com/KmerHosting/website/commit/3a88f191dd46f8e412604cffa68620a849eeae77))
+
 ## [1.86.0](https://github.com/KmerHosting/website/compare/v1.85.0...v1.86.0) (2026-12-29)
 
 
