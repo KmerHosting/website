@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.87.0](https://github.com/KmerHosting/website/compare/v1.86.1...v1.87.0) (2026-12-29)
+
+
+### Features
+
+* add the account deletion page and the mobile application to the privacy policy ([#178](https://github.com/KmerHosting/website/issues/178)) ([f158fd2](https://github.com/KmerHosting/website/commit/f158fd2613638b54f3796efa35c4a32fc29b19bf))
+
 ## [1.86.1](https://github.com/KmerHosting/website/compare/v1.86.0...v1.86.1) (2026-12-29)
 
 
