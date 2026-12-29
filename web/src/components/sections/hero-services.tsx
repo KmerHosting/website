@@ -7,6 +7,7 @@ import { Checkmark } from '@/carbon/icons'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { localizeCatalogValue } from '@/lib/catalog-i18n'
 import { liveServices } from '@/lib/live-catalog'
+import { findServiceLanding } from '@/lib/service-landing'
 import { siteShellCopy } from '@/lib/site-i18n'
 import { liveFrom, lowestPrice } from '@/lib/starting-price'
 import { compareCopy } from '@/lib/trust-pages-i18n'
@@ -27,11 +28,12 @@ const logos = {
   postgresql: { src: '/platform-logos/postgresql.svg', width: 68, height: 70 },
   directadmin: { src: '/platform-logos/directadmin.svg', width: 62, height: 72 },
 }
-const main: Array<{ slug: string; path: string; logo: keyof typeof logos; label?: NavKey }> = [
-  { slug: 'lxc-vps-hosting', path: '/vps-hosting', logo: 'linux' },
-  { slug: 'shared-hosting-directadmin', path: '/shared-hosting', logo: 'cpanel', label: 'navShared' },
-  { slug: 'database-hosting', path: '/services/database-hosting', logo: 'postgresql', label: 'navDatabase' },
-  { slug: 'reseller-hosting-directadmin', path: '/reseller-hosting', logo: 'directadmin', label: 'navReseller' },
+const main: Array<{ slugs: readonly string[]; path: string; logo: keyof typeof logos; label?: NavKey }> = [
+  { slugs: ['lxc-vps-hosting'], path: '/vps-hosting', logo: 'linux' },
+  // Every service of the Shared Hosting page: the card shows the lowest of their prices.
+  { slugs: findServiceLanding('shared-hosting')!.slugs, path: '/shared-hosting', logo: 'cpanel', label: 'navShared' },
+  { slugs: ['database-hosting'], path: '/services/database-hosting', logo: 'postgresql', label: 'navDatabase' },
+  { slugs: ['reseller-hosting-directadmin'], path: '/reseller-hosting', logo: 'directadmin', label: 'navReseller' },
 ]
 
 export function HeroServices(props: { locale: KmerLocale; label: string }) {
@@ -40,10 +42,12 @@ export function HeroServices(props: { locale: KmerLocale; label: string }) {
   const nav = siteShellCopy(locale)
   const catalog = liveServices()
   const cards = main.flatMap((entry) => {
-    const item = catalog.find(({ slug }) => slug === entry.slug)
+    const items = catalog.filter((item) => entry.slugs.includes(item.slug) && getCatalogStatus(item) === 'available')
+    const item = { pricing: items.flatMap(({ pricing }) => pricing ?? []) }
     const price = lowestPrice(item)
-    if (!item || price === null || getCatalogStatus(item) !== 'available') return []
-    const plan = item.pricing?.flatMap((group) => group.plans).find(({ priceValue }) => priceValue === price)
+    if (price === null) return []
+    // The price and the listed features come from the same plan.
+    const plan = item.pricing.flatMap((group) => group.plans).find(({ priceValue }) => priceValue === price)
     // FTP accounts and yearly-billing offers say little about an entry plan.
     const features = (plan?.features ?? []).filter((feature) => !/FTP|annual/i.test(feature)).slice(0, 4)
     return [{
