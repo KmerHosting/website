@@ -5,8 +5,8 @@
 /** Day the official pages were read and our servers were measured. */
 export const checkedOn = '2026-12-24'
 
-/** Monthly price as published. `from`: starting price; `mark`: see the notes under the tables. */
-export type Offer = { provider: string; cpu: number; storage: string; traffic: string | null; price: string; from?: boolean; mark?: boolean }
+/** Monthly price as published. `from`: starting price; `then`: monthly price after 24 months paid upfront; `setup`: a setup fee can be added. */
+export type Offer = { provider: string; cpu: number; storage: string; traffic: string | null; price: string; from?: boolean; then?: string; setup?: boolean }
 
 /** Offers with the same memory, by monthly price. Our own plan is added from the live catalog. */
 export const sizes: ReadonlyArray<{ memory: string; plan: string; offers: Offer[] }> = [
@@ -35,7 +35,7 @@ export const sizes: ReadonlyArray<{ memory: string; plan: string; offers: Offer[
     plan: 'Tiny 4G',
     offers: [
       { provider: 'OVHcloud', cpu: 2, storage: '40 GB', traffic: null, price: '$4.54', from: true },
-      { provider: 'Hostinger', cpu: 1, storage: '50 GB', traffic: '4 TB', price: '$6.49', mark: true },
+      { provider: 'Hostinger', cpu: 1, storage: '50 GB', traffic: '4 TB', price: '$6.49', then: '$11.99' },
       { provider: 'Hetzner', cpu: 2, storage: '80 GB', traffic: '20 TB', price: '€16.99', from: true },
       { provider: 'Vultr', cpu: 2, storage: '80 GB', traffic: '3 TB', price: '$20.00' },
       { provider: 'DigitalOcean', cpu: 2, storage: '80 GB', traffic: '4 TB', price: '$24.00' },
@@ -46,9 +46,9 @@ export const sizes: ReadonlyArray<{ memory: string; plan: string; offers: Offer[
     memory: '8 GB',
     plan: 'Tiny 8G',
     offers: [
-      { provider: 'Contabo', cpu: 4, storage: '100 GB', traffic: null, price: '$7.70' },
+      { provider: 'Contabo', cpu: 4, storage: '100 GB', traffic: null, price: '$7.70', setup: true },
       { provider: 'OVHcloud', cpu: 4, storage: '75 GB', traffic: null, price: '$8.50', from: true },
-      { provider: 'Hostinger', cpu: 2, storage: '100 GB', traffic: '8 TB', price: '$8.99', mark: true },
+      { provider: 'Hostinger', cpu: 2, storage: '100 GB', traffic: '8 TB', price: '$8.99', then: '$14.99' },
       { provider: 'Hetzner', cpu: 4, storage: '160 GB', traffic: '20 TB', price: '€30.49', from: true },
       { provider: 'Vultr', cpu: 4, storage: '160 GB', traffic: '4 TB', price: '$40.00' },
       { provider: 'Amazon Lightsail', cpu: 2, storage: '160 GB', traffic: '5 TB', price: '$44.00' },
@@ -87,6 +87,17 @@ export const commands = [
   'fio --name=t --filename=t --size=512M --direct=1 --ioengine=libaio --runtime=4 --time_based --rw=read --bs=1M --iodepth=8',
   'curl -o /dev/null https://fsn1-speed.hetzner.com/100MB.bin',
 ].join('\n')
+
+/** Official page of each provider, and its service level page when it has one. */
+export const pages: Readonly<Record<string, { plans: string; sla?: string }>> = {
+  OVHcloud: { plans: 'OVHcloud VPS' },
+  Hostinger: { plans: 'Hostinger VPS' },
+  Contabo: { plans: 'Contabo VPS' },
+  Hetzner: { plans: 'Hetzner Cloud' },
+  DigitalOcean: { plans: 'DigitalOcean Droplets', sla: 'DigitalOcean SLA' },
+  Vultr: { plans: 'Vultr', sla: 'Vultr SLA' },
+  'Amazon Lightsail': { plans: 'Amazon Lightsail', sla: 'Amazon Lightsail SLA' },
+}
 
 export const sources: ReadonlyArray<readonly [label: string, href: string]> = [
   ['OVHcloud VPS', 'https://www.ovhcloud.com/en/vps/'],

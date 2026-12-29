@@ -8,8 +8,11 @@ import { fixedLabels } from '@/lib/fixed-labels'
 import { COMMON_MESSAGES, type KmerLocale } from '@/lib/locales'
 import { liveFrom, lowestPrice } from '@/lib/starting-price'
 import { compareCopy } from '@/lib/trust-pages-i18n'
-import { Breadcrumb, BreadcrumbItem, ClickableTile, Column, Grid, Tag } from '@/carbon'
-import { Application, Launch, VirtualMachine } from '@/carbon/icons'
+import { Breadcrumb, BreadcrumbItem, Column, Grid } from '@/carbon'
+import { ArrowRight, Checkmark, VirtualMachine } from '@/carbon/icons'
+import { ScreenShot, type ScreenName } from '@/components/screen-shot'
+import { detailContent, detailCopy, detailLabels, landingLeads, type DetailValue } from '@/lib/detail-content'
+import { registrationLabel } from '@/lib/cadence'
 import { CatalogDetailPage } from '@/components/catalog-detail-page'
 import { findLiveCatalogItem } from '@/lib/live-catalog'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'
@@ -22,16 +25,8 @@ import { homeCopy } from '@/lib/home-i18n'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
 
-// Services with a well-known logo show it; the others get an icon.
-const logos: Record<string, string> = {
-  'shared-hosting-directadmin': '/platform-logos/directadmin.svg',
-  'shared-hosting-cpanel': '/platform-logos/cpanel.svg',
-  'php-hosting': '/service-logos/php.svg',
-  'wordpress-hosting': '/service-logos/wordpress.svg',
-  'nodejs-hosting': '/service-logos/nodejs.svg',
-  'python-hosting': '/service-logos/python.svg',
-  'laravel-hosting': '/service-logos/laravel.svg',
-}
+/** The terminal shows a VPS better than its settings page, next to the other cards. */
+const cardScreens: Partial<Record<string, ScreenName>> = { 'lxc-vps-hosting': 'term' }
 
 const siteUrl = 'https://kmerhosting.com'
 
@@ -77,9 +72,10 @@ export function ServiceLandingPage(props: { path: string }) {
     return <CatalogDetailPage item={localizeCatalogItem(first, locale)} locale={locale} canonicalPath={`/${landing.path}`} displayName={name} />
   }
 
-  const words = compareCopy(locale)
-  const FallbackIcon = landing.path === 'vps-hosting' ? VirtualMachine : Application
-  const description = homeCatalogDescription(locale, first.slug, first.description)
+  const { from } = compareCopy(locale)
+  const words = detailCopy(locale)
+  // "5 to 30 websites", or the parts separated by commas.
+  const point = (parts: readonly DetailValue[]) => parts.map(words.value).join(typeof parts[0] !== 'string' && typeof parts[1] === 'string' ? ' ' : ', ')
   const breadcrumbData = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -105,7 +101,7 @@ export function ServiceLandingPage(props: { path: string }) {
     })),
   }
   return (
-    <main id="main-content" class="page-main service-landing">
+    <main id="main-content" class="page-main service-landing detail-page">
       <script type="application/ld+json" innerHTML={JSON.stringify(breadcrumbData)} />
       <script type="application/ld+json" innerHTML={JSON.stringify(listData)} />
       <section class="page-hero catalog-detail__hero" aria-labelledby="service-landing-title">
@@ -116,34 +112,47 @@ export function ServiceLandingPage(props: { path: string }) {
               <BreadcrumbItem isCurrentPage>{name}</BreadcrumbItem>
             </Breadcrumb>
             <h1 id="service-landing-title" class="catalog-detail__title">{name}</h1>
-            <p class="catalog-detail__subtitle">{description}</p>
+            <p class="catalog-detail__subtitle">{words.text(landingLeads[landing.path] ?? '')}</p>
           </Column>
         </Grid>
       </section>
-      <section class="section" aria-label={name}>
+      <section class="section service-cards" aria-label={name}>
         <Grid>
           <Column sm={4} md={8} lg={16}>
-            <ul class="support-grid landing-grid" classList={{ 'landing-grid--three': items.length === 3 }} role="list">
+            <ul class="service-cards__list" role="list">
               <For each={items}>{(item) => {
+                const content = detailContent[item.slug]
                 const status = getCatalogStatus(item)
                 const unavailable = status === 'coming-soon' || status === 'out-of-stock'
                 const price = unavailable ? null : lowestPrice(item)
+                const label = homeCatalogName(locale, item.slug, item.name)
+                const shot = cardScreens[item.slug] ?? content.shot
                 return (
-                  <li class="support-channel">
-                    <ClickableTile href={localizedPath(`/services/${item.slug}`, locale)} class="support-channel__link">
-                      <span class="support-channel__head">
-                        {logos[item.slug]
-                          ? <img class={`landing-grid__logo support-icon${item.slug === 'wordpress-hosting' ? ' landing-grid__logo--dark' : ''}`} src={logos[item.slug]} alt="" width="28" height="28" />
-                          : <FallbackIcon size={24} class="support-icon" />}
-                        <Launch size={16} class="support-channel__go" />
+                  <li>
+                    <a class="service-cards__card" href={localizedPath(`/services/${item.slug}`, locale)}>
+                      <span class="service-cards__screen">
+                        {shot ? <ScreenShot name={shot} alt={words.text(detailLabels.screen).replace('{name}', label)} /> : <span class="service-cards__icon"><VirtualMachine size={48} aria-hidden="true" /></span>}
                       </span>
-                      <h2>{homeCatalogName(locale, item.slug, item.name)}</h2>
-                      <p>{homeCatalogDescription(locale, item.slug, item.shortDescription)}</p>
-                      {price !== null ? (
-                        <p class="landing-grid__price">{words.from} <strong {...liveFrom(item, price)}>{`$${price.toFixed(2)}`}</strong>{words.perMonth}</p>
-                      ) : null}
-                      {unavailable ? <Tag class="kh-dot" type={status === 'out-of-stock' ? 'red' : 'blue'}>{status === 'coming-soon' ? homeCopy(locale).comingSoon : homeCopy(locale).outOfStock}</Tag> : null}
-                    </ClickableTile>
+                      <div class="service-cards__text">
+                        <h2>{label}</h2>
+                        <p>{words.text(content.lead)}</p>
+                        <ul class="catalog-checklist">
+                          <For each={content.points}>{(parts) => (
+                            <li class="catalog-checklist__item"><Checkmark size={16} aria-hidden="true" class="catalog-checklist__icon" /><span>{point(parts)}</span></li>
+                          )}</For>
+                        </ul>
+                        <div class="service-cards__foot">
+                          {unavailable ? (
+                            <p class="detail-state" classList={{ 'detail-state--out': status === 'out-of-stock' }}>{status === 'coming-soon' ? homeCopy(locale).comingSoon : homeCopy(locale).outOfStock}</p>
+                          ) : price !== null ? (
+                            <p class="detail-from">{from} <strong {...liveFrom(item, price)}>{`$${price.toFixed(2)}`}</strong>{registrationLabel('/month', locale)}</p>
+                          ) : (
+                            <p class="detail-from"><strong>$0</strong> {words.text('Free indefinitely')}</p>
+                          )}
+                          <ArrowRight size={20} aria-hidden="true" class="service-cards__go" />
+                        </div>
+                      </div>
+                    </a>
                   </li>
                 )
               }}</For>

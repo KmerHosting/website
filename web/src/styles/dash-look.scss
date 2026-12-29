@@ -350,34 +350,6 @@
   margin: 0;
 }
 
-// ---- Product screens -------------------------------------------------------------------------
-.product-gallery__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: spacing.$spacing-05;
-  inline-size: 100%;
-  max-inline-size: var(--kh-page-max);
-  margin-inline: auto;
-  padding-inline: var(--kh-page-gutter);
-}
-
-.product-gallery .product-shot {
-  border: 0;
-  border-radius: var(--kh-radius-lg);
-  box-shadow: none;
-}
-
-.product-shot__bar i { flex: none; }
-
-@include breakpoint.breakpoint-down(lg) {
-  .product-gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-@include breakpoint.breakpoint-down(md) {
-  .product-gallery__grid { grid-template-columns: minmax(0, 1fr); }
-  .product-gallery__grid > :nth-child(n + 4) { display: none; }
-}
-
 // ---- Pricing ---------------------------------------------------------------------------------
 .page-main .pricing-switcher { margin-block: spacing.$spacing-03 spacing.$spacing-05; }
 
@@ -685,22 +657,6 @@ a.cds--btn--tertiary:is(:hover, :active) {
   margin-block-start: 0.125rem;
   color: var(--cds-support-success);
   fill: currentColor;
-}
-
-.catalog-features__groups {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  gap: spacing.$spacing-09 spacing.$spacing-08;
-  margin-block-start: spacing.$spacing-07;
-}
-
-.catalog-features__group .catalog-checklist { margin-block-start: spacing.$spacing-05; }
-
-.page-main .catalog-features__group-title {
-  margin: 0;
-  padding-block-end: spacing.$spacing-03;
-  border-block-end: 1px solid var(--cds-border-subtle-01);
-  @include type.type-style('heading-02');
 }
 
 // ---- States ----------------------------------------------------------------------------------

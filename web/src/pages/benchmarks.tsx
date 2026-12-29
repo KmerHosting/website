@@ -1,75 +1,46 @@
+// Comparison of our VPS plans with other providers. It opens with a notice: we wrote it, from public
+// data, and the official pages stay the reference. Data in lib/benchmarks.ts.
 import { For, type JSX } from 'solid-js'
 import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
-import {
-  Button,
-  Column,
-  Grid,
-  Layer,
-  Link,
-  StructuredListBody,
-  StructuredListCell,
-  StructuredListHead,
-  StructuredListRow,
-  StructuredListWrapper,
-} from '@/carbon'
-import { InfoSection } from '@/components/info-section'
-import { availability, checkedOn, commands, results, sizes, sources } from '@/lib/benchmarks'
+import { Button, Column, Grid, Table } from '@/carbon'
+import { ChevronDown, Information, Launch } from '@/carbon/icons'
+import { availability, checkedOn, commands, pages, results, sizes, sources, type Offer } from '@/lib/benchmarks'
 import { benchmarksCopy } from '@/lib/benchmarks-i18n'
+import { detailCopy } from '@/lib/detail-content'
 import { liveServices } from '@/lib/live-catalog'
 import { compareCopy } from '@/lib/trust-pages-i18n'
 
 const OURS = 'KmerHosting'
+const official = new Map(sources)
 
 export function meta(): Metadata {
   const copy = benchmarksCopy(requestLocale())
   return localizedMetadata({ title: copy.metaTitle, description: copy.metaDescription, robots: { index: true, follow: true } })
 }
 
-type TableRow = { cells: JSX.Element[]; ours?: boolean }
+type Row = Offer & { ours?: Record<string, string> }
 
-/** One table; `groups` puts a heading row above each set of rows. */
-function DataTable(props: { label: string; head: string[]; groups: Array<{ title?: string; rows: TableRow[] }> }) {
-  return (
-    <div class="benchmark-table" tabindex="0" role="region" aria-label={props.label}>
-      <StructuredListWrapper class="commitment-table" aria-label={props.label}>
-        <StructuredListHead>
-          <StructuredListRow head>
-            <For each={props.head}>{(label) => <StructuredListCell head>{label}</StructuredListCell>}</For>
-          </StructuredListRow>
-        </StructuredListHead>
-        <StructuredListBody>
-          <For each={props.groups}>{(group) => (
-            <>
-              {group.title ? (
-                <StructuredListRow class="benchmark-table__group">
-                  <StructuredListCell noWrap><strong>{group.title}</strong></StructuredListCell>
-                  <For each={props.head.slice(1)}>{() => <StructuredListCell />}</For>
-                </StructuredListRow>
-              ) : null}
-              <For each={group.rows}>{(row) => (
-                <StructuredListRow class={row.ours ? 'benchmark-table__ours' : undefined}>
-                  <For each={row.cells}>{(cell, index) => (
-                    <StructuredListCell>{index() === 0 && row.ours ? <strong>{cell}</strong> : cell}</StructuredListCell>
-                  )}</For>
-                </StructuredListRow>
-              )}</For>
-            </>
-          )}</For>
-        </StructuredListBody>
-      </StructuredListWrapper>
-    </div>
-  )
+const dollars = (row: Row) => (row.price.startsWith('$') ? Number(row.price.slice(1)) : null)
+
+/** A provider's name, linked to the official page its figures come from. */
+function Provider(props: { name: string; page?: string }) {
+  const href = props.page ? official.get(props.page) : undefined
+  return href ? <a href={href} target="_blank" rel="noreferrer nofollow">{props.name}<Launch size={16} aria-hidden="true" /></a> : <>{props.name}</>
 }
 
-function TableSection(props: { id: string; title: string; intro: string; alt?: boolean; children: JSX.Element }) {
+function Section(props: { id: string; title: string; intro?: JSX.Element; split?: boolean; children: JSX.Element }) {
   return (
-    <section class={props.alt ? 'section products-section' : 'section'} aria-labelledby={props.id}>
+    <section class="section" id={props.id} aria-labelledby={`${props.id}-title`}>
       <Grid>
         <Column sm={4} md={8} lg={16}>
-          <h2 id={props.id} class="section__title">{props.title}</h2>
-          <p class="section__subtitle">{props.intro}</p>
-          <Layer>{props.children}</Layer>
+          <div class={props.split ? 'detail-split' : undefined}>
+            <div>
+              <h2 id={`${props.id}-title`} class="section__title">{props.title}</h2>
+              {props.intro ? <p class="section__subtitle">{props.intro}</p> : null}
+            </div>
+            {props.children}
+          </div>
         </Column>
       </Grid>
     </section>
@@ -79,29 +50,37 @@ function TableSection(props: { id: string; title: string; intro: string; alt?: b
 export default function BenchmarksPage() {
   const locale = requestLocale()
   const copy = benchmarksCopy(locale)
+  const words = detailCopy(locale)
   const { from } = compareCopy(locale)
   const prefix = locale === 'en' ? '' : `/${locale}`
   const date = new Intl.DateTimeFormat(`${locale}-u-ca-gregory-nu-latn`, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${checkedOn}T00:00:00Z`))
   const number = new Intl.NumberFormat(`${locale}-u-nu-latn`)
-  const percent = (value: number) => `${number.format(value)}%`
   const plans = liveServices().find((item) => item.slug === 'lxc-vps-hosting')?.pricing?.flatMap((group) => group.plans) ?? []
+  const [noticeStart, noticeEnd] = copy.notice.split('{date}')
 
-  function sizeRows(size: (typeof sizes)[number]) {
+  // Our plan goes where its price puts it; prices in euros stay where the provider list has them.
+  function rows(size: (typeof sizes)[number]): Row[] {
     const plan = plans.find((item) => item.name === size.plan)
     const amount = (unit: string) => plan?.features.find((text) => text.includes(unit))?.match(/^\d+(?: [GT]B)?/)?.[0] ?? ''
     const price = plan?.priceValue
-    const live = typeof price === 'number'
-      ? { 'data-kh-live-from': JSON.stringify([[plan?.liveKey ?? null, price]]), 'data-kh-live-price': price.toFixed(2) }
-      : {}
+    if (typeof price !== 'number') return [...size.offers]
+    const ours: Row = {
+      provider: OURS, cpu: Number(amount('vCPU')), storage: amount('SSD'), traffic: amount('traffic'), price: `$${price.toFixed(2)}`,
+      ours: { 'data-kh-live-from': JSON.stringify([[plan?.liveKey ?? null, price]]), 'data-kh-live-price': price.toFixed(2) },
+    }
+    const next = size.offers.findIndex((offer) => { const value = dollars(offer); return value === null || value > price })
+    const at = next < 0 ? size.offers.length : next
+    return [...size.offers.slice(0, at), ours, ...size.offers.slice(at)]
+  }
+
+  function notes(offers: readonly Offer[]) {
+    const upfront = offers.find((offer) => offer.then)
+    const starting = offers.some((offer) => offer.from && offer.price.startsWith('$'))
     return [
-      {
-        ours: true,
-        cells: [OURS, typeof price === 'number' ? <span {...live}>{`$${price.toFixed(2)}`}</span> : '', amount('vCPU'), amount('SSD'), amount('traffic')],
-      },
-      ...size.offers.map((offer) => ({
-        cells: [offer.provider, `${offer.from ? `${from} ` : ''}${offer.price}${offer.mark ? ' *' : ''}`, String(offer.cpu), offer.storage, offer.traffic ?? copy.unlimited],
-      })),
-    ]
+      upfront ? `* ${copy.noteUpfront.replace('{price}', upfront.then!)}` : '',
+      offers.some((offer) => offer.setup) ? copy.noteSetup : '',
+      starting ? copy.noteFrom.replace('{from}', from) : copy.noteEuro,
+    ].filter(Boolean).join(' ')
   }
 
   const pageData = {
@@ -115,14 +94,24 @@ export default function BenchmarksPage() {
   }
 
   return (
-    <main id="main-content" class="page-main">
+    <main id="main-content" class="page-main detail-page benchmarks">
       <script type="application/ld+json" innerHTML={JSON.stringify(pageData)} />
-      <section class="catalog-detail__hero" aria-labelledby="benchmarks-title">
+      <Grid>
+        <Column sm={4} md={8} lg={16}>
+          <aside class="bench-notice" aria-label={copy.noticeTitle}>
+            <Information size={24} aria-hidden="true" />
+            <div>
+              <strong>{copy.noticeTitle}</strong>
+              <p>{noticeStart}<time dateTime={checkedOn}>{date}</time>{noticeEnd} <a href="#benchmarks-sources">{copy.sourcesTitle}</a></p>
+            </div>
+          </aside>
+        </Column>
+      </Grid>
+      <section class="page-hero catalog-detail__hero" aria-labelledby="benchmarks-title">
         <Grid>
-          <Column sm={4} md={6} lg={10}>
+          <Column sm={4} md={8} lg={12}>
             <h1 id="benchmarks-title" class="catalog-detail__title">{copy.title}</h1>
             <p class="catalog-detail__subtitle">{copy.intro}</p>
-            <p class="legal-policy-page__date">{copy.checked.replace('{date}', date)}</p>
             <div class="hero__actions">
               <Button href={`${prefix}/vps-hosting`}>{copy.plans}</Button>
               <Button href="#benchmarks-measured" kind="tertiary">{copy.seeSpeeds}</Button>
@@ -131,48 +120,95 @@ export default function BenchmarksPage() {
         </Grid>
       </section>
 
-      <InfoSection id="benchmarks-summary" title={copy.summaryTitle} rows={copy.summary} />
+      <Section id="benchmarks-prices" title={copy.priceTitle} intro={`${copy.priceIntro} ${copy.bars}`}>
+        <div class="bench-sizes">
+          <For each={sizes}>{(size) => {
+            const list = rows(size)
+            const highest = Math.max(...list.map((row) => dollars(row) ?? 0))
+            return (
+              <div class="bench-card">
+                <h3><bdi dir="ltr">{words.text(size.memory)} RAM</bdi></h3>
+                <Table class="bench-table" aria-label={`${copy.priceTitle}: ${size.memory}`} head={<For each={[copy.provider, copy.price, 'vCPU', copy.storage, copy.traffic]}>{(label) => <th scope="col">{label}</th>}</For>}>
+                  <For each={list}>{(row) => {
+                    const value = dollars(row)
+                    return (
+                      <tr class={row.ours ? 'bench-table__ours' : undefined}>
+                        <th scope="row"><Provider name={row.provider} page={pages[row.provider]?.plans} /></th>
+                        <td class="bench-price">
+                          <span>{row.from ? `${from} ` : ''}<strong {...row.ours}>{row.price}</strong>{row.then ? ' *' : ''}</span>
+                          {value === null ? <small>{copy.euros}</small> : <i style={{ 'inline-size': `${(value / highest) * 100}%` }} aria-hidden="true" />}
+                        </td>
+                        <td data-label="vCPU">{row.cpu}</td>
+                        <td data-label={copy.storage}><bdi>{words.text(row.storage)}</bdi></td>
+                        <td data-label={copy.traffic}><bdi>{row.traffic ? words.text(row.traffic) : copy.unlimited}</bdi></td>
+                      </tr>
+                    )
+                  }}</For>
+                </Table>
+                <p class="bench-card__note">{notes(size.offers)}</p>
+              </div>
+            )
+          }}</For>
+        </div>
+      </Section>
 
-      <TableSection id="benchmarks-prices" title={copy.priceTitle} intro={copy.priceIntro} alt>
-        <DataTable
-          label={copy.priceTitle}
-          head={[copy.provider, copy.price, 'vCPU', copy.storage, copy.traffic]}
-          groups={sizes.map((size) => ({ title: `${size.memory} RAM`, rows: sizeRows(size) }))}
-        />
-      </TableSection>
+      <Section id="benchmarks-included" title={copy.includedTitle} intro={copy.includedIntro} split>
+        <div class="bench-card">
+          <Table class="bench-table bench-table--included" aria-label={copy.includedTitle} head={<For each={[copy.provider, copy.availability, copy.ipv4, copy.server]}>{(label) => <th scope="col">{label}</th>}</For>}>
+            <For each={availability}>{([provider, value]) => {
+              const ours = provider === OURS
+              return (
+                <tr class={ours ? 'bench-table__ours' : undefined}>
+                  <th scope="row"><Provider name={provider} page={pages[provider]?.sla ?? pages[provider]?.plans} /></th>
+                  <td data-label={copy.availability}>{`${number.format(value)}%`}</td>
+                  <td data-label={copy.ipv4}>{ours ? copy.shared : copy.dedicated}</td>
+                  <td data-label={copy.server}>{ours ? copy.container : copy.machine}</td>
+                </tr>
+              )
+            }}</For>
+          </Table>
+        </div>
+      </Section>
 
-      <TableSection id="benchmarks-included" title={copy.includedTitle} intro={copy.includedIntro}>
-        <DataTable
-          label={copy.includedTitle}
-          head={[copy.provider, copy.availability, copy.ipv4, copy.server]}
-          groups={[{ rows: availability.map(([provider, value]) => {
-            const ours = provider === OURS
-            return { ours, cells: [provider, percent(value), ours ? copy.shared : copy.dedicated, ours ? copy.container : copy.machine] }
-          }) }]}
-        />
-      </TableSection>
+      <Section id="benchmarks-measured" title={copy.measuredTitle} intro={copy.measuredIntro}>
+        <dl class="bench-speeds">
+          <For each={results}>{([test, detail, median, low, high]) => {
+            const [unit, ...context] = detail.replace('sysbench ', '').split(', ').reverse()
+            return (
+              <div>
+                <dt>{copy.tests[test]}{context.length ? <span><bdi dir="ltr">{context.reverse().join(', ')}</bdi></span> : null}</dt>
+                <dd class="bench-speeds__value"><strong>{number.format(median)}</strong> <bdi dir="ltr">{unit}</bdi></dd>
+                <dd>
+                  <span class="bench-range" aria-hidden="true">
+                    <i style={{ 'inset-inline-start': `${(low / high) * 100}%`, 'inline-size': `${100 - (low / high) * 100}%` }} />
+                    <b style={{ 'inset-inline-start': `${(median / high) * 100}%` }} />
+                  </span>
+                  <small>{words.value([number.format(low), number.format(high)])}</small>
+                </dd>
+              </div>
+            )
+          }}</For>
+        </dl>
+      </Section>
 
-      <TableSection id="benchmarks-measured" title={copy.measuredTitle} intro={copy.measuredIntro} alt>
-        <DataTable
-          label={copy.measuredTitle}
-          head={[copy.test, copy.median, copy.range]}
-          groups={[{ rows: results.map(([test, detail, median, low, high]) => ({
-            cells: [`${copy.tests[test]} (${detail})`, number.format(median), <bdi dir="ltr">{`${number.format(low)} – ${number.format(high)}`}</bdi>],
-          })) }]}
-        />
-      </TableSection>
+      <Section id="benchmarks-method" title={copy.methodTitle} split>
+        <div>
+          <For each={copy.method}>{([title, text]) => <div class="bench-method"><h3>{title}</h3><p>{text}</p></div>}</For>
+          <details class="detail-more">
+            <summary><h3>{copy.commandsTitle}</h3><ChevronDown size={20} aria-hidden="true" /></summary>
+            <div class="detail-more__body">
+              <p>{copy.commandsIntro}</p>
+              <pre class="bench-commands" dir="ltr" tabindex="0"><code>{commands}</code></pre>
+            </div>
+          </details>
+        </div>
+      </Section>
 
-      <InfoSection id="benchmarks-method" title={copy.methodTitle} rows={copy.method} />
-
-      <TableSection id="benchmarks-commands" title={copy.commandsTitle} intro={copy.commandsIntro} alt>
-        <pre class="benchmark-commands" dir="ltr" tabindex="0"><code>{commands}</code></pre>
-      </TableSection>
-
-      <TableSection id="benchmarks-sources" title={copy.sourcesTitle} intro={copy.sourcesIntro}>
-        <ul class="benchmark-sources">
-          <For each={sources}>{([label, href]) => <li><Link href={href} target="_blank" rel="noreferrer nofollow">{label}</Link></li>}</For>
+      <Section id="benchmarks-sources" title={copy.sourcesTitle} intro={copy.sourcesIntro} split>
+        <ul class="bench-sources" role="list">
+          <For each={sources}>{([label, href]) => <li><a href={href} target="_blank" rel="noreferrer nofollow">{label}<Launch size={16} aria-hidden="true" /></a></li>}</For>
         </ul>
-      </TableSection>
+      </Section>
     </main>
   )
 }
