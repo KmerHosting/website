@@ -658,6 +658,16 @@ export function StructuredListCell(props: { head?: boolean; noWrap?: boolean; cl
   )
 }
 
+/** Plain table with real table markup: the caller styles it. */
+export function Table(props: { class?: string; 'aria-label'?: string; head: JSX.Element; children?: JSX.Element }) {
+  return (
+    <table class={props.class} aria-label={props['aria-label']}>
+      <thead><tr>{props.head}</tr></thead>
+      <tbody>{props.children}</tbody>
+    </table>
+  )
+}
+
 /** Icon-only copy button with a tooltip (Carbon CopyButton; copy handled by behaviors.ts). */
 export function CopyButton(props: { text: string; label: string; feedback: string; class?: string; align?: string }) {
   const tooltipId = uid('tooltip')

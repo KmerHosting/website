@@ -2,6 +2,18 @@
 // Each size uses the descriptor @carbon/icons publishes for it (a dedicated glyph when there is one,
 // the 32 px glyph scaled otherwise), and any other size the 32 px glyph, like @carbon/icons-react.
 import { createIcon } from './icon'
+import Locked16 from '@carbon/icons/es/locked/16.js'
+import Locked20 from '@carbon/icons/es/locked/20.js'
+import Locked24 from '@carbon/icons/es/locked/24.js'
+import Locked32 from '@carbon/icons/es/locked/32.js'
+import Upgrade16 from '@carbon/icons/es/upgrade/16.js'
+import Upgrade20 from '@carbon/icons/es/upgrade/20.js'
+import Upgrade24 from '@carbon/icons/es/upgrade/24.js'
+import Upgrade32 from '@carbon/icons/es/upgrade/32.js'
+import ArrowRight16 from '@carbon/icons/es/arrow--right/16.js'
+import ArrowRight20 from '@carbon/icons/es/arrow--right/20.js'
+import ArrowRight24 from '@carbon/icons/es/arrow--right/24.js'
+import ArrowRight32 from '@carbon/icons/es/arrow--right/32.js'
 import Debug16 from '@carbon/icons/es/debug/16.js'
 import Debug20 from '@carbon/icons/es/debug/20.js'
 import Debug24 from '@carbon/icons/es/debug/24.js'
@@ -329,6 +341,9 @@ export const DataCenter = /* @__PURE__ */ createIcon({ 16: DataCenter16, 20: Dat
 export const Tools = /* @__PURE__ */ createIcon({ 16: Tools16, 20: Tools20, 24: Tools24, 32: Tools32 })
 export const Phone = /* @__PURE__ */ createIcon({ 16: Phone16, 20: Phone20, 24: Phone24, 32: Phone32 })
 export const Receipt = /* @__PURE__ */ createIcon({ 16: Receipt16, 20: Receipt20, 24: Receipt24, 32: Receipt32 })
+export const ArrowRight = /* @__PURE__ */ createIcon({ 16: ArrowRight16, 20: ArrowRight20, 24: ArrowRight24, 32: ArrowRight32 })
+export const Locked = /* @__PURE__ */ createIcon({ 16: Locked16, 20: Locked20, 24: Locked24, 32: Locked32 })
+export const Upgrade = /* @__PURE__ */ createIcon({ 16: Upgrade16, 20: Upgrade20, 24: Upgrade24, 32: Upgrade32 })
 export const Security = /* @__PURE__ */ createIcon({ 16: Security16, 20: Security20, 24: Security24, 32: Security32 })
 export const WarningAlt = /* @__PURE__ */ createIcon({ 16: WarningAlt16, 20: WarningAlt20, 24: WarningAlt24, 32: WarningAlt32 })
 export const Migrate = /* @__PURE__ */ createIcon({ 16: Migrate16, 20: Migrate20, 24: Migrate24, 32: Migrate32 })

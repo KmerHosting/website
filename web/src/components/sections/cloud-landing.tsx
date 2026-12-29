@@ -13,7 +13,7 @@ import type { HomeCopy } from '@/lib/home-i18n'
 import type { HomeExtraCopy } from '@/lib/home-extra-i18n'
 import { DatacenterLocations } from '@/components/datacenter-locations'
 import { HeroBackdrop } from '@/components/hero-backdrop'
-import { ProductShot } from '@/components/product-shot'
+import { ProductTour } from '@/components/sections/product-tour'
 import { HeroDomainSearch } from '@/components/sections/islands'
 import { HeroServices } from '@/components/sections/hero-services'
 import { PricingCatalogSection } from '@/components/sections/pricing-catalog'
@@ -69,8 +69,6 @@ function statusLabel(status: CatalogStatus, copy: HomeCopy) {
   if (status === 'out-of-stock') return copy.outOfStock
   return ''
 }
-
-const shotSizes = '(min-width: 66rem) 28rem, 92vw'
 
 export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraCopy: HomeExtraCopy }) {
   const copy = props.copy
@@ -138,18 +136,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
         </Grid>
       </section>
 
-      {/* Product screens: the LXC panel, the hosting panel and webmail, side by side in flat
-          rounded cards. Decorative only. */}
-      <section class="section product-gallery" aria-hidden="true">
-        <div class="product-gallery__grid">
-          <ProductShot name="lxc-overview" class="product-shot--night" sizes={shotSizes} />
-          <ProductShot name="panel-light" sizes={shotSizes} />
-          <ProductShot name="webmail" sizes={shotSizes} />
-          <ProductShot name="lxc-terminal" sizes={shotSizes} />
-          <ProductShot name="softaculous" sizes={shotSizes} />
-          <ProductShot name="panel-dark" class="product-shot--night" sizes={shotSizes} />
-        </div>
-      </section>
+      <ProductTour locale={locale} />
 
       <PricingCatalogSection locale={locale} compact />
       <HomeFaqSection copy={props.extraCopy} />

@@ -8,18 +8,24 @@ export type BenchmarksCopy = {
   /** Heading, and the label of the links to the page. */
   title: string
   intro: string
-  /** `{date}` is replaced with the day of the check. */
-  checked: string
+  noticeTitle: string
+  /** First text of the page: who wrote it, from what, and that we are not affiliated. `{date}` is the day of the check. */
+  notice: string
   plans: string
   seeSpeeds: string
-  summaryTitle: string
-  summary: Array<[string, string]>
   priceTitle: string
   priceIntro: string
   provider: string
   storage: string
   traffic: string
   price: string
+  euros: string
+  bars: string
+  /** Notes under each size: only those that apply. */
+  noteEuro: string
+  noteUpfront: string
+  noteFrom: string
+  noteSetup: string
   unlimited: string
   includedTitle: string
   includedIntro: string

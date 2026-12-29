@@ -1,24 +1,25 @@
 // Pricing sections of a service page (island): one section per pricing group, with a billing
-// term switcher where the group has terms. Same output as components/catalog-pricing-sections.tsx.
+// term switcher where the group has terms and one table row per plan, with its order link.
 import { createSignal, For, onMount, Show } from 'solid-js'
 import { createStore } from 'solid-js/store'
-import { Button, Column, ContentSwitcher, Grid, Layer, Link, Tag } from '@/carbon'
-import { Checkmark, Launch } from '@/carbon/icons'
-import type { PricingGroup } from '@/lib/catalog'
+import { Button, Column, ContentSwitcher, Grid, Table, Tag } from '@/carbon'
+import { Checkmark } from '@/carbon/icons'
+import type { PricingGroup, PricingPlan } from '@/lib/catalog'
 import { isCatalogUnavailable } from '@/lib/catalog'
-import { getVisiblePricingNote } from '@/lib/pricing'
 import { registrationLabel } from '@/lib/cadence'
 import type { OrderCopy } from '@/lib/order-i18n'
 import { orderLink } from '@/lib/order-links'
 import { BrevoChatButton } from '@/components/brevo-chat'
-import { PricingCard } from '@/components/pricing-card'
+import type { PlanCell, PlanTable } from '@/lib/plan-table'
 import { fetchLivePrices, priceChanges } from '@/lib/live-prices'
 
-export type CatalogPricingCopy = { openServicePortal: string; talkSupport: string; billedFor: string; save: string; outOfStock: string; comingSoon: string }
+export type CatalogPricingCopy = { talkSupport: string; billedFor: string; outOfStock: string; comingSoon: string; plan: string; price: string; common: string }
 
 export type CatalogPricingProps = {
   slug: string
   pricing: PricingGroup[]
+  /** One per group, in the same order (lib/plan-table.ts). */
+  tables: PlanTable[]
   locale: string
   copy: CatalogPricingCopy
   order: OrderCopy
@@ -28,93 +29,113 @@ function money(value: number) {
   return `$${value.toFixed(2)}`
 }
 
-function PricingGroupSection(props: { slug: string; group: PricingGroup; first: boolean; locale: string; copy: CatalogPricingCopy; order: OrderCopy }) {
+/** The price written in a feature, as "$15.98" in every language. */
+function featurePrice(feature: string) {
+  const found = feature.match(/\d+[.,]\d{2}/)?.[0]
+  return found ? `$${found.replace(',', '.')}` : '–'
+}
+
+function PricingGroupSection(props: { slug: string; group: PricingGroup; table: PlanTable; first: boolean; locale: string; copy: CatalogPricingCopy; order: OrderCopy }) {
   const [term, setTerm] = createSignal(0)
   const group = () => props.group
   const headingId = () => `${props.slug}-${group().title.replaceAll(' ', '-').toLowerCase()}`
-  const note = () => getVisiblePricingNote(group())
   const localized = (href: string) => (props.locale === 'en' ? href : `/${props.locale}${href}`)
+  const selected = () => group().billingTerms?.[term()]
+  const cell = (plan: PricingPlan, value: PlanCell) => (typeof value === 'string' ? value : featurePrice(plan.features[value.feature] ?? ''))
+  const link = (plan: PricingPlan) => {
+    const value = orderLink(props.slug, group(), plan, selected()?.months)
+    if (value) return value.external ? value : { ...value, href: localized(value.href) }
+    const url = group().externalUrl
+    return url ? { href: url, external: true } : null
+  }
 
   return (
     <section id={props.first ? 'pricing' : undefined} class="section catalog-pricing" aria-labelledby={headingId()}>
       <Grid>
         <Column sm={4} md={8} lg={16}>
-          <div class="price-group__intro">
-            <div>
-              <h2 id={headingId()} class="section__title">{group().title}</h2>
-            </div>
-            <Show
-              when={isCatalogUnavailable(group().status)}
-              fallback={
-                <Show when={group().externalUrl}>
-                  {(url) => <Button data-carbon-action="Open service portal" href={url()} target="_blank" rel="noreferrer" kind="tertiary" renderIcon={Launch}>{props.copy.openServicePortal}</Button>}
-                </Show>
-              }
-            >
+          <div class="plan-head">
+            <h2 id={headingId()} class="section__title">{group().title}</h2>
+            <Show when={isCatalogUnavailable(group().status)}>
               <Tag class="kh-dot" type={group().status === 'out-of-stock' ? 'red' : 'blue'}>{group().status === 'out-of-stock' ? props.copy.outOfStock : props.copy.comingSoon}</Tag>
             </Show>
+            <Show when={group().billingTerms}>
+              {(terms) => (
+                <ContentSwitcher
+                  class="pricing-term-switcher plan-head__terms"
+                  items={terms().map((item) => ({ name: item.label, text: item.discountPercent ? `${item.label} −${item.discountPercent}%` : item.label }))}
+                  selectedIndex={term()}
+                  onChange={(next) => {
+                    const index = terms().findIndex((item) => item.label === next.name)
+                    if (index >= 0) setTerm(index)
+                  }}
+                  aria-label={group().title}
+                />
+              )}
+            </Show>
           </div>
-          <Show when={note() || group().noteLink}>
-            <p class="pricing-note">
-              {note()}
-              <Show when={group().noteLink}>
-                {(noteLink) => <>{note() ? ' ' : null}<Link href={noteLink().href} target="_blank" rel="noreferrer">{noteLink().label}</Link></>}
-              </Show>
-            </p>
-          </Show>
-          <Show when={group().billingTerms}>
-            {(terms) => (
-              <ContentSwitcher
-                class="pricing-term-switcher"
-                items={terms().map((item) => ({ name: item.label, text: `${item.label} (${item.discountPercent}% off)` }))}
-                selectedIndex={term()}
-                onChange={(selected) => {
-                  const index = terms().findIndex((item) => item.label === selected.name)
-                  if (index >= 0) setTerm(index)
-                }}
-                aria-label={`${group().title} billing term`}
-              />
-            )}
-          </Show>
           <Show
             when={!isCatalogUnavailable(group().status)}
             fallback={<BrevoChatButton label={props.copy.talkSupport} kind="tertiary" />}
           >
-            <Layer>
-              <div class="pricing-grid catalog-pricing-grid">
-                <For each={group().plans}>
-                  {(plan) => {
-                    const selected = () => group().billingTerms?.[term()]
-                    const monthly = () => {
-                      const value = selected()
-                      return value && plan.priceValue !== undefined ? plan.priceValue * (1 - value.discountPercent / 100) : undefined
-                    }
-                    const total = () => {
-                      const value = selected()
-                      const price = monthly()
-                      return value && price !== undefined ? price * value.months : undefined
-                    }
-                    const link = () => {
-                      const value = orderLink(props.slug, group(), plan, selected()?.months)
-                      return value && !value.external ? { ...value, href: localized(value.href) } : value
-                    }
-                    return (
-                      <PricingCard orderLabel={props.order.order} link={link()}>
-                        <h3>{plan.name}</h3>
-                        <strong>{monthly() !== undefined ? money(monthly()!) : plan.price}<small>{registrationLabel(plan.cadence, props.locale)}</small></strong>
-                        <Show when={selected() && total() !== undefined}>
-                          <span class="pricing-card__billing"><span>{props.copy.billedFor} {money(total()!)}</span><span>{selected()!.label}</span><span>{props.copy.save} {selected()!.discountPercent}%</span></span>
+            <Table
+              class="plan-table"
+              aria-label={group().title}
+              head={
+                <>
+                  <th scope="col">{props.copy.plan}</th>
+                  <For each={props.table.columns}>{(label) => <th scope="col">{label}</th>}</For>
+                  <th scope="col">{props.copy.price}</th>
+                  <th scope="col"><span class="cds--visually-hidden">{props.order.order}</span></th>
+                </>
+              }
+            >
+              <For each={group().plans}>
+                {(plan, index) => {
+                  const monthly = () => {
+                    const value = selected()
+                    return value && plan.priceValue !== undefined ? plan.priceValue * (1 - value.discountPercent / 100) : undefined
+                  }
+                  const total = () => {
+                    const value = selected()
+                    const price = monthly()
+                    return value && price !== undefined && value.months > 1 ? price * value.months : undefined
+                  }
+                  const more = () => (props.table.long ? [] : props.table.rest[index()] ?? [])
+                  return (
+                    <tr>
+                      <th scope="row">
+                        <strong>{plan.name}</strong>
+                        <span>{plan.description}</span>
+                        <Show when={more().length}><span>{more().map((position) => plan.features[position]).join(', ')}</span></Show>
+                      </th>
+                      <For each={props.table.cells[index()] ?? []}>{(value, column) => <td data-label={props.table.columns[column()]}><bdi>{cell(plan, value)}</bdi></td>}</For>
+                      <td class="plan-table__price">
+                        <strong>{monthly() !== undefined ? money(monthly()!) : plan.price}</strong>
+                        <small>{plan.cadence === 'registration' ? null : registrationLabel(plan.cadence, props.locale)}</small>
+                        <Show when={total() !== undefined}><small class="plan-table__total">{props.copy.billedFor} {money(total()!)}</small></Show>
+                      </td>
+                      <td class="plan-table__order">
+                        <Show when={link(plan)}>
+                          {(target) => (
+                            <Button href={target().href} target={target().external ? '_blank' : undefined} rel={target().external ? 'noreferrer' : undefined} kind="tertiary" size="sm" aria-label={`${props.order.order}: ${plan.name}`}>{props.order.order}</Button>
+                          )}
                         </Show>
-                        <p>{plan.description}</p>
-                        <ul class="pricing-card__features">
-                          <For each={plan.features}>{(feature) => <li><Checkmark size={16} aria-hidden="true" />{feature}</li>}</For>
-                        </ul>
-                      </PricingCard>
-                    )
-                  }}
-                </For>
+                      </td>
+                    </tr>
+                  )
+                }}
+              </For>
+            </Table>
+            <Show when={props.table.common.length && group().plans.length > 1}>
+              <div class="plan-common" classList={{ 'plan-common--few': props.table.common.length < 4 }}>
+                <h3>{props.copy.common}</h3>
+                <ul class="catalog-checklist">
+                  <For each={props.table.common}>{(position) => (
+                    <li class="catalog-checklist__item"><Checkmark size={16} aria-hidden="true" class="catalog-checklist__icon" /><span>{group().plans[0].features[position]}</span></li>
+                  )}</For>
+                </ul>
               </div>
-            </Layer>
+            </Show>
           </Show>
         </Column>
       </Grid>
@@ -136,7 +157,7 @@ export function CatalogPricingSections(props: CatalogPricingProps) {
   })
   return (
     <For each={pricing}>
-      {(group, index) => <PricingGroupSection slug={props.slug} group={group} first={index() === 0} locale={props.locale} copy={props.copy} order={props.order} />}
+      {(group, index) => <PricingGroupSection slug={props.slug} group={group} table={props.tables[index()]} first={index() === 0} locale={props.locale} copy={props.copy} order={props.order} />}
     </For>
   )
 }

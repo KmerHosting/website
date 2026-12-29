@@ -11,6 +11,10 @@ import { isCatalogUnavailable } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { fixedLabels } from '@/lib/fixed-labels'
 import { catalogUiCopy } from '@/lib/catalog-ui-i18n'
+import { commitmentsCopy } from '@/lib/commitments-i18n'
+import { registrationLabel } from '@/lib/cadence'
+import { detailCopy, detailLabels } from '@/lib/detail-content'
+import type { PlanTable } from '@/lib/plan-table'
 import { orderCopy } from '@/lib/order-i18n'
 import { ProductWaitlistForm } from '@/components/product-waitlist-form'
 import { waitlistCopy } from '@/lib/waitlist-i18n'
@@ -40,15 +44,24 @@ export function HeroDomainSearch(props: { locale: KmerLocale }) {
 const CatalogPricingIsland = island('CatalogPricingSections', CatalogPricingSections)
 
 /** Pricing sections of a service page; nothing for an entry that is unavailable. */
-export function CatalogPricing(props: { item: CatalogItem; locale: string }) {
+export function CatalogPricing(props: { item: CatalogItem; tables: PlanTable[]; locale: KmerLocale }) {
   if (isCatalogUnavailable(getCatalogStatus(props.item)) || !props.item.pricing) return null
   const copy = catalogUiCopy(props.locale)
+  const { text } = detailCopy(props.locale)
+  const domain = props.item.slug === 'domain-registration'
+  const registration = registrationLabel('registration', props.locale)
   return (
     <CatalogPricingIsland
       slug={props.item.slug}
       pricing={props.item.pricing}
+      tables={props.tables}
       locale={props.locale}
-      copy={{ openServicePortal: copy.openServicePortal, talkSupport: copy.talkSupport, billedFor: copy.billedFor, save: copy.save, outOfStock: fixedLabels(props.locale).outOfStock, comingSoon: fixedLabels(props.locale).comingSoon }}
+      copy={{
+        talkSupport: copy.talkSupport, billedFor: copy.billedFor, outOfStock: fixedLabels(props.locale).outOfStock, comingSoon: fixedLabels(props.locale).comingSoon,
+        plan: domain ? text(detailLabels.extension) : commitmentsCopy(props.locale).ports.plan,
+        price: domain ? registration.charAt(0).toLocaleUpperCase(props.locale) + registration.slice(1) : text(detailLabels.price),
+        common: text(detailLabels.common),
+      }}
       order={orderCopy(props.locale)}
     />
   )

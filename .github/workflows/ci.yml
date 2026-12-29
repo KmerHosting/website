@@ -108,6 +108,9 @@ jobs:
       - name: Islands registry
         run: bun run test:islands
 
+      - name: Texts of the service pages
+        run: bun run test:detail
+
       - name: TypeScript
         run: bun run typecheck
 
