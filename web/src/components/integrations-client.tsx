@@ -35,6 +35,7 @@ const integrations = [
       ['/developer-tools/python.svg', 'Python', false],
       ['/developer-tools/php.svg', 'PHP', false],
       ['/developer-tools/java.svg', 'Java', false],
+      ['/stack-logos/rust.svg', 'Rust', true],
     ],
     quickStart: 'npm install @kmerhosting/sdk\nexport KMERHOSTING_API_KEY="kh_live_..."',
     github: 'https://github.com/KmerHosting/sdk',
