@@ -162,7 +162,7 @@ In `server/`: `cargo fmt --check`, `cargo clippy --all-targets --all-features --
 
 ## Testing and CI
 
-Workflows in `.github/workflows`, all on `ubuntu-24.04` except the deployment:
+Workflows in `.github/workflows`, all on `ubuntu-24.04`:
 
 - `ci.yml` runs on pull requests and on pushes to `main`.
   - `conventional-title` (pull requests): the title must follow Conventional Commits, for example `feat: add service catalog`. Allowed types: feat, fix, perf, refactor, docs, style, test, build, ci, chore, revert.
@@ -172,16 +172,14 @@ Workflows in `.github/workflows`, all on `ubuntu-24.04` except the deployment:
   - `e2e`: builds both parts, starts the server and runs the checks of `.github/local-smoke-checks.txt` against it.
   - `live-catalog`: fetches the live catalog. It needs the network and never fails CI.
 - `release.yml` (after CI succeeds on `main`): release-please opens and merges the release pull request, updates `CHANGELOG.md` and the versions, and tags the release.
-- `deploy.yml` deploys a tagged release to production, checks that it is the current `main` commit, waits for `/api/health`, and checks the English home page. It runs by hand for now (see Deployment).
 - `smoke.yml` runs light live checks with curl after each CI run on `main`, every 6 hours, and on demand. The checks are listed in `.github/smoke-checks.txt` and run by `.github/scripts/smoke.sh`.
 
 ## Deployment
 
 Production runs the Rust server as the systemd service `kmerhosting.com.service` on port 5555, as the Next.js site did. The files are in `deploy/`:
 
-- `deploy/kmerhosting.com-deploy` (installed as `/usr/local/sbin/kmerhosting.com-deploy`) starts `kmerhosting.com-auto-deploy.service`, which runs `deploy/auto-deploy.sh`: it builds the commit checked out in `/opt/kmerhosting.com` into its own release directory under `/var/lib/kmerhosting.com/releases/`, switches `/var/lib/kmerhosting.com/current` to it, restarts the server and writes `/var/lib/kmerhosting.com/deployed-sha` once `/api/health` answers. The running site keeps serving the previous release while a new one builds.
-
-`deploy.yml` drives this over SSH, as before. It no longer runs on every published release: switching production from the Next.js site is the owner's call, after which the `release: published` trigger can be added back.
+- `deploy/release-deploy.sh` (installed as `/usr/local/sbin/kh-release-deploy`) installs the build attached to a GitHub release. [DEPLOY-PROD.md](../DEPLOY-PROD.md) covers it, with the health checks and the rollback.
+- `deploy/kmerhosting.com-deploy`, `deploy/auto-deploy.sh` and `kmerhosting.com-auto-deploy.service` are the earlier way: a build on the server of the commit checked out in `/opt/kmerhosting.com`.
 
 A test copy runs next to production on `website-test.kmerhosting.com`: see [DEPLOY-TEST.md](../DEPLOY-TEST.md).
 

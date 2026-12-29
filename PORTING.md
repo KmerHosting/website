@@ -135,7 +135,7 @@ All pages are rendered in the 25 languages, with the same `<title>`, description
 | (new) | `web/scripts/test-islands.ts`, `web/scripts/check-live-catalog.ts` | new | Island registry check; live catalog fetch in a separate, non-blocking CI job. |
 | (new) | `server/src/*` unit tests, `server/tests/http.rs` | new | 25 tests: locales, redirects, maintenance, cookies, static files, headers, API bodies. |
 | `.github/workflows/ci.yml` | `ci.yml` + `release.yml` | partial | GitHub-hosted `ubuntu-24.04` instead of the self-hosted runner. Release Please moved to `release.yml` (after CI succeeds on `main`) and no longer calls the deployment. |
-| `.github/workflows/deploy.yml` | `deploy.yml` | partial | Same SSH steps, paths and health check; the homepage check looks for the prerendered page instead of a Next.js error digest. Manual trigger only until production is switched. Still on the self-hosted runner, which reaches the server. |
+| `.github/workflows/deploy.yml` | none | not ported | Each release has a build attached and is installed on the server with `deploy/release-deploy.sh`: see [DEPLOY-PROD.md](DEPLOY-PROD.md). |
 | `.github/workflows/smoke.yml`, `smoke.sh`, `smoke-checks.txt` | same files | ported | On `ubuntu-24.04`; three checks added (`/llms.txt`, `/api/health`, `/api/v1/catalog/offers`). |
 | `.github/workflows/diagnose-runtime.yml` | none | not ported | One-off diagnostic for the Next.js runtime on a `diag/` branch. |
 | Production units, deploy script (on the server only) | `deploy/` | new | `kmerhosting.com.service` (port 5555), `kmerhosting.com-auto-deploy.service`, `kmerhosting.com-deploy`, `auto-deploy.sh`. No render timer: the server follows the live catalog itself. Not installed anywhere yet. |
@@ -154,4 +154,3 @@ All pages are rendered in the 25 languages, with the same `<title>`, description
 - `@kmerhosting/i18n` is installed from `https://codeload.github.com/KmerHosting/i18n-legacy/tar.gz/refs/tags/v0.4.0`, as in the source. CI must be able to download it (it does today for the Next.js site).
 - `LICENSE` is AGPL-3.0, as the owner confirmed; the source README said "private, all rights reserved".
 - The source README said 20 languages; the site has 25. This README says 25.
-- Production switch: install the units in `deploy/`, point `/opt/kmerhosting.com` at this repository, check the `User=` lines, then add `release: published` back to `deploy.yml`.
