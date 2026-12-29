@@ -128,7 +128,7 @@ export const accountDeletionSections: PolicySection[] = [
   {
     id: 'web',
     title: '2. On the web',
-    paragraphs: ['Open your account page, then the Account deletion tab. Choose Delete my account and type the confirmation shown on the screen.'],
+    paragraphs: ['Open your account page, then the Account deletion tab. Choose Delete my account (or Request deletion before 60 days) and type the confirmation shown on the screen.'],
     link: 'Open my account page',
   },
   {
