@@ -144,8 +144,8 @@
         "id": "app",
         "title": "1. Dans l’application",
         "bullets": [
-          "Ouvrez « Compte », puis « Aide et mentions légales ».",
-          "Choisissez « Supprimer mon compte », puis « Continuer ».",
+          "Ouvrez « Compte », puis « Aide et mentions légales ».",
+          "Choisissez « Supprimer mon compte », puis « Continuer ».",
           "Tapez DELETE et confirmez."
         ]
       },
@@ -153,7 +153,7 @@
         "id": "web",
         "title": "2. Sur le web",
         "paragraphs": [
-          "Ouvrez la page de votre compte, puis l’onglet « Suppression du compte ». Choisissez « Supprimer mon compte » et saisissez la confirmation affichée à l’écran."
+          "Ouvrez la page de votre compte, puis l’onglet « Suppression du compte ». Choisissez « Supprimer mon compte » et saisissez la confirmation affichée à l’écran."
         ],
         "link": "Ouvrir la page de mon compte"
       },
