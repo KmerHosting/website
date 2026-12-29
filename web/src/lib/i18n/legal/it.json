@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Disdici prima i tuoi servizi",
+        "title": "3. Prima di eliminare",
         "paragraphs": [
+          "Un account può essere eliminato 60 giorni dopo la sua creazione.",
           "Un account non può essere eliminato finché un hosting, un VPS, un nome di dominio o un servizio email è ancora aperto, anche se sospeso. L’app e il web mostrano i servizi rimanenti."
         ]
       },

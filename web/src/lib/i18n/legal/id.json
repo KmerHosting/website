@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Batalkan layanan Anda terlebih dahulu",
+        "title": "3. Sebelum menghapus",
         "paragraphs": [
+          "Akun dapat dihapus 60 hari setelah dibuat.",
           "Akun tidak dapat dihapus selama hosting, VPS, nama domain, atau layanan email masih terbuka, meskipun ditangguhkan. Aplikasi dan web menampilkan layanan yang tersisa."
         ]
       },

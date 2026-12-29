@@ -133,8 +133,8 @@ export const accountDeletionSections: PolicySection[] = [
   },
   {
     id: 'services',
-    title: '3. Cancel your services first',
-    paragraphs: ['An account cannot be deleted while a hosting plan, a VPS, a domain name or an email service is still open, even if it is suspended. The app and the web show the services that remain.'],
+    title: '3. Before you delete',
+    paragraphs: ['An account can be deleted 60 days after it was created.', 'An account cannot be deleted while a hosting plan, a VPS, a domain name or an email service is still open, even if it is suspended. The app and the web show the services that remain.'],
   },
   {
     id: 'erased',

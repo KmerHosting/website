@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Zeg eerst uw diensten op",
+        "title": "3. Voordat u verwijdert",
         "paragraphs": [
+          "Een account kan 60 dagen na het aanmaken worden verwijderd.",
           "Een account kan niet worden verwijderd zolang een hosting, een VPS, een domeinnaam of een e-maildienst nog open is, ook als die is opgeschort. De app en het web tonen de resterende diensten."
         ]
       },

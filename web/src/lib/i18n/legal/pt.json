@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Cancele primeiro os seus serviços",
+        "title": "3. Antes de eliminar",
         "paragraphs": [
+          "Uma conta pode ser eliminada 60 dias após a sua criação.",
           "Uma conta não pode ser eliminada enquanto tiver um alojamento, um VPS, um nome de domínio ou um serviço de e-mail ainda aberto, mesmo suspenso. A aplicação e a web mostram os serviços restantes."
         ]
       },

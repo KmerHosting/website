@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Kündigen Sie zuerst Ihre Dienste",
+        "title": "3. Vor dem Löschen",
         "paragraphs": [
+          "Ein Konto kann 60 Tage nach seiner Erstellung gelöscht werden.",
           "Ein Konto kann nicht gelöscht werden, solange ein Hosting, ein VPS, ein Domainname oder ein E-Mail-Dienst noch besteht, auch wenn er gesperrt ist. App und Web zeigen die verbleibenden Dienste an."
         ]
       },

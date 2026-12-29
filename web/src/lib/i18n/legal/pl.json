@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Najpierw zrezygnuj z usług",
+        "title": "3. Przed usunięciem",
         "paragraphs": [
+          "Konto można usunąć 60 dni po jego utworzeniu.",
           "Konta nie można usunąć, dopóki hosting, VPS, domena lub usługa e-mail są nadal otwarte, nawet jeśli są zawieszone. Aplikacja i strona pokazują pozostałe usługi."
         ]
       },

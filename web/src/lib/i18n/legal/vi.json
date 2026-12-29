@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Hủy các dịch vụ trước",
+        "title": "3. Trước khi xóa",
         "paragraphs": [
+          "Có thể xóa tài khoản sau 60 ngày kể từ khi tạo.",
           "Không thể xóa tài khoản khi còn hosting, VPS, tên miền hoặc dịch vụ email đang mở, kể cả khi đã bị tạm ngưng. Ứng dụng và trang web hiển thị các dịch vụ còn lại."
         ]
       },

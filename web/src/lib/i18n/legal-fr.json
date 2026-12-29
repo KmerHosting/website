@@ -159,8 +159,9 @@
       },
       {
         "id": "services",
-        "title": "3. Résiliez d’abord vos services",
+        "title": "3. Avant de supprimer",
         "paragraphs": [
+          "Un compte peut être supprimé 60 jours après sa création.",
           "Un compte ne peut pas être supprimé tant qu’un hébergement, un VPS, un nom de domaine ou un service e-mail est encore ouvert, même suspendu. L’application et le web affichent les services restants."
         ]
       },

@@ -160,8 +160,9 @@
       },
       {
         "id": "services",
-        "title": "3. Önce hizmetlerinizi iptal edin",
+        "title": "3. Silmeden önce",
         "paragraphs": [
+          "Bir hesap, oluşturulmasından 60 gün sonra silinebilir.",
           "Askıya alınmış olsa bile açık bir hosting, VPS, alan adı veya e-posta hizmeti bulunan hesap silinemez. Uygulama ve web, kalan hizmetleri gösterir."
         ]
       },
