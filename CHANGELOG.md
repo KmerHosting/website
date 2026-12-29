@@ -5,15 +5,14 @@
 
 ### Features
 
-* new home gallery, service pages and VPS benchmark with real product screens ([026bdb9](https://github.com/KmerHosting/website/commit/026bdb907f9b770a585149a13ae3dbe55e46f91f))
-* new home gallery, service pages and VPS benchmark with real product screens ([f088fa5](https://github.com/KmerHosting/website/commit/f088fa52fae1c6e0a93e37eadc67d3ea6010a030))
+* new home gallery, service pages and VPS benchmark with real product screens ([#172](https://github.com/KmerHosting/website/issues/172)) ([f088fa5](https://github.com/KmerHosting/website/commit/f088fa52fae1c6e0a93e37eadc67d3ea6010a030))
 
 
 ### Bug Fixes
 
-* correct outdated facts in plans, FAQ, integrations and llms.txt ([8dfb206](https://github.com/KmerHosting/website/commit/8dfb20668657eb0e1319c9c179af29ce5150c4ac))
-* correct outdated facts in the PDF manuals ([b76963b](https://github.com/KmerHosting/website/commit/b76963b33fff124de56290df5711d451c1800a5a))
-* LiteSpeed Enterprise runs on cPanel plans too ([19eb5f5](https://github.com/KmerHosting/website/commit/19eb5f5fe8d268d3c7bcc9d08051d6d4d2e2b8d3))
+* correct outdated facts in plans, FAQ, integrations and llms.txt ([#171](https://github.com/KmerHosting/website/issues/171)) ([8dfb206](https://github.com/KmerHosting/website/commit/8dfb20668657eb0e1319c9c179af29ce5150c4ac))
+* correct outdated facts in the PDF manuals ([#171](https://github.com/KmerHosting/website/issues/171)) ([b76963b](https://github.com/KmerHosting/website/commit/b76963b33fff124de56290df5711d451c1800a5a))
+* LiteSpeed Enterprise runs on cPanel plans too ([#171](https://github.com/KmerHosting/website/issues/171)) ([19eb5f5](https://github.com/KmerHosting/website/commit/19eb5f5fe8d268d3c7bcc9d08051d6d4d2e2b8d3))
 
 ## [1.85.0](https://github.com/KmerHosting/website/compare/v1.84.0...v1.85.0) (2026-12-28)
 

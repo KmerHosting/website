@@ -20,6 +20,11 @@
   :root { --kh-page-gutter: #{spacing.$spacing-07}; }
 }
 
+// The page grid has a wider margin from its last breakpoint.
+@include breakpoint.breakpoint('max') {
+  :root { --kh-page-gutter: #{spacing.$spacing-08}; }
+}
+
 // ---- Type ------------------------------------------------------------------------------------
 // Page title 1.375rem (1.75rem on large screens), section titles 1.25rem, card titles 1rem,
 // body 0.875rem, all weight 600 for headings, as in the dashboard and the LXC panel.
@@ -418,18 +423,15 @@
 .page-main .cds--accordion__content p { font-size: 0.875rem; }
 
 // ---- Closing call to action --------------------------------------------------------------------
-// A flat rounded panel inside the page width instead of a dark full-width band.
+// A flat rounded panel instead of a dark full-width band. Its edges are the edges of the page
+// columns: the centred page width, less the grid margin on each side.
 .page-main .cta-section {
-  max-inline-size: calc(var(--kh-page-max) - 2 * var(--kh-page-gutter));
-  margin: spacing.$spacing-05 var(--kh-page-gutter) spacing.$spacing-09;
+  inline-size: calc(min(100%, var(--kh-page-max)) - 2 * var(--kh-page-gutter));
+  margin: spacing.$spacing-05 auto spacing.$spacing-09;
   padding-block: spacing.$spacing-08;
   border-radius: var(--kh-radius-lg);
   background: var(--cds-layer-01);
   color: var(--cds-text-primary);
-}
-
-@include breakpoint.breakpoint('max') {
-  .page-main .cta-section { margin-inline: auto; }
 }
 
 .page-main .cta-section h2 {
