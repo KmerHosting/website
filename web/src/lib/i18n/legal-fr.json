@@ -113,11 +113,87 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Application mobile",
+        "paragraphs": [
+          "L’application KmerHosting pour Android utilise les mêmes données de compte que le tableau de bord web, pour les mêmes finalités. Elle envoie aussi sa version, la version d’Android et le modèle du téléphone, qui figurent dans la liste de vos appareils connectés."
+        ],
+        "bullets": [
+          "Rapports techniques : lorsque l’application s’arrête de façon inattendue, elle envoie sa version, la version d’Android, le modèle du téléphone et une trace technique de l’erreur, sans votre nom ni votre adresse e-mail. Ces rapports sont conservés 90 jours.",
+          "Sur votre téléphone : votre session chiffrée, vos choix de langue, de thème et de notifications, ainsi qu’une copie des informations de votre compte, effacée lorsque vous vous déconnectez.",
+          "Le déverrouillage par empreinte est assuré par Android : nous ne recevons jamais votre empreinte.",
+          "La seule autorisation demandée concerne les notifications, et vous pouvez la refuser. Les photos, les fichiers et l’appareil photo ne servent que lorsque vous ajoutez une image ou une pièce jointe, et nous ne recevons que ce que vous choisissez.",
+          "L’application ne contient ni publicité ni suivi, et nous ne vendons pas vos données."
+        ],
+        "link": "Comment supprimer votre compte"
+      },
+      {
         "id": "changes",
-        "title": "13. Modifications et contact",
+        "title": "14. Modifications et contact",
         "paragraphs": [
           "Nous pouvons mettre à jour cette politique lorsque nos services, nos prestataires, nos obligations légales ou nos pratiques en matière de données évoluent. La date d’effet indiquée en haut de cette page identifie la version en vigueur. Si une modification est importante, nous utiliserons des moyens raisonnables pour vous en informer. Les questions et demandes relatives à la confidentialité peuvent être envoyées à hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Suppression du compte",
+    "description": "Comment supprimer votre compte KmerHosting et ses données, dans l’application ou sur le web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. Dans l’application",
+        "bullets": [
+          "Ouvrez « Compte », puis « Aide et mentions légales ».",
+          "Choisissez « Supprimer mon compte », puis « Continuer ».",
+          "Tapez DELETE et confirmez."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Sur le web",
+        "paragraphs": [
+          "Ouvrez la page de votre compte, puis l’onglet « Suppression du compte ». Choisissez « Supprimer mon compte » (ou « Demander la suppression » avant 60 jours) et saisissez la confirmation affichée à l’écran."
+        ],
+        "link": "Ouvrir la page de mon compte"
+      },
+      {
+        "id": "services",
+        "title": "3. Avant de supprimer",
+        "paragraphs": [
+          "Vous pouvez demander la suppression à tout moment. Un compte est supprimé au plus tôt 60 jours après sa création. D’ici là, votre demande reste en attente et vous pouvez l’annuler.",
+          "Un compte ne peut pas être supprimé tant qu’un hébergement, un VPS, un nom de domaine ou un service e-mail est encore ouvert, même suspendu. L’application et le web affichent les services restants."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Ce qui est effacé",
+        "paragraphs": [
+          "La suppression est irréversible."
+        ],
+        "bullets": [
+          "Votre profil : nom, entreprise, adresse e-mail, numéro de téléphone, adresse postale et photo.",
+          "Vos informations de connexion. Tous vos appareils sont déconnectés et vos clés API cessent de fonctionner.",
+          "Vos demandes d’assistance et leurs pièces jointes.",
+          "Le crédit restant de votre compte, qui est perdu."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Ce qui est conservé, et pourquoi",
+        "bullets": [
+          "Les documents de facturation, aussi longtemps que la loi l’exige, sans votre nom ni votre adresse e-mail.",
+          "Les journaux techniques et de sécurité, qui ne sont plus liés à votre compte.",
+          "Une forme codée de votre adresse e-mail, pendant 90 jours. Durant cette période, l’adresse ne peut pas servir à créer un nouveau compte."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Si vous n’avez plus accès à votre compte",
+        "paragraphs": [
+          "Écrivez-nous depuis l’adresse e-mail du compte pour demander sa suppression. Nous vérifions que le compte est bien le vôtre avant de le supprimer."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

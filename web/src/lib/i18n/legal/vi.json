@@ -114,11 +114,87 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Ứng dụng di động",
+        "paragraphs": [
+          "Ứng dụng KmerHosting cho Android dùng cùng dữ liệu tài khoản như trang quản lý trên web, cho cùng mục đích. Ứng dụng cũng gửi phiên bản của nó, phiên bản Android và mẫu điện thoại, được hiển thị trong danh sách thiết bị đã kết nối của bạn."
+        ],
+        "bullets": [
+          "Báo cáo kỹ thuật: khi dừng đột ngột, ứng dụng gửi phiên bản của nó, phiên bản Android, mẫu điện thoại và dấu vết kỹ thuật của lỗi, không kèm tên hay địa chỉ email của bạn. Báo cáo được lưu trong 90 ngày.",
+          "Trên điện thoại của bạn: phiên đăng nhập đã mã hóa, lựa chọn về ngôn ngữ, giao diện và thông báo, cùng một bản sao thông tin tài khoản được xóa khi bạn đăng xuất.",
+          "Việc mở khóa bằng vân tay do Android thực hiện: chúng tôi không bao giờ nhận được vân tay của bạn.",
+          "Quyền duy nhất được yêu cầu là thông báo, và bạn có thể từ chối. Ảnh, tệp và máy ảnh chỉ được dùng khi bạn thêm hình ảnh hoặc tệp đính kèm, và chúng tôi chỉ nhận những gì bạn chọn.",
+          "Ứng dụng không có quảng cáo, không theo dõi, và chúng tôi không bán dữ liệu của bạn."
+        ],
+        "link": "Cách xóa tài khoản của bạn"
+      },
+      {
         "id": "changes",
-        "title": "13. Thay đổi và liên hệ",
+        "title": "14. Thay đổi và liên hệ",
         "paragraphs": [
           "Chúng tôi có thể cập nhật chính sách này khi dịch vụ, nhà cung cấp, nghĩa vụ pháp lý hoặc thông lệ xử lý dữ liệu của chúng tôi thay đổi. Ngày hiệu lực ở đầu trang này cho biết phiên bản hiện hành. Nếu thay đổi là quan trọng, chúng tôi sẽ sử dụng các phương tiện hợp lý để thông báo cho bạn. Câu hỏi và yêu cầu về quyền riêng tư có thể được gửi đến hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Xóa tài khoản",
+    "description": "Cách xóa tài khoản KmerHosting và dữ liệu của tài khoản, trong ứng dụng hoặc trên web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. Trong ứng dụng",
+        "bullets": [
+          "Mở “Tài khoản”, rồi “Trợ giúp và pháp lý”.",
+          "Chọn “Xóa tài khoản của tôi”, rồi “Tiếp tục”.",
+          "Nhập DELETE và xác nhận."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Trên web",
+        "paragraphs": [
+          "Mở trang tài khoản của bạn, rồi mở thẻ “Xóa tài khoản”. Chọn “Xóa tài khoản của tôi” (hoặc “Yêu cầu xóa” trước 60 ngày) và nhập nội dung xác nhận hiển thị trên màn hình."
+        ],
+        "link": "Mở trang tài khoản của tôi"
+      },
+      {
+        "id": "services",
+        "title": "3. Trước khi xóa",
+        "paragraphs": [
+          "Bạn có thể yêu cầu xóa bất cứ lúc nào. Tài khoản bị xóa sớm nhất 60 ngày sau khi tạo. Cho đến lúc đó, yêu cầu của bạn được giữ chờ và bạn có thể hủy.",
+          "Không thể xóa tài khoản khi còn hosting, VPS, tên miền hoặc dịch vụ email đang mở, kể cả khi đã bị tạm ngưng. Ứng dụng và trang web hiển thị các dịch vụ còn lại."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Những gì bị xóa",
+        "paragraphs": [
+          "Không thể hoàn tác việc xóa."
+        ],
+        "bullets": [
+          "Hồ sơ của bạn: tên, công ty, địa chỉ email, số điện thoại, địa chỉ bưu chính và ảnh.",
+          "Thông tin đăng nhập của bạn. Mọi thiết bị của bạn bị đăng xuất và các khóa API ngừng hoạt động.",
+          "Các yêu cầu hỗ trợ của bạn và tệp đính kèm.",
+          "Số dư còn lại của tài khoản, sẽ bị mất."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Những gì được giữ lại và lý do",
+        "bullets": [
+          "Hồ sơ thanh toán, trong thời gian pháp luật yêu cầu, không kèm tên và địa chỉ email của bạn.",
+          "Nhật ký kỹ thuật và bảo mật, không còn liên kết với tài khoản của bạn.",
+          "Dạng mã hóa một chiều của địa chỉ email, trong 90 ngày. Trong thời gian này, địa chỉ đó không thể dùng cho tài khoản mới."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Nếu bạn không truy cập được tài khoản",
+        "paragraphs": [
+          "Hãy viết cho chúng tôi từ địa chỉ email của tài khoản và yêu cầu xóa. Chúng tôi xác minh tài khoản là của bạn trước khi xóa."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

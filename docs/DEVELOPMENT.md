@@ -44,7 +44,7 @@ Other pages, one module each in `web/src/pages/`:
 - Product landing pages: `shared-hosting`, `reseller-hosting`, `vps-hosting`, `email-hosting`, `domain-registration`
 - Company: `about`, `careers`, `changelog`, `partners`, `affiliates`, `referral`
 - Help and trust: `help`, `faq`, `support`, `security`, `sla`, `verify-invoice`, the maintenance screen
-- Legal: `legal`, `terms`, `privacy`, `refund`, `cookies`, `ai-usage`, `trademark-guidelines`, `third-party-notices` (the long-form aliases such as `/privacy-policy` redirect to them)
+- Legal: `legal`, `terms`, `privacy`, `account-deletion`, `refund`, `cookies`, `ai-usage`, `trademark-guidelines`, `third-party-notices` (the long-form aliases such as `/privacy-policy` redirect to them)
 - Machine-readable: `sitemap.xml`, `robots.txt`, web manifest, `llms.txt` and `llms-full.txt`
 - API routes: `GET /api/health` (health check), `GET /api/v1` and `GET /api/v1/catalog/offers` (public catalog)
 

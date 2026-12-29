@@ -11,6 +11,7 @@ import { docsHref } from '@/components/localized-href'
 import { services } from '@/lib/catalog'
 import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { siteShellCopy } from '@/lib/site-i18n'
+import { policySeo } from '@/components/legal-policy-page'
 import { homeCopy } from '@/lib/home-i18n'
 import { partnersCopy } from '@/lib/partners-i18n'
 import { affiliatesCopy } from '@/lib/affiliates-i18n'
@@ -96,6 +97,7 @@ export default function SitemapPage() {
   const legalPages = [
     [legalUiCopy(locale).legal, '/legal'],
     [shell.privacy, '/privacy'],
+    [policySeo('accountDeletion')(locale)?.title ?? 'Account deletion', '/account-deletion'],
     [shell.terms, '/terms'],
     [shell.refund, '/refund'],
     [shell.cookie, '/cookies'],

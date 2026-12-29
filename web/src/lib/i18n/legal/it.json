@@ -114,11 +114,87 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Applicazione mobile",
+        "paragraphs": [
+          "L’applicazione KmerHosting per Android usa gli stessi dati dell’account della dashboard web, per le stesse finalità. Invia anche la propria versione, la versione di Android e il modello del telefono, che compaiono nell’elenco dei tuoi dispositivi connessi."
+        ],
+        "bullets": [
+          "Rapporti tecnici: quando l’applicazione si chiude in modo imprevisto, invia la propria versione, la versione di Android, il modello del telefono e una traccia tecnica dell’errore, senza il tuo nome né il tuo indirizzo email. I rapporti sono conservati per 90 giorni.",
+          "Sul tuo telefono: la tua sessione cifrata, le tue scelte di lingua, tema e notifiche, e una copia delle informazioni del tuo account, cancellata quando esci.",
+          "Lo sblocco con impronta è gestito da Android: non riceviamo mai la tua impronta.",
+          "L’unica autorizzazione richiesta riguarda le notifiche, e puoi rifiutarla. Foto, file e fotocamera vengono usati solo quando aggiungi un’immagine o un allegato, e riceviamo solo ciò che scegli.",
+          "L’applicazione non contiene pubblicità né tracciamento, e non vendiamo i tuoi dati."
+        ],
+        "link": "Come eliminare il tuo account"
+      },
+      {
         "id": "changes",
-        "title": "13. Modifiche e contatti",
+        "title": "14. Modifiche e contatti",
         "paragraphs": [
           "Possiamo aggiornare la presente informativa quando cambiano i nostri servizi, i fornitori, gli obblighi legali o le pratiche sui dati. La data di entrata in vigore indicata in alto in questa pagina identifica la versione corrente. Se una modifica è sostanziale, utilizzeremo mezzi ragionevoli per portarla alla tua attenzione. Domande e richieste in materia di privacy possono essere inviate a hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Eliminazione dell’account",
+    "description": "Come eliminare il tuo account KmerHosting e i relativi dati, nell’app o sul web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. Nell’app",
+        "bullets": [
+          "Apri «Account», poi «Aiuto e note legali».",
+          "Scegli «Elimina il mio account», poi «Continua».",
+          "Digita DELETE e conferma."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Sul web",
+        "paragraphs": [
+          "Apri la pagina del tuo account, poi la scheda «Eliminazione dell’account». Scegli «Elimina il mio account» (o «Richiedi l’eliminazione» prima dei 60 giorni) e digita la conferma mostrata sullo schermo."
+        ],
+        "link": "Apri la pagina del mio account"
+      },
+      {
+        "id": "services",
+        "title": "3. Prima di eliminare",
+        "paragraphs": [
+          "Puoi richiedere l'eliminazione in qualsiasi momento. Un account viene eliminato non prima di 60 giorni dalla sua creazione. Fino ad allora la tua richiesta resta in attesa e puoi annullarla.",
+          "Un account non può essere eliminato finché un hosting, un VPS, un nome di dominio o un servizio email è ancora aperto, anche se sospeso. L’app e il web mostrano i servizi rimanenti."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Che cosa viene cancellato",
+        "paragraphs": [
+          "L'eliminazione è irreversibile."
+        ],
+        "bullets": [
+          "Il tuo profilo: nome, azienda, indirizzo email, numero di telefono, indirizzo postale e foto.",
+          "I tuoi dati di accesso. Tutti i tuoi dispositivi vengono disconnessi e le tue chiavi API smettono di funzionare.",
+          "Le tue richieste di assistenza e i relativi allegati.",
+          "Il credito rimanente del tuo account, che va perso."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Che cosa viene conservato e perché",
+        "bullets": [
+          "I documenti di fatturazione, per il tempo richiesto dalla legge, senza il tuo nome e il tuo indirizzo email.",
+          "I registri tecnici e di sicurezza, non più collegati al tuo account.",
+          "Una forma codificata del tuo indirizzo email, per 90 giorni. In questo periodo l’indirizzo non può essere usato per un nuovo account."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Se non riesci ad accedere al tuo account",
+        "paragraphs": [
+          "Scrivici dall’indirizzo email dell’account e chiedine l’eliminazione. Verifichiamo che l’account sia tuo prima di eliminarlo."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

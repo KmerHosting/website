@@ -114,11 +114,87 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Aplicação móvel",
+        "paragraphs": [
+          "A aplicação KmerHosting para Android usa os mesmos dados de conta que o painel web, para as mesmas finalidades. Também envia a sua versão, a versão do Android e o modelo do telemóvel, que aparecem na sua lista de dispositivos ligados."
+        ],
+        "bullets": [
+          "Relatórios técnicos: quando a aplicação para inesperadamente, envia a sua versão, a versão do Android, o modelo do telemóvel e um registo técnico do erro, sem o seu nome nem o seu endereço de e-mail. Os relatórios são guardados durante 90 dias.",
+          "No seu telemóvel: a sua sessão encriptada, as suas escolhas de idioma, tema e notificações, e uma cópia das informações da sua conta, apagada quando termina a sessão.",
+          "O desbloqueio por impressão digital é feito pelo Android: nunca recebemos a sua impressão digital.",
+          "A única permissão pedida é a das notificações, e pode recusá-la. As fotografias, os ficheiros e a câmara só são usados quando adiciona uma imagem ou um anexo, e só recebemos o que escolher.",
+          "A aplicação não contém publicidade nem rastreio, e não vendemos os seus dados."
+        ],
+        "link": "Como eliminar a sua conta"
+      },
+      {
         "id": "changes",
-        "title": "13. Alterações e contacto",
+        "title": "14. Alterações e contacto",
         "paragraphs": [
           "Podemos atualizar esta política quando os nossos serviços, prestadores, obrigações legais ou práticas de dados se alterarem. A data de entrada em vigor no topo desta página identifica a versão atual. Se uma alteração for substancial, utilizaremos meios razoáveis para a levar ao seu conhecimento. As perguntas e os pedidos relativos à privacidade podem ser enviados para hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Eliminação da conta",
+    "description": "Como eliminar a sua conta KmerHosting e os respetivos dados, na aplicação ou na web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. Na aplicação",
+        "bullets": [
+          "Abra «Conta» e depois «Ajuda e informações legais».",
+          "Escolha «Eliminar a minha conta» e depois «Continuar».",
+          "Escreva DELETE e confirme."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Na web",
+        "paragraphs": [
+          "Abra a página da sua conta e depois o separador «Eliminação da conta». Escolha «Eliminar a minha conta» (ou «Pedir a eliminação» antes dos 60 dias) e escreva a confirmação apresentada no ecrã."
+        ],
+        "link": "Abrir a página da minha conta"
+      },
+      {
+        "id": "services",
+        "title": "3. Antes de eliminar",
+        "paragraphs": [
+          "Pode pedir a eliminação a qualquer momento. Uma conta é eliminada, no mínimo, 60 dias após a sua criação. Até lá, o seu pedido fica em espera e pode cancelá-lo.",
+          "Uma conta não pode ser eliminada enquanto tiver um alojamento, um VPS, um nome de domínio ou um serviço de e-mail ainda aberto, mesmo suspenso. A aplicação e a web mostram os serviços restantes."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. O que é apagado",
+        "paragraphs": [
+          "A eliminação não pode ser anulada."
+        ],
+        "bullets": [
+          "O seu perfil: nome, empresa, endereço de e-mail, número de telefone, morada e fotografia.",
+          "Os seus dados de acesso. A sessão termina em todos os seus dispositivos e as suas chaves API deixam de funcionar.",
+          "Os seus pedidos de suporte e os respetivos anexos.",
+          "O crédito restante da sua conta, que se perde."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. O que é conservado e porquê",
+        "bullets": [
+          "Os registos de faturação, enquanto a lei o exigir, sem o seu nome nem o seu endereço de e-mail.",
+          "Os registos técnicos e de segurança, que deixam de estar ligados à sua conta.",
+          "Uma forma codificada do seu endereço de e-mail, durante 90 dias. Nesse período, o endereço não pode ser usado para criar uma nova conta."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Se não conseguir aceder à sua conta",
+        "paragraphs": [
+          "Escreva-nos a partir do endereço de e-mail da conta e peça a sua eliminação. Verificamos que a conta é sua antes de a eliminar."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

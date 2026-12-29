@@ -18,6 +18,8 @@ export type PolicySection = {
   title: string
   paragraphs?: string[]
   bullets?: string[]
+  /** Text of the link that ends the section; its address is in `links`. */
+  link?: string
 }
 
 type LegalPolicyPageProps = {
@@ -29,6 +31,10 @@ type LegalPolicyPageProps = {
   updated?: string
   sections: PolicySection[]
   contactEmail?: string
+  /** False on a page that already says where to write. */
+  contact?: boolean
+  /** Address of the link of a section, by section id. A path gets the language prefix. */
+  links?: Record<string, string>
   /** Key of the French version in lib/i18n/legal-fr.json. */
   policy?: keyof typeof legalFrench
 }
@@ -61,6 +67,10 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
   const title = french?.title ?? props.title
   const description = french?.description ?? props.description
   const sections = french?.sections ?? props.sections
+  const href = (section: string) => {
+    const address = props.links?.[section]
+    return address?.startsWith('/') ? `${prefix}${address}` : address
+  }
   const effectiveDate = locale === 'en' ? props.effectiveDate : localDate(props.effectiveDate, locale)
   const englishNote = locale === 'en' ? undefined : ((table?._note as string | undefined) ?? (locale === 'fr' ? (legalFrench as Record<string, unknown>)._note as string | undefined : undefined))
   return (
@@ -94,10 +104,11 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
                   <h2 id={`${section.id}-title`}>{section.title}</h2>
                   <For each={section.paragraphs}>{(paragraph) => <p>{paragraph}</p>}</For>
                   {section.bullets ? <ul><For each={section.bullets}>{(bullet) => <li>{bullet}</li>}</For></ul> : null}
+                  {section.link && href(section.id) ? <p><Link href={href(section.id)}>{section.link}</Link></p> : null}
                 </section>
               )}</For>
             </div>
-            <p class="legal-policy-page__contact">{copy.contact} <Link href={`mailto:${contactEmail}`}>{contactEmail}</Link>.</p>
+            {props.contact === false ? null : <p class="legal-policy-page__contact">{copy.contact} <Link href={`mailto:${contactEmail}`}>{contactEmail}</Link>.</p>}
           </Column>
         </Grid>
       </section>

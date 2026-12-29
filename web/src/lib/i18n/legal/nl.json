@@ -114,11 +114,87 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Mobiele app",
+        "paragraphs": [
+          "De KmerHosting-app voor Android gebruikt dezelfde accountgegevens als het webdashboard, voor dezelfde doeleinden. De app verstuurt ook haar versie, de Android-versie en het telefoonmodel, die in uw lijst met verbonden apparaten staan."
+        ],
+        "bullets": [
+          "Technische rapporten: wanneer de app onverwacht stopt, verstuurt zij haar versie, de Android-versie, het telefoonmodel en een technisch foutenspoor, zonder uw naam of e-mailadres. De rapporten worden 90 dagen bewaard.",
+          "Op uw telefoon: uw versleutelde sessie, uw keuzes voor taal, thema en meldingen, en een kopie van uw accountgegevens die wordt gewist wanneer u uitlogt.",
+          "Ontgrendelen met vingerafdruk wordt door Android gedaan: wij ontvangen uw vingerafdruk nooit.",
+          "De enige toestemming waar de app om vraagt is die voor meldingen, en u kunt die weigeren. Foto’s, bestanden en de camera worden alleen gebruikt wanneer u een afbeelding of bijlage toevoegt, en wij ontvangen alleen wat u kiest.",
+          "De app bevat geen reclame en geen tracking, en wij verkopen uw gegevens niet."
+        ],
+        "link": "Hoe u uw account verwijdert"
+      },
+      {
         "id": "changes",
-        "title": "13. Wijzigingen en contact",
+        "title": "14. Wijzigingen en contact",
         "paragraphs": [
           "Wij kunnen dit beleid bijwerken wanneer onze diensten, providers, wettelijke verplichtingen of gegevenspraktijken veranderen. De ingangsdatum bovenaan deze pagina geeft de huidige versie aan. Als een wijziging materieel is, gebruiken wij redelijke middelen om deze onder uw aandacht te brengen. Vragen en privacyverzoeken kunnen worden gestuurd naar hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Account verwijderen",
+    "description": "Hoe u uw KmerHosting-account en de bijbehorende gegevens verwijdert, in de app of op het web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. In de app",
+        "bullets": [
+          "Open ‘Account’ en daarna ‘Hulp en juridische informatie’.",
+          "Kies ‘Mijn account verwijderen’ en daarna ‘Doorgaan’.",
+          "Typ DELETE en bevestig."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. Op het web",
+        "paragraphs": [
+          "Open uw accountpagina en daarna het tabblad ‘Account verwijderen’. Kies ‘Mijn account verwijderen’ (of ‘Verwijdering aanvragen’ vóór 60 dagen) en typ de bevestiging die op het scherm staat."
+        ],
+        "link": "Mijn accountpagina openen"
+      },
+      {
+        "id": "services",
+        "title": "3. Voordat u verwijdert",
+        "paragraphs": [
+          "U kunt de verwijdering op elk moment aanvragen. Een account wordt op zijn vroegst 60 dagen na het aanmaken verwijderd. Tot dan blijft uw verzoek in de wacht staan en kunt u het annuleren.",
+          "Een account kan niet worden verwijderd zolang een hosting, een VPS, een domeinnaam of een e-maildienst nog open is, ook als die is opgeschort. De app en het web tonen de resterende diensten."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Wat wordt gewist",
+        "paragraphs": [
+          "Verwijderen kan niet ongedaan worden gemaakt."
+        ],
+        "bullets": [
+          "Uw profiel: naam, bedrijf, e-mailadres, telefoonnummer, postadres en foto.",
+          "Uw inloggegevens. Al uw apparaten worden uitgelogd en uw API-sleutels werken niet meer.",
+          "Uw supportaanvragen en de bijlagen daarvan.",
+          "Het resterende tegoed van uw account, dat vervalt."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Wat wordt bewaard en waarom",
+        "bullets": [
+          "Factuurgegevens, zolang de wet dat vereist, zonder uw naam en e-mailadres.",
+          "Technische logs en beveiligingslogs, die niet meer aan uw account zijn gekoppeld.",
+          "Een gecodeerde vorm van uw e-mailadres, gedurende 90 dagen. In die periode kan het adres niet voor een nieuw account worden gebruikt."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Als u geen toegang hebt tot uw account",
+        "paragraphs": [
+          "Schrijf ons vanaf het e-mailadres van het account en vraag om verwijdering. Wij controleren of het account van u is voordat we het verwijderen."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

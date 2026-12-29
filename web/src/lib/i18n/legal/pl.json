@@ -114,11 +114,87 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Aplikacja mobilna",
+        "paragraphs": [
+          "Aplikacja KmerHosting na Androida używa tych samych danych konta co panel w przeglądarce, w tych samych celach. Wysyła też swoją wersję, wersję Androida i model telefonu, które są widoczne na liście połączonych urządzeń."
+        ],
+        "bullets": [
+          "Raporty techniczne: gdy aplikacja nieoczekiwanie przestanie działać, wysyła swoją wersję, wersję Androida, model telefonu i techniczny zapis błędu, bez Twojego imienia i nazwiska oraz adresu e-mail. Raporty przechowujemy przez 90 dni.",
+          "Na Twoim telefonie: zaszyfrowana sesja, wybrany język, motyw i ustawienia powiadomień oraz kopia informacji o koncie, usuwana po wylogowaniu.",
+          "Odblokowaniem odciskiem palca zajmuje się Android: nigdy nie otrzymujemy Twojego odcisku.",
+          "Jedyne uprawnienie, o które prosi aplikacja, dotyczy powiadomień i możesz go odmówić. Zdjęcia, pliki i aparat są używane tylko wtedy, gdy dodajesz zdjęcie lub załącznik, a my otrzymujemy tylko to, co wybierzesz.",
+          "Aplikacja nie zawiera reklam ani śledzenia, a my nie sprzedajemy Twoich danych."
+        ],
+        "link": "Jak usunąć konto"
+      },
+      {
         "id": "changes",
-        "title": "13. Zmiany i kontakt",
+        "title": "14. Zmiany i kontakt",
         "paragraphs": [
           "Możemy aktualizować niniejszą politykę, gdy zmienią się nasze usługi, dostawcy, obowiązki prawne lub praktyki dotyczące danych. Data wejścia w życie u góry tej strony wskazuje bieżącą wersję. Jeśli zmiana jest istotna, użyjemy rozsądnych środków, aby zwrócić na nią Twoją uwagę. Pytania i wnioski dotyczące prywatności można wysyłać na adres hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Usuwanie konta",
+    "description": "Jak usunąć konto KmerHosting i jego dane, w aplikacji lub w przeglądarce.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. W aplikacji",
+        "bullets": [
+          "Otwórz „Konto”, a następnie „Pomoc i informacje prawne”.",
+          "Wybierz „Usuń moje konto”, a następnie „Kontynuuj”.",
+          "Wpisz DELETE i potwierdź."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. W przeglądarce",
+        "paragraphs": [
+          "Otwórz stronę swojego konta, a następnie kartę „Usuwanie konta”. Wybierz „Usuń moje konto” (lub „Poproś o usunięcie” przed upływem 60 dni) i wpisz potwierdzenie widoczne na ekranie."
+        ],
+        "link": "Otwórz stronę mojego konta"
+      },
+      {
+        "id": "services",
+        "title": "3. Przed usunięciem",
+        "paragraphs": [
+          "O usunięcie możesz poprosić w każdej chwili. Konto jest usuwane najwcześniej 60 dni po utworzeniu. Do tego czasu Twoja prośba czeka i możesz ją anulować.",
+          "Konta nie można usunąć, dopóki hosting, VPS, domena lub usługa e-mail są nadal otwarte, nawet jeśli są zawieszone. Aplikacja i strona pokazują pozostałe usługi."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Co zostaje usunięte",
+        "paragraphs": [
+          "Usunięcia nie można cofnąć."
+        ],
+        "bullets": [
+          "Twój profil: imię i nazwisko, firma, adres e-mail, numer telefonu, adres pocztowy i zdjęcie.",
+          "Twoje dane logowania. Wszystkie Twoje urządzenia zostają wylogowane, a klucze API przestają działać.",
+          "Twoje zgłoszenia do pomocy technicznej i ich załączniki.",
+          "Pozostałe środki na koncie, które przepadają."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Co zachowujemy i dlaczego",
+        "bullets": [
+          "Dokumenty rozliczeniowe, tak długo, jak wymaga tego prawo, bez Twojego imienia i nazwiska oraz adresu e-mail.",
+          "Dzienniki techniczne i dzienniki bezpieczeństwa, które nie są już powiązane z Twoim kontem.",
+          "Zakodowaną postać Twojego adresu e-mail, przez 90 dni. W tym czasie adresu nie można użyć do założenia nowego konta."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Jeśli nie masz dostępu do konta",
+        "paragraphs": [
+          "Napisz do nas z adresu e-mail przypisanego do konta i poproś o jego usunięcie. Przed usunięciem sprawdzamy, czy konto należy do Ciebie."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },

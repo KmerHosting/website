@@ -114,11 +114,87 @@
         ]
       },
       {
+        "id": "mobile",
+        "title": "13. Aplicación móvil",
+        "paragraphs": [
+          "La aplicación KmerHosting para Android usa los mismos datos de cuenta que el panel web, para los mismos fines. También envía su versión, la versión de Android y el modelo del teléfono, que aparecen en tu lista de dispositivos conectados."
+        ],
+        "bullets": [
+          "Informes técnicos: cuando la aplicación se cierra de forma inesperada, envía su versión, la versión de Android, el modelo del teléfono y una traza técnica del error, sin tu nombre ni tu dirección de correo. Los informes se conservan 90 días.",
+          "En tu teléfono: tu sesión cifrada, tus preferencias de idioma, tema y notificaciones, y una copia de la información de tu cuenta que se borra al cerrar la sesión.",
+          "El desbloqueo con huella lo realiza Android: nunca recibimos tu huella.",
+          "El único permiso que se solicita es el de notificaciones, y puedes rechazarlo. Las fotos, los archivos y la cámara solo se usan cuando añades una imagen o un archivo adjunto, y solo recibimos lo que eliges.",
+          "La aplicación no contiene publicidad ni seguimiento, y no vendemos tus datos."
+        ],
+        "link": "Cómo eliminar tu cuenta"
+      },
+      {
         "id": "changes",
-        "title": "13. Cambios y contacto",
+        "title": "14. Cambios y contacto",
         "paragraphs": [
           "Podemos actualizar esta política cuando cambien nuestros servicios, proveedores, obligaciones legales o prácticas de datos. La fecha de entrada en vigor que figura en la parte superior de esta página identifica la versión actual. Si un cambio es sustancial, utilizaremos medios razonables para ponerlo en su conocimiento. Las preguntas y las solicitudes de privacidad pueden enviarse a hello@kmerhosting.com."
         ]
+      }
+    ]
+  },
+  "accountDeletion": {
+    "title": "Eliminación de la cuenta",
+    "description": "Cómo eliminar tu cuenta de KmerHosting y sus datos, en la aplicación o en la web.",
+    "sections": [
+      {
+        "id": "app",
+        "title": "1. En la aplicación",
+        "bullets": [
+          "Abre «Cuenta» y después «Ayuda y avisos legales».",
+          "Elige «Eliminar mi cuenta» y después «Continuar».",
+          "Escribe DELETE y confirma."
+        ]
+      },
+      {
+        "id": "web",
+        "title": "2. En la web",
+        "paragraphs": [
+          "Abre la página de tu cuenta y después la pestaña «Eliminar cuenta». Elige «Eliminar mi cuenta» (o «Solicitar la eliminación» antes de los 60 días) y escribe la confirmación que aparece en pantalla."
+        ],
+        "link": "Abrir la página de mi cuenta"
+      },
+      {
+        "id": "services",
+        "title": "3. Antes de eliminar",
+        "paragraphs": [
+          "Puedes solicitar la eliminación en cualquier momento. Una cuenta se elimina como pronto 60 días después de su creación. Hasta entonces, tu solicitud queda en espera y puedes cancelarla.",
+          "Una cuenta no se puede eliminar mientras tenga un hosting, un VPS, un nombre de dominio o un servicio de correo abierto, aunque esté suspendido. La aplicación y la web muestran los servicios pendientes."
+        ]
+      },
+      {
+        "id": "erased",
+        "title": "4. Qué se borra",
+        "paragraphs": [
+          "La eliminación no se puede deshacer."
+        ],
+        "bullets": [
+          "Tu perfil: nombre, empresa, dirección de correo, número de teléfono, dirección postal y foto.",
+          "Tus datos de acceso. Se cierra la sesión en todos tus dispositivos y tus claves API dejan de funcionar.",
+          "Tus solicitudes de soporte y sus archivos adjuntos.",
+          "El crédito restante de tu cuenta, que se pierde."
+        ]
+      },
+      {
+        "id": "kept",
+        "title": "5. Qué se conserva y por qué",
+        "bullets": [
+          "Los registros de facturación, durante el tiempo que exija la ley, sin tu nombre ni tu dirección de correo.",
+          "Los registros técnicos y de seguridad, que dejan de estar vinculados a tu cuenta.",
+          "Una forma codificada de tu dirección de correo, durante 90 días. En ese periodo, la dirección no se puede usar para crear una cuenta nueva."
+        ]
+      },
+      {
+        "id": "no-access",
+        "title": "6. Si no puedes acceder a tu cuenta",
+        "paragraphs": [
+          "Escríbenos desde la dirección de correo de la cuenta y pide su eliminación. Comprobamos que la cuenta es tuya antes de eliminarla."
+        ],
+        "link": "support@kmerhosting.com"
       }
     ]
   },
