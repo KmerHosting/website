@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.88.0](https://github.com/KmerHosting/website/compare/v1.87.0...v1.88.0) (2026-12-30)
+
+
+### Features
+
+* show the free first-year .com domain and the current reseller storage price ([#181](https://github.com/KmerHosting/website/issues/181)) ([b7ac106](https://github.com/KmerHosting/website/commit/b7ac106856de7d5382f87f4761f8205960ab7b2b))
+
 ## [1.87.0](https://github.com/KmerHosting/website/compare/v1.86.1...v1.87.0) (2026-12-29)
 
 
