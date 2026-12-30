@@ -6,6 +6,7 @@ import { Column, Grid, Link, Tile } from '@/carbon'
 import { Checkmark } from '@/carbon/icons'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { localizeCatalogValue } from '@/lib/catalog-i18n'
+import { freeDomainCopy } from '@/lib/free-domain-i18n'
 import { liveServices } from '@/lib/live-catalog'
 import { findServiceLanding } from '@/lib/service-landing'
 import { siteShellCopy } from '@/lib/site-i18n'
@@ -28,12 +29,12 @@ const logos = {
   postgresql: { src: '/platform-logos/postgresql.svg', width: 68, height: 70 },
   directadmin: { src: '/platform-logos/directadmin.svg', width: 62, height: 72 },
 }
-const main: Array<{ slugs: readonly string[]; path: string; logo: keyof typeof logos; label?: NavKey }> = [
+const main: Array<{ slugs: readonly string[]; path: string; logo: keyof typeof logos; label?: NavKey; freeDomain?: boolean }> = [
   { slugs: ['lxc-vps-hosting'], path: '/vps-hosting', logo: 'linux' },
   // Every service of the Shared Hosting page: the card shows the lowest of their prices.
-  { slugs: findServiceLanding('shared-hosting')!.slugs, path: '/shared-hosting', logo: 'cpanel', label: 'navShared' },
+  { slugs: findServiceLanding('shared-hosting')!.slugs, path: '/shared-hosting', logo: 'cpanel', label: 'navShared', freeDomain: true },
   { slugs: ['database-hosting'], path: '/services/database-hosting', logo: 'postgresql', label: 'navDatabase' },
-  { slugs: ['reseller-hosting-directadmin'], path: '/reseller-hosting', logo: 'directadmin', label: 'navReseller' },
+  { slugs: ['reseller-hosting-directadmin'], path: '/reseller-hosting', logo: 'directadmin', label: 'navReseller', freeDomain: true },
 ]
 
 export function HeroServices(props: { locale: KmerLocale; label: string }) {
@@ -55,7 +56,7 @@ export function HeroServices(props: { locale: KmerLocale; label: string }) {
       name: entry.label ? nav[entry.label] : vpsServer[locale] ?? vpsServer.en,
       price,
       live: liveFrom(item, price),
-      features: localizeCatalogValue(features, locale),
+      features: [...(entry.freeDomain ? [freeDomainCopy(locale).plan] : []), ...localizeCatalogValue(features, locale)],
     }]
   })
   return (

@@ -2,7 +2,7 @@
 import { For, Show } from 'solid-js'
 import type { KmerLocale } from '@/lib/locales'
 import { Button, Column, Grid, Link, Tag, Tile } from '@/carbon'
-import { Catalog, Certificate, DataBase, Email, VirtualMachine, Terminal, Wikis } from '@/carbon/icons'
+import { Catalog, Certificate, Checkmark, DataBase, Email, VirtualMachine, Terminal, Wikis } from '@/carbon/icons'
 import type { IconComponent } from '@/carbon/icon'
 import { services as serviceCatalog, type CatalogStatus } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
@@ -12,6 +12,7 @@ import { homeCatalogDescription } from '@/lib/home-catalog-i18n'
 import type { HomeCopy } from '@/lib/home-i18n'
 import type { HomeExtraCopy } from '@/lib/home-extra-i18n'
 import { DatacenterLocations } from '@/components/datacenter-locations'
+import { freeDomainCopy } from '@/lib/free-domain-i18n'
 import { HeroBackdrop } from '@/components/hero-backdrop'
 import { ProductTour } from '@/components/sections/product-tour'
 import { HeroDomainSearch } from '@/components/sections/islands'
@@ -88,6 +89,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
           <h1 id="hero-title" class="home-hero__title">{copy.heroTitle}</h1>
           <p class="home-hero__lead">{copy.heroSubtitle}</p>
           <HeroDomainSearch locale={locale} />
+          <Link href={localizedHref('/shared-hosting', locale)} class="free-domain"><Checkmark size={16} aria-hidden="true" />{freeDomainCopy(locale).hosting}</Link>
         </div>
       </section>
 

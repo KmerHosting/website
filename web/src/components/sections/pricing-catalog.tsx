@@ -7,6 +7,7 @@ import { getCatalogStatus } from '@/lib/catalog-availability'
 import { liveServices } from '@/lib/live-catalog'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'
 import { localizeCatalogValue } from '@/lib/catalog-i18n'
+import { freeDomainOffer } from '@/lib/free-domain-i18n'
 import { getVisiblePricingNote } from '@/lib/pricing'
 import { pricingCopy } from '@/lib/pricing-i18n'
 import { orderCopy } from '@/lib/order-i18n'
@@ -27,7 +28,7 @@ const featuredServiceSlugs = [
   'domain-registration',
 ] as const
 
-type BaseEntry = Omit<PricingEntry, 'demo' | 'links'>
+type BaseEntry = Omit<PricingEntry, 'demo' | 'links' | 'offer'>
 
 function pricingEntries(items: CatalogItem[]): BaseEntry[] {
   return items
@@ -75,6 +76,7 @@ export function PricingCatalogSection(props: { locale: KmerLocale; compact?: boo
     const unavailable = status === 'coming-soon' || status === 'out-of-stock'
     return {
       ...entry,
+      offer: unavailable ? null : freeDomainOffer(entry.serviceSlug, props.locale),
       demo: unavailable ? null : demoFor(source[index].group, props.locale),
       links: entry.group.plans.map((plan) => orderLink(entry.serviceSlug, entry.group, plan)),
     }

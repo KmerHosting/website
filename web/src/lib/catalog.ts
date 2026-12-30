@@ -308,7 +308,7 @@ const directAdminResellerPricing: PricingGroup = {
   eyebrow: 'Reseller Hosting with DirectAdmin',
   title: 'DirectAdmin reseller hosting plans',
   note: 'Choose monthly, quarterly, semi-annual or annual billing. Order and manage Reseller Hosting from the central Dashboard. Want a demo account before purchasing? Contact KmerHosting Support. Reseller partners get a 15% to 30% discount and can order Reseller VPS Server pools: see the Partner Program.',
-  extraStorageNote: 'Additional storage is available through KmerHosting Support at $0.005 per GB per month.',
+  extraStorageNote: 'Additional storage is available through KmerHosting Support at $0.033 per GB per month.',
   billingTerms: [
     { label: 'Monthly', months: 1, discountPercent: 0 },
     { label: 'Quarterly', months: 3, discountPercent: 5 },

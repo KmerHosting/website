@@ -1,4 +1,4 @@
-import { For } from 'solid-js'
+import { For, Show } from 'solid-js'
 import { requestLocale } from '@/request'
 import { serviceLandingName } from '@/lib/service-landing-i18n'
 import type { Metadata } from '@/seo/metadata'
@@ -21,6 +21,7 @@ import { homeCatalogDescription } from '@/lib/home-catalog-i18n'
 import { localizeCatalogItem } from '@/lib/catalog-i18n'
 import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { findServiceLanding } from '@/lib/service-landing'
+import { freeDomainOffer } from '@/lib/free-domain-i18n'
 import { homeCopy } from '@/lib/home-i18n'
 import { HomeCtaSection } from '@/components/sections/home-cta-section'
 import { homeExtraCopy } from '@/lib/home-extra-i18n'
@@ -47,10 +48,11 @@ export function serviceLandingMetadata(path: string): Metadata {
   const [first] = landingItems(landing.slugs)
   const description = first ? homeCatalogDescription(locale, first.slug, first.description) : ''
   const name = serviceLandingName(locale, landing)
+  const offer = first ? freeDomainOffer(first.slug, locale) : null
   return localizedMetadata(
     {
       title: name,
-      description,
+      description: offer ? `${description} ${offer}.` : description,
       keywords: [landing.name, `${landing.name} pricing`, 'KmerHosting'],
       robots: { index: true, follow: true },
     },
@@ -113,6 +115,7 @@ export function ServiceLandingPage(props: { path: string }) {
             </Breadcrumb>
             <h1 id="service-landing-title" class="catalog-detail__title">{name}</h1>
             <p class="catalog-detail__subtitle">{words.text(landingLeads[landing.path] ?? '')}</p>
+            <Show when={freeDomainOffer(first.slug, locale)}>{(offer) => <p class="free-domain"><Checkmark size={16} aria-hidden="true" />{offer()}</p>}</Show>
           </Column>
         </Grid>
       </section>
