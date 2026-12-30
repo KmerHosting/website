@@ -24,6 +24,8 @@ export type PricingEntry = {
   serviceSlug: string
   category: PricingCategory
   note: string | null
+  /** The free domain that comes with a 1-year plan of the group. */
+  offer: string | null
   /** Panel demo for the group, null when it has none or is unavailable. */
   demo: PanelDemo | null
   /** Order link of each plan, in the order of group.plans. */
@@ -88,6 +90,7 @@ function PriceGroup(props: { entry: PricingEntry; compact: boolean; locale: Kmer
       <Show when={props.entry.demo && demoOpen() ? props.entry.demo : null}>
         {(demo) => <PanelDemoDetails demo={demo()} copy={props.order} />}
       </Show>
+      <Show when={props.entry.offer}><p class="free-domain"><Checkmark size={16} aria-hidden="true" />{props.entry.offer}</p></Show>
       <Show when={english() && (props.entry.note || group().noteLink)}>
         <p class="pricing-note">
           {props.entry.note}

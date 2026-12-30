@@ -178,6 +178,23 @@
   font-size: 1rem;
 }
 
+// The free first-year domain, wherever it is offered.
+.page-main .free-domain {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: spacing.$spacing-03;
+  margin-block: spacing.$spacing-03 0;
+  color: var(--cds-text-primary);
+  font-size: 0.875rem;
+  line-height: 1.375;
+  text-align: start;
+  text-decoration: none;
+
+  svg { flex: none; margin-block-start: 0.0625rem; fill: var(--cds-support-success); }
+}
+
+.page-main a.free-domain:hover { text-decoration: underline; }
+
 .home-hero__inner .hero-search {
   inline-size: 100%;
   text-align: start;

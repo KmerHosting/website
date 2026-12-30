@@ -112,14 +112,14 @@ function emailPricing(item: CatalogItem): CatalogItem['pricing'] {
           'No mailbox-count cap',
           '10 GB storage per mailbox',
           'No managed-domain-count cap',
-          '$0.005 per additional GB per month',
+          '$0.033 per additional GB per month',
           'Roundcube, IMAP and SMTP',
           'Anti-abuse and deliverability controls still apply',
         ],
         previewFeatures: [
           'No mailbox-count cap',
           '10 GB storage per mailbox',
-          '$0.005 per additional GB per month',
+          '$0.033 per additional GB per month',
         ],
       }
     }),

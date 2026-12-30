@@ -26,6 +26,7 @@ import { compareCopy } from '@/lib/trust-pages-i18n'
 import { detailContent, detailCopy, detailLabels, tour, type DetailIcon, type DetailReason } from '@/lib/detail-content'
 import { orderLink } from '@/lib/order-links'
 import { hasPlanTable, planTables } from '@/lib/plan-table'
+import { freeDomainOffer } from '@/lib/free-domain-i18n'
 import { liveFrom, lowestPrice } from '@/lib/starting-price'
 import { registrationLabel } from '@/lib/cadence'
 import { getVisiblePricingNote } from '@/lib/pricing'
@@ -110,6 +111,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
   const isComingSoon = itemStatus === 'coming-soon'
   const isOutOfStock = itemStatus === 'out-of-stock'
   const content = detailContent[props.item.slug]
+  const offer = freeDomainOffer(props.item.slug, normalizeLocale(props.locale ?? 'en') || 'en')
   const words = detailCopy(stripLocale)
   // The columns of the plan table are read from the English features, at the same positions.
   const catalogItem = findLiveCatalogItem(props.item.slug) ?? findCatalogItem(props.item.slug)
@@ -147,6 +149,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
                 </Breadcrumb>
                 <h1 id="catalog-title" class="catalog-detail__title" itemProp="name">{item.name}</h1>
                 <p class="catalog-detail__subtitle">{words.text(content.lead)}</p>
+                {offer ? <p class="free-domain"><Checkmark size={16} aria-hidden="true" />{offer}</p> : null}
                 {isUnavailable ? (
                   <p class="detail-state" classList={{ 'detail-state--out': isOutOfStock }}>{isOutOfStock ? fixedLabels(stripLocale).outOfStock : fixedLabels(stripLocale).comingSoon}</p>
                 ) : price ? (
