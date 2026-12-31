@@ -449,6 +449,8 @@
   "Places are limited. When all are taken, the portal offers a waitlist.": "자리는 한정되어 있습니다. 모두 차면 포털에서 대기자 명단에 등록할 수 있습니다.",
   "It becomes inactive after 30 days without use. You can reactivate it with one click": "30일 동안 사용하지 않으면 비활성 상태가 됩니다. 클릭 한 번으로 다시 활성화할 수 있습니다",
   "If it stays inactive for 30 more days, it is deleted with its data": "30일 더 비활성 상태로 있으면 데이터와 함께 삭제됩니다",
+  "After 7 days without use, your VPS is stopped. Its data is kept, and you can start it again at any time, free of charge": "7일 동안 사용하지 않으면 VPS가 중지됩니다. 데이터는 보관되며 언제든지 무료로 다시 시작할 수 있습니다",
+  "If it stays unused for 30 more days, it is deleted with its data. You can then request a new Free VPS": "30일 더 사용하지 않으면 데이터와 함께 삭제됩니다. 그 후 새 Free VPS를 신청할 수 있습니다",
   "Open the control panel from KmerHosting at least once every 30 days to keep it active": "KmerHosting에서 30일에 한 번 이상 제어판을 여세요",
   "Your own PostgreSQL, MariaDB (MySQL), MongoDB, Redis or SQLite server from $3 per month.": "나만의 PostgreSQL, MariaDB (MySQL), MongoDB, Redis 또는 SQLite 서버를 월 $3부터.",
   "Get a dedicated database server in a few minutes: PostgreSQL, MariaDB (MySQL compatible), MongoDB, Redis or SQLite with libSQL. Each database runs in its own isolated container with TLS connections, an IP allowlist and daily backups.": "몇 분 만에 전용 데이터베이스 서버를 만드세요: PostgreSQL, MariaDB (MySQL 호환), MongoDB, Redis 또는 libSQL 기반 SQLite. 각 데이터베이스는 TLS 연결, IP 허용 목록, 일일 백업을 갖춘 격리된 전용 컨테이너에서 실행됩니다.",

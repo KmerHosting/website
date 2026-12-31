@@ -487,5 +487,7 @@
 "Places are limited. When all are taken, the portal offers a waitlist.": "Les places sont limitées. Quand elles sont toutes prises, le portail propose une liste d’attente.",
 "It becomes inactive after 30 days without use. You can reactivate it with one click": "Il devient inactif après 30 jours sans utilisation. Vous pouvez le réactiver en un clic",
 "If it stays inactive for 30 more days, it is deleted with its data": "S’il reste inactif 30 jours de plus, il est supprimé avec ses données",
+"After 7 days without use, your VPS is stopped. Its data is kept, and you can start it again at any time, free of charge": "Après 7 jours sans utilisation, votre VPS est mis à l’arrêt. Ses données sont conservées et vous pouvez le redémarrer à tout moment, gratuitement",
+"If it stays unused for 30 more days, it is deleted with its data. You can then request a new Free VPS": "S’il reste inutilisé 30 jours de plus, il est supprimé avec ses données. Vous pouvez ensuite demander un nouveau Free VPS",
 "Open the control panel from KmerHosting at least once every 30 days to keep it active": "Ouvrez le panneau de contrôle depuis KmerHosting au moins une fois tous les 30 jours"
 }
