@@ -449,6 +449,8 @@
   "Places are limited. When all are taken, the portal offers a waitlist.": "ظرفیت محدود است. وقتی همهٔ جاها پر شود، پورتال فهرست انتظار ارائه می‌کند.",
   "It becomes inactive after 30 days without use. You can reactivate it with one click": "پس از ۳۰ روز بدون استفاده غیرفعال می‌شود. می‌توانید با یک کلیک دوباره فعالش کنید",
   "If it stays inactive for 30 more days, it is deleted with its data": "اگر ۳۰ روز دیگر غیرفعال بماند، همراه با داده‌هایش حذف می‌شود",
+  "After 7 days without use, your VPS is stopped. Its data is kept, and you can start it again at any time, free of charge": "پس از ۷ روز بدون استفاده، VPS شما متوقف می‌شود. داده‌هایش نگه داشته می‌شود و می‌توانید هر زمان آن را رایگان دوباره روشن کنید",
+  "If it stays unused for 30 more days, it is deleted with its data. You can then request a new Free VPS": "اگر ۳۰ روز دیگر بدون استفاده بماند، همراه با داده‌هایش حذف می‌شود. پس از آن می‌توانید یک Free VPS جدید درخواست کنید",
   "Open the control panel from KmerHosting at least once every 30 days to keep it active": "دست‌کم هر 30 روز یک بار کنترل‌پنل را از KmerHosting باز کنید",
   "Your own PostgreSQL, MariaDB (MySQL), MongoDB, Redis or SQLite server from $3 per month.": "سرور اختصاصی PostgreSQL، MariaDB (MySQL)، MongoDB، Redis یا SQLite خودتان از $3 در ماه.",
   "Get a dedicated database server in a few minutes: PostgreSQL, MariaDB (MySQL compatible), MongoDB, Redis or SQLite with libSQL. Each database runs in its own isolated container with TLS connections, an IP allowlist and daily backups.": "در چند دقیقه یک سرور پایگاه داده اختصاصی بگیرید: PostgreSQL، MariaDB (سازگار با MySQL)، MongoDB، Redis یا SQLite با libSQL. هر پایگاه داده در کانتینر ایزوله خود با اتصال‌های TLS، فهرست IP مجاز و پشتیبان‌گیری روزانه اجرا می‌شود.",

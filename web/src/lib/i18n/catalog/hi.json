@@ -449,6 +449,8 @@
   "Places are limited. When all are taken, the portal offers a waitlist.": "स्थान सीमित हैं। सभी भर जाने पर पोर्टल प्रतीक्षा सूची देता है।",
   "It becomes inactive after 30 days without use. You can reactivate it with one click": "30 दिन उपयोग न होने पर यह निष्क्रिय हो जाता है। आप इसे एक क्लिक में फिर से सक्रिय कर सकते हैं",
   "If it stays inactive for 30 more days, it is deleted with its data": "अगर यह और 30 दिन निष्क्रिय रहता है, तो इसे डेटा सहित हटा दिया जाता है",
+  "After 7 days without use, your VPS is stopped. Its data is kept, and you can start it again at any time, free of charge": "7 दिन उपयोग न होने पर आपका VPS बंद कर दिया जाता है। उसका डेटा सुरक्षित रहता है और आप उसे कभी भी मुफ़्त में फिर से चालू कर सकते हैं",
+  "If it stays unused for 30 more days, it is deleted with its data. You can then request a new Free VPS": "अगर उसका उपयोग और 30 दिन नहीं होता, तो उसे डेटा सहित हटा दिया जाता है। इसके बाद आप नए Free VPS का अनुरोध कर सकते हैं",
   "Open the control panel from KmerHosting at least once every 30 days to keep it active": "KmerHosting से कम से कम हर 30 दिन में एक बार कंट्रोल पैनल खोलें",
   "Your own PostgreSQL, MariaDB (MySQL), MongoDB, Redis or SQLite server from $3 per month.": "आपका अपना PostgreSQL, MariaDB (MySQL), MongoDB, Redis या SQLite सर्वर, $3 प्रति माह से।",
   "Get a dedicated database server in a few minutes: PostgreSQL, MariaDB (MySQL compatible), MongoDB, Redis or SQLite with libSQL. Each database runs in its own isolated container with TLS connections, an IP allowlist and daily backups.": "कुछ ही मिनटों में डेडिकेटेड डेटाबेस सर्वर पाएँ: PostgreSQL, MariaDB (MySQL कम्पैटिबल), MongoDB, Redis या libSQL के साथ SQLite। हर डेटाबेस अपने अलग आइसोलेटेड कंटेनर में चलता है, TLS कनेक्शन, IP अलाउलिस्ट और दैनिक बैकअप के साथ।",

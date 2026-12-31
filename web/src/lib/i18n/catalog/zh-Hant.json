@@ -503,6 +503,8 @@
     "Places are limited. When all are taken, the portal offers a waitlist.": "名額有限。名額用完時，入口網站提供候補名單。",
     "It becomes inactive after 30 days without use. You can reactivate it with one click": "30 天未使用後變為非使用中狀態，您可以一鍵重新啟用",
     "If it stays inactive for 30 more days, it is deleted with its data": "若再持續非使用中 30 天，將連同資料一起刪除",
+    "After 7 days without use, your VPS is stopped. Its data is kept, and you can start it again at any time, free of charge": "7 天未使用後，您的 VPS 會被停止。資料會保留，您可以隨時免費重新啟動",
+    "If it stays unused for 30 more days, it is deleted with its data. You can then request a new Free VPS": "若再有 30 天未使用，將連同資料一起刪除。之後您可以重新申請 Free VPS",
     "Open the control panel from KmerHosting at least once every 30 days to keep it active": "至少每 30 天透過 KmerHosting 開啟一次控制面板"
   },
   "patterns": {

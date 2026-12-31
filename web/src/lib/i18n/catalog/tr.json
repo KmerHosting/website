@@ -449,6 +449,8 @@
   "Places are limited. When all are taken, the portal offers a waitlist.": "Yerler sınırlıdır. Tüm yerler dolduğunda portal bir bekleme listesi sunar.",
   "It becomes inactive after 30 days without use. You can reactivate it with one click": "30 gün kullanılmazsa pasif olur. Tek tıkla yeniden etkinleştirebilirsiniz",
   "If it stays inactive for 30 more days, it is deleted with its data": "30 gün daha pasif kalırsa verileriyle birlikte silinir",
+  "After 7 days without use, your VPS is stopped. Its data is kept, and you can start it again at any time, free of charge": "7 gün kullanılmazsa VPS'iniz durdurulur. Verileri saklanır ve istediğiniz zaman ücretsiz olarak yeniden başlatabilirsiniz",
+  "If it stays unused for 30 more days, it is deleted with its data. You can then request a new Free VPS": "30 gün daha kullanılmazsa verileriyle birlikte silinir. Ardından yeni bir Free VPS talep edebilirsiniz",
   "Open the control panel from KmerHosting at least once every 30 days to keep it active": "Kontrol panelini KmerHosting üzerinden en az 30 günde bir açın",
   "Your own PostgreSQL, MariaDB (MySQL), MongoDB, Redis or SQLite server from $3 per month.": "Kendi PostgreSQL, MariaDB (MySQL), MongoDB, Redis veya SQLite sunucunuz, aylık $3'dan başlayan fiyatlarla.",
   "Get a dedicated database server in a few minutes: PostgreSQL, MariaDB (MySQL compatible), MongoDB, Redis or SQLite with libSQL. Each database runs in its own isolated container with TLS connections, an IP allowlist and daily backups.": "Birkaç dakikada özel bir veritabanı sunucusu edinin: PostgreSQL, MariaDB (MySQL uyumlu), MongoDB, Redis veya libSQL ile SQLite. Her veritabanı TLS bağlantıları, IP izin listesi ve günlük yedeklerle kendi yalıtılmış konteynerinde çalışır.",

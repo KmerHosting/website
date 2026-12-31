@@ -103,7 +103,7 @@ Prices and availability below are generated from the KmerHosting catalog and ref
 
 ## Free VPS
 
-**KmerHosting Free VPS**: $0, free indefinitely, no credit card. 1 vCPU, 256 MB RAM, 3 GB disk, 3 GB traffic per month, root access, France. One per account, on request, after approval, usually ready in 1 to 24 hours. Places are limited. Reminder after 27 days without use, stopped at 30, deleted at 60. Upgrade from $1/month and keep the same server. Personal use only; commercial use needs a paid plan. When all places are taken, the portal offers a waitlist. Docs: [Free VPS](${site}/docs/services/free-vps).`
+**KmerHosting Free VPS**: $0, free indefinitely, no credit card. 1 vCPU, 256 MB RAM, 3 GB disk, 3 GB traffic per month, root access, France. One per account, on request, after approval, usually ready in 1 to 24 hours. Places are limited. After 7 days without use, the VPS is stopped: its data is kept, and the owner can start it again at any time, free of charge. If it stays unused for 30 more days, it is deleted with its data. The owner can then request a new Free VPS. Upgrade from $1/month and keep the same server. Personal use only; commercial use needs a paid plan. When all places are taken, the portal offers a waitlist. Docs: [Free VPS](${site}/docs/services/free-vps).`
 }
 
 // Left out of the files built after the last day. The end date is in the text for the older ones.
