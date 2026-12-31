@@ -479,12 +479,16 @@
 }
 
 // ---- Domain search -----------------------------------------------------------------------------
-// Skeleton rows while the registrar answers: fixed columns, so the bars have room to show.
+// Skeleton rows while the registrar answers: fixed columns, as wide as the status, the price and
+// the button of a result.
 .domain-search__list--loading .domain-search__row {
-  grid-template-columns: minmax(0, 1fr) 6rem 7rem 7rem;
+  grid-template-columns: minmax(0, 1fr) 4.5rem 8rem 8.25rem;
 }
 
 .domain-search__list--loading .cds--skeleton__text { margin: 0; }
+
+// Carbon gives a button skeleton a fixed width (9.375rem), which pushed it out of the panel.
+.domain-search__list--loading .cds--btn.cds--skeleton { inline-size: 100%; }
 
 @include breakpoint.breakpoint-down(md) {
   .domain-search__list--loading .domain-search__row { grid-template-columns: minmax(0, 1fr) 6rem; }
