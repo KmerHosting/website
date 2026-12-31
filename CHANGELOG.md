@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.89.2](https://github.com/KmerHosting/website/compare/v1.89.1...v1.89.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* Free VPS inactivity rule in the PDF guides and price lists ([#190](https://github.com/KmerHosting/website/issues/190)) ([4df8087](https://github.com/KmerHosting/website/commit/4df8087e6fc234950aa9c2e50fcd114ab36ec19b))
+
 ## [1.89.1](https://github.com/KmerHosting/website/compare/v1.89.0...v1.89.1) (2026-12-31)
 
 
