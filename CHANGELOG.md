@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.91.0](https://github.com/KmerHosting/website/compare/v1.90.0...v1.91.0) (2026-12-31)
+
+
+### Features
+
+* **banner:** start the countdown 48 hours before the end of an offer ([#196](https://github.com/KmerHosting/website/issues/196)) ([ecad753](https://github.com/KmerHosting/website/commit/ecad7531d1b394202f1b2d947282168de180bc02))
+
 ## [1.90.0](https://github.com/KmerHosting/website/compare/v1.89.2...v1.90.0) (2026-12-31)
 
 
