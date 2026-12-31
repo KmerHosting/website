@@ -5,6 +5,7 @@ import { Button, IconButton } from '@/carbon'
 import { Checkmark, ChevronRight, Close, Copy } from '@/carbon/icons'
 import { createEffect, createSignal, onCleanup, onMount, Show } from 'solid-js'
 import { siteCampaigns } from '@/api'
+import { CampaignCountdown } from '@/components/campaign-countdown'
 import { bannerWords, campaignAction, campaignText } from '@/lib/campaign-text'
 
 type Surface = 'dash' | 'website' | 'lxc'
@@ -81,6 +82,8 @@ export function PromoBanner(props: { locale: string; surface: Surface; onTopUp?:
     }
     const observer = new ResizeObserver(update)
     observer.observe(element)
+    // The countdown takes room from the text when it appears.
+    if (viewport) observer.observe(viewport)
     onCleanup(() => {
       observer.disconnect()
       root.style.removeProperty('--kh-promo-offset')
@@ -122,6 +125,7 @@ export function PromoBanner(props: { locale: string; surface: Surface; onTopUp?:
                 <Show when={scrolling()}><span class="promo-banner__text" aria-hidden="true">{label()}</span></Show>
               </div>
             </div>
+            <CampaignCountdown campaign={current()} locale={locale()} onEnd={() => setCampaign(null)} />
             <Show when={code()}>
               {(value) => (
                 <Button size="sm" kind="ghost" class="promo-banner__action" renderIcon={copied() ? Checkmark : Copy} aria-label={`${words().copy}: ${value()}`} onClick={() => void copyCode()}>
