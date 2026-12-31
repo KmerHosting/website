@@ -5,7 +5,7 @@
 
 ### Bug Fixes
 
-* update the Free VPS inactivity rule in every language ([8d3c2df](https://github.com/KmerHosting/website/commit/8d3c2df13cd4de534a31c42492b809bf44408b4f))
+* update the Free VPS inactivity rule in every language ([#187](https://github.com/KmerHosting/website/issues/187)) ([8d3c2df](https://github.com/KmerHosting/website/commit/8d3c2df13cd4de534a31c42492b809bf44408b4f))
 
 ## [1.89.0](https://github.com/KmerHosting/website/compare/v1.88.0...v1.89.0) (2026-12-31)
 
