@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.89.0](https://github.com/KmerHosting/website/compare/v1.88.0...v1.89.0) (2026-12-31)
+
+
+### Features
+
+* link to the documentation in the visitor's language ([#184](https://github.com/KmerHosting/website/issues/184)) ([2e606cb](https://github.com/KmerHosting/website/commit/2e606cb763c1e765be4027a3b7fee8d54c7577a6))
+
 ## [1.88.0](https://github.com/KmerHosting/website/compare/v1.87.0...v1.88.0) (2026-12-30)
 
 
