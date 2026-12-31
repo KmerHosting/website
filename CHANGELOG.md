@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.91.2](https://github.com/KmerHosting/website/compare/v1.91.1...v1.91.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **domains:** keep the search skeleton inside its panel ([#201](https://github.com/KmerHosting/website/issues/201)) ([0704776](https://github.com/KmerHosting/website/commit/0704776b14e0bf11724fedb7eb498f629320b25a))
+
 ## [1.91.1](https://github.com/KmerHosting/website/compare/v1.91.0...v1.91.1) (2026-12-31)
 
 
