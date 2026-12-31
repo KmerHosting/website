@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.90.0](https://github.com/KmerHosting/website/compare/v1.89.2...v1.90.0) (2026-12-31)
+
+
+### Features
+
+* **banner:** countdown during the last 24 hours of an offer ([#193](https://github.com/KmerHosting/website/issues/193)) ([8eef1fd](https://github.com/KmerHosting/website/commit/8eef1fd24858af5deda0abfb3859e81aaa4180c3))
+
 ## [1.89.2](https://github.com/KmerHosting/website/compare/v1.89.1...v1.89.2) (2026-12-31)
 
 
