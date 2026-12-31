@@ -9,9 +9,12 @@ export function stripLocale(pathname: string) {
   return rest ? `/${rest}` : '/'
 }
 
-/** Docs exist in English and Chinese; the developer pages are in English only. */
+/** The docs platform has no Persian, Urdu or Punjabi: those readers get the English docs. */
+const withoutDocs = new Set<KmerLocale>(['en', 'fa', 'ur', 'pa'])
+
+/** Docs in the language of the page. The generated API reference is in English only. */
 export function docsHref(href: string, locale: KmerLocale) {
-  if ((locale !== 'zh-Hans' && locale !== 'zh-Hant') || href.startsWith('/docs/developer')) return href
+  if (withoutDocs.has(locale) || href.startsWith('/docs/api-reference')) return href
   return href.replace(/^\/docs(?=\/|$)/, `/docs/${locale}`)
 }
 

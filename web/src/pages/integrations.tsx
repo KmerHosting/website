@@ -12,7 +12,7 @@ const baseMetadata: Metadata = {
 
 export default function IntegrationsPage() {
   const locale = requestLocale()
-  return <IntegrationsClient copy={integrationsCopy(locale)} />
+  return <IntegrationsClient copy={integrationsCopy(locale)} locale={locale} />
 }
 
 export function meta(): Metadata {

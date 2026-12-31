@@ -125,7 +125,7 @@ For current prices and availability, prefer the live service pages and [Pricing]
 ## Documentation
 
 - [Documentation](${site}/docs): guides for every service, the dashboard, billing and the developer platform.
-- [Documentation index for LLMs](${site}/docs/llms.txt): every documentation page as Markdown.
+- [Documentation index for LLMs](${site}/docs/llms.txt): every documentation page as Markdown. The docs exist in 23 languages: every site language except Persian, Urdu and Punjabi.
 - [Get started](${site}/docs/quickstart): create an account, choose a product and connect developer tools.
 - [Help Center](${site}/help): task-oriented answers for common account and service questions.
 - [FAQ](${site}/faq): answers about services, plans, billing, renewals and support.

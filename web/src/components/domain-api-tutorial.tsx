@@ -1,6 +1,8 @@
 import { For } from 'solid-js'
 import { Column, CopyButton, Grid, Link } from '@/carbon'
 import { Application, CurrencyDollar, Launch, List, Time } from '@/carbon/icons'
+import { docsHref } from '@/components/localized-href'
+import { normalizeLocale } from '@/lib/locales'
 import { domainSearchCopy } from '@/lib/domain-search-i18n'
 import { planPageCopy } from '@/lib/plan-page-i18n'
 
@@ -27,7 +29,7 @@ export function DomainApiTutorial(props: { locale?: string }) {
           <h2 id="domain-api-title" class="section__title">{copy.apiTitle}</h2>
           <p class="section__subtitle">{copy.apiSubtitle}</p>
           <p class="domain-api__links">
-            <Link href="/docs/developer/domain-search-api" renderIcon={Launch}>{copy.apiDocsLink}</Link>
+            <Link href={docsHref('/docs/developer/domain-search-api', normalizeLocale(props.locale ?? 'en') || 'en')} renderIcon={Launch}>{copy.apiDocsLink}</Link>
             <Link href="https://api.kmerhosting.com/docs" target="_blank" rel="noreferrer" renderIcon={Launch}>{copy.apiReferenceLink}</Link>
           </p>
         </Column>

@@ -99,7 +99,7 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
       title: copy.developers,
       links: [
         { label: copy.integrations, href: localizedHref('/integrations', locale) },
-        { label: 'MCP', href: 'https://kmerhosting.com/docs/developer/mcp' },
+        { label: 'MCP', href: localizedHref('/docs/developer/mcp', locale) },
         { label: 'API', href: localizedHref('/docs/developer/rest-api', locale) },
         { label: 'SDK', href: localizedHref('/docs/developer/sdk', locale) },
         { label: 'CLI', href: localizedHref('/docs/developer/cli', locale) },

@@ -4,6 +4,8 @@ import { For, Show } from 'solid-js'
 import { Button, Column, Grid, Link, Tile } from '@/carbon'
 import { Launch, LogoGithub } from '@/carbon/icons'
 import { island } from '@/island'
+import { docsHref } from '@/components/localized-href'
+import type { KmerLocale } from '@/lib/locales'
 import { QuickStartCopy } from '@/components/quick-start-copy'
 import type { IntegrationsCopy } from '@/lib/integrations-i18n'
 
@@ -22,7 +24,7 @@ const integrations = [
     ],
     quickStart: 'https://mcp.kmerhosting.com/mcp',
     github: 'https://github.com/KmerHosting/mcp',
-    docs: 'https://kmerhosting.com/docs/developer/mcp',
+    docs: '/docs/developer/mcp',
     service: 'https://mcp.kmerhosting.com/mcp',
   },
   {
@@ -39,7 +41,7 @@ const integrations = [
     ],
     quickStart: 'npm install @kmerhosting/sdk\nexport KMERHOSTING_API_KEY="kh_live_..."',
     github: 'https://github.com/KmerHosting/sdk',
-    docs: 'https://kmerhosting.com/docs/developer/sdk',
+    docs: '/docs/developer/sdk',
   },
   {
     id: 'api',
@@ -49,7 +51,7 @@ const integrations = [
     logos: [['/developer-tools/openapi.svg', 'OpenAPI', true]],
     quickStart: 'curl https://api.kmerhosting.com/v1/services \\\n  -H "Authorization: Bearer $KMERHOSTING_API_KEY"',
     github: 'https://github.com/KmerHosting/api',
-    docs: 'https://kmerhosting.com/docs/developer/rest-api',
+    docs: '/docs/developer/rest-api',
     service: 'https://api.kmerhosting.com/docs',
   },
   {
@@ -60,13 +62,13 @@ const integrations = [
     logos: [['/developer-tools/terminal.svg', 'Terminal', false]],
     quickStart: 'cargo install --locked --git https://github.com/KmerHosting/cli\nexport KMERHOSTING_API_KEY="kh_live_..."\nkmerhosting services list',
     github: 'https://github.com/KmerHosting/cli',
-    docs: 'https://kmerhosting.com/docs/developer/cli',
+    docs: '/docs/developer/cli',
   },
 ] as const
 
 const QuickStartCopyIsland = island('QuickStartCopy', QuickStartCopy)
 
-export function IntegrationsClient(props: { copy: IntegrationsCopy }) {
+export function IntegrationsClient(props: { copy: IntegrationsCopy; locale: KmerLocale }) {
   const copy = props.copy
 
   return (
@@ -77,7 +79,7 @@ export function IntegrationsClient(props: { copy: IntegrationsCopy }) {
             <h1 id="integrations-title" class="catalog-detail__title">{copy.title}</h1>
             <p class="catalog-detail__subtitle">{copy.intro}</p>
             <div class="hero__actions">
-              <Button href="https://kmerhosting.com/docs/developer/overview" target="_blank" rel="noreferrer" renderIcon={Launch}>
+              <Button href={docsHref('/docs/developer/overview', props.locale)} target="_blank" rel="noreferrer" renderIcon={Launch}>
                 {copy.documentation}
               </Button>
               <Button href="https://dash.kmerhosting.com/?view=api-keys" target="_blank" rel="noreferrer" kind="tertiary">
@@ -145,7 +147,7 @@ export function IntegrationsClient(props: { copy: IntegrationsCopy }) {
                       <Button href={integration.github} target="_blank" rel="noreferrer" kind="secondary" size="sm" renderIcon={LogoGithub}>
                         {copy.sourceCode}
                       </Button>
-                      <Button href={integration.docs} target="_blank" rel="noreferrer" kind="tertiary" size="sm" renderIcon={Launch}>
+                      <Button href={docsHref(integration.docs, props.locale)} target="_blank" rel="noreferrer" kind="tertiary" size="sm" renderIcon={Launch}>
                         {copy.documentation}
                       </Button>
                       <Show when={'service' in integration && integration.service}>
@@ -165,7 +167,7 @@ export function IntegrationsClient(props: { copy: IntegrationsCopy }) {
           <Column sm={4} md={5} lg={7}>
             <h2 id="integrations-security-title" class="section__title">{copy.securityTitle}</h2>
             <p class="section__subtitle">{copy.securityBody}</p>
-            <Link href="https://kmerhosting.com/docs/developer/api-keys" target="_blank" rel="noreferrer">{copy.documentation}</Link>
+            <Link href={docsHref('/docs/developer/api-keys', props.locale)} target="_blank" rel="noreferrer">{copy.documentation}</Link>
           </Column>
         </Grid>
       </section>
