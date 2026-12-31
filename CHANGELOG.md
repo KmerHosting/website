@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.91.1](https://github.com/KmerHosting/website/compare/v1.91.0...v1.91.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* show the end time and time zone in the offer banner ([#199](https://github.com/KmerHosting/website/issues/199)) ([83a0551](https://github.com/KmerHosting/website/commit/83a055100c713897c59e51502b0515270042c100)), closes [#198](https://github.com/KmerHosting/website/issues/198)
+
 ## [1.91.0](https://github.com/KmerHosting/website/compare/v1.90.0...v1.91.0) (2026-12-31)
 
 
