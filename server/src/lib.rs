@@ -4,13 +4,15 @@
 pub mod abuse;
 pub mod agents;
 pub mod app;
-pub mod clicks;
 pub mod config;
+pub mod consent;
 pub mod dates;
 pub mod error;
+pub mod events;
 pub mod live;
 pub mod locale;
 pub mod markdown;
+pub mod migration;
 pub mod platform;
 pub mod site;
 
@@ -18,10 +20,12 @@ use std::sync::Arc;
 
 use abuse::AbuseReports;
 use app::AppState;
-use clicks::Clicks;
 use config::Config;
+use consent::Consents;
 use error::Error;
+use events::Events;
 use live::LiveCatalog;
+use migration::MigrationRequests;
 use platform::{PlatformState, PlatformStatus};
 use site::Site;
 
@@ -37,22 +41,32 @@ pub fn state(config: &Config) -> Result<Arc<AppState>, Error> {
         Some(url) => LiveCatalog::remote(client.clone(), url.clone()),
         None => LiveCatalog::fixed(None),
     };
-    let abuse = match &config.clicks_ingest_secret {
+    // One secret for the function behind the forms and the statistics, and for the consent cookie.
+    let (consents, events, abuse, migrations) = match &config.clicks_ingest_secret {
         Some(secret) => {
-            AbuseReports::remote(client.clone(), &config.clicks_ingest_url, secret.clone())
+            let url = &config.clicks_ingest_url;
+            (
+                Consents::new(secret),
+                Events::remote(client.clone(), url.clone(), secret.clone()),
+                AbuseReports::remote(client.clone(), url, secret.clone()),
+                MigrationRequests::remote(client, url, secret.clone()),
+            )
         }
-        None => AbuseReports::off(),
-    };
-    let clicks = match &config.clicks_ingest_secret {
-        Some(secret) => Clicks::remote(client, config.clicks_ingest_url.clone(), secret.clone()),
-        None => Clicks::off(),
+        None => (
+            Consents::off(),
+            Events::off(),
+            AbuseReports::off(),
+            MigrationRequests::off(),
+        ),
     };
     Ok(Arc::new(AppState {
         site: Site::new(&config.web_dist),
         status,
         live,
-        clicks,
+        consents,
+        events,
         abuse,
+        migrations,
     }))
 }
 
@@ -63,15 +77,15 @@ pub async fn run() -> Result<(), Error> {
     }
     let state = state(&config)?;
     state.live.spawn_refresh();
-    state.clicks.spawn_flush();
-    let clicks = state.clicks.clone();
+    state.events.spawn_flush();
+    let events = state.events.clone();
     let listener = tokio::net::TcpListener::bind(config.addr).await?;
     tracing::info!(addr = %config.addr, dist = %config.web_dist.display(), "kmerhosting.com listening");
     axum::serve(listener, app::router(state))
         .with_graceful_shutdown(shutdown())
         .await?;
-    // The clicks of the last minute.
-    clicks.flush().await;
+    // The events of the last minute.
+    events.flush().await;
     Ok(())
 }
 

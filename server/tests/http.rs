@@ -11,8 +11,10 @@ use http_body_util::BodyExt;
 use tower::ServiceExt;
 use website::abuse::AbuseReports;
 use website::app::{AppState, router};
-use website::clicks::Clicks;
+use website::consent::Consents;
+use website::events::Events;
 use website::live::{self, LiveCatalog};
+use website::migration::MigrationRequests;
 use website::platform::{PlatformState, PlatformStatus};
 use website::site::Site;
 
@@ -24,11 +26,13 @@ fn write(root: &Path, relative: &str, content: &str) {
     std::fs::write(file, content).unwrap();
 }
 
+const SECRET: &str = "secret";
+
 struct Fixture {
     _dir: tempfile::TempDir,
     status: PlatformStatus,
     live: LiveCatalog,
-    clicks: Clicks,
+    events: Events,
     app: Router,
 }
 
@@ -123,7 +127,7 @@ fn fixture() -> Fixture {
 
     let status = PlatformStatus::fixed(PlatformState::default());
     let live = LiveCatalog::fixed(None);
-    let clicks = Clicks::remote(
+    let events = Events::remote(
         reqwest::Client::new(),
         "http://127.0.0.1:9/".into(),
         "secret".into(),
@@ -132,14 +136,16 @@ fn fixture() -> Fixture {
         site: Site::new(root),
         status: status.clone(),
         live: live.clone(),
-        clicks: clicks.clone(),
+        consents: Consents::new(SECRET),
+        events: events.clone(),
         abuse: AbuseReports::off(),
+        migrations: MigrationRequests::off(),
     });
     Fixture {
         _dir: dir,
         status,
         live,
-        clicks,
+        events,
         app: router(state),
     }
 }
@@ -464,41 +470,340 @@ async fn static_files() {
     }
 }
 
+fn set_cookies(response: &Response<Body>) -> Vec<String> {
+    let all = response.headers().get_all("set-cookie");
+    all.iter()
+        .map(|v| v.to_str().unwrap().to_string())
+        .collect()
+}
+
+/// The `kh_consent` cookie a visitor holds after choosing `categories` at `at`.
+fn chosen_at(categories: &[&str], at: i64) -> String {
+    let consents = Consents::new(SECRET);
+    let sent = serde_json::from_value(serde_json::json!({ "categories": categories })).unwrap();
+    let choice = consents.choose(&sent, false, at);
+    format!("kh_consent={}", consents.value(&choice).unwrap())
+}
+
+fn now() -> i64 {
+    time::OffsetDateTime::now_utc().unix_timestamp()
+}
+
+fn chosen(categories: &[&str]) -> String {
+    chosen_at(categories, now() - 60)
+}
+
+async fn get_with(app: &Router, uri: &str, headers: &[(&str, &str)]) -> (Response<Body>, String) {
+    let request = headers
+        .iter()
+        .fold(Request::get(uri), |request, (name, value)| {
+            request.header(*name, *value)
+        });
+    send(app, request.body(Body::empty()).unwrap()).await
+}
+
 #[tokio::test]
 async fn referral_cookies() {
     let f = fixture();
-    let (response, _) = get(&f.app, "/pricing?ref=abcd1234&sub=Cameroon-Telegram").await;
-    let cookies: Vec<_> = response
-        .headers()
-        .get_all("set-cookie")
-        .iter()
-        .map(|v| v.to_str().unwrap().to_string())
-        .collect();
+    let yes = chosen(&["m"]);
+    let allowed = [("cookie", yes.as_str())];
+    let uri = "/pricing?ref=abcd1234&sub=Cameroon-Telegram";
+    let (response, _) = get_with(&f.app, uri, &allowed).await;
+    let cookies = set_cookies(&response);
     assert_eq!(cookies.len(), 2);
     assert!(cookies[0].starts_with("kh_ref=ABCD1234; Path=/; Expires="));
     assert!(cookies[0].ends_with("; Max-Age=5184000; Secure; SameSite=lax"));
     assert!(cookies[1].starts_with("kh_ref_sub=cameroon-telegram; Path=/; Expires="));
 
-    let (response, _) = get(&f.app, "/pricing?ref=abcd1234").await;
-    let cookies: Vec<_> = response
-        .headers()
-        .get_all("set-cookie")
-        .iter()
-        .map(|v| v.to_str().unwrap().to_string())
-        .collect();
-    assert_eq!(
-        cookies[1],
-        "kh_ref_sub=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT"
-    );
+    let (response, _) = get_with(&f.app, "/pricing?ref=abcd1234", &allowed).await;
+    let gone = "Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT";
+    assert_eq!(set_cookies(&response)[1], format!("kh_ref_sub=; {gone}"));
 
     // Also on a 404 and a redirect of proxy.ts, never on the API (outside the proxy).
-    let (response, _) = get(&f.app, "/nope?ref=abcd1234").await;
+    let (response, _) = get_with(&f.app, "/nope?ref=abcd1234", &allowed).await;
     assert_eq!(response.status(), StatusCode::NOT_FOUND);
     assert!(header(&response, "set-cookie").starts_with("kh_ref=ABCD1234"));
-    let (response, _) = get(&f.app, "/api/health?ref=abcd1234").await;
+    for uri in ["/api/health?ref=abcd1234", "/pricing?ref=no"] {
+        let (response, _) = get_with(&f.app, uri, &allowed).await;
+        assert_eq!(header(&response, "set-cookie"), "");
+    }
+
+    // No choice, a refusal, other categories, an expired choice, Global Privacy Control: nothing.
+    let old = chosen_at(&["m"], now() - 181 * 86_400);
+    let others = chosen(&["a", "i", "c"]);
+    for cookie in ["", "kh_consent=m", &chosen(&[]), &others, &old] {
+        let (response, _) = get_with(&f.app, uri, &[("cookie", cookie)]).await;
+        assert_eq!(header(&response, "set-cookie"), "", "{cookie}");
+    }
+    let (response, _) = get_with(&f.app, uri, &[("cookie", &yes), ("sec-gpc", "1")]).await;
     assert_eq!(header(&response, "set-cookie"), "");
-    let (response, _) = get(&f.app, "/pricing?ref=no").await;
+
+    // A code kept before is removed on the next page.
+    let kept = [("cookie", "kh_ref=ABCD1234; kh_ref_sub=x")];
+    let (response, _) = get_with(&f.app, "/pricing", &kept).await;
+    assert_eq!(
+        set_cookies(&response),
+        [format!("kh_ref=; {gone}"), format!("kh_ref_sub=; {gone}")]
+    );
+}
+
+fn post(uri: &str, headers: &[(&str, &str)], body: impl Into<Body>) -> Request<Body> {
+    let request = headers.iter().fold(
+        Request::post(uri)
+            .header("user-agent", "Mozilla/5.0 (Windows NT 10.0) Chrome/143.0")
+            .header("x-forwarded-for", "192.0.2.1"),
+        |request, (name, value)| request.header(*name, *value),
+    );
+    request.body(body.into()).unwrap()
+}
+
+const HERE: (&str, &str) = ("sec-fetch-site", "same-origin");
+const DASH: (&str, &str) = ("origin", "https://dash.kmerhosting.com");
+
+fn value(text: &str) -> serde_json::Value {
+    serde_json::from_str(text).unwrap()
+}
+
+#[tokio::test]
+async fn the_choice_is_saved_read_and_changed() {
+    let f = fixture();
+    let (response, body) = get(&f.app, "/api/consent").await;
+    assert_eq!(header(&response, "cache-control"), "no-store");
+    assert_eq!(
+        value(&body),
+        serde_json::json!({
+            "decided": false, "categories": [], "expires": null,
+            "purposes_version": 1, "notice_version": 1,
+        })
+    );
+
+    let accept = r#"{"categories":["i","a","p","x"]}"#;
+    let (response, body) = send(&f.app, post("/api/consent", &[HERE], accept)).await;
+    assert_eq!(response.status(), StatusCode::OK);
+    assert_eq!(value(&body)["categories"], serde_json::json!(["a", "i"]));
+    let cookie = set_cookies(&response).remove(0);
+    assert!(cookie.starts_with("kh_consent=1.1.1.ai."));
+    assert!(cookie.ends_with("; Path=/; Max-Age=15552000; HttpOnly; Secure; SameSite=Lax"));
+    assert!(!cookie.to_lowercase().contains("domain"));
+
+    let pair = cookie.split(';').next().unwrap();
+    let (response, body) = get_with(&f.app, "/api/consent", &[("cookie", pair)]).await;
+    assert_eq!(value(&body)["decided"], true);
+    assert!(value(&body)["expires"].as_str().unwrap().ends_with('Z'));
+    // Reading, or opening a page, never extends it.
     assert_eq!(header(&response, "set-cookie"), "");
+    let (response, _) = get_with(&f.app, "/pricing", &[("cookie", pair)]).await;
+    assert_eq!(header(&response, "set-cookie"), "");
+
+    // A refusal is saved too, and removes the affiliation cookies.
+    let held = format!("{pair}; kh_ref=ABCD1234");
+    let refuse = post(
+        "/api/consent",
+        &[HERE, ("cookie", &held)],
+        r#"{"categories":[]}"#,
+    );
+    let (response, body) = send(&f.app, refuse).await;
+    assert_eq!(value(&body)["decided"], true);
+    let cookies = set_cookies(&response);
+    assert!(cookies[0].starts_with("kh_consent=1.1.1.."));
+    assert!(cookies[1].starts_with("kh_ref=; "));
+    assert!(f.events.waiting().is_empty());
+
+    // Global Privacy Control wins over "accept all".
+    let all = r#"{"categories":["a","i","c","m"]}"#;
+    let (_, body) = send(&f.app, post("/api/consent", &[HERE, ("sec-gpc", "1")], all)).await;
+    assert_eq!(
+        value(&body)["categories"],
+        serde_json::json!(["a", "i", "c"])
+    );
+
+    for broken in ["", "[]", r#"{"consent":true}"#, r#"{"categories":"a"}"#] {
+        let (response, _) = send(&f.app, post("/api/consent", &[HERE], broken)).await;
+        assert_eq!(response.status(), StatusCode::BAD_REQUEST, "{broken}");
+        assert_eq!(header(&response, "set-cookie"), "");
+    }
+}
+
+#[tokio::test]
+async fn altered_expired_and_older_choices_are_no_choice() {
+    let f = fixture();
+    let good = chosen(&["a"]);
+    let other_key = {
+        let consents = Consents::new("another secret");
+        let sent = serde_json::from_str(r#"{"categories":["a"]}"#).unwrap();
+        let choice = consents.choose(&sent, false, now());
+        format!("kh_consent={}", consents.value(&choice).unwrap())
+    };
+    for bad in [
+        good.replace(".a.", ".aicm."),
+        good.replacen("1.1.1.", "1.0.1.", 1),
+        good.replacen("1.1.1.", "1.1.0.", 1),
+        chosen_at(&["a"], now() - 180 * 86_400),
+        other_key,
+        "kh_consent=a".into(),
+    ] {
+        let (_, body) = get_with(&f.app, "/api/consent", &[("cookie", &bad)]).await;
+        assert_eq!(value(&body)["decided"], false, "{bad}");
+        let events = post("/api/events", &[HERE, ("cookie", &bad)], EVENTS);
+        let (response, _) = send(&f.app, events).await;
+        assert_eq!(response.status(), StatusCode::NO_CONTENT);
+    }
+    assert!(f.events.waiting().is_empty());
+}
+
+#[tokio::test]
+async fn only_our_own_applications_may_ask_from_another_address() {
+    let f = fixture();
+    let accept = r#"{"categories":["a"]}"#;
+    for (_, app) in
+        ["dash", "lxc", "forum"].map(|name| (name, format!("https://{name}.kmerhosting.com")))
+    {
+        let origin = ("origin", app.as_str());
+        let site = ("sec-fetch-site", "same-site");
+        for request in [
+            post("/api/consent", &[origin, site], accept),
+            post("/api/events", &[origin, site], "{}"),
+        ] {
+            let (response, _) = send(&f.app, request).await;
+            assert!(response.status().is_success());
+            assert_eq!(header(&response, "access-control-allow-origin"), app);
+            assert_eq!(
+                header(&response, "access-control-allow-credentials"),
+                "true"
+            );
+            assert!(
+                response
+                    .headers()
+                    .get_all("vary")
+                    .iter()
+                    .any(|v| v == "origin")
+            );
+        }
+        let mut ask = post("/api/consent", &[origin, site], "");
+        *ask.method_mut() = Method::OPTIONS;
+        let (response, _) = send(&f.app, ask).await;
+        assert_eq!(response.status(), StatusCode::NO_CONTENT);
+        assert_eq!(
+            header(&response, "access-control-allow-headers"),
+            "content-type"
+        );
+    }
+    for origin in [
+        "https://evil.example",
+        "https://customer.kmerhosting.com",
+        "https://dash.kmerhosting.com.evil.example",
+        "http://dash.kmerhosting.com",
+        "https://dash.kmerhosting.com:8443",
+        "null",
+    ] {
+        let site = ("sec-fetch-site", "same-site");
+        for uri in ["/api/consent", "/api/events"] {
+            let (response, _) = send(&f.app, post(uri, &[("origin", origin), site], accept)).await;
+            assert_eq!(response.status(), StatusCode::FORBIDDEN, "{origin}");
+            assert_eq!(header(&response, "access-control-allow-origin"), "");
+            assert_eq!(header(&response, "set-cookie"), "");
+        }
+    }
+    // A caller that says nothing about itself cannot write either.
+    let (response, _) = send(&f.app, post("/api/consent", &[], accept)).await;
+    assert_eq!(response.status(), StatusCode::FORBIDDEN);
+}
+
+const EVENTS: &str = r#"{"schema_version":2,"consent":true,"events":[
+ {"event":"page_view","surface":"website","route_key":"pricing","locale":"fr","session":"0123456789abcdef01234567","consent":"true","categories":["a","i"]},
+ {"event":"interaction_summary","surface":"website","route_key":"pricing","locale":"fr","zone":"scroll","bucket":"50","layout":"v1"}]}"#;
+
+#[tokio::test]
+async fn events_need_the_signed_choice() {
+    let f = fixture();
+    let kept = || {
+        let rows = f.events.waiting();
+        rows.iter().map(|row| row.event.clone()).collect::<Vec<_>>()
+    };
+    let refused = chosen(&[]);
+    let chat = chosen(&["c", "m"]);
+    // The body claims a consent: it changes nothing.
+    for cookie in ["", "kh_consent=true", &refused, &chat] {
+        let request = post("/api/events", &[HERE, ("cookie", cookie)], EVENTS);
+        let (response, body) = send(&f.app, request).await;
+        assert_eq!(response.status(), StatusCode::NO_CONTENT);
+        assert_eq!(body, "");
+        assert!(kept().is_empty(), "{cookie}");
+    }
+    let audience = chosen(&["a"]);
+    send(
+        &f.app,
+        post("/api/events", &[HERE, ("cookie", &audience)], EVENTS),
+    )
+    .await;
+    assert_eq!(kept(), ["page_view"]);
+
+    // Withdrawn while a page still had events waiting: its last batch leaves with the new cookie.
+    let withdraw = post(
+        "/api/consent",
+        &[HERE, ("cookie", &audience)],
+        r#"{"categories":["i"]}"#,
+    );
+    let (response, _) = send(&f.app, withdraw).await;
+    let cookie = set_cookies(&response).remove(0);
+    let cookie = cookie.split(';').next().unwrap();
+    send(
+        &f.app,
+        post("/api/events", &[HERE, ("cookie", cookie)], EVENTS),
+    )
+    .await;
+    assert_eq!(kept(), ["page_view", "interaction_summary"]);
+
+    // The dashboard cannot speak for the website.
+    send(
+        &f.app,
+        post("/api/events", &[DASH, ("cookie", &audience)], EVENTS),
+    )
+    .await;
+    let own = EVENTS.replace("\"website\"", "\"dashboard\"");
+    let everything = chosen(&["a", "i"]);
+    send(
+        &f.app,
+        post("/api/events", &[DASH, ("cookie", &everything)], own),
+    )
+    .await;
+    assert_eq!(kept().len(), 3);
+
+    let large = format!(
+        "{{\"schema_version\":2,\"events\":[],\"x\":\"{}\"}}",
+        "x".repeat(8192)
+    );
+    let (response, _) = send(
+        &f.app,
+        post("/api/events", &[HERE, ("cookie", &audience)], large),
+    )
+    .await;
+    assert_eq!(response.status(), StatusCode::NO_CONTENT);
+    let (response, _) = get(&f.app, "/api/events").await;
+    assert_eq!(response.status(), StatusCode::METHOD_NOT_ALLOWED);
+}
+
+#[tokio::test]
+async fn without_the_secret_nothing_can_be_accepted() {
+    let app = abuse_app(201, "{}").await;
+    let (response, _) = get(&app, "/api/consent").await;
+    assert_eq!(response.status(), StatusCode::SERVICE_UNAVAILABLE);
+    let accept = r#"{"categories":["a"]}"#;
+    let (response, _) = send(&app, post("/api/consent", &[HERE], accept)).await;
+    assert_eq!(response.status(), StatusCode::SERVICE_UNAVAILABLE);
+    assert_eq!(header(&response, "set-cookie"), "");
+}
+
+#[tokio::test]
+async fn the_old_statistics_address_keeps_nothing() {
+    let f = fixture();
+    let click = r#"{"kind":"visit","page":"/","referrer":"https://www.google.com/"}"#;
+    let all = chosen(&["a", "i", "c", "m"]);
+    for headers in [vec![HERE, ("cookie", all.as_str())], vec![DASH], vec![]] {
+        let (response, _) = send(&f.app, post("/api/clicks", &headers, click)).await;
+        assert_eq!(response.status(), StatusCode::NO_CONTENT);
+    }
+    assert!(f.events.waiting().is_empty());
 }
 
 #[tokio::test]
@@ -595,8 +900,10 @@ async fn maintenance_without_a_build_sends_the_plain_page() {
             expected_end: None,
         }),
         live: LiveCatalog::fixed(None),
-        clicks: Clicks::off(),
+        consents: Consents::off(),
+        events: Events::off(),
         abuse: AbuseReports::off(),
+        migrations: MigrationRequests::off(),
     });
     let app = router(state);
     let (response, body) = get(&app, "/pricing").await;
@@ -707,61 +1014,6 @@ async fn live_catalog_endpoint() {
     assert_eq!(response.status(), StatusCode::METHOD_NOT_ALLOWED);
 }
 
-#[tokio::test]
-async fn clicks_are_kept_with_the_address_given_by_cloudflare() {
-    let f = fixture();
-    let post = |site: &'static str, method: Method| {
-        Request::builder()
-            .method(method)
-            .uri("/api/clicks")
-            .header("sec-fetch-site", site)
-            .header("cf-connecting-ip", "2001:db8::7")
-            .header("cf-ipcountry", "CM")
-            .header("user-agent", "Mozilla/5.0 (Windows NT 10.0) Chrome/143.0")
-            .body(Body::from(
-                r#"{"kind":"click","page":"/fr/pricing","target":"https://dash.kmerhosting.com/login","label":"Login","referrer":"https://www.google.com/"}"#,
-            ))
-            .unwrap()
-    };
-    let answer = f.app.clone().oneshot(post("same-origin", Method::POST));
-    assert_eq!(answer.await.unwrap().status(), StatusCode::NO_CONTENT);
-    let answer = f.app.clone().oneshot(post("cross-site", Method::POST));
-    assert_eq!(answer.await.unwrap().status(), StatusCode::NO_CONTENT);
-    let answer = f.app.clone().oneshot(post("same-origin", Method::GET));
-    assert_eq!(
-        answer.await.unwrap().status(),
-        StatusCode::METHOD_NOT_ALLOWED
-    );
-    // The dashboard and the portal may send their visits; no other site may.
-    for origin in ["https://dash.kmerhosting.com", "https://evil.example"] {
-        let mut request = post("same-site", Method::POST);
-        request
-            .headers_mut()
-            .insert("origin", origin.parse().unwrap());
-        *request.body_mut() = Body::from(
-            r#"{"kind":"visit","page":"/register","utm":"facebook","medium":"cpc","campaign":"holiday50"}"#,
-        );
-        let answer = f.app.clone().oneshot(request).await.unwrap();
-        assert_eq!(answer.status(), StatusCode::NO_CONTENT);
-    }
-    let kept = f.clicks.waiting();
-    assert_eq!(kept.len(), 2);
-    assert_eq!(
-        (
-            kept[1].site,
-            kept[1].source.as_str(),
-            kept[1].campaign.as_str()
-        ),
-        ("dashboard", "Facebook", "holiday50")
-    );
-    assert_eq!(kept[0].page, "/pricing");
-    assert_eq!(kept[0].source, "Google");
-    assert_eq!(
-        (kept[0].ip.as_str(), kept[0].country.as_str()),
-        ("2001:db8::7", "CM")
-    );
-}
-
 const REPORT: &str = r#"{"category":"phishing","targets":["https://bad.example/login"],"description":"","reporterName":"","reporterEmail":"reporter@example.com","accurate":true,"locale":"fr","website":"","extra":"dropped"}"#;
 
 fn report(body: impl Into<Body>) -> Request<Body> {
@@ -806,8 +1058,10 @@ async fn abuse_app(status: u16, body: &'static str) -> Router {
         site: Site::new(dir.path()),
         status: PlatformStatus::fixed(PlatformState::default()),
         live: LiveCatalog::fixed(None),
-        clicks: Clicks::off(),
+        consents: Consents::off(),
+        events: Events::off(),
         abuse: AbuseReports::remote(reqwest::Client::new(), &url, "secret".into()),
+        migrations: MigrationRequests::remote(reqwest::Client::new(), &url, "secret".into()),
     }))
 }
 
@@ -859,4 +1113,127 @@ async fn abuse_reports_refused_before_the_function() {
     let f = fixture();
     let (response, _) = send(&f.app, report(REPORT)).await;
     assert_eq!(response.status(), StatusCode::BAD_GATEWAY);
+}
+
+const KEY: &str = "4f8a2b6c-1d3e-4a5b-8c7d-9e0f1a2b3c4d";
+
+fn migration(extra: &str) -> String {
+    format!(
+        r#"{{"idempotencyKey":"{KEY}","panel":"cpanel","siteType":"php","siteCount":"1","size":"1-5","hasDatabases":true,"hasMailboxes":false,"name":"","email":"a@example.com","message":"","locale":"fr","website":""{extra}}}"#
+    )
+}
+
+/// The website in front of a stand-in for the migration routes of the function.
+async fn migration_app(status: u16, body: &'static str) -> Router {
+    let answer = move |headers: axum::http::HeaderMap, sent: axum::Json<serde_json::Value>| async move {
+        let status_route = sent.0.get("reference").is_some();
+        let good = headers["authorization"] == "Bearer secret"
+            && if status_route {
+                sent.0 == serde_json::json!({ "reference": "MIG-7K2M9Q", "key": KEY })
+            } else {
+                headers["x-kh-client-ip"] == "192.0.2.1" && sent.0 == value(&migration(""))
+            };
+        let status = if good { status } else { 500 };
+        (StatusCode::from_u16(status).unwrap(), body)
+    };
+    let function = Router::new()
+        .route("/migration-request", axum::routing::post(answer))
+        .route("/migration-request/status", axum::routing::post(answer));
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+    let url = format!("http://{}", listener.local_addr().unwrap());
+    tokio::spawn(async move { axum::serve(listener, function).await.unwrap() });
+    let dir = tempfile::tempdir().unwrap();
+    router(Arc::new(AppState {
+        site: Site::new(dir.path()),
+        status: PlatformStatus::fixed(PlatformState::default()),
+        live: LiveCatalog::fixed(None),
+        consents: Consents::off(),
+        events: Events::off(),
+        abuse: AbuseReports::off(),
+        migrations: MigrationRequests::remote(reqwest::Client::new(), &url, "secret".into()),
+    }))
+}
+
+#[tokio::test]
+async fn migration_requests_are_handed_on() {
+    let unavailable = r#"{"error":{"code":"unavailable"}}"#;
+    for (status, body, answer, expected) in [
+        (
+            201,
+            r#"{"reference":"MIG-7K2M9Q","id":5}"#,
+            201,
+            r#"{"reference":"MIG-7K2M9Q"}"#,
+        ),
+        (
+            422,
+            r#"{"error":{"code":"secret_suspected","field":"message","message":"No"}}"#,
+            422,
+            r#"{"error":{"code":"secret_suspected","field":"message"}}"#,
+        ),
+        (429, "{}", 429, r#"{"error":{"code":"rate_limited"}}"#),
+        (201, r#"{"reference":"<b>"}"#, 502, unavailable),
+        (500, "{}", 502, unavailable),
+    ] {
+        let app = migration_app(status, body).await;
+        // No privacy choice is needed to ask for a migration; unknown fields stay here.
+        let sent = migration(r#","password":"x""#);
+        let request = post("/api/migration-requests", &[HERE], sent);
+        let (response, text) = send(&app, request).await;
+        assert_eq!(response.status().as_u16(), answer, "{status} {text}");
+        assert_eq!(header(&response, "cache-control"), "no-store");
+        assert_eq!(value(&text), value(expected));
+    }
+}
+
+#[tokio::test]
+async fn migration_requests_refused_before_the_function() {
+    let app = migration_app(201, r#"{"reference":"MIG-7K2M9Q"}"#).await;
+    let uri = "/api/migration-requests";
+    for (request, status) in [
+        (
+            post(uri, &[("sec-fetch-site", "cross-site")], migration("")),
+            403,
+        ),
+        (post(uri, &[HERE], "[]"), 400),
+        (
+            post(uri, &[HERE], migration("").replace(KEY, "not-a-key")),
+            400,
+        ),
+        (post(uri, &[HERE], "x".repeat(16 * 1024 + 1)), 413),
+        (Request::get(uri).body(Body::empty()).unwrap(), 405),
+    ] {
+        let (response, _) = send(&app, request).await;
+        assert_eq!(response.status().as_u16(), status);
+    }
+    // Without the secret the page must not say that the request arrived.
+    let f = fixture();
+    let (response, _) = send(&f.app, post(uri, &[HERE], migration(""))).await;
+    assert_eq!(response.status(), StatusCode::BAD_GATEWAY);
+}
+
+#[tokio::test]
+async fn the_visitor_follows_a_migration_request() {
+    let found = r#"{"reference":"MIG-7K2M9Q","state":"received","updated":"2027-01-02T10:00:00Z","email":"a@example.com"}"#;
+    let app = migration_app(200, found).await;
+    let uri = format!("/api/migration-requests/MIG-7K2M9Q?key={KEY}");
+    let (response, text) = get(&app, &uri).await;
+    assert_eq!(response.status(), StatusCode::OK);
+    assert_eq!(header(&response, "cache-control"), "no-store");
+    assert_eq!(
+        value(&text),
+        serde_json::json!({ "reference": "MIG-7K2M9Q", "state": "received", "updated": "2027-01-02T10:00:00Z" })
+    );
+    for uri in [
+        "/api/migration-requests/MIG-7K2M9Q".to_string(),
+        "/api/migration-requests/MIG-7K2M9Q?key=1".into(),
+        format!("/api/migration-requests/mig-7k2m9q?key={KEY}"),
+        format!("/api/migration-requests/MIG-7K2M9Q9?key={KEY}"),
+    ] {
+        let (response, _) = get(&app, &uri).await;
+        assert_eq!(response.status(), StatusCode::NOT_FOUND, "{uri}");
+    }
+    let app = migration_app(404, "{}").await;
+    let (response, text) = get(&app, &uri).await;
+    assert_eq!(response.status(), StatusCode::NOT_FOUND);
+    assert_eq!(value(&text), value(r#"{"error":{"code":"not_found"}}"#));
 }

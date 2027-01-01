@@ -1,0 +1,360 @@
+[
+ {
+  "event": "page_view",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "control_activate",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "control_key": "header.pricing",
+  "placement": "header",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "plan_select",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "placement": "card",
+  "plan_code": "da-starter",
+  "bucket": "m12",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "article_cta",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "control_key": "guide.primary_order",
+  "placement": "end",
+  "plan_code": "php-starter",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "article_read",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "bucket": "25",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "article_read",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "bucket": "50",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "article_read",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "bucket": "75",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "article_read",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "bucket": "90",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "plan_compare",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "placement": "table",
+  "bucket": "m12",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "checkout_step",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "plan_code": "da-starter",
+  "step": "open",
+  "outcome": "started",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "checkout_error",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "step": "payment",
+  "code": "balance_short",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "migration_start",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "code": "cpanel",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "migration_submit",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "outcome": "ok",
+  "code": "cpanel",
+  "bucket": "1to5",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "upgrade_offer_seen",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "plan_code": "da-starter",
+  "code": "disk",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "upgrade_offer_open",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "plan_code": "da-starter",
+  "code": "disk",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "upgrade_result",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "plan_code": "da-starter",
+  "step": "plan",
+  "outcome": "ok",
+  "code": "disk",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "plan_select",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "session": "0123456789abcdef01234567",
+  "placement": "card",
+  "plan_code": "da-starter",
+  "bucket": "m12",
+  "article_key": "da-b01",
+  "referrer": "www.google.com",
+  "utm_campaign": "da_php_2027q1"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "scroll",
+  "bucket": "25"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "scroll",
+  "bucket": "50"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "scroll",
+  "bucket": "75"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "scroll",
+  "bucket": "90"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "pricing.table",
+  "bucket": "5to15s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "home.hero",
+  "bucket": "1to5s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c3r2",
+  "bucket": "1to5s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c4r3",
+  "bucket": "1to5s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c0r0",
+  "bucket": "1to5s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c2r1",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c6r4",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c7r5",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c1r0",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c1r1",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c5r4",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c2r2",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c5r3",
+  "bucket": "lt1s"
+ },
+ {
+  "event": "interaction_summary",
+  "surface": "website",
+  "route_key": "pricing",
+  "locale": "fr",
+  "layout": "v1",
+  "zone": "grid.c6r5",
+  "bucket": "lt1s"
+ }
+]

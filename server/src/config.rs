@@ -20,8 +20,9 @@ pub struct Config {
     /// `LIVE_CATALOG_URL`, read every 10 minutes; `off` never asks (the pages then keep the
     /// prices and availability of the build).
     pub live_catalog_url: Option<String>,
-    /// `CLICKS_INGEST_URL` and `CLICKS_INGEST_SECRET`: where the website clicks are sent. Without
-    /// the secret no click is kept.
+    /// `CLICKS_INGEST_URL` and `CLICKS_INGEST_SECRET`: the function that receives the usage
+    /// statistics, the abuse reports and the migration requests. The key of the consent cookie is
+    /// derived from the secret: without it no choice is saved and everything optional stays off.
     pub clicks_ingest_url: String,
     pub clicks_ingest_secret: Option<String>,
 }
@@ -62,7 +63,7 @@ impl Config {
             platform_status_url,
             live_catalog_url,
             clicks_ingest_url: value("CLICKS_INGEST_URL")
-                .unwrap_or_else(|| crate::clicks::DEFAULT_INGEST_URL.into()),
+                .unwrap_or_else(|| crate::events::DEFAULT_INGEST_URL.into()),
             clicks_ingest_secret: value("CLICKS_INGEST_SECRET"),
         })
     }

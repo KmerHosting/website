@@ -20,11 +20,13 @@ use tower_http::services::ServeFile;
 
 use crate::abuse::{self, AbuseReports};
 use crate::agents;
-use crate::clicks::{self, Clicks};
+use crate::consent::{self, Choice, Consents};
 use crate::dates;
+use crate::events::{self, Events};
 use crate::live::{self, LiveCatalog};
 use crate::locale;
 use crate::markdown;
+use crate::migration::{self, MigrationRequests};
 use crate::platform::PlatformStatus;
 use crate::site::{Site, Special, escape_html, fill_slot};
 
@@ -32,8 +34,10 @@ pub struct AppState {
     pub site: Site,
     pub status: PlatformStatus,
     pub live: LiveCatalog,
-    pub clicks: Clicks,
+    pub consents: Consents,
+    pub events: Events,
     pub abuse: AbuseReports,
+    pub migrations: MigrationRequests,
 }
 
 impl AppState {
@@ -99,6 +103,20 @@ struct Visit<'a> {
     locale: &'static str,
     headers: &'a HeaderMap,
     cookies: Cookies,
+    /// The valid privacy choice of the visitor, if any.
+    choice: Option<Choice>,
+    /// Global Privacy Control: no affiliation cookie, whatever was chosen before.
+    gpc: bool,
+}
+
+impl Visit<'_> {
+    fn affiliation(&self) -> bool {
+        !self.gpc
+            && self
+                .choice
+                .as_ref()
+                .is_some_and(|choice| choice.allows('m'))
+    }
 }
 
 async fn handle(State(state): State<Shared>, request: Request) -> Response {
@@ -142,6 +160,11 @@ async fn handle(State(state): State<Shared>, request: Request) -> Response {
         path: &path,
         locale,
         headers: &headers,
+        choice: state.consents.read(
+            cookies.get(consent::COOKIE),
+            OffsetDateTime::now_utc().unix_timestamp(),
+        ),
+        gpc: header(&headers, "sec-gpc").is_some_and(|value| value.trim() == "1"),
         cookies,
     };
 
@@ -161,7 +184,7 @@ async fn handle(State(state): State<Shared>, request: Request) -> Response {
         // app/maintenance/page.tsx opened directly during a maintenance: the screen as a page.
         if platform.maintenance && maintenance_path {
             let response = maintenance(&state, &visit, &platform, true).await;
-            return with_ref_cookies(response, query.as_deref());
+            return with_ref_cookies(response, &visit, query.as_deref());
         }
     }
 
@@ -181,16 +204,33 @@ async fn handle(State(state): State<Shared>, request: Request) -> Response {
     };
 
     if proxied {
-        return with_ref_cookies(response, query.as_deref());
+        return with_ref_cookies(response, &visit, query.as_deref());
     }
     response
 }
 
-fn with_ref_cookies(mut response: Response, query: Option<&str>) -> Response {
+/// Affiliation cookies are written only with the visitor's permission; those left from before a
+/// refusal, or from the time when nothing was asked, are removed.
+fn with_ref_cookies(mut response: Response, visit: &Visit<'_>, query: Option<&str>) -> Response {
     if response.status().as_u16() < 500 {
-        set_ref_cookies(&mut response, query);
+        if visit.affiliation() {
+            set_ref_cookies(&mut response, query);
+        } else {
+            clear_ref_cookies(&mut response, &visit.cookies);
+        }
     }
     response
+}
+
+fn clear_ref_cookies(response: &mut Response, cookies: &Cookies) {
+    for name in [REF_COOKIE, SUB_COOKIE] {
+        if cookies.has(name) {
+            let gone = format!("{name}=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT");
+            if let Ok(value) = HeaderValue::from_str(&gone) {
+                response.headers_mut().append(SET_COOKIE, value);
+            }
+        }
+    }
 }
 
 /// The redirects of proxy.ts outside a maintenance.
@@ -252,42 +292,184 @@ async fn platform_status(state: &AppState) -> Response {
     response
 }
 
-/// One visit or link click of a page (web/src/behaviors/clicks.ts). Always 204: the page does not
-/// need to know what is kept.
-async fn clicks(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
-    if request.method() != Method::POST {
-        let mut response = StatusCode::METHOD_NOT_ALLOWED.into_response();
-        response
-            .headers_mut()
-            .insert(ALLOW, HeaderValue::from_static("POST"));
-        return response;
+/// Who calls the privacy and statistics routes.
+enum Caller {
+    /// A page of kmerhosting.com: the website, the blog, the documentation.
+    Site,
+    /// The dashboard, the portal or the forum: its exact address and its surface name.
+    App(&'static str, &'static str),
+    Other,
+}
+
+fn caller(headers: &HeaderMap) -> Caller {
+    let origin = header(headers, "origin");
+    if let Some((address, surface)) = consent::APPS.iter().find(|(app, _)| Some(*app) == origin) {
+        return Caller::App(address, surface);
     }
-    let done = StatusCode::NO_CONTENT.into_response();
-    // Browsers say when another site sends the request: only the dashboard and the portal may.
-    let origin = header(visit.headers, "origin").unwrap_or_default();
-    if header(visit.headers, "sec-fetch-site").is_some_and(|site| site != "same-origin")
-        && !clicks::OTHER_SITES
-            .iter()
-            .any(|(address, _)| *address == origin)
-    {
-        return done;
+    // Browsers say themselves whether the page is ours, and pages cannot change that header.
+    match header(headers, "sec-fetch-site") {
+        Some("same-origin") => Caller::Site,
+        None if origin == Some(consent::SITE) => Caller::Site,
+        _ => Caller::Other,
     }
-    let Ok(body) = axum::body::to_bytes(request.into_body(), clicks::MAX_BODY).await else {
-        return done;
-    };
-    if let Ok(sent) = serde_json::from_slice::<clicks::Sent>(&body) {
-        let forwarded = header(visit.headers, "x-forwarded-for").and_then(|v| v.split(',').next());
-        state.clicks.record(
-            sent,
-            origin,
-            header(visit.headers, "cf-connecting-ip")
-                .or(forwarded)
-                .unwrap_or_default(),
-            header(visit.headers, "cf-ipcountry").unwrap_or_default(),
-            header(visit.headers, "user-agent").unwrap_or_default(),
+}
+
+/// Lets the applications read the answer with the visitor's cookie. Never `*`.
+fn cross_origin(mut response: Response, caller: &Caller) -> Response {
+    let headers = response.headers_mut();
+    headers.append("vary", HeaderValue::from_static("origin"));
+    if let Caller::App(address, _) = caller {
+        headers.insert(
+            "access-control-allow-origin",
+            HeaderValue::from_static(address),
+        );
+        headers.insert(
+            "access-control-allow-credentials",
+            HeaderValue::from_static("true"),
         );
     }
-    done
+    response
+}
+
+/// The question a browser asks before a request of an application with a JSON body.
+fn preflight(caller: &Caller) -> Response {
+    let mut response = StatusCode::NO_CONTENT.into_response();
+    if matches!(caller, Caller::App(..)) {
+        for (name, value) in [
+            ("access-control-allow-methods", "GET, POST"),
+            ("access-control-allow-headers", "content-type"),
+            ("access-control-max-age", "600"),
+        ] {
+            response.headers_mut().insert(
+                HeaderName::from_static(name),
+                HeaderValue::from_static(value),
+            );
+        }
+    }
+    response
+}
+
+fn json(status: StatusCode, body: String) -> Response {
+    reply(status, Body::from(body), "application/json", "no-store")
+}
+
+fn json_error(status: StatusCode, code: &str) -> Response {
+    json(status, format!(r#"{{"error":{{"code":"{code}"}}}}"#))
+}
+
+fn not_allowed(allow: &'static str) -> Response {
+    let mut response = json_error(StatusCode::METHOD_NOT_ALLOWED, "method_not_allowed");
+    response
+        .headers_mut()
+        .insert(ALLOW, HeaderValue::from_static(allow));
+    response
+}
+
+/// `GET /api/consent` tells the current choice, `POST` saves a new one. A refusal is a choice like
+/// another one, and is counted nowhere.
+async fn privacy_choice(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
+    let caller = caller(visit.headers);
+    let response = match *request.method() {
+        Method::OPTIONS => preflight(&caller),
+        _ if !state.consents.is_on() => json_error(StatusCode::SERVICE_UNAVAILABLE, "unavailable"),
+        Method::GET | Method::HEAD => json(
+            StatusCode::OK,
+            consent::body(visit.choice.as_ref(), visit.gpc),
+        ),
+        Method::POST if matches!(caller, Caller::Other) => {
+            json_error(StatusCode::FORBIDDEN, "forbidden")
+        }
+        Method::POST => save_choice(state, visit, request).await,
+        _ => not_allowed("GET, HEAD, POST, OPTIONS"),
+    };
+    cross_origin(response, &caller)
+}
+
+async fn save_choice(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
+    let body = axum::body::to_bytes(request.into_body(), consent::MAX_BODY).await;
+    let sent = body
+        .ok()
+        .and_then(|body| serde_json::from_slice::<consent::Sent>(&body).ok());
+    let Some(sent) = sent else {
+        return json_error(StatusCode::BAD_REQUEST, "invalid_request");
+    };
+    let now = OffsetDateTime::now_utc().unix_timestamp();
+    let choice = state.consents.choose(&sent, visit.gpc, now);
+    let mut response = json(StatusCode::OK, consent::body(Some(&choice), visit.gpc));
+    let cookie = state.consents.set_cookie(&choice);
+    if let Some(value) = cookie.and_then(|cookie| HeaderValue::from_str(&cookie).ok()) {
+        response.headers_mut().append(SET_COOKIE, value);
+    }
+    if !choice.allows('m') {
+        clear_ref_cookies(&mut response, &visit.cookies);
+    }
+    response
+}
+
+/// The statistics of a page (web/src/lib/usage-events.ts). Always 204 for our own pages: they do
+/// not need to know what is kept. Only the signed cookie decides.
+async fn usage_events(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
+    let caller = caller(visit.headers);
+    let app = match caller {
+        Caller::App(_, surface) => Some(surface),
+        _ => None,
+    };
+    let response = match *request.method() {
+        Method::OPTIONS => preflight(&caller),
+        Method::POST if matches!(caller, Caller::Other) => {
+            json_error(StatusCode::FORBIDDEN, "forbidden")
+        }
+        Method::POST => {
+            if visit.choice.is_some()
+                && let Ok(body) = axum::body::to_bytes(request.into_body(), events::MAX_BODY).await
+                && let Ok(sent) = serde_json::from_slice::<events::Sent>(&body)
+            {
+                state.events.record(
+                    sent,
+                    visit.choice.as_ref(),
+                    app,
+                    abuse::client_ip(visit.headers),
+                    header(visit.headers, "user-agent").unwrap_or_default(),
+                );
+            }
+            StatusCode::NO_CONTENT.into_response()
+        }
+        _ => not_allowed("POST, OPTIONS"),
+    };
+    cross_origin(response, &caller)
+}
+
+/// The form of /migrate: 201 with a reference, 422 for a field to correct, 429, or a general
+/// failure for which the page keeps what was typed and gives another way to write.
+async fn migration_request(state: &AppState, visit: &Visit<'_>, request: Request) -> Response {
+    if request.method() != Method::POST {
+        return not_allowed("POST");
+    }
+    // Browsers say when another site sends the request.
+    if header(visit.headers, "sec-fetch-site").is_some_and(|site| site != "same-origin") {
+        return json_error(StatusCode::FORBIDDEN, "forbidden");
+    }
+    let Ok(body) = axum::body::to_bytes(request.into_body(), migration::MAX_BODY).await else {
+        return json_error(StatusCode::PAYLOAD_TOO_LARGE, "too_large");
+    };
+    let Ok(sent) = serde_json::from_slice::<migration::Request>(&body) else {
+        return json_error(StatusCode::BAD_REQUEST, "invalid_request");
+    };
+    let (status, body) = state
+        .migrations
+        .submit(&sent, abuse::client_ip(visit.headers))
+        .await;
+    json(status, body.to_string())
+}
+
+/// Where a migration request stands, for the browser that sent it.
+async fn migration_state(state: &AppState, reference: &str, query: &str) -> Response {
+    let key = form_urlencoded::parse(query.as_bytes())
+        .find(|(name, _)| name == "key")
+        .map(|(_, value)| value.into_owned())
+        .unwrap_or_default();
+    let (status, body) = state.migrations.follow(reference, &key).await;
+    json(status, body.to_string())
 }
 
 /// The form of /abuse. Answers 201 with a reference, 422 for a field to correct, 429, or a general
@@ -367,8 +549,29 @@ async fn route(state: &AppState, visit: &Visit<'_>, request: Request) -> Respons
         return live_catalog(state).await;
     }
 
+    if inner == "/api/consent" {
+        return privacy_choice(state, visit, request).await;
+    }
+
+    if inner == "/api/events" {
+        return usage_events(state, visit, request).await;
+    }
+
+    // Pages opened before the statistics asked for a permission still send here: nothing is read.
     if inner == "/api/clicks" {
-        return clicks(state, visit, request).await;
+        return StatusCode::NO_CONTENT.into_response();
+    }
+
+    if inner == "/api/migration-requests" {
+        return migration_request(state, visit, request).await;
+    }
+
+    if let Some(reference) = inner.strip_prefix("/api/migration-requests/") {
+        if let Some(response) = get_only(&method) {
+            return response;
+        }
+        let query = request.uri().query().unwrap_or_default();
+        return migration_state(state, reference, query).await;
     }
 
     if inner == "/api/abuse-reports" {
@@ -804,7 +1007,7 @@ async fn security_headers(mut response: Response) -> Response {
         ("cross-origin-opener-policy", "same-origin"),
         (
             "content-security-policy",
-            "script-src 'self' 'unsafe-inline' https://*.cookiebot.com https://www.googletagmanager.com https://*.brevo.com https://static.cloudflareinsights.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+            "script-src 'self' 'unsafe-inline' https://*.brevo.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
         ),
     ];
     let headers = response.headers_mut();
