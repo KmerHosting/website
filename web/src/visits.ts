@@ -1,6 +1,6 @@
 // /visits.js: the privacy choices and the accepted statistics on the pages of kmerhosting.com that
 // this server does not build: the blog (/blog) and the documentation (/docs). It brings its own
-// card and dialogs, in the language of the page. Attributes it reads: docs/tracking.md.
+// card and dialogs, in the language of the page. Names it sends: docs/tracking-registry.json.
 import { installPrivacy } from '@/behaviors/privacy'
 import * as ui from '@/lib/consent-ui'
 import { blogRoute, docsRoute, LANGUAGES, linkUse } from '@/lib/usage-routes'
