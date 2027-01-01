@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.92.0](https://github.com/KmerHosting/website/compare/v1.91.2...v1.92.0) (2027-01-01)
+
+
+### Features
+
+* privacy choices and a page for free assisted migration ([#204](https://github.com/KmerHosting/website/issues/204)) ([db70f02](https://github.com/KmerHosting/website/commit/db70f02e9c7c2936d4efa28995141307282a48aa))
+
 ## [1.91.2](https://github.com/KmerHosting/website/compare/v1.91.1...v1.91.2) (2026-12-31)
 
 
