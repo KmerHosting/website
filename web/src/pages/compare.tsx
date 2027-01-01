@@ -5,6 +5,7 @@ import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
 import { Button, Column, Grid, Link, StructuredListBody, StructuredListCell, StructuredListHead, StructuredListRow, StructuredListWrapper, Tag } from '@/carbon'
 import { Application, Code, CurrencyDollar, DataBase, Headset, Launch, Renew, Security, Terminal, User, VirtualMachine } from '@/carbon/icons'
 import type { IconComponent } from '@/carbon/icon'
+import { MigrateNote } from '@/components/migrate-note'
 import { localizedHref } from '@/components/localized-href'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { liveServices } from '@/lib/live-catalog'
@@ -122,6 +123,7 @@ export default function ComparePage() {
               <div>
                 <h2 id="compare-note">{copy.noteTitle}</h2>
                 <p>{copy.note}</p>
+                <MigrateNote locale={site} />
               </div>
               <Link href={localizedHref('/support', site)} renderIcon={Launch}>{siteShellCopy(site).support}</Link>
             </div>

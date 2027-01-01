@@ -22,7 +22,7 @@
 ---
 
 Home, products, pricing, help, legal and partner pages, rendered to full HTML at build time in
-25 languages and served by a small axum server that also answers the API routes, the sitemap,
+26 languages and served by a small axum server that also answers the API routes, the sitemap,
 `robots.txt` and `llms.txt`.
 
 ## Highlights

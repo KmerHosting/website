@@ -136,3 +136,9 @@
 
   strong { font-family: var(--font-mono); font-size: 1.125rem; font-weight: 600; }
 }
+
+// kmerhosting.com/migrate uses the same form.
+.migrate-page__start { margin-block-start: spacing.$spacing-06; }
+.migrate-page__form { scroll-margin-block-start: spacing.$spacing-10; }
+.migrate-page__steps { display: grid; gap: spacing.$spacing-03; margin: 0; padding-inline-start: spacing.$spacing-05; list-style: decimal; color: var(--cds-text-secondary); font-size: 0.875rem; line-height: 1.5; }
+.migrate-page__actions { display: flex; flex-wrap: wrap; gap: spacing.$spacing-03; }

@@ -9,6 +9,7 @@ import { getCatalogDisplayItem } from '@/lib/catalog-display'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { catalogItemStructuredData } from '@/lib/structured-data'
 import { docsHref } from '@/components/localized-href'
+import { MigrateNoteSection } from '@/components/migrate-note'
 import { DomainApiTutorial } from '@/components/domain-api-tutorial'
 import { CatalogPricing, DomainSearchBox, WaitlistForm } from '@/components/sections/islands'
 import { PanelDemoSection } from '@/components/panel-demo-section'
@@ -266,6 +267,9 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
       </section>
 
       {isDomainPage ? <DomainApiTutorial locale={stripLocale} /> : null}
+
+      {/^(shared-hosting|php-hosting|wordpress-hosting)/.test(props.item.slug) ? <MigrateNoteSection locale={stripLocale} /> : null}
+      {props.item.slug === 'free-vps' ? <MigrateNoteSection locale={stripLocale} freeVps /> : null}
 
       <section data-kh-zone="get-started" id="get-started" class="cta-section catalog-detail__cta" aria-labelledby="get-started-title">
         <Grid>

@@ -7,6 +7,7 @@ import { publicPagesCopy, supportRows } from '@/lib/public-pages-i18n'
 import { supportPageCopy } from '@/lib/support-page-i18n'
 import { supportHours } from '@/lib/support-hours'
 import { STATUS_PAGE_URL, STATUS_SUPPORT_EMAIL, STATUS_WHATSAPP_NUMBER, STATUS_WHATSAPP_URL } from '@/lib/status-support'
+import { MigrateNote } from '@/components/migrate-note'
 import { ClickableTile, Column, CopyButton, Grid, Link, Tile } from '@/carbon'
 import { Chat, Checkmark, Email, Headset, Help, Launch, Migrate, MisuseOutline, Phone, Receipt, Security, ShoppingCatalog, WarningAlt } from '@/carbon/icons'
 import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
@@ -144,6 +145,7 @@ export default function SupportPage() {
           <Column sm={4} md={8} lg={16}>
             <h2 id="support-request-title" class="section__title">{page.beforeTitle}</h2>
             <p class="section__subtitle">{copy.usefulContext}</p>
+            <MigrateNote locale={locale} />
             <ol class="support-grid support-steps" role="list">
               <For each={requestChecklist}>{([title, description], index) => (
                 <li>

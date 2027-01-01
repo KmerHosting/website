@@ -55,7 +55,7 @@ function forget() {
 /** Has the visitor typed something that a reload would lose? */
 function typing() {
   return [...document.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('main input, main textarea')]
-    .some((field) => (field.type === 'checkbox' || field.type === 'radio' ? field.checked !== field.defaultChecked : field.value !== field.defaultValue))
+    .some((field) => (field instanceof HTMLInputElement && (field.type === 'checkbox' || field.type === 'radio') ? field.checked !== field.defaultChecked : field.value !== field.defaultValue))
 }
 
 /**

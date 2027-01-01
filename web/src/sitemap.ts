@@ -53,6 +53,7 @@ export function sitemapEntries(): SitemapEntry[] {
     page('/infrastructure', 'monthly', 0.8),
     page('/sla', 'monthly', 0.8),
     page('/abuse', 'yearly', 0.5, ['web/src/components/abuse-report-form.tsx', 'web/src/lib/abuse-i18n.ts', 'web/src/lib/i18n/abuse.json']),
+    page('/migrate', 'monthly', 0.8, ['web/src/pages/migrate.tsx', 'web/src/components/migrate-form.tsx', 'web/src/lib/i18n/migrate.json']),
     page('/legal', 'yearly', 0.6),
     page('/privacy', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
     page('/account-deletion', 'yearly', 0.4, ['web/src/lib/legal-policies.ts']),

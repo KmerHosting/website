@@ -1,6 +1,6 @@
 import type { Metadata } from '@/seo/metadata'
 import { policySeo, LegalPolicyPage } from '@/components/legal-policy-page'
-import { accountDeletionSections, privacyEffectiveDate } from '@/lib/legal-policies'
+import { accountDeletionSections, accountDeletionEffectiveDate } from '@/lib/legal-policies'
 import { localizedMetadata } from '@/lib/seo-metadata'
 
 const title = 'Account deletion'
@@ -9,7 +9,7 @@ const baseMetadata: Metadata = { title, description, alternates: { canonical: 'h
 
 const links = { web: 'https://dash.kmerhosting.com/?view=account', 'no-access': 'mailto:support@kmerhosting.com' }
 
-export default function AccountDeletionPage() { return <LegalPolicyPage policy="accountDeletion" eyebrow="ACCOUNT" title={title} description={description} effectiveDate={privacyEffectiveDate} sections={accountDeletionSections} links={links} contact={false} /> }
+export default function AccountDeletionPage() { return <LegalPolicyPage policy="accountDeletion" eyebrow="ACCOUNT" title={title} description={description} effectiveDate={accountDeletionEffectiveDate} sections={accountDeletionSections} links={links} contact={false} /> }
 
 export function meta(): Metadata {
   return localizedMetadata(baseMetadata, policySeo('accountDeletion'))

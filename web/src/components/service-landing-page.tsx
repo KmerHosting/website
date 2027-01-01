@@ -2,6 +2,7 @@ import { For, Show } from 'solid-js'
 import { requestLocale } from '@/request'
 import { serviceLandingName } from '@/lib/service-landing-i18n'
 import type { Metadata } from '@/seo/metadata'
+import { MigrateNoteSection } from '@/components/migrate-note'
 import { localizedMetadata } from '@/lib/seo-metadata'
 import { catalogItemStructuredData } from '@/lib/structured-data'
 import { fixedLabels } from '@/lib/fixed-labels'
@@ -163,6 +164,7 @@ export function ServiceLandingPage(props: { path: string }) {
           </Column>
         </Grid>
       </section>
+      {props.path === '/shared-hosting' ? <MigrateNoteSection locale={locale} /> : null}
       <HomeCtaSection copy={homeExtraCopy(locale)} locale={locale} />
     </main>
   )

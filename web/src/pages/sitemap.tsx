@@ -4,6 +4,7 @@ import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
 import sitemapLabels from '@/lib/i18n/sitemap-labels.json'
 import { abuseCopy } from '@/lib/abuse-i18n'
+import { migrateCopy } from '@/lib/migrate-i18n'
 import type { Metadata } from '@/seo/metadata'
 import { COMMON_MESSAGES, type KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
@@ -133,7 +134,7 @@ export default function SitemapPage() {
               <LinkGroup title={text.main} links={primaryPages} locale={locale} />
               <LinkGroup title={shell.company} links={companyPages} locale={locale} />
               <LinkGroup title={shell.legal} links={[...legalPages, [abuseCopy(locale).title, '/abuse']]} locale={locale} />
-              <LinkGroup title={shell.resources} links={resourcePages} locale={locale} />
+              <LinkGroup title={shell.resources} links={[...resourcePages, [migrateCopy(locale).title, '/migrate']]} locale={locale} />
 
               <Tile class="site-map__group site-map__group--wide">
                 <h2>{text.services}</h2>

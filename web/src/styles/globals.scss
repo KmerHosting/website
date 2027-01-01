@@ -671,6 +671,31 @@ body {
 }
 
 .legal-policy-page__date,
+.legal-policy-page__table {
+  max-inline-size: 100%;
+  margin-block-start: spacing.$spacing-05;
+  overflow-x: auto;
+
+  &:focus-visible { outline: 2px solid var(--cds-focus); }
+
+  table { min-inline-size: 60rem; border-collapse: collapse; }
+
+  :is(th, td) {
+    padding: spacing.$spacing-03 spacing.$spacing-05 spacing.$spacing-03 0;
+    border-block-end: 1px solid var(--cds-border-subtle-01);
+    color: var(--cds-text-secondary);
+    text-align: start;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    @include type.type-style('body-compact-01');
+  }
+
+  th { color: var(--cds-text-primary); font-weight: 600; }
+}
+
+.migrate-note { color: var(--cds-text-secondary); @include type.type-style('body-01'); }
+.migrate-note-section { padding-block: spacing.$spacing-06; }
+
 .legal-policy-page__contact {
   @include type.type-style('body-compact-01');
   color: var(--cds-text-secondary);

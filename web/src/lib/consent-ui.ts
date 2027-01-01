@@ -19,10 +19,10 @@ const SHOWN = 'khConsentCard'
 const CLOSED = 'kh_consent_closed'
 const RTL = ['ar', 'fa', 'ur']
 const CHOICES: readonly { category: ConsentCategory; title: keyof ConsentTexts; text: keyof ConsentTexts }[] = [
-  { category: 'a', title: 'aTitle', text: 'aText' },
-  { category: 'i', title: 'iTitle', text: 'iText' },
-  { category: 'c', title: 'cTitle', text: 'cText' },
-  { category: 'm', title: 'mTitle', text: 'mText' },
+  { category: 'a', title: 'a', text: 'aText' },
+  { category: 'i', title: 'i', text: 'iText' },
+  { category: 'c', title: 'c', text: 'cText' },
+  { category: 'm', title: 'm', text: 'mText' },
 ]
 
 const STYLES = `

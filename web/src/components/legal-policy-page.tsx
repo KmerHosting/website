@@ -18,6 +18,8 @@ export type PolicySection = {
   title: string
   paragraphs?: string[]
   bullets?: string[]
+  /** A table: the column titles, then one list of cells per row. */
+  table?: { head: string[]; rows: string[][] }
   /** Text of the link that ends the section; its address is in `links`. */
   link?: string
 }
@@ -104,6 +106,14 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
                   <h2 id={`${section.id}-title`}>{section.title}</h2>
                   <For each={section.paragraphs}>{(paragraph) => <p>{paragraph}</p>}</For>
                   {section.bullets ? <ul><For each={section.bullets}>{(bullet) => <li>{bullet}</li>}</For></ul> : null}
+                  {section.table ? (
+                    <div class="legal-policy-page__table" role="region" aria-labelledby={`${section.id}-title`} tabIndex={0}>
+                      <table>
+                        <thead><tr><For each={section.table.head}>{(cell) => <th scope="col">{cell}</th>}</For></tr></thead>
+                        <tbody><For each={section.table.rows}>{(row) => <tr><For each={row}>{(cell, index) => (index() === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>)}</For></tr>}</For></tbody>
+                      </table>
+                    </div>
+                  ) : null}
                   {section.link && href(section.id) ? <p><Link href={href(section.id)}>{section.link}</Link></p> : null}
                 </section>
               )}</For>
