@@ -127,7 +127,7 @@ export default function AboutPage() {
         <p>{copy.intro} {copy.scope}</p>
       </header>
 
-      <section class="about-block" aria-labelledby="about-offer-title">
+      <section data-kh-zone="about-offer" class="about-block" aria-labelledby="about-offer-title">
         <h2 id="about-offer-title">{copy.offerTitle}</h2>
         <div>
           <p>{copy.offerIntro}</p>
@@ -142,7 +142,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section class="about-block" aria-labelledby="about-hours-title">
+      <section data-kh-zone="about-hours" class="about-block" aria-labelledby="about-hours-title">
         <h2 id="about-hours-title">{copy.supportLabel}</h2>
         <div>
           <p>{hours.email}</p>
@@ -150,7 +150,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section class="about-block" aria-labelledby="about-contact-title">
+      <section data-kh-zone="about-contact" class="about-block" aria-labelledby="about-contact-title">
         <h2 id="about-contact-title">{copy.contactTitle}</h2>
         <div>
           <p>{copy.contactIntro}</p>

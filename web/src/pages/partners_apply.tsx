@@ -18,7 +18,7 @@ export default function PartnerApplyPage() {
 
   return (
     <main id="main-content" class="page-main partners-page partners-apply">
-      <section class="partners-apply__hero" aria-labelledby="partners-apply-title">
+      <section data-kh-zone="partners-apply.hero" class="partners-apply__hero" aria-labelledby="partners-apply-title">
         <Grid>
           <Column sm={4} md={8} lg={11}>
             <p class="eyebrow"><a href={`${prefix}/partners`}>{copy.eyebrow}</a></p>
@@ -27,7 +27,7 @@ export default function PartnerApplyPage() {
           </Column>
         </Grid>
       </section>
-      <section class="section partners-apply__section">
+      <section data-kh-zone="partners-apply.form" class="section partners-apply__section">
         <PartnerForm locale={locale} privacyHref={`${prefix}/privacy`} partnersHref={`${prefix}/partners`} />
       </section>
     </main>

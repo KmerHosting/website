@@ -18,7 +18,7 @@ export default function AffiliateApplyPage() {
 
   return (
     <main id="main-content" class="page-main partners-page partners-apply">
-      <section class="partners-apply__hero" aria-labelledby="affiliates-apply-title">
+      <section data-kh-zone="affiliates-apply.hero" class="partners-apply__hero" aria-labelledby="affiliates-apply-title">
         <Grid>
           <Column sm={4} md={8} lg={11}>
             <p class="eyebrow"><a href={`${prefix}/affiliates`}>{copy.eyebrow}</a></p>
@@ -27,7 +27,7 @@ export default function AffiliateApplyPage() {
           </Column>
         </Grid>
       </section>
-      <section class="section partners-apply__section">
+      <section data-kh-zone="affiliates-apply.form" class="section partners-apply__section">
         <AffiliateForm locale={locale} privacyHref={`${prefix}/privacy`} backHref={`${prefix}/affiliates`} />
       </section>
     </main>

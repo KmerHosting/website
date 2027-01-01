@@ -14,7 +14,7 @@ export default function SecurityPage() {
   const copy = securityCopy(locale)
   return (
     <main id="main-content" class="page-main">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="security-title">
+      <section data-kh-zone="security.hero" class="page-hero catalog-detail__hero" aria-labelledby="security-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="security-title" class="catalog-detail__title">{copy.title}</h1>

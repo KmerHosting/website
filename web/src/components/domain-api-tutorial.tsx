@@ -23,7 +23,7 @@ export function DomainApiTutorial(props: { locale?: string }) {
   const name = (index: number) => (index === 0 ? copy.apiStepSingle : copy.apiStepBulk).replace(/^\p{Nd}+\s*[.．、)]\s*/u, '')
 
   return (
-    <section id="domain-search-api" class="section domain-api" aria-labelledby="domain-api-title">
+    <section data-kh-zone="domain-api" id="domain-search-api" class="section domain-api" aria-labelledby="domain-api-title">
       <Grid>
         <Column sm={4} md={8} lg={5}>
           <h2 id="domain-api-title" class="section__title">{copy.apiTitle}</h2>

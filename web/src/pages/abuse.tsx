@@ -22,7 +22,7 @@ export default function AbusePage() {
   const copy = abuseCopy(locale)
   return (
     <main id="main-content" class="page-main abuse-page">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="abuse-title">
+      <section data-kh-zone="abuse.hero" class="page-hero catalog-detail__hero" aria-labelledby="abuse-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h1 id="abuse-title" class="catalog-detail__title">{copy.title}</h1>
@@ -30,7 +30,7 @@ export default function AbusePage() {
           </Column>
         </Grid>
       </section>
-      <section class="section abuse-page__body" aria-labelledby="abuse-title">
+      <section data-kh-zone="abuse" class="section abuse-page__body" aria-labelledby="abuse-title">
         <Grid>
           <Column sm={4} md={8} lg={11}>
             <AbuseReportIsland locale={locale} copy={copy} privacy={siteShellCopy(locale).privacy} privacyHref={localizedHref('/privacy', locale)} supportEmail={STATUS_SUPPORT_EMAIL} />

@@ -83,7 +83,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
     <>
       {/* Home hero, as on the LXC site: the title, one line of lead and the domain search bar
           over the gliding product screens. */}
-      <section class="home-hero" aria-labelledby="hero-title">
+      <section data-kh-zone="home.hero" class="home-hero" aria-labelledby="hero-title">
         <HeroBackdrop />
         <div class="home-hero__inner">
           <h1 id="hero-title" class="home-hero__title">{copy.heroTitle}</h1>
@@ -98,7 +98,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
       <DatacenterLocations copy={copy} locale={locale} />
 
       {/* Services: the heading over a grid of flat cards, like the dashboard's service list. */}
-      <section id="services" class="section capabilities" aria-labelledby="services-title">
+      <section data-kh-zone="services" id="services" class="section capabilities" aria-labelledby="services-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="section-head">

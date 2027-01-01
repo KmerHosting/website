@@ -223,6 +223,7 @@ The live dashboard and website prices are authoritative if a PDF differs.
 - [AI Usage Policy](${site}/ai-usage)
 - [Trademark Guidelines](${site}/trademark-guidelines)
 - [Third-party notices](${site}/third-party-notices)
+- [Move a website to KmerHosting](${site}/migrate): form to ask for a free assisted migration to Shared Hosting, the steps, what is included and how to follow a request.
 - [Report abuse](${site}/abuse): form to report phishing, malware, spam, fraud, copyright or other abuse on a service hosted by KmerHosting. No account needed.`
 
 const languagesNote = `The site is available in ${SUPPORTED_LOCALES.length} languages. English pages have no prefix (for example ${site}/pricing); other languages use a prefix such as ${site}/fr/pricing, and each page lists its language versions with hreflang. Prefer the unprefixed English URLs when citing. Technical terms and product names stay in English in every language.`
@@ -236,7 +237,7 @@ ${[...productLines(items), ...includedLines(items)].join('\n')}
 
 - [All services](${site}/services) and [Pricing](${site}/pricing): every plan with its USD price.
 
-Shared Hosting runs on CloudLinux with LiteSpeed Enterprise and includes free SSL. Node.js, Python and Laravel plans are cPanel-only. Paid Shared Hosting plans can add extra storage (30 GB for $1.00/month, up to 300 GB). A paid Shared Hosting plan ordered for 1 year includes one free .com, .org, .pro or .net domain for the first year. A Reseller Hosting plan ordered for 1 year includes one free .com domain for the first year (.com, .net or .org on Pro and Agency); extra Reseller Hosting storage costs $0.033 per GB per month through KmerHosting Support. After the first year, the domain renews at its normal price. Customers can use a domain they already own: the dashboard shows the nameservers or A record to set and can check the DNS. Free assisted migration is available for eligible Shared Hosting accounts.${freeHostingOpen(items) ? ` Free Hosting is one small DirectAdmin plan per account, free indefinitely; it becomes inactive after 30 days without use ([inactivity rules](${site}/docs/services/free-hosting)).` : ''}
+Shared Hosting runs on CloudLinux with LiteSpeed Enterprise and includes free SSL. Node.js, Python and Laravel plans are cPanel-only. Paid Shared Hosting plans can add extra storage (30 GB for $1.00/month, up to 300 GB). A paid Shared Hosting plan ordered for 1 year includes one free .com, .org, .pro or .net domain for the first year. A Reseller Hosting plan ordered for 1 year includes one free .com domain for the first year (.com, .net or .org on Pro and Agency); extra Reseller Hosting storage costs $0.033 per GB per month through KmerHosting Support. After the first year, the domain renews at its normal price. Customers can use a domain they already own: the dashboard shows the nameservers or A record to set and can check the DNS. Free assisted migration is available for eligible Shared Hosting accounts; ask for it at ${site}/migrate.${freeHostingOpen(items) ? ` Free Hosting is one small DirectAdmin plan per account, free indefinitely; it becomes inactive after 30 days without use ([inactivity rules](${site}/docs/services/free-hosting)).` : ''}
 
 ## Not orderable right now
 

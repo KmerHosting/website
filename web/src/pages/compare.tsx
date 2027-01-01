@@ -5,6 +5,7 @@ import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
 import { Button, Column, Grid, Link, StructuredListBody, StructuredListCell, StructuredListHead, StructuredListRow, StructuredListWrapper, Tag } from '@/carbon'
 import { Application, Code, CurrencyDollar, DataBase, Headset, Launch, Renew, Security, Terminal, User, VirtualMachine } from '@/carbon/icons'
 import type { IconComponent } from '@/carbon/icon'
+import { MigrateNote } from '@/components/migrate-note'
 import { localizedHref } from '@/components/localized-href'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { liveServices } from '@/lib/live-catalog'
@@ -32,7 +33,7 @@ function CompareTable(props: { id: string; title: string; intro: string; feature
     return { ...product, available, price: available ? price : null, live: price === null ? {} : liveFrom(item, price) }
   })
   return (
-    <section class="section" aria-labelledby={props.id}>
+    <section data-kh-zone={props.id.replace(/-title$/, '')} class="section" aria-labelledby={props.id}>
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <h2 id={props.id} class="section__title">{props.title}</h2>
@@ -80,7 +81,7 @@ export default function ComparePage() {
   const site = normalizeLocale(locale) || 'en'
   return (
     <main id="main-content" class="page-main compare-page">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="compare-title">
+      <section data-kh-zone="compare.hero" class="page-hero catalog-detail__hero" aria-labelledby="compare-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <h1 id="compare-title" class="catalog-detail__title">{copy.title}</h1>
@@ -114,7 +115,7 @@ export default function ComparePage() {
           { slug: 'shared-hosting-cpanel', name: 'cPanel', logo: '/platform-logos/cpanel.svg', values: copy.panelCpanel.slice(1) },
         ]}
       />
-      <section class="section compare-note" aria-labelledby="compare-note">
+      <section data-kh-zone="compare-note" class="section compare-note" aria-labelledby="compare-note">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="compare-note__row">
@@ -122,6 +123,7 @@ export default function ComparePage() {
               <div>
                 <h2 id="compare-note">{copy.noteTitle}</h2>
                 <p>{copy.note}</p>
+                <MigrateNote locale={site} />
               </div>
               <Link href={localizedHref('/support', site)} renderIcon={Launch}>{siteShellCopy(site).support}</Link>
             </div>

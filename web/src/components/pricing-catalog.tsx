@@ -152,7 +152,7 @@ export function PricingCatalog(props: PricingCatalogProps) {
   const titleId = () => (props.compact ? 'pricing-title' : 'pricing-catalog-title')
 
   return (
-    <section id={props.compact ? 'pricing' : undefined} class={`section pricing-section${props.compact ? ' pricing-scene' : ''}`} aria-labelledby={titleId()}>
+    <section id={props.compact ? 'pricing' : undefined} class={`section pricing-section${props.compact ? ' pricing-scene' : ''}`} aria-labelledby={titleId()} data-kh-zone="pricing.list">
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <h2 id={titleId()} class="section__title">
@@ -163,6 +163,7 @@ export function PricingCatalog(props: PricingCatalogProps) {
           </p>
           <ContentSwitcher
             class="pricing-switcher"
+            data-kh-track="pricing.filter"
             items={pricingViews.map((name) => ({ name, text: viewLabel(name, props.copy) }))}
             selectedIndex={pricingViews.indexOf(view())}
             onChange={({ name }) => {

@@ -11,9 +11,9 @@ export function PanelDemoButton(props: { demo: PanelDemo; copy: OrderCopy; open:
   return (
     <Show
       when={props.demo.credentials}
-      fallback={<Button class="panel-demo__button" href={props.demo.href} target="_blank" rel="noreferrer" kind="tertiary" size="sm" renderIcon={Play}>{label()}</Button>}
+      fallback={<Button data-kh-track="demo.open" class="panel-demo__button" href={props.demo.href} target="_blank" rel="noreferrer" kind="tertiary" size="sm" renderIcon={Play}>{label()}</Button>}
     >
-      <Button class="panel-demo__button" kind="tertiary" size="sm" renderIcon={Play} aria-expanded={props.open} onClick={() => props.onToggle()}>{label()}</Button>
+      <Button data-kh-track="demo.toggle" class="panel-demo__button" kind="tertiary" size="sm" renderIcon={Play} aria-expanded={props.open} onClick={() => props.onToggle()}>{label()}</Button>
     </Show>
   )
 }
@@ -35,7 +35,7 @@ export function PanelDemoDetails(props: { demo: PanelDemo; copy: OrderCopy }) {
             </For>
           </dl>
           <Show when={props.demo.key === 'email'}><p class="panel-demo__note">{props.copy.sendingOff}</p></Show>
-          <Button href={props.demo.href} target="_blank" rel="noreferrer" size="sm" renderIcon={Launch}>{props.copy.openDemo}</Button>
+          <Button data-kh-track="demo.open" href={props.demo.href} target="_blank" rel="noreferrer" size="sm" renderIcon={Launch}>{props.copy.openDemo}</Button>
         </div>
       )}
     </Show>

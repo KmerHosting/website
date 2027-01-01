@@ -62,6 +62,33 @@ export async function verifyDocument(documentId: string, signal: AbortSignal) {
   return { status: response.status, ok: response.ok, body: await response.json() }
 }
 
+/** Migration request of /migrate, through this site's own server. Never throws: see sendAbuseReport. */
+export async function sendMigrationRequest(request: Record<string, unknown>): Promise<{ status: number; reference?: string; code?: string; field?: string }> {
+  try {
+    const response = await fetch('/api/migration-requests', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(request),
+      signal: AbortSignal.timeout(30_000),
+    })
+    const body = (await response.json().catch(() => null)) as { reference?: string; error?: { code?: string; field?: string } } | null
+    if (response.ok && body?.reference) return { status: response.status, reference: body.reference }
+    return response.status === 422 ? { status: 422, ...body?.error } : { status: response.status }
+  } catch {
+    return { status: 0 }
+  }
+}
+
+/** Progress of a migration request. Empty when it cannot be read. */
+export async function migrationProgress(reference: string, key: string): Promise<{ state?: string; updated?: string }> {
+  try {
+    const response = await fetch(`/api/migration-requests/${encodeURIComponent(reference)}?key=${encodeURIComponent(key)}`, { cache: 'no-store', signal: AbortSignal.timeout(30_000) })
+    return response.ok ? await response.json() : {}
+  } catch {
+    return {}
+  }
+}
+
 /**
  * Abuse report of /abuse, through this site's own server. Never throws: the reference when it was
  * received, or the status (0 without an answer) and the field to correct.

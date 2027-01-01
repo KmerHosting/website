@@ -30,7 +30,7 @@ export default function PartnersPage() {
 
   return (
     <main id="main-content" class="page-main partners-page">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="partners-title">
+      <section data-kh-zone="partners.hero" class="page-hero catalog-detail__hero" aria-labelledby="partners-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <p class="eyebrow">{copy.eyebrow}</p>
@@ -45,7 +45,7 @@ export default function PartnersPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="partners-products-title">
+      <section data-kh-zone="partners-products" class="section" aria-labelledby="partners-products-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="partners-products-title" class="section__title">{copy.productsTitle}</h2>
@@ -67,7 +67,7 @@ export default function PartnersPage() {
         </Grid>
       </section>
 
-      <section id="partner-tiers" class="section products-section" aria-labelledby="partners-tiers-title">
+      <section data-kh-zone="partners-tiers" id="partner-tiers" class="section products-section" aria-labelledby="partners-tiers-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="partners-tiers-title" class="section__title">{copy.tiersTitle}</h2>
@@ -90,7 +90,7 @@ export default function PartnersPage() {
         </Grid>
       </section>
 
-      <section id="reseller-vps" class="section" aria-labelledby="partners-vps-title">
+      <section data-kh-zone="partners-vps" id="reseller-vps" class="section" aria-labelledby="partners-vps-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="partners-vps-title" class="section__title">{copy.vpsTitle}</h2>
@@ -125,7 +125,7 @@ export default function PartnersPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="partners-terms-title">
+      <section data-kh-zone="partners-terms" class="section products-section" aria-labelledby="partners-terms-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="partners-terms-title" class="section__title">{copy.termsTitle}</h2>
@@ -138,7 +138,7 @@ export default function PartnersPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="partners-steps-title">
+      <section data-kh-zone="partners-steps" class="section" aria-labelledby="partners-steps-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="partners-steps-title" class="section__title">{copy.stepsTitle}</h2>
@@ -155,7 +155,7 @@ export default function PartnersPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="partners-faq-title">
+      <section data-kh-zone="partners-faq" class="section products-section" aria-labelledby="partners-faq-title">
         <Grid>
           <Column sm={4} md={8} lg={5}>
             <h2 id="partners-faq-title" class="section__title">{copy.faqTitle}</h2>
@@ -172,7 +172,7 @@ export default function PartnersPage() {
         </Grid>
       </section>
 
-      <section class="section partners-cta" aria-labelledby="partners-cta-title">
+      <section data-kh-zone="partners-cta" class="section partners-cta" aria-labelledby="partners-cta-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h2 id="partners-cta-title" class="section__title">{copy.ctaTitle}</h2>

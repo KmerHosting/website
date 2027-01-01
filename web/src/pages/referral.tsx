@@ -27,7 +27,7 @@ export default function ReferralPage() {
 
   return (
     <main id="main-content" class="page-main partners-page program-page">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="referral-title">
+      <section data-kh-zone="referral.hero" class="page-hero catalog-detail__hero" aria-labelledby="referral-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <p class="eyebrow">{copy.eyebrow}</p>
@@ -41,7 +41,7 @@ export default function ReferralPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-label={copy.eyebrow}>
+      <section data-kh-zone="referral-facts" class="section" aria-label={copy.eyebrow}>
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <ul class="program-numbers">
@@ -56,7 +56,7 @@ export default function ReferralPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="referral-steps-title">
+      <section data-kh-zone="referral-steps" class="section products-section" aria-labelledby="referral-steps-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="referral-steps-title" class="section__title">{copy.stepsTitle}</h2>
@@ -73,7 +73,7 @@ export default function ReferralPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="referral-rules-title">
+      <section data-kh-zone="referral-rules" class="section" aria-labelledby="referral-rules-title">
         <Grid>
           <Column sm={4} md={8} lg={8}>
             <h2 id="referral-rules-title" class="section__title">{copy.rulesTitle}</h2>
@@ -93,7 +93,7 @@ export default function ReferralPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="referral-faq-title">
+      <section data-kh-zone="referral-faq" class="section products-section" aria-labelledby="referral-faq-title">
         <Grid>
           <Column sm={4} md={8} lg={5}>
             <h2 id="referral-faq-title" class="section__title">{publicPagesCopy(locale).faqTitle}</h2>
@@ -110,7 +110,7 @@ export default function ReferralPage() {
         </Grid>
       </section>
 
-      <section class="section partners-cta" aria-labelledby="referral-final-title">
+      <section data-kh-zone="referral-final" class="section partners-cta" aria-labelledby="referral-final-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h2 id="referral-final-title" class="section__title">{copy.finalTitle}</h2>

@@ -6,6 +6,8 @@ import { publicPagesCopy } from '@/lib/public-pages-i18n'
 import { Document } from '@/carbon/icons'
 import { ClickableTile, Column, Grid, Layer } from '@/carbon'
 import { legalEffectiveDate } from '@/lib/legal-policies'
+import { policySeo } from '@/components/legal-policy-page'
+import cookies from '@/lib/i18n/legal/cookies-en.json'
 import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
@@ -19,7 +21,7 @@ const policies = [
   { title: 'Terms', description: 'The rules that apply when you use KmerHosting websites, accounts and services.', href: '/terms' },
   { title: 'Refund', description: 'Automatic account-credit restoration for failed service payments, the 30-day Shared Hosting guarantee, and external refund options.', href: '/refund' },
   { title: 'SLA & Availability', description: 'The 99.5% monthly availability target, maintenance rules and service credits.', href: '/sla' },
-  { title: 'Cookies', description: 'The essential cookies and browser storage used to operate this website.', href: '/cookies' },
+  { title: 'Cookies', description: cookies.description, href: '/cookies' },
   { title: 'AI Usage', description: 'Safeguards and responsibilities for KmerHosting AI-assisted features.', href: '/ai-usage' },
   { title: 'Trademark Guidelines', description: 'How third parties may use the KmerHosting name, logo and related brand assets.', href: '/trademark-guidelines' },
   { title: 'Third-Party Trademarks & Notices', description: 'Ownership, attribution and non-affiliation notices for third-party brands, logos and copyrighted material.', href: '/third-party-notices' },
@@ -31,7 +33,7 @@ export default function LegalIndexPage() {
   const prefix = locale === 'en' ? '' : `/${locale}`
   return (
     <main id="main-content" class="page-main legal-page">
-      <section class="catalog-detail__hero" aria-labelledby="legal-title">
+      <section data-kh-zone="legal.hero" class="catalog-detail__hero" aria-labelledby="legal-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             
@@ -41,14 +43,14 @@ export default function LegalIndexPage() {
           </Column>
         </Grid>
       </section>
-      <section class="section legal-page__body" aria-labelledby="policies-title">
+      <section data-kh-zone="policies" class="section legal-page__body" aria-labelledby="policies-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <h2 id="policies-title" class="section__title">{copy.policiesNotices}</h2>
             <p class="section__subtitle">{copy.policiesIntro}</p>
             <Layer>
               <div class="legal-page__policies">
-                <For each={policies.map((entry, index) => ({ ...entry, ...legalIndexCard(locale, index, entry) }))}>{(policy) => (
+                <For each={policies.map((entry, index) => ({ ...entry, ...legalIndexCard(locale, index, entry), ...(entry.href === '/cookies' ? { description: policySeo('cookies')(locale)?.description ?? entry.description } : {}) }))}>{(policy) => (
                   <ClickableTile href={`${prefix}${policy.href}`} class="legal-page__policy-tile">
                     <h3>{policy.title}</h3>
                     <p>{policy.description}</p>

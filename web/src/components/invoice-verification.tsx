@@ -146,7 +146,7 @@ export function InvoiceVerification(props: { locale: string; supportHref: string
           </Show>
           <div class="verify-invoice__actions">
             <Show when={state().name === 'error'}>
-              <Button size="md" renderIcon={Renew} onClick={retry}>{props.copy.retry}</Button>
+              <Button size="md" data-kh-notrack="" renderIcon={Renew} onClick={retry}>{props.copy.retry}</Button>
             </Show>
             <Button size="md" kind="tertiary" href={props.supportHref}>{props.copy.support}</Button>
           </div>

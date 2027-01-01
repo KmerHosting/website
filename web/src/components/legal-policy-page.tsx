@@ -6,6 +6,11 @@ import {
   Column,
   Grid,
   Link,
+  StructuredListBody,
+  StructuredListCell,
+  StructuredListHead,
+  StructuredListRow,
+  StructuredListWrapper,
 } from '@/carbon'
 import { fixedLabels } from '@/lib/fixed-labels'
 import { COMMON_MESSAGES } from '@/lib/locales'
@@ -18,6 +23,8 @@ export type PolicySection = {
   title: string
   paragraphs?: string[]
   bullets?: string[]
+  /** A table: the column titles, then one list of cells per row. */
+  table?: { head: string[]; rows: string[][] }
   /** Text of the link that ends the section; its address is in `links`. */
   link?: string
 }
@@ -75,7 +82,7 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
   const englishNote = locale === 'en' ? undefined : ((table?._note as string | undefined) ?? (locale === 'fr' ? (legalFrench as Record<string, unknown>)._note as string | undefined : undefined))
   return (
     <main id="main-content" class="page-main legal-policy-page">
-      <section class="catalog-detail__hero" aria-labelledby="policy-title">
+      <section data-kh-zone="policy.hero" class="catalog-detail__hero" aria-labelledby="policy-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <Breadcrumb noTrailingSlash aria-label={fixedLabels(locale).breadcrumb} class="catalog-detail__breadcrumb page-breadcrumb">
@@ -93,7 +100,7 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
           </Column>
         </Grid>
       </section>
-      <section class="section legal-policy-page__body" aria-labelledby="policy-sections-title">
+      <section data-kh-zone="policy-sections" class="section legal-policy-page__body" aria-labelledby="policy-sections-title">
         <Grid>
           <Column sm={4} md={8} lg={9}>
             <div class="legal-policy-page__back"><Link href={`${prefix}/legal`}>{copy.allPolicies}</Link></div>
@@ -104,6 +111,14 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
                   <h2 id={`${section.id}-title`}>{section.title}</h2>
                   <For each={section.paragraphs}>{(paragraph) => <p>{paragraph}</p>}</For>
                   {section.bullets ? <ul><For each={section.bullets}>{(bullet) => <li>{bullet}</li>}</For></ul> : null}
+                  {section.table ? (
+                    <div class="legal-policy-page__table" role="region" aria-labelledby={`${section.id}-title`} tabIndex={0}>
+                      <StructuredListWrapper aria-label={section.title}>
+                        <StructuredListHead><StructuredListRow head><For each={section.table.head}>{(cell) => <StructuredListCell head>{cell}</StructuredListCell>}</For></StructuredListRow></StructuredListHead>
+                        <StructuredListBody><For each={section.table.rows}>{(row) => <StructuredListRow><For each={row}>{(cell) => <StructuredListCell>{cell}</StructuredListCell>}</For></StructuredListRow>}</For></StructuredListBody>
+                      </StructuredListWrapper>
+                    </div>
+                  ) : null}
                   {section.link && href(section.id) ? <p><Link href={href(section.id)}>{section.link}</Link></p> : null}
                 </section>
               )}</For>

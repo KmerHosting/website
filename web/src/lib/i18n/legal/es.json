@@ -24,16 +24,16 @@
           "Información de servicio y configuración, como dominios, planes de alojamiento, ajustes del servidor, preferencias técnicas, límites de uso, diagnósticos de soporte y detalles de aprovisionamiento.",
           "Información de facturación y transacciones, como facturas, estado del pago, moneda, información fiscal, reembolsos y referencias del proveedor de pagos. Los datos de la tarjeta de pago deben ser gestionados por el proveedor de pagos y no se solicitan en los mensajes de soporte.",
           "Información de soporte y comunicaciones, incluidos mensajes, archivos adjuntos, tickets, transcripciones de chat y la información que decida proporcionar al solicitar ayuda.",
-          "Información técnica y de uso, incluidos la dirección IP, el navegador, el dispositivo, el sistema operativo, las páginas visitadas, el referente, las marcas de tiempo, los eventos de seguridad y los registros del servicio.",
-          "También registramos las páginas vistas y los clics en enlaces de nuestro sitio web: la hora, la página, el enlace, el sitio del que vienes, tu dirección IP, tu país y el tipo de dispositivo. Las direcciones IP se conservan 90 días; después solo quedan totales diarios.",
-          "Información de cookies y almacenamiento del navegador, incluidas las preferencias de idioma y los identificadores técnicos utilizados por las funciones del sitio web y por el análisis."
+          "Información técnica necesaria para responderte y proteger el servicio, como dirección IP, navegador, dispositivo, sistema operativo, hora, eventos de seguridad y registros del servicio.",
+          "Si lo permites, estadísticas de uso y totales de interacciones, descritos en la Política de cookies, sin tu dirección IP ni tu cuenta.",
+          "Si nos pides trasladar un sitio web: tu nombre, tu correo electrónico, tu mensaje y tus respuestas."
         ]
       },
       {
         "id": "sources",
         "title": "3. Cómo se recopila la información",
         "paragraphs": [
-          "Recibimos información directamente de usted cuando envía un formulario, abre una conversación de soporte, realiza un pedido, configura un servicio o se pone en contacto con nosotros. También recibimos información de forma automática del navegador y de los servicios que utiliza, como registros de seguridad, telemetría del servicio, eventos de análisis y eventos de chat.",
+          "Recibimos información de ti cuando envías un formulario, nos escribes, pides o configuras un servicio. Tu navegador y nuestros servicios también envían registros de seguridad y datos técnicos y, solo si los permites, estadísticas de uso y el chat en directo.",
           "Podemos recibir información limitada de proveedores de servicios que prestan apoyo al procesamiento de pagos, el registro de dominios, el alojamiento, el envío de correo electrónico, la seguridad, la atención al cliente, el análisis o la verificación de identidad. No pedimos a terceros que proporcionen información que no sea necesaria para el servicio correspondiente."
         ]
       },
@@ -49,7 +49,7 @@
           "Para proteger el sitio web y la infraestructura, prevenir abusos, investigar incidentes, hacer cumplir las normas del servicio y proteger a los usuarios y los bienes, generalmente por intereses legítimos u obligaciones legales.",
           "Para responder a preguntas, gestionar las conversaciones de soporte, medir la calidad del servicio y comunicar avisos operativos, generalmente por la relación de servicio o por intereses legítimos.",
           "Para enviar boletines o comunicaciones promocionales opcionales únicamente cuando contamos con su permiso u otra base jurídica aplicable. Las preferencias sobre boletines son independientes de las comunicaciones esenciales de servicio, facturación, seguridad y cuenta; puede darse de baja del marketing en cualquier momento.",
-          "Para comprender el uso y el rendimiento del sitio web mediante análisis, y para operar el widget de soporte de Brevo como canal de atención al cliente, según se describe por separado más adelante.",
+          "Para entender cómo se usan nuestros sitios y hacer funcionar el chat en directo, solo con tu permiso, que puedes retirar en cualquier momento en «Gestionar cookies».",
           "Para cumplir la ley, las solicitudes legales, la resolución de disputas, las auditorías y el establecimiento o la defensa de reclamaciones legales."
         ]
       },
@@ -57,7 +57,7 @@
         "id": "chat",
         "title": "5. Chat en vivo y Brevo Conversations",
         "paragraphs": [
-          "KmerHosting carga Brevo Conversations automáticamente como canal de soporte. Según la configuración de Brevo y su navegador, la carga del widget puede permitir que Brevo trate el contexto del visitante, como la página que está viendo, la URL, el país o la ubicación aproximada, el dispositivo, el navegador, el referente, el tiempo en la página y la actividad del widget, antes de que abra o envíe un chat.",
+          "Si aceptas el chat en directo, Brevo recibe tu dirección IP, datos de tu navegador, la página en la que estás y tus mensajes, y los trata según su propia política de privacidad. Puedes abrir un ticket sin el chat.",
           "Si proporciona su nombre, dirección de correo electrónico, número de teléfono u otros datos en el formulario de contacto del chat, esos datos y la conversación pueden asociarse a un contacto de Brevo para que podamos responder y gestionar la solicitud. No envíe contraseñas, claves privadas, números de tarjeta de pago, tokens de autenticación ni información confidencial de terceros a través del chat.",
           "Brevo es un proveedor de servicios independiente. Su tratamiento también se rige por sus propios términos y su propia documentación de privacidad. Utilizamos el widget para prestar soporte; abrir el widget no le identifica por sí mismo como cliente de KmerHosting. Si envía un formulario de contacto o un mensaje, la información que proporcione puede utilizarse para responderle y gestionar la solicitud."
         ]
@@ -81,7 +81,8 @@
         "id": "retention",
         "title": "8. Conservación",
         "paragraphs": [
-          "Conservamos la información únicamente durante el tiempo razonablemente necesario para las finalidades descritas en esta política, incluidas la prestación del servicio, la seguridad, el soporte, la contabilidad, el cumplimiento legal, la resolución de disputas, la prevención del fraude y la ejecución de los acuerdos. Los plazos de conservación difieren según la categoría y el servicio, y también pueden verse afectados por los requisitos legales camerunenses aplicables. Cuando la información ya no es necesaria, la eliminamos, la anonimizamos o restringimos su acceso de forma segura cuando no sea posible eliminarla de inmediato."
+          "Conservamos la información únicamente durante el tiempo razonablemente necesario para las finalidades descritas en esta política, incluidas la prestación del servicio, la seguridad, el soporte, la contabilidad, el cumplimiento legal, la resolución de disputas, la prevención del fraude y la ejecución de los acuerdos. Los plazos de conservación difieren según la categoría y el servicio, y también pueden verse afectados por los requisitos legales camerunenses aplicables. Cuando la información ya no es necesaria, la eliminamos, la anonimizamos o restringimos su acceso de forma segura cuando no sea posible eliminarla de inmediato.",
+          "Estadísticas de uso: eventos 24 horas como máximo, totales por hora 72 horas, totales diarios 13 meses. Solicitudes de migración: 12 meses después de su última actualización; la forma codificada de la dirección IP que limita los abusos se borra en unas 24 horas. Registros antiguos de páginas vistas y clics, con dirección IP: 90 días."
         ]
       },
       {
@@ -337,45 +338,182 @@
   },
   "cookies": {
     "title": "Política de cookies",
-    "description": "Las cookies esenciales y el almacenamiento del navegador utilizados para operar los sitios web y servicios de KmerHosting.",
+    "description": "Qué guardan nuestros sitios en tu navegador, por qué, durante cuánto tiempo y cómo cambiar de opinión.",
     "sections": [
       {
-        "id": "what",
-        "title": "1. Qué son las cookies y las tecnologías similares",
+        "id": "arrive",
+        "title": "1. Cuando llegas",
         "paragraphs": [
-          "Las cookies son pequeños archivos que un sitio web almacena en su navegador. Las tecnologías similares incluyen el almacenamiento local, los scripts, los SDK y los identificadores que recuerdan ajustes o miden la actividad. Esta política explica cómo las utiliza KmerHosting en sus sitios web públicos y páginas de servicio."
+          "Nuestros servidores reciben tu petición y tu dirección IP para responderte. También usamos lo necesario para iniciar tu sesión, proteger tu cuenta, recordar tus ajustes y hacer lo que pides. Puedes usar el sitio y tu cuenta sin aceptar ningún uso opcional."
         ]
       },
       {
-        "id": "uses",
-        "title": "2. Cómo las utiliza KmerHosting",
+        "id": "decide",
+        "title": "2. Lo que tú decides",
         "paragraphs": [
-          "KmerHosting utiliza cookies y tecnologías de navegador similares para el funcionamiento del sitio web, las preferencias de idioma, la seguridad, el análisis, las funciones de soporte y las integraciones con servicios externos."
-        ],
-        "bullets": [
-          "Las tecnologías esenciales y de preferencias pueden mantener el sitio en funcionamiento, recordar el idioma seleccionado, mantener el estado relacionado con la seguridad o apoyar un servicio que usted solicita expresamente.",
-          "Google Analytics se utiliza para comprender las visitas, el uso, el rendimiento y la calidad del servicio.",
-          "Brevo Conversations puede utilizar cookies o identificadores similares cuando se carga el widget de soporte de chat en vivo.",
-          "Los portales externos, los proveedores de pagos, los registros de dominios, las redes sociales y otros servicios enlazados pueden utilizar sus propias tecnologías conforme a sus propias políticas."
+          "En «Gestionar cookies», al pie de nuestras páginas, aceptas o rechazas cada uso opcional por separado: cookies, almacenamiento del navegador, scripts y módulos integrados. Sin tu permiso, no medimos tu visita con fines estadísticos ni estudiamos cómo usas nuestras páginas.",
+          "Cerrar la tarjeta no acepta nada. Tu elección vale 180 días en este navegador. Si tu navegador envía una señal Global Privacy Control, la afiliación queda desactivada."
         ]
       },
       {
-        "id": "browser-controls",
-        "title": "3. Controles del navegador",
+        "id": "measure",
+        "title": "3. Visitas e interacciones",
         "paragraphs": [
-          "Puede revisar, eliminar o bloquear las cookies y los datos del sitio a través de la configuración de su navegador. Bloquear el almacenamiento del navegador puede impedir que las preferencias de idioma, la autenticación, los controles de seguridad, el análisis, el chat o los servicios solicitados funcionen como se espera."
+          "Si aceptas la medición de audiencia, contamos las páginas vistas, los botones usados y los pasos de una visita, con el nombre del sitio del que vienes, el idioma, el tipo de dispositivo y una clave aleatoria de la pestaña. No registramos con ellos tu dirección IP ni tu cuenta.",
+          "El análisis de interacciones es una elección aparte. Tu dispositivo suma las zonas de las páginas públicas por las que pasa el cursor o a las que se llega al desplazarse, y envía los totales. Nunca grabamos tu sesión, tus pulsaciones ni lo que escribes en los formularios."
         ]
       },
       {
-        "id": "third-party",
-        "title": "4. Servicios de terceros",
+        "id": "table",
+        "title": "4. Qué se usa y durante cuánto tiempo",
+        "table": {
+          "head": [
+            "Nombre",
+            "Proveedor",
+            "Finalidad y datos",
+            "Categoría",
+            "Cuándo empieza",
+            "En tu navegador",
+            "En nuestros servidores"
+          ],
+          "rows": [
+            [
+              "kh_consent",
+              "KmerHosting",
+              "Tus opciones de privacidad: los usos aceptados y la fecha. Sin identificador.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "180 días",
+              "Nada"
+            ],
+            [
+              "kh_locale",
+              "KmerHosting",
+              "El idioma que elegiste.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "1 año",
+              "Nada"
+            ],
+            [
+              "kh_lang_hint",
+              "KmerHosting",
+              "Que cerraste una sugerencia, un anuncio o la tarjeta de privacidad.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "180 días",
+              "Nada"
+            ],
+            [
+              "kh-campaign-hidden:*",
+              "KmerHosting",
+              "Que cerraste una sugerencia, un anuncio o la tarjeta de privacidad.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "Hasta que lo borres",
+              "Nada"
+            ],
+            [
+              "kh_consent_closed",
+              "KmerHosting",
+              "Que cerraste una sugerencia, un anuncio o la tarjeta de privacidad.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "Hasta cerrar la pestaña",
+              "Nada"
+            ],
+            [
+              "kmerhosting-website-theme",
+              "KmerHosting",
+              "El tema claro u oscuro.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "Hasta que lo borres",
+              "Nada"
+            ],
+            [
+              "sb-*, kmerhosting_dash_*",
+              "KmerHosting",
+              "Mantiene tu sesión en el panel, el portal o el foro.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "Hasta cerrar la sesión o que caduque",
+              "Con tu cuenta"
+            ],
+            [
+              "Turnstile",
+              "Cloudflare",
+              "Comprueba que una persona envía el formulario, con tu dirección IP y datos del navegador.",
+              "Estrictamente necesarias",
+              "Cuando lo usas",
+              "Lo fija el proveedor",
+              "Nada"
+            ],
+            [
+              "kh_session_*, kh_origin",
+              "KmerHosting",
+              "Páginas vistas, botones usados, pasos de una visita, sitio del que vienes, idioma, tipo de dispositivo, clave aleatoria.",
+              "Medición de audiencia",
+              "Después de aceptar",
+              "30 minutos sin actividad",
+              "Eventos: 24 horas como máximo. Totales por hora: 72 horas. Totales diarios: 13 meses."
+            ],
+            [
+              "interaction_summary",
+              "KmerHosting",
+              "Zonas de las páginas públicas por las que pasa el cursor o alcanzadas al desplazarse, en totales.",
+              "Interacciones",
+              "Después de aceptar",
+              "Nada",
+              "Eventos: 24 horas como máximo. Totales por hora: 72 horas. Totales diarios: 13 meses."
+            ],
+            [
+              "BrevoConversations.*, SibConversations.*",
+              "Brevo",
+              "Tu dirección IP, datos del navegador, la página en la que estás y tus mensajes.",
+              "Chat en vivo",
+              "Después de aceptar",
+              "Hasta que lo borres",
+              "Lo fija el proveedor"
+            ],
+            [
+              "kh_ref, kh_ref_sub",
+              "KmerHosting",
+              "El código del socio que te envió.",
+              "Afiliación",
+              "Después de aceptar",
+              "60 días",
+              "Con tu cuenta"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "services",
+        "title": "5. Chat en directo y otras empresas",
         "paragraphs": [
-          "Los servicios de terceros pueden establecer sus propias cookies o recopilar información conforme a sus propios términos y avisos de privacidad. KmerHosting no controla el almacenamiento del navegador creado directamente por un sitio web o proveedor externo."
+          "Si aceptas el chat en directo, Brevo recibe tu dirección IP, datos de tu navegador, la página en la que estás y tus mensajes, y los trata según su propia política de privacidad. Puedes abrir un ticket sin el chat.",
+          "Cloudflare entrega nuestras páginas y protege algunos formularios contra robots. Si pagas o inicias sesión con otra empresa, se aplica su propia política."
+        ]
+      },
+      {
+        "id": "logs",
+        "title": "6. Registros de los servidores",
+        "paragraphs": [
+          "Algunos registros técnicos contienen tu dirección IP, la hora y la dirección solicitada, por seguridad y diagnóstico. No los usamos para seguir las visitas de quienes rechazan la medición de audiencia.",
+          "Antes de esta versión registrábamos las páginas vistas y los clics en enlaces con la dirección IP. Esto ha terminado, y los registros que quedan se borran 90 días después de su creación."
+        ]
+      },
+      {
+        "id": "change",
+        "title": "7. Cambiar de opinión",
+        "paragraphs": [
+          "Abre «Gestionar cookies» en cualquier momento para ver o retirar tus permisos. Retirarlos detiene el uso y borra lo que guardó en este navegador. Los totales diarios ya contados no contienen la clave aleatoria, así que no se puede extraer de ellos una visita. También puedes borrar los datos de tu navegador: entonces te preguntaremos de nuevo."
         ]
       },
       {
         "id": "changes",
-        "title": "5. Cambios y contacto",
+        "title": "8. Cambios y contacto",
         "paragraphs": [
           "Podemos actualizar esta Política de cookies cuando cambien el sitio web, los servicios o los proveedores. La fecha de entrada en vigor identifica la versión actual. Las preguntas sobre cookies o almacenamiento del navegador pueden enviarse a hello@kmerhosting.com."
         ]

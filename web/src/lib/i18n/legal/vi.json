@@ -24,16 +24,16 @@
           "Thông tin dịch vụ và cấu hình, chẳng hạn như tên miền, gói lưu trữ, cài đặt máy chủ, tùy chọn kỹ thuật, giới hạn sử dụng, dữ liệu chẩn đoán hỗ trợ và chi tiết cung cấp dịch vụ.",
           "Thông tin thanh toán và giao dịch, chẳng hạn như hóa đơn, trạng thái thanh toán, đơn vị tiền tệ, thông tin thuế, hoàn tiền và mã tham chiếu của nhà cung cấp thanh toán. Thông tin thẻ thanh toán nên được nhà cung cấp thanh toán xử lý và không được yêu cầu trong tin nhắn hỗ trợ.",
           "Thông tin hỗ trợ và liên lạc, bao gồm tin nhắn, tệp đính kèm, phiếu hỗ trợ, bản ghi trò chuyện và thông tin bạn chọn cung cấp khi yêu cầu trợ giúp.",
-          "Thông tin kỹ thuật và sử dụng, bao gồm địa chỉ IP, trình duyệt, thiết bị, hệ điều hành, các trang đã truy cập, trang giới thiệu (referrer), dấu thời gian, sự kiện bảo mật và nhật ký dịch vụ.",
-          "Chúng tôi cũng ghi lại lượt xem trang và lượt nhấp liên kết trên trang web: thời gian, trang, liên kết, trang bạn đến từ đó, địa chỉ IP, quốc gia và loại thiết bị. Địa chỉ IP được lưu 90 ngày; sau đó chỉ còn tổng số theo ngày.",
-          "Thông tin về cookie và bộ nhớ trình duyệt, bao gồm tùy chọn ngôn ngữ và các mã định danh kỹ thuật được các tính năng của trang web và công cụ phân tích sử dụng."
+          "Thông tin kỹ thuật cần để trả lời bạn và bảo vệ dịch vụ, như địa chỉ IP, trình duyệt, thiết bị, hệ điều hành, thời gian, sự kiện bảo mật và nhật ký dịch vụ.",
+          "Nếu bạn cho phép, thống kê sử dụng và tổng số tương tác, được mô tả trong Chính sách cookie, không kèm địa chỉ IP hay tài khoản.",
+          "Nếu bạn nhờ chúng tôi chuyển trang web: tên, địa chỉ email, tin nhắn và câu trả lời của bạn."
         ]
       },
       {
         "id": "sources",
         "title": "3. Cách thông tin được thu thập",
         "paragraphs": [
-          "Chúng tôi nhận thông tin trực tiếp từ bạn khi bạn gửi biểu mẫu, mở cuộc trò chuyện hỗ trợ, đặt hàng, cấu hình dịch vụ hoặc liên hệ với chúng tôi. Chúng tôi cũng nhận thông tin tự động từ trình duyệt và các dịch vụ bạn sử dụng, chẳng hạn như nhật ký bảo mật, dữ liệu đo từ xa của dịch vụ, sự kiện phân tích và sự kiện trò chuyện.",
+          "Chúng tôi nhận thông tin từ bạn khi bạn gửi biểu mẫu, viết cho chúng tôi, đặt hoặc cấu hình dịch vụ. Trình duyệt và dịch vụ cũng gửi nhật ký bảo mật, dữ liệu kỹ thuật và, chỉ khi bạn cho phép, thống kê sử dụng và chat trực tiếp.",
           "Chúng tôi có thể nhận thông tin giới hạn từ các nhà cung cấp dịch vụ hỗ trợ xử lý thanh toán, đăng ký tên miền, lưu trữ, gửi email, bảo mật, hỗ trợ khách hàng, phân tích hoặc xác minh danh tính. Chúng tôi không yêu cầu bên thứ ba cung cấp thông tin không cần thiết cho dịch vụ liên quan."
         ]
       },
@@ -49,7 +49,7 @@
           "Để bảo mật trang web và hạ tầng, ngăn chặn lạm dụng, điều tra sự cố, thực thi quy tắc dịch vụ và bảo vệ người dùng cũng như tài sản, thông thường dựa trên lợi ích hợp pháp hoặc nghĩa vụ pháp lý.",
           "Để trả lời câu hỏi, quản lý các cuộc trò chuyện hỗ trợ, đo lường chất lượng dịch vụ và truyền đạt thông báo vận hành, thông thường dựa trên mối quan hệ dịch vụ hoặc lợi ích hợp pháp.",
           "Để gửi bản tin tùy chọn hoặc thông tin quảng bá chỉ khi chúng tôi có sự cho phép của bạn hoặc cơ sở pháp lý hiện hành khác. Tùy chọn bản tin tách biệt với các thông tin liên lạc thiết yếu về dịch vụ, thanh toán, bảo mật và tài khoản; bạn có thể hủy đăng ký nhận tiếp thị bất cứ lúc nào.",
-          "Để hiểu mức độ sử dụng và hiệu suất của trang web thông qua công cụ phân tích, và để vận hành tiện ích hỗ trợ Brevo như một kênh hỗ trợ khách hàng như được mô tả riêng bên dưới.",
+          "Để hiểu cách các trang được sử dụng và vận hành chat trực tiếp, chỉ khi bạn cho phép; bạn có thể rút lại bất cứ lúc nào trong “Quản lý cookie”.",
           "Để tuân thủ pháp luật, các yêu cầu hợp pháp, giải quyết tranh chấp, kiểm toán, cũng như xác lập hoặc bảo vệ các yêu cầu pháp lý."
         ]
       },
@@ -57,7 +57,7 @@
         "id": "chat",
         "title": "5. Trò chuyện trực tiếp và Brevo Conversations",
         "paragraphs": [
-          "KmerHosting tự động tải Brevo Conversations như một kênh hỗ trợ. Tùy thuộc vào cấu hình của Brevo và trình duyệt của bạn, việc tải tiện ích có thể cho phép Brevo xử lý ngữ cảnh của khách truy cập, chẳng hạn như trang đang xem, URL, quốc gia hoặc vị trí xấp xỉ, thiết bị, trình duyệt, trang giới thiệu, thời gian trên trang và hoạt động của tiện ích, trước khi bạn mở hoặc gửi cuộc trò chuyện.",
+          "Nếu bạn chấp nhận chat trực tiếp, Brevo nhận địa chỉ IP, thông tin trình duyệt, trang đang xem và tin nhắn của bạn, và xử lý theo chính sách riêng của họ. Bạn có thể mở phiếu hỗ trợ mà không cần chat.",
           "Nếu bạn cung cấp tên, địa chỉ email, số điện thoại hoặc thông tin khác trong biểu mẫu liên hệ của cuộc trò chuyện, các thông tin đó và cuộc trò chuyện có thể được liên kết với một liên hệ Brevo để chúng tôi có thể trả lời và xử lý yêu cầu. Không gửi mật khẩu, khóa riêng, số thẻ thanh toán, mã xác thực hoặc thông tin bí mật của bên thứ ba qua trò chuyện.",
           "Brevo là một nhà cung cấp dịch vụ riêng biệt. Việc xử lý của Brevo cũng chịu sự điều chỉnh của các điều khoản và tài liệu về quyền riêng tư của chính Brevo. Chúng tôi sử dụng tiện ích này để cung cấp hỗ trợ; việc mở tiện ích tự nó không xác định bạn là khách hàng của KmerHosting. Nếu bạn gửi biểu mẫu liên hệ hoặc tin nhắn, thông tin bạn cung cấp có thể được dùng để trả lời bạn và xử lý yêu cầu."
         ]
@@ -81,7 +81,8 @@
         "id": "retention",
         "title": "8. Lưu giữ",
         "paragraphs": [
-          "Chúng tôi chỉ lưu giữ thông tin trong thời gian cần thiết một cách hợp lý cho các mục đích được mô tả trong chính sách này, bao gồm cung cấp dịch vụ, bảo mật, hỗ trợ, kế toán, tuân thủ pháp luật, giải quyết tranh chấp, phòng chống gian lận và thực thi các thỏa thuận. Thời hạn lưu giữ khác nhau tùy theo danh mục và dịch vụ, và cũng có thể chịu ảnh hưởng của các yêu cầu pháp lý hiện hành của Cameroon. Khi không còn cần thông tin, chúng tôi sẽ xóa, ẩn danh hóa hoặc hạn chế một cách an toàn khi chưa thể xóa ngay."
+          "Chúng tôi chỉ lưu giữ thông tin trong thời gian cần thiết một cách hợp lý cho các mục đích được mô tả trong chính sách này, bao gồm cung cấp dịch vụ, bảo mật, hỗ trợ, kế toán, tuân thủ pháp luật, giải quyết tranh chấp, phòng chống gian lận và thực thi các thỏa thuận. Thời hạn lưu giữ khác nhau tùy theo danh mục và dịch vụ, và cũng có thể chịu ảnh hưởng của các yêu cầu pháp lý hiện hành của Cameroon. Khi không còn cần thông tin, chúng tôi sẽ xóa, ẩn danh hóa hoặc hạn chế một cách an toàn khi chưa thể xóa ngay.",
+          "Thống kê sử dụng: sự kiện tối đa 24 giờ, tổng theo giờ 72 giờ, tổng theo ngày 13 tháng. Yêu cầu chuyển: 12 tháng sau lần cập nhật cuối; dạng mã hóa của địa chỉ IP dùng để hạn chế lạm dụng được xóa trong khoảng 24 giờ. Bản ghi cũ về lượt xem và nhấp, có địa chỉ IP: 90 ngày."
         ]
       },
       {
@@ -337,45 +338,182 @@
   },
   "cookies": {
     "title": "Chính sách cookie",
-    "description": "Các cookie thiết yếu và bộ nhớ trình duyệt được sử dụng để vận hành các trang web và dịch vụ của KmerHosting.",
+    "description": "Các trang của chúng tôi lưu gì trong trình duyệt của bạn, vì sao, bao lâu và cách thay đổi lựa chọn.",
     "sections": [
       {
-        "id": "what",
-        "title": "1. Cookie và các công nghệ tương tự là gì",
+        "id": "arrive",
+        "title": "1. Khi bạn truy cập",
         "paragraphs": [
-          "Cookie là các tệp nhỏ được trang web lưu trong trình duyệt của bạn. Các công nghệ tương tự bao gồm bộ nhớ cục bộ, tập lệnh, SDK và mã định danh ghi nhớ cài đặt hoặc đo lường hoạt động. Chính sách này giải thích cách KmerHosting sử dụng chúng trên các trang web công khai và trang dịch vụ của mình."
+          "Máy chủ nhận yêu cầu và địa chỉ IP của bạn để trả lời. Chúng tôi cũng dùng những gì cần thiết để đăng nhập, bảo vệ tài khoản, ghi nhớ cài đặt và làm điều bạn yêu cầu. Bạn có thể dùng trang web và tài khoản mà không chấp nhận mục tùy chọn nào."
         ]
       },
       {
-        "id": "uses",
-        "title": "2. Cách KmerHosting sử dụng chúng",
+        "id": "decide",
+        "title": "2. Điều bạn quyết định",
         "paragraphs": [
-          "KmerHosting sử dụng cookie và các công nghệ trình duyệt tương tự cho việc vận hành trang web, tùy chọn ngôn ngữ, bảo mật, phân tích, tính năng hỗ trợ và tích hợp với các dịch vụ bên ngoài."
-        ],
-        "bullets": [
-          "Các công nghệ thiết yếu và tùy chọn có thể giúp trang web hoạt động, ghi nhớ ngôn ngữ đã chọn, duy trì trạng thái liên quan đến bảo mật hoặc hỗ trợ một dịch vụ mà bạn yêu cầu rõ ràng.",
-          "Google Analytics được sử dụng để hiểu lượt truy cập, mức độ sử dụng, hiệu suất và chất lượng dịch vụ.",
-          "Brevo Conversations có thể sử dụng cookie hoặc mã định danh tương tự khi tiện ích hỗ trợ trò chuyện trực tiếp được tải.",
-          "Cổng thông tin bên ngoài, nhà cung cấp thanh toán, cơ quan đăng ký tên miền, mạng xã hội và các dịch vụ được liên kết khác có thể sử dụng công nghệ riêng của họ theo chính sách riêng của họ."
+          "Trong “Quản lý cookie” ở cuối trang, bạn chấp nhận hoặc từ chối riêng từng mục tùy chọn: cookie, bộ nhớ trình duyệt, tập lệnh và mô-đun nhúng. Khi chưa được phép, chúng tôi không đo lượt truy cập để thống kê và không nghiên cứu cách bạn dùng trang.",
+          "Đóng thẻ không có nghĩa là chấp nhận. Lựa chọn có hiệu lực 180 ngày trong trình duyệt này. Nếu trình duyệt gửi tín hiệu Global Privacy Control, mục liên kết đối tác luôn tắt."
         ]
       },
       {
-        "id": "browser-controls",
-        "title": "3. Kiểm soát trình duyệt",
+        "id": "measure",
+        "title": "3. Lượt truy cập và tương tác",
         "paragraphs": [
-          "Bạn có thể xem, xóa hoặc chặn cookie và dữ liệu trang web thông qua cài đặt trình duyệt. Việc chặn bộ nhớ trình duyệt có thể khiến tùy chọn ngôn ngữ, xác thực, các biện pháp kiểm soát bảo mật, phân tích, trò chuyện hoặc các dịch vụ được yêu cầu không hoạt động như mong đợi."
+          "Nếu bạn chấp nhận đo lường truy cập, chúng tôi đếm trang đã xem, nút đã dùng và các bước của lượt truy cập, cùng tên trang bạn đến từ đó, ngôn ngữ, loại thiết bị và một khóa ngẫu nhiên của thẻ trình duyệt. Địa chỉ IP và tài khoản không được ghi kèm.",
+          "Phân tích tương tác là lựa chọn riêng. Thiết bị cộng các vùng của trang công khai được rê chuột hoặc cuộn tới, rồi gửi tổng số. Chúng tôi không bao giờ ghi lại phiên, phím bấm hay nội dung bạn nhập trong biểu mẫu."
         ]
       },
       {
-        "id": "third-party",
-        "title": "4. Dịch vụ của bên thứ ba",
+        "id": "table",
+        "title": "4. Những gì được dùng và trong bao lâu",
+        "table": {
+          "head": [
+            "Tên",
+            "Nhà cung cấp",
+            "Mục đích và dữ liệu",
+            "Loại",
+            "Bắt đầu",
+            "Trong trình duyệt của bạn",
+            "Trên máy chủ của chúng tôi"
+          ],
+          "rows": [
+            [
+              "kh_consent",
+              "KmerHosting",
+              "Lựa chọn quyền riêng tư: các mục được chấp nhận và ngày. Không có mã định danh.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "180 ngày",
+              "Không có"
+            ],
+            [
+              "kh_locale",
+              "KmerHosting",
+              "Ngôn ngữ bạn chọn.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "1 năm",
+              "Không có"
+            ],
+            [
+              "kh_lang_hint",
+              "KmerHosting",
+              "Việc bạn đã đóng một gợi ý, thông báo hoặc thẻ quyền riêng tư.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "180 ngày",
+              "Không có"
+            ],
+            [
+              "kh-campaign-hidden:*",
+              "KmerHosting",
+              "Việc bạn đã đóng một gợi ý, thông báo hoặc thẻ quyền riêng tư.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "Đến khi bạn xóa",
+              "Không có"
+            ],
+            [
+              "kh_consent_closed",
+              "KmerHosting",
+              "Việc bạn đã đóng một gợi ý, thông báo hoặc thẻ quyền riêng tư.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "Đến khi đóng thẻ trình duyệt",
+              "Không có"
+            ],
+            [
+              "kmerhosting-website-theme",
+              "KmerHosting",
+              "Giao diện sáng hoặc tối.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "Đến khi bạn xóa",
+              "Không có"
+            ],
+            [
+              "sb-*, kmerhosting_dash_*",
+              "KmerHosting",
+              "Giữ bạn đăng nhập ở bảng điều khiển, cổng hoặc diễn đàn.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "Đến khi đăng xuất hoặc phiên hết hạn",
+              "Cùng tài khoản của bạn"
+            ],
+            [
+              "Turnstile",
+              "Cloudflare",
+              "Kiểm tra người gửi biểu mẫu là người thật, bằng địa chỉ IP và thông tin trình duyệt.",
+              "Thực sự cần thiết",
+              "Khi bạn dùng",
+              "Do nhà cung cấp quy định",
+              "Không có"
+            ],
+            [
+              "kh_session_*, kh_origin",
+              "KmerHosting",
+              "Trang đã xem, nút đã dùng, các bước truy cập, trang giới thiệu, ngôn ngữ, loại thiết bị, khóa ngẫu nhiên.",
+              "Đo lường lượt truy cập",
+              "Sau khi bạn chấp nhận",
+              "30 phút không hoạt động",
+              "Sự kiện: tối đa 24 giờ. Tổng theo giờ: 72 giờ. Tổng theo ngày: 13 tháng."
+            ],
+            [
+              "interaction_summary",
+              "KmerHosting",
+              "Vùng của trang công khai được rê chuột hoặc cuộn tới, dưới dạng tổng số.",
+              "Tương tác",
+              "Sau khi bạn chấp nhận",
+              "Không có",
+              "Sự kiện: tối đa 24 giờ. Tổng theo giờ: 72 giờ. Tổng theo ngày: 13 tháng."
+            ],
+            [
+              "BrevoConversations.*, SibConversations.*",
+              "Brevo",
+              "Địa chỉ IP, thông tin trình duyệt, trang đang xem và tin nhắn của bạn.",
+              "Trò chuyện trực tiếp",
+              "Sau khi bạn chấp nhận",
+              "Đến khi bạn xóa",
+              "Do nhà cung cấp quy định"
+            ],
+            [
+              "kh_ref, kh_ref_sub",
+              "KmerHosting",
+              "Mã của đối tác đã giới thiệu bạn.",
+              "Tiếp thị liên kết",
+              "Sau khi bạn chấp nhận",
+              "60 ngày",
+              "Cùng tài khoản của bạn"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "services",
+        "title": "5. Chat trực tiếp và các công ty khác",
         "paragraphs": [
-          "Các dịch vụ của bên thứ ba có thể đặt cookie riêng hoặc thu thập thông tin theo điều khoản và thông báo quyền riêng tư của họ. KmerHosting không kiểm soát bộ nhớ trình duyệt do trang web hoặc nhà cung cấp bên ngoài trực tiếp tạo ra."
+          "Nếu bạn chấp nhận chat trực tiếp, Brevo nhận địa chỉ IP, thông tin trình duyệt, trang đang xem và tin nhắn của bạn, và xử lý theo chính sách riêng của họ. Bạn có thể mở phiếu hỗ trợ mà không cần chat.",
+          "Cloudflare phân phối trang và bảo vệ một số biểu mẫu khỏi robot. Nếu bạn thanh toán hoặc đăng nhập qua công ty khác, chính sách của họ được áp dụng."
+        ]
+      },
+      {
+        "id": "logs",
+        "title": "6. Nhật ký máy chủ",
+        "paragraphs": [
+          "Một số nhật ký kỹ thuật chứa địa chỉ IP, thời gian và địa chỉ được yêu cầu, để bảo mật và xử lý sự cố. Chúng tôi không dùng chúng để theo dõi người từ chối đo lường truy cập.",
+          "Trước phiên bản này, chúng tôi ghi lượt xem trang và lượt nhấp liên kết kèm địa chỉ IP. Việc này đã dừng, và các bản ghi còn lại được xóa 90 ngày sau khi tạo."
+        ]
+      },
+      {
+        "id": "change",
+        "title": "7. Thay đổi lựa chọn",
+        "paragraphs": [
+          "Mở “Quản lý cookie” bất cứ lúc nào để xem hoặc rút lại quyền. Rút lại sẽ dừng việc sử dụng và xóa những gì đã lưu trong trình duyệt này. Tổng theo ngày đã đếm không chứa khóa ngẫu nhiên, nên không thể lấy riêng một lượt truy cập ra. Bạn cũng có thể xóa dữ liệu trình duyệt: chúng tôi sẽ hỏi lại."
         ]
       },
       {
         "id": "changes",
-        "title": "5. Thay đổi và liên hệ",
+        "title": "8. Thay đổi và liên hệ",
         "paragraphs": [
           "Chúng tôi có thể cập nhật Chính sách cookie này khi trang web, dịch vụ hoặc nhà cung cấp thay đổi. Ngày hiệu lực cho biết phiên bản hiện hành. Câu hỏi về cookie hoặc bộ nhớ trình duyệt có thể được gửi đến hello@kmerhosting.com."
         ]

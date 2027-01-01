@@ -19,6 +19,7 @@ export const islands: Record<string, Loader> = {
   QuickStartCopy: () => import('@/components/quick-start-copy').then((m) => m.QuickStartCopy),
   ManualDownload: () => import('@/components/manual-download').then((m) => m.ManualDownload),
   AbuseReportForm: () => import('@/components/abuse-report-form').then((m) => m.AbuseReportForm),
+  MigrateForm: () => import('@/components/migrate-form').then((m) => m.MigrateForm),
   AffiliateApplicationForm: () => import('@/components/affiliate-application-form').then((m) => m.AffiliateApplicationForm),
   PartnerApplicationForm: () => import('@/components/partner-application-form').then((m) => m.PartnerApplicationForm),
 }

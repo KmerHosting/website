@@ -24,16 +24,16 @@
           "Alan adları, barındırma planları, sunucu ayarları, teknik tercihler, kullanım sınırları, destek tanılamaları ve hazırlama (provisioning) ayrıntıları gibi hizmet ve yapılandırma bilgileri.",
           "Faturalar, ödeme durumu, para birimi, vergi bilgileri, iadeler ve ödeme sağlayıcısı referansları gibi faturalama ve işlem bilgileri. Ödeme kartı bilgileri ödeme sağlayıcısı tarafından işlenmelidir ve destek mesajlarında istenmez.",
           "Mesajlar, ekler, destek talepleri, sohbet kayıtları ve yardım isterken sağlamayı seçtiğiniz bilgiler dahil destek ve iletişim bilgileri.",
-          "IP adresi, tarayıcı, cihaz, işletim sistemi, ziyaret edilen sayfalar, yönlendiren sayfa (referrer), zaman damgaları, güvenlik olayları ve hizmet günlükleri dahil teknik ve kullanım bilgileri.",
-          "Web sitemizdeki sayfa görüntülemelerini ve bağlantı tıklamalarını da kaydederiz: saat, sayfa, bağlantı, geldiğiniz site, IP adresiniz, ülkeniz ve cihaz türü. IP adresleri 90 gün saklanır; sonrasında yalnızca günlük toplamlar kalır.",
-          "Dil tercihleri ve web sitesi özellikleri ile analitik tarafından kullanılan teknik tanımlayıcılar dahil çerez ve tarayıcı depolama bilgileri."
+          "Size yanıt vermek ve hizmeti korumak için gereken teknik bilgiler: IP adresi, tarayıcı, cihaz, işletim sistemi, saat, güvenlik olayları ve hizmet günlükleri gibi.",
+          "İzin verirseniz, Çerez Politikası’nda açıklanan kullanım istatistikleri ve etkileşim toplamları; IP adresiniz ve hesabınız olmadan.",
+          "Bir siteyi taşımamızı isterseniz: adınız, e-posta adresiniz, mesajınız ve yanıtlarınız."
         ]
       },
       {
         "id": "sources",
         "title": "3. Bilgilerin nasıl toplandığı",
         "paragraphs": [
-          "Bir form gönderdiğinizde, bir destek görüşmesi başlattığınızda, sipariş verdiğinizde, bir hizmeti yapılandırdığınızda veya bizimle iletişime geçtiğinizde bilgileri doğrudan sizden alırız. Ayrıca güvenlik günlükleri, hizmet telemetrisi, analitik olayları ve sohbet olayları gibi, kullandığınız tarayıcıdan ve hizmetlerden otomatik olarak da bilgi alırız.",
+          "Form gönderdiğinizde, bize yazdığınızda, bir hizmet sipariş ettiğinizde veya yapılandırdığınızda sizden bilgi alırız. Tarayıcınız ve hizmetlerimiz ayrıca güvenlik günlükleri ve teknik veriler ve yalnızca izin verirseniz kullanım istatistikleri ile canlı sohbet verilerini gönderir.",
           "Ödeme işleme, alan adı kaydı, barındırma, e-posta teslimi, güvenlik, müşteri desteği, analitik veya kimlik doğrulamayı destekleyen hizmet sağlayıcılardan sınırlı bilgiler alabiliriz. Üçüncü taraflardan ilgili hizmet için gerekli olmayan bilgileri sağlamalarını istemeyiz."
         ]
       },
@@ -49,7 +49,7 @@
           "Web sitesini ve altyapıyı güvence altına almak, kötüye kullanımı önlemek, olayları araştırmak, hizmet kurallarını uygulamak ve kullanıcıları ile mülkiyeti korumak; genellikle meşru menfaatler veya yasal yükümlülükler nedeniyle.",
           "Soruları yanıtlamak, destek görüşmelerini yönetmek, hizmet kalitesini ölçmek ve operasyonel bildirimleri iletmek; genellikle hizmet ilişkisi veya meşru menfaatler nedeniyle.",
           "İsteğe bağlı bültenleri veya tanıtım iletişimlerini yalnızca iznimiz olduğunda veya geçerli başka bir hukuki dayanak bulunduğunda göndermek. Bülten tercihleri; temel hizmet, faturalama, güvenlik ve hesap iletişimlerinden ayrıdır; pazarlama iletilerinden istediğiniz zaman çıkabilirsiniz.",
-          "Web sitesi kullanımını ve performansını analitik aracılığıyla anlamak ve aşağıda ayrıca açıklandığı üzere Brevo destek widget'ını bir müşteri destek kanalı olarak işletmek.",
+          "Sitelerimizin nasıl kullanıldığını anlamak ve canlı sohbeti çalıştırmak için; yalnızca “Çerezleri yönet” bölümünden istediğiniz zaman geri çekebileceğiniz izninizle.",
           "Hukuka, yasal taleplere, uyuşmazlık çözümüne, denetimlere ve yasal hakların tesisine veya savunulmasına uymak."
         ]
       },
@@ -57,7 +57,7 @@
         "id": "chat",
         "title": "5. Canlı sohbet ve Brevo Conversations",
         "paragraphs": [
-          "KmerHosting, bir destek kanalı olarak Brevo Conversations'ı otomatik olarak yükler. Brevo'nun yapılandırmasına ve tarayıcınıza bağlı olarak, widget'ın yüklenmesi, siz bir sohbeti açmadan veya göndermeden önce Brevo'nun o anda görüntülenen sayfa, URL, ülke veya yaklaşık konum, cihaz, tarayıcı, yönlendiren sayfa, sayfada geçirilen süre ve widget etkinliği gibi ziyaretçi bağlamını işlemesine izin verebilir.",
+          "Canlı sohbeti kabul ederseniz Brevo IP adresinizi, tarayıcı ayrıntılarını, bulunduğunuz sayfayı ve mesajlarınızı alır ve bunları kendi gizlilik politikasına göre işler. Sohbet olmadan da destek talebi açabilirsiniz.",
           "Sohbet iletişim formunda adınızı, e-posta adresinizi, telefon numaranızı veya başka ayrıntıları sağlarsanız, yanıt verebilmemiz ve talebi yönetebilmemiz için bu ayrıntılar ve görüşme bir Brevo kişisiyle ilişkilendirilebilir. Sohbet yoluyla parolaları, özel anahtarları, ödeme kartı numaralarını, kimlik doğrulama belirteçlerini veya gizli üçüncü taraf bilgilerini göndermeyin.",
           "Brevo ayrı bir hizmet sağlayıcıdır. Brevo'nun işlemesi aynı zamanda kendi koşulları ve gizlilik belgeleri tarafından da yönetilir. Widget'ı destek sağlamak için kullanırız; widget'ı açmanız tek başına sizi bir KmerHosting müşterisi olarak tanımlamaz. Bir iletişim formu veya mesaj gönderirseniz, sağladığınız bilgiler size yanıt vermek ve talebi yönetmek için kullanılabilir."
         ]
@@ -81,7 +81,8 @@
         "id": "retention",
         "title": "8. Saklama",
         "paragraphs": [
-          "Bilgileri yalnızca hizmet sunumu, güvenlik, destek, muhasebe, yasal uyum, uyuşmazlık çözümü, dolandırıcılığın önlenmesi ve sözleşmelerin uygulanması dahil bu politikada açıklanan amaçlar için makul ölçüde gerekli olduğu sürece saklarız. Saklama süreleri kategoriye ve hizmete göre farklılık gösterir ve ayrıca geçerli Kamerun yasal gereklilikleri tarafından etkilenebilir. Bilgilere artık ihtiyaç kalmadığında, bunları sileriz, anonimleştiririz veya silme hemen mümkün olmadığında güvenli şekilde kısıtlarız."
+          "Bilgileri yalnızca hizmet sunumu, güvenlik, destek, muhasebe, yasal uyum, uyuşmazlık çözümü, dolandırıcılığın önlenmesi ve sözleşmelerin uygulanması dahil bu politikada açıklanan amaçlar için makul ölçüde gerekli olduğu sürece saklarız. Saklama süreleri kategoriye ve hizmete göre farklılık gösterir ve ayrıca geçerli Kamerun yasal gereklilikleri tarafından etkilenebilir. Bilgilere artık ihtiyaç kalmadığında, bunları sileriz, anonimleştiririz veya silme hemen mümkün olmadığında güvenli şekilde kısıtlarız.",
+          "Kullanım istatistikleri: olaylar en fazla 24 saat, saatlik toplamlar 72 saat, günlük toplamlar 13 ay. Taşıma talepleri: son güncellemeden sonra 12 ay; kötüye kullanımı sınırlayan karıştırılmış IP adresi yaklaşık 24 saat içinde silinir. IP adresi içeren eski sayfa görüntüleme ve tıklama kayıtları: 90 gün."
         ]
       },
       {
@@ -337,45 +338,182 @@
   },
   "cookies": {
     "title": "Çerez Politikası",
-    "description": "KmerHosting web sitelerini ve hizmetlerini işletmek için kullanılan temel çerezler ve tarayıcı depolama alanı.",
+    "description": "Sitelerimizin tarayıcınızda ne sakladığı, neden, ne kadar süreyle ve fikrinizi nasıl değiştireceğiniz.",
     "sections": [
       {
-        "id": "what",
-        "title": "1. Çerezler ve benzer teknolojiler nedir",
+        "id": "arrive",
+        "title": "1. Siteye geldiğinizde",
         "paragraphs": [
-          "Çerezler, bir web sitesi tarafından tarayıcınızda saklanan küçük dosyalardır. Benzer teknolojiler arasında yerel depolama, betikler, SDK'lar ve ayarları hatırlayan veya etkinliği ölçen tanımlayıcılar bulunur. Bu politika, KmerHosting'in bunları herkese açık web sitelerinde ve hizmet sayfalarında nasıl kullandığını açıklar."
+          "Sunucularımız size yanıt vermek için isteğinizi ve IP adresinizi alır. Oturumunuzu açmak, hesabınızı korumak, ayarlarınızı hatırlamak ve istediğinizi yapmak için gerekenleri de kullanırız. İsteğe bağlı hiçbir kullanımı kabul etmeden siteyi ve hesabınızı kullanabilirsiniz."
         ]
       },
       {
-        "id": "uses",
-        "title": "2. KmerHosting bunları nasıl kullanır",
+        "id": "decide",
+        "title": "2. Sizin karar verdikleriniz",
         "paragraphs": [
-          "KmerHosting; web sitesi işleyişi, dil tercihleri, güvenlik, analitik, destek özellikleri ve harici hizmetlerle entegrasyonlar için çerezleri ve benzer tarayıcı teknolojilerini kullanır."
-        ],
-        "bullets": [
-          "Temel ve tercih teknolojileri, sitenin çalışmasını sağlayabilir, seçilen bir dili hatırlayabilir, güvenlikle ilgili durumu koruyabilir veya açıkça talep ettiğiniz bir hizmeti destekleyebilir.",
-          "Google Analytics; ziyaretleri, kullanımı, performansı ve hizmet kalitesini anlamak için kullanılır.",
-          "Brevo Conversations, canlı sohbet destek widget'ı yüklendiğinde çerezleri veya benzer tanımlayıcıları kullanabilir.",
-          "Harici portallar, ödeme sağlayıcıları, alan adı sicilleri, sosyal ağlar ve diğer bağlantılı hizmetler, kendi politikaları kapsamında kendi teknolojilerini kullanabilir."
+          "Sayfalarımızın altındaki “Çerezleri yönet” bölümünde her isteğe bağlı kullanımı ayrı ayrı kabul veya reddedersiniz: çerezler, tarayıcı depolaması, betikler ve gömülü modüller. İzniniz olmadan ziyaretinizi istatistik için ölçmeyiz ve sayfalarımızı nasıl kullandığınızı incelemeyiz.",
+          "Kartı kapatmak hiçbir şeyi kabul etmez. Seçiminiz bu tarayıcıda 180 gün geçerlidir. Tarayıcınız Global Privacy Control sinyali gönderirse ortaklık kapalı kalır."
         ]
       },
       {
-        "id": "browser-controls",
-        "title": "3. Tarayıcı kontrolleri",
+        "id": "measure",
+        "title": "3. Ziyaretler ve etkileşimler",
         "paragraphs": [
-          "Çerezleri ve site verilerini tarayıcı ayarlarınız üzerinden inceleyebilir, silebilir veya engelleyebilirsiniz. Tarayıcı depolama alanını engellemek; dil tercihlerinin, kimlik doğrulamanın, güvenlik kontrollerinin, analitiğin, sohbetin veya talep edilen hizmetlerin beklendiği gibi çalışmasını engelleyebilir."
+          "Kitle ölçümünü kabul ederseniz görüntülenen sayfaları, kullanılan düğmeleri ve ziyaret adımlarını; geldiğiniz sitenin adı, dil, cihaz türü ve sekmeye ait rastgele bir anahtarla sayarız. IP adresiniz ve hesabınız bunlarla birlikte kaydedilmez.",
+          "Etkileşim analizi ayrı bir seçimdir. Cihazınız, herkese açık sayfalarda üzerine gelinen veya kaydırarak ulaşılan alanları toplar ve toplamları gönderir. Oturumunuzu, tuş vuruşlarınızı veya formlara yazdıklarınızı asla kaydetmeyiz."
         ]
       },
       {
-        "id": "third-party",
-        "title": "4. Üçüncü taraf hizmetleri",
+        "id": "table",
+        "title": "4. Ne kullanılıyor, ne kadar süreyle",
+        "table": {
+          "head": [
+            "Ad",
+            "Sağlayıcı",
+            "Amaç ve veriler",
+            "Kategori",
+            "Başlangıç",
+            "Tarayıcınızda",
+            "Sunucularımızda"
+          ],
+          "rows": [
+            [
+              "kh_consent",
+              "KmerHosting",
+              "Gizlilik seçimleriniz: kabul edilen kullanımlar ve tarih. Kimlik bilgisi yok.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "180 gün",
+              "Hiçbir şey"
+            ],
+            [
+              "kh_locale",
+              "KmerHosting",
+              "Seçtiğiniz dil.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "1 yıl",
+              "Hiçbir şey"
+            ],
+            [
+              "kh_lang_hint",
+              "KmerHosting",
+              "Bir öneriyi, duyuruyu veya gizlilik kartını kapattığınız.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "180 gün",
+              "Hiçbir şey"
+            ],
+            [
+              "kh-campaign-hidden:*",
+              "KmerHosting",
+              "Bir öneriyi, duyuruyu veya gizlilik kartını kapattığınız.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "Siz silene kadar",
+              "Hiçbir şey"
+            ],
+            [
+              "kh_consent_closed",
+              "KmerHosting",
+              "Bir öneriyi, duyuruyu veya gizlilik kartını kapattığınız.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "Sekme kapanana kadar",
+              "Hiçbir şey"
+            ],
+            [
+              "kmerhosting-website-theme",
+              "KmerHosting",
+              "Açık veya koyu tema.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "Siz silene kadar",
+              "Hiçbir şey"
+            ],
+            [
+              "sb-*, kmerhosting_dash_*",
+              "KmerHosting",
+              "Panelde, portalda veya forumda oturumunuzu açık tutar.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "Oturumu kapatana veya süresi dolana kadar",
+              "Hesabınızla birlikte"
+            ],
+            [
+              "Turnstile",
+              "Cloudflare",
+              "Formu bir insanın gönderdiğini IP adresiniz ve tarayıcı ayrıntılarıyla doğrular.",
+              "Kesinlikle gerekli",
+              "Kullandığınızda",
+              "Sağlayıcı belirler",
+              "Hiçbir şey"
+            ],
+            [
+              "kh_session_*, kh_origin",
+              "KmerHosting",
+              "Görüntülenen sayfalar, kullanılan düğmeler, ziyaret adımları, geldiğiniz site, dil, cihaz türü, rastgele anahtar.",
+              "Ziyaret ölçümü",
+              "Kabul ettikten sonra",
+              "30 dakika etkinlik olmayınca",
+              "Olaylar: en fazla 24 saat. Saatlik toplamlar: 72 saat. Günlük toplamlar: 13 ay."
+            ],
+            [
+              "interaction_summary",
+              "KmerHosting",
+              "Herkese açık sayfalarda üzerine gelinen veya kaydırarak ulaşılan alanlar, toplam olarak.",
+              "Etkileşimler",
+              "Kabul ettikten sonra",
+              "Hiçbir şey",
+              "Olaylar: en fazla 24 saat. Saatlik toplamlar: 72 saat. Günlük toplamlar: 13 ay."
+            ],
+            [
+              "BrevoConversations.*, SibConversations.*",
+              "Brevo",
+              "IP adresiniz, tarayıcı ayrıntıları, bulunduğunuz sayfa ve mesajlarınız.",
+              "Canlı sohbet",
+              "Kabul ettikten sonra",
+              "Siz silene kadar",
+              "Sağlayıcı belirler"
+            ],
+            [
+              "kh_ref, kh_ref_sub",
+              "KmerHosting",
+              "Sizi gönderen ortağın kodu.",
+              "Satış ortaklığı",
+              "Kabul ettikten sonra",
+              "60 gün",
+              "Hesabınızla birlikte"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "services",
+        "title": "5. Canlı sohbet ve diğer şirketler",
         "paragraphs": [
-          "Üçüncü taraf hizmetleri kendi çerezlerini yerleştirebilir veya kendi şartları ve gizlilik bildirimleri kapsamında bilgi toplayabilir. KmerHosting, harici bir web sitesi veya sağlayıcı tarafından doğrudan oluşturulan tarayıcı depolama alanını kontrol etmez."
+          "Canlı sohbeti kabul ederseniz Brevo IP adresinizi, tarayıcı ayrıntılarını, bulunduğunuz sayfayı ve mesajlarınızı alır ve bunları kendi gizlilik politikasına göre işler. Sohbet olmadan da destek talebi açabilirsiniz.",
+          "Cloudflare sayfalarımızı dağıtır ve bazı formları robotlardan korur. Başka bir şirket üzerinden öder veya oturum açarsanız onun politikası geçerlidir."
+        ]
+      },
+      {
+        "id": "logs",
+        "title": "6. Sunucu günlükleri",
+        "paragraphs": [
+          "Bazı teknik günlükler güvenlik ve sorun giderme için IP adresinizi, saati ve istenen adresi içerir. Bunları, kitle ölçümünü reddeden kişilerin ziyaretlerini izlemek için kullanmayız.",
+          "Bu sürümden önce sayfa görüntülemelerini ve bağlantı tıklamalarını IP adresiyle kaydediyorduk. Bu sona erdi; kalan kayıtlar oluşturulduktan 90 gün sonra silinir."
+        ]
+      },
+      {
+        "id": "change",
+        "title": "7. Fikrinizi değiştirmek",
+        "paragraphs": [
+          "İzinlerinizi görmek veya geri çekmek için istediğiniz zaman “Çerezleri yönet” bölümünü açın. Geri çekmek kullanımı durdurur ve bu tarayıcıda sakladıklarını siler. Önceden sayılan günlük toplamlar rastgele anahtarı içermez, bu yüzden tek bir ziyaret onlardan çıkarılamaz. Tarayıcı verilerinizi de silebilirsiniz: o zaman yeniden sorarız."
         ]
       },
       {
         "id": "changes",
-        "title": "5. Değişiklikler ve iletişim",
+        "title": "8. Değişiklikler ve iletişim",
         "paragraphs": [
           "Web sitesi, hizmetler veya sağlayıcılar değiştiğinde bu Çerez Politikasını güncelleyebiliriz. Yürürlük tarihi, geçerli sürümü belirtir. Çerezler veya tarayıcı depolama alanı hakkındaki sorular hello@kmerhosting.com adresine gönderilebilir."
         ]

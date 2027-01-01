@@ -67,7 +67,7 @@ export function DatacenterLocations(props: { copy?: HomeCopy; locale?: KmerLocal
   const place = (location: Location) => location.city ? location.label : location.id in names() ? names()[location.id as 'us-west'] : countryName(location, locale())
 
   return (
-    <section class="section datacenter-locations" aria-labelledby="datacenter-locations-title">
+    <section data-kh-zone="datacenter-locations" class="section datacenter-locations" aria-labelledby="datacenter-locations-title">
       <Grid>
         <Column sm={4} md={8} lg={10}>
           <h2 id="datacenter-locations-title" class="section__title">{copy().dataCenterLocations}</h2>

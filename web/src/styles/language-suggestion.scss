@@ -94,4 +94,7 @@
     inset-block-end: spacing.$spacing-03;
     inline-size: auto;
   }
+
+  // The privacy card comes first on a small screen.
+  [data-kh-consent-card] .language-suggestion { display: none; }
 }

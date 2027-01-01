@@ -113,7 +113,7 @@ export default function SlaPage() {
   return (
     <main id="main-content" class="page-main">
       <script type="application/ld+json" innerHTML={JSON.stringify(pageData)} />
-      <section class="catalog-detail__hero" aria-labelledby="sla-title">
+      <section data-kh-zone="sla.hero" class="catalog-detail__hero" aria-labelledby="sla-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="sla-title" class="catalog-detail__title">{copy.title}</h1>
@@ -127,7 +127,7 @@ export default function SlaPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-label={copy.title}>
+      <section data-kh-zone="sla.table" class="section" aria-label={copy.title}>
         <Grid>
           <Column sm={4} md={8} lg={{ span: 12, offset: 0 }}>
             <Layer>
@@ -146,7 +146,7 @@ export default function SlaPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" id="service-credits" aria-labelledby="service-credits-title">
+      <section data-kh-zone="service-credits" class="section products-section" id="service-credits" aria-labelledby="service-credits-title">
         <Grid>
           <Column sm={4} md={8} lg={{ span: 12, offset: 0 }}>
             <h2 id="service-credits-title" class="section__title">{creditsTitle}</h2>

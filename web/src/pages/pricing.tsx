@@ -62,7 +62,7 @@ export default function PricingPage() {
     <main id="main-content" class="page-main">
       <script type="application/ld+json" innerHTML={JSON.stringify(pricingData)} />
       <script type="application/ld+json" innerHTML={JSON.stringify(breadcrumbData)} />
-      <section class="page-hero catalog-detail__hero" aria-labelledby="pricing-page-title">
+      <section data-kh-zone="pricing-page.hero" class="page-hero catalog-detail__hero" aria-labelledby="pricing-page-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="pricing-page-title" class="catalog-detail__title">{shell.pricing}</h1>
@@ -73,7 +73,7 @@ export default function PricingPage() {
         </Grid>
       </section>
       <PricingCatalogSection locale={locale} />
-      <section class="pricing-billing-note" aria-label={shell.billingInfoTitle}>
+      <section data-kh-zone="pricing-billing" class="pricing-billing-note" aria-label={shell.billingInfoTitle}>
         <Grid>
           <Column sm={4} md={8} lg={10}>
             <InlineNotification

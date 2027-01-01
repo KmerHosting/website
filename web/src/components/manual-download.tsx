@@ -63,7 +63,7 @@ export function ManualDownload(props: {
 
   return (
     <>
-      <Button kind={props.kind ?? 'tertiary'} renderIcon={Download} onClick={show}>
+      <Button kind={props.kind ?? 'tertiary'} renderIcon={Download} data-kh-track="manual.open" onClick={show}>
         {props.copy.button[props.manual]}
       </Button>
       <Show when={!isServer && mounted()}>
@@ -81,7 +81,7 @@ export function ManualDownload(props: {
                 <div class="cds--modal-header">
                   <h2 id={titleId} class="cds--modal-header__heading cds--type-beta">{props.copy.chooseLanguage}</h2>
                   <div class="cds--modal-close-button">
-                    <IconButton label={props.copy.close} aria-label={props.copy.close} align="left" buttonClass="cds--modal-close" kind="ghost" onClick={close}>
+                    <IconButton data-kh-track="manual.close" label={props.copy.close} aria-label={props.copy.close} align="left" buttonClass="cds--modal-close" kind="ghost" onClick={close}>
                       <Close size={20} aria-hidden="true" class="cds--modal-close__icon" />
                     </IconButton>
                   </div>
@@ -111,7 +111,7 @@ export function ManualDownload(props: {
                   </For>
                 </div>
                 <div class="cds--btn-set cds--modal-footer">
-                  <Button kind="secondary" onClick={close}>{props.copy.cancel}</Button>
+                  <Button kind="secondary" data-kh-track="manual.close" onClick={close}>{props.copy.cancel}</Button>
                 </div>
               </div>
             </div>

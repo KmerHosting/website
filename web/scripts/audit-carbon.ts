@@ -92,11 +92,12 @@ for (const required of ["'white' | 'g100'", 'prefers-color-scheme', 'localStorag
 }
 requireText(documentShell, 'data-carbon-theme="g100"', 'Document must provide the Carbon theme fallback (dark by default).')
 requireText(documentShell, 'carbon-motion-page', 'Route content must use the Carbon motion boundary.')
-const analyticsLoaderCount = (allSource.match(/googletagmanager\.com\/gtag\/js/g) || []).length
-const analyticsConfigCount = (allSource.match(/id="google-analytics"/g) || []).length
-if (analyticsLoaderCount > 1 || analyticsConfigCount > 1) {
-  violations.push('Google Analytics must be configured only once.')
+// Nothing optional loads with the page: statistics are our own and wait for a choice
+// (lib/consent.ts), the chat is loaded by behaviors/brevo.ts after one.
+for (const host of ['googletagmanager.com', 'google-analytics.com', 'cookiebot.com', 'cloudflareinsights.com', 'fonts.googleapis.com']) {
+  if (allSource.includes(host)) violations.push(`${host} must not be loaded by the website.`)
 }
+if (documentShell.includes('brevo.com')) violations.push('The chat must not be loaded with the page.')
 
 // Canonical Carbon responsive UI shell (same markup as HeaderContainer, HeaderMenuButton,
 // HeaderNavigation, HeaderSideNavItems, a non-persistent SideNav, SkipToContent and OverflowMenu).

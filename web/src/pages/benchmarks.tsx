@@ -31,7 +31,7 @@ function Provider(props: { name: string; page?: string }) {
 
 function Section(props: { id: string; title: string; intro?: JSX.Element; split?: boolean; children: JSX.Element }) {
   return (
-    <section class="section" id={props.id} aria-labelledby={`${props.id}-title`}>
+    <section data-kh-zone={`benchmarks-${props.id}`} class="section" id={props.id} aria-labelledby={`${props.id}-title`}>
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <div class={props.split ? 'detail-split' : undefined}>
@@ -107,7 +107,7 @@ export default function BenchmarksPage() {
           </aside>
         </Column>
       </Grid>
-      <section class="page-hero catalog-detail__hero" aria-labelledby="benchmarks-title">
+      <section data-kh-zone="benchmarks.hero" class="page-hero catalog-detail__hero" aria-labelledby="benchmarks-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <h1 id="benchmarks-title" class="catalog-detail__title">{copy.title}</h1>
@@ -195,7 +195,7 @@ export default function BenchmarksPage() {
         <div>
           <For each={copy.method}>{([title, text]) => <div class="bench-method"><h3>{title}</h3><p>{text}</p></div>}</For>
           <details class="detail-more">
-            <summary><h3>{copy.commandsTitle}</h3><ChevronDown size={20} aria-hidden="true" /></summary>
+            <summary data-kh-track="details.toggle"><h3>{copy.commandsTitle}</h3><ChevronDown size={20} aria-hidden="true" /></summary>
             <div class="detail-more__body">
               <p>{copy.commandsIntro}</p>
               <pre class="bench-commands" dir="ltr" tabindex="0"><code>{commands}</code></pre>

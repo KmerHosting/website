@@ -60,7 +60,7 @@ export function HeroServices(props: { locale: KmerLocale; label: string }) {
     }]
   })
   return (
-    <section class="hero-services" aria-label={props.label}>
+    <section data-kh-zone="home.services" class="hero-services" aria-label={props.label}>
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <ul class="hero-services__grid">

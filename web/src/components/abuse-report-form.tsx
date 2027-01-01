@@ -132,7 +132,7 @@ export function AbuseReportForm(props: { locale: string; copy: AbuseCopy; privac
             <CopyButton text={reference()} label={copy().copyReference} feedback={copy().copied} />
           </div>
           <p>{copy().doneNext}</p>
-          <Button kind="tertiary" onClick={another}>{copy().another}</Button>
+          <Button kind="tertiary" data-kh-track="abuse.another" onClick={another}>{copy().another}</Button>
         </div>
       }
     >
@@ -178,7 +178,7 @@ export function AbuseReportForm(props: { locale: string; copy: AbuseCopy; privac
             <InlineNotification kind="error" lowContrast hideCloseButton role="alert" subtitle={<>{failureParts()[0]}<a href={`mailto:${props.supportEmail}`}>{props.supportEmail}</a>{failureParts()[1]}</>} />
           </Show>
           {/* Not disabled while sending: that would lose the keyboard focus. submit() ignores a second press. */}
-          <Button type="submit" size="lg">{sending() ? copy().sending : copy().submit}</Button>
+          <Button type="submit" size="lg" data-kh-track="abuse.submit">{sending() ? copy().sending : copy().submit}</Button>
           <a class="cds--link" href={props.privacyHref}>{props.privacy}</a>
         </div>
       </Form>

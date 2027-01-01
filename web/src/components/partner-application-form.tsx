@@ -192,7 +192,7 @@ export function PartnerApplicationForm(props: { locale: string; privacyHref: str
               <Show when={failure()}>
                 <InlineNotification kind="error" lowContrast hideCloseButton title={failure()} role="alert" />
               </Show>
-              <Button type="submit" size="lg" renderIcon={ChevronRight} disabled={sending()}>{sending() ? copy().sending : copy().submit}</Button>
+              <Button type="submit" size="lg" data-kh-track="partners.submit" renderIcon={ChevronRight} disabled={sending()}>{sending() ? copy().sending : copy().submit}</Button>
               <p class="partners-apply__consent">
                 {copy().consentParts[0]}<a href={props.privacyHref}>{copy().privacy}</a>{copy().consentParts[1]}
               </p>

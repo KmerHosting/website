@@ -104,7 +104,7 @@ export default function HelpPage() {
   ]
   return (
     <main id="main-content" class="page-main help-page">
-      <section class="page-hero help-center__intro" aria-labelledby="help-center-title">
+      <section data-kh-zone="help-center.hero" class="page-hero help-center__intro" aria-labelledby="help-center-title">
         <Grid>
           <Column sm={4} md={7} lg={11}>
             <h1 id="help-center-title">{help.question}</h1>
@@ -133,7 +133,7 @@ export default function HelpPage() {
         </Grid>
       </nav>
 
-      <section class="help-center__choices" aria-labelledby="help-topics-title">
+      <section data-kh-zone="help-topics" class="help-center__choices" aria-labelledby="help-topics-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="help-topics-title" class="section__title">{help.topics}</h2>

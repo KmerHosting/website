@@ -193,6 +193,8 @@ export function IconButton(props: {
   'aria-expanded'?: boolean
   'aria-haspopup'?: JSX.HTMLAttributes<HTMLElement>['aria-haspopup']
   ref?: (el: HTMLButtonElement) => void
+  /** Name in the usage statistics (lib/usage-events.ts). */
+  'data-kh-track'?: string
 }) {
   const tooltipId = uid('tooltip')
   return (
@@ -206,6 +208,7 @@ export function IconButton(props: {
           aria-labelledby={tooltipId}
           class={buttonClass({ kind: props.kind ?? 'primary', size: props.size, class: props.buttonClass, hasIconOnly: true })}
           type="button"
+          data-kh-track={props['data-kh-track']}
           onClick={props.onClick}
         >
           {props.children}
@@ -256,11 +259,11 @@ export function Accordion(props: { class?: string; size?: 'sm' | 'md' | 'lg'; al
   )
 }
 
-export function AccordionItem(props: { title: JSX.Element; open?: boolean; class?: string; children?: JSX.Element }) {
+export function AccordionItem(props: { title: JSX.Element; open?: boolean; class?: string; children?: JSX.Element; 'data-kh-track'?: string }) {
   const id = uid('accordion-item')
   return (
     <li class={cx('cds--accordion__item', props.open && 'cds--accordion__item--active', props.class)}>
-      <button type="button" aria-controls={id} aria-expanded={props.open ? 'true' : 'false'} class="cds--accordion__heading">
+      <button type="button" aria-controls={id} aria-expanded={props.open ? 'true' : 'false'} class="cds--accordion__heading" data-kh-track={props['data-kh-track'] ?? 'accordion.toggle'}>
         <ChevronRight size={16} class="cds--accordion__arrow" />
         <div class="cds--accordion__title" dir="auto">{props.title}</div>
       </button>
@@ -308,7 +311,7 @@ export function InlineNotification(props: {
         </div>
       </div>
       <Show when={!props.hideCloseButton}>
-        <button type="button" aria-label="close notification" title="close notification" class="cds--inline-notification__close-button" data-kh-dismiss="" onClick={() => props.onClose?.()}>
+        <button type="button" aria-label="close notification" title="close notification" class="cds--inline-notification__close-button" data-kh-dismiss="" data-kh-track="notice.close" onClick={() => props.onClose?.()}>
           <Close size={16} class="cds--inline-notification__close-icon" />
         </button>
       </Show>
@@ -326,7 +329,7 @@ export function ToastNotification(props: { kind?: NotificationKind; title?: JSX.
         <Show when={props.title}><div class="cds--toast-notification__title" dir="auto">{props.title}</div></Show>
         <Show when={props.subtitle}><div class="cds--toast-notification__subtitle" dir="auto">{props.subtitle}</div></Show>
       </div>
-      <button type="button" aria-label="close notification" title="close notification" class="cds--toast-notification__close-button" onClick={() => props.onClose?.()}>
+      <button type="button" aria-label="close notification" title="close notification" class="cds--toast-notification__close-button" data-kh-track="notice.close" onClick={() => props.onClose?.()}>
         <Close size={16} class="cds--toast-notification__close-icon" />
       </button>
     </div>
@@ -339,6 +342,9 @@ export function ContentSwitcher(props: {
   items: { name: string; text: string }[]
   selectedIndex: number
   onChange: (item: { index: number; name: string }) => void
+  /** Name in the usage statistics, or the comparison of periods (items named by their months). */
+  'data-kh-track': string
+  periodOf?: (name: string) => number | undefined
   class?: string
   'aria-label'?: string
 }) {
@@ -367,6 +373,9 @@ export function ContentSwitcher(props: {
             role="tab"
             tabIndex={props.selectedIndex === index() ? 0 : -1}
             aria-selected={props.selectedIndex === index() ? 'true' : 'false'}
+            data-kh-track={props['data-kh-track']}
+            data-kh-event={props.periodOf ? 'plan_compare' : undefined}
+            data-kh-period={props.periodOf?.(item.name)}
             class={cx('cds--content-switcher-btn', props.selectedIndex === index() && 'cds--content-switcher--selected')}
             onClick={() => props.onChange({ index: index(), name: item.name })}
             onKeyDown={(event) => focusAt(event, index())}
@@ -615,6 +624,7 @@ export function Search(props: {
       <button
         aria-label={clearLabel()}
         class={cx('cds--search-close', !props.value && 'cds--search-close--hidden')}
+        data-kh-track="search.clear"
         title={clearLabel()}
         type="button"
         onClick={() => {
@@ -678,6 +688,7 @@ export function CopyButton(props: { text: string; label: string; feedback: strin
           aria-labelledby={tooltipId}
           class="cds--copy-btn cds--copy cds--btn cds--btn--sm cds--layout--size-sm cds--btn--ghost cds--btn--icon-only"
           type="button"
+          data-kh-track="copy.text"
           data-kh-copy={props.text}
           data-kh-feedback={props.feedback}
         >
@@ -705,6 +716,7 @@ export function CodeSnippet(props: { type?: 'inline' | 'single' | 'multi'; feedb
             aria-labelledby={tooltipId}
             class={cx('cds--snippet cds--snippet--inline cds--copy cds--btn cds--btn--primary cds--btn--icon-only', props.class)}
             type="button"
+            data-kh-track="copy.text"
             data-kh-copy={props.children}
             data-kh-feedback={props.feedback ?? 'Copied!'}
           >
@@ -728,7 +740,7 @@ export function CodeSnippet(props: { type?: 'inline' | 'single' | 'multi'; feedb
       <div class="cds--layout-constraint--size__default-md cds--layout-constraint--size__max-lg">
         <span class="cds--popover-container cds--popover--caret cds--popover--high-contrast cds--popover--bottom cds--tooltip cds--icon-tooltip">
           <div class="cds--tooltip-trigger__wrapper">
-            <button aria-labelledby={tooltipId} class="cds--copy-btn cds--copy cds--btn cds--btn--sm cds--layout--size-sm cds--btn--icon-only" type="button" data-kh-copy={props.children} data-kh-feedback={props.feedback ?? 'Copied!'}>
+            <button aria-labelledby={tooltipId} class="cds--copy-btn cds--copy cds--btn cds--btn--sm cds--layout--size-sm cds--btn--icon-only" type="button" data-kh-track="copy.text" data-kh-copy={props.children} data-kh-feedback={props.feedback ?? 'Copied!'}>
               <Copy size={16} class="cds--snippet__icon" />
             </button>
           </div>

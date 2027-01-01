@@ -1,5 +1,5 @@
 // Root layout of every page (app/layout.tsx of the Next.js site): <html>, the head built from
-// the page metadata merged over the root metadata, JSON-LD, analytics, the header, the footer and
+// the page metadata merged over the root metadata, JSON-LD, the header, the footer and
 // the site-wide scripts.
 import { isRtl, type KmerLocale } from '@/lib/locales'
 import type { JSX } from 'solid-js'
@@ -127,16 +127,9 @@ function structuredData(locale: string) {
 /** Marker the Rust server replaces with the language suggestion card (it needs the visitor's country). */
 export const LANGUAGE_SUGGESTION_SLOT = '<kh-slot data-slot="language-suggestion"></kh-slot>'
 
-const analytics = `
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                gtag('js', new Date());
-                gtag('config', 'G-P61HTEJ8EB', { anonymize_ip: true });
-              `
-
 /** Body of the page: everything inside <body>. */
 export function Body(props: { locale: KmerLocale; pathname: string; children: JSX.Element }) {
-  // The verification URL carries a document id: keep it out of analytics and the chat widget.
+  // The verification URL carries a document id: keep it out of the statistics and the chat widget.
   const thirdParty = props.pathname.replace(/\/$/, '') !== '/verify-invoice'
   const shell = siteShellCopy(props.locale)
   return (
@@ -148,12 +141,6 @@ export function Body(props: { locale: KmerLocale; pathname: string; children: JS
       <div class="kh-scroll-progress" aria-hidden="true" />
       <div class="carbon-motion-page">{props.children}</div>
       <SiteFooter />
-      {thirdParty ? (
-        <>
-          <script async src="https://www.googletagmanager.com/gtag/js?id=G-P61HTEJ8EB" />
-          <script id="google-analytics" innerHTML={analytics} />
-        </>
-      ) : null}
     </>
   )
 }

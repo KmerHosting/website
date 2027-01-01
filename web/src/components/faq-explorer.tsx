@@ -50,7 +50,7 @@ export function FaqExplorer(props: { groups: FaqGroup[]; labels: FaqExplorerLabe
 
   return (
     <>
-      <section class="page-hero catalog-detail__hero faq-hero" aria-labelledby="faq-page-title">
+      <section data-kh-zone="faq-page.hero" class="page-hero catalog-detail__hero faq-hero" aria-labelledby="faq-page-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="faq-page-title" class="catalog-detail__title">{props.labels.title}</h1>
@@ -70,7 +70,7 @@ export function FaqExplorer(props: { groups: FaqGroup[]; labels: FaqExplorerLabe
         </Grid>
       </section>
 
-      <section class="section faq-page" aria-label={props.labels.title}>
+      <section data-kh-zone="faq-page.list" class="section faq-page" aria-label={props.labels.title}>
         <Grid>
           <Column sm={4} md={8} lg={4}>
             <nav class="faq-page__nav" aria-label={props.labels.categories}>
@@ -95,7 +95,7 @@ export function FaqExplorer(props: { groups: FaqGroup[]; labels: FaqExplorerLabe
               fallback={
                 <Tile class="faq-page__empty">
                   <p>{props.labels.noResults}</p>
-                  <Button kind="tertiary" size="sm" onClick={() => setQuery('')}>{props.labels.clearSearch}</Button>
+                  <Button kind="tertiary" size="sm" data-kh-track="search.clear" onClick={() => setQuery('')}>{props.labels.clearSearch}</Button>
                 </Tile>
               }
             >

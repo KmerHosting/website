@@ -48,7 +48,7 @@ export function NewsletterSignup(props: { copy: NewsletterCopy }) {
           size="sm"
           required
         />
-        <Button type="submit" size="sm" renderIcon={Email}>{copy().subscribe}</Button>
+        <Button type="submit" size="sm" data-kh-track="newsletter.submit" renderIcon={Email}>{copy().subscribe}</Button>
       </form>
     </div>
   )

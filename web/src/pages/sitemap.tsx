@@ -4,6 +4,7 @@ import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
 import sitemapLabels from '@/lib/i18n/sitemap-labels.json'
 import { abuseCopy } from '@/lib/abuse-i18n'
+import { migrateCopy } from '@/lib/migrate-i18n'
 import type { Metadata } from '@/seo/metadata'
 import { COMMON_MESSAGES, type KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tile } from '@/carbon'
@@ -117,7 +118,7 @@ export default function SitemapPage() {
 
   return (
     <main id="main-content" class="page-main">
-      <section class="catalog-detail__hero" aria-labelledby="site-map-title">
+      <section data-kh-zone="site-map.hero" class="catalog-detail__hero" aria-labelledby="site-map-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="site-map-title" class="catalog-detail__title">{text.title}</h1>
@@ -126,14 +127,14 @@ export default function SitemapPage() {
         </Grid>
       </section>
 
-      <section class="section site-map" aria-label={text.title}>
+      <section data-kh-zone="site-map.list" class="section site-map" aria-label={text.title}>
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="site-map__grid">
               <LinkGroup title={text.main} links={primaryPages} locale={locale} />
               <LinkGroup title={shell.company} links={companyPages} locale={locale} />
               <LinkGroup title={shell.legal} links={[...legalPages, [abuseCopy(locale).title, '/abuse']]} locale={locale} />
-              <LinkGroup title={shell.resources} links={resourcePages} locale={locale} />
+              <LinkGroup title={shell.resources} links={[...resourcePages, [migrateCopy(locale).title, '/migrate']]} locale={locale} />
 
               <Tile class="site-map__group site-map__group--wide">
                 <h2>{text.services}</h2>

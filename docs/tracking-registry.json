@@ -1,0 +1,477 @@
+{
+ "about": "Names used in the usage statistics of kmerhosting.com. Written by web/scripts/test-tracking.ts.",
+ "pages": {
+  "/": "home",
+  "/about": "about",
+  "/abuse": "abuse",
+  "/account-deletion": "account-deletion",
+  "/affiliates": "affiliates",
+  "/affiliates/apply": "affiliates.apply",
+  "/ai-usage": "legal.ai-usage",
+  "/benchmarks": "benchmarks",
+  "/careers": "careers",
+  "/changelog": "changelog",
+  "/compare": "compare",
+  "/cookies": "legal.cookies",
+  "/domain-registration": "plans.domains",
+  "/email-hosting": "plans.email",
+  "/faq": "faq",
+  "/help": "help",
+  "/infrastructure": "infrastructure",
+  "/integrations": "integrations",
+  "/legal": "legal",
+  "/migrate": "migrate",
+  "/partners": "partners",
+  "/partners/apply": "partners.apply",
+  "/pricing": "pricing",
+  "/privacy": "legal.privacy",
+  "/referral": "referral",
+  "/refund": "legal.refund",
+  "/reseller-hosting": "plans.reseller",
+  "/security": "security",
+  "/services": "services",
+  "/services/bare-metal-server": "product.bare-metal-server",
+  "/services/database-hosting": "product.database",
+  "/services/domain-registration": "product.domain-registration",
+  "/services/email-hosting": "product.email",
+  "/services/free-hosting": "product.free",
+  "/services/free-vps": "product.free-vps",
+  "/services/kvm-vps-hosting": "product.kvm",
+  "/services/laravel-hosting": "product.laravel",
+  "/services/lxc-vps-hosting": "product.vps",
+  "/services/nodejs-hosting": "product.nodejs",
+  "/services/php-hosting": "product.php",
+  "/services/python-hosting": "product.python",
+  "/services/reseller-hosting-directadmin": "product.reseller-hosting-directadmin",
+  "/services/shared-hosting-cpanel": "product.cpanel",
+  "/services/shared-hosting-directadmin": "product.directadmin",
+  "/services/ssl-certificates": "product.ssl-certificates",
+  "/services/wordpress-hosting": "product.wordpress",
+  "/shared-hosting": "plans.shared",
+  "/sitemap": "sitemap",
+  "/sla": "sla",
+  "/support": "support",
+  "/terms": "legal.terms",
+  "/third-party-notices": "legal.third-party-notices",
+  "/trademark-guidelines": "legal.trademarks",
+  "/verify-invoice": null,
+  "/vps-hosting": "plans.vps"
+ },
+ "controls": {
+  "abuse.another": [
+   "component"
+  ],
+  "abuse.submit": [
+   "abuse"
+  ],
+  "accordion.toggle": [
+   "site"
+  ],
+  "account.open": [
+   "component"
+  ],
+  "affiliates.submit": [
+   "affiliates.apply"
+  ],
+  "chat.open": [
+   "site"
+  ],
+  "contact.email": [
+   "site"
+  ],
+  "contact.whatsapp": [
+   "support"
+  ],
+  "copy.quick-start": [
+   "integrations"
+  ],
+  "copy.text": [
+   "plans.domains",
+   "plans.email",
+   "product.directadmin",
+   "product.domain-registration",
+   "product.email",
+   "support"
+  ],
+  "dash.account": [
+   "account-deletion"
+  ],
+  "dash.domains": [
+   "plans.domains",
+   "product.domain-registration"
+  ],
+  "dash.email-hosting": [
+   "plans.email",
+   "product.email"
+  ],
+  "dash.login": [
+   "site"
+  ],
+  "dash.open": [
+   "help",
+   "integrations",
+   "product.ssl-certificates",
+   "sitemap"
+  ],
+  "dash.referral": [
+   "referral"
+  ],
+  "dash.register": [
+   "help",
+   "home",
+   "infrastructure",
+   "plans.shared",
+   "plans.vps",
+   "pricing",
+   "services"
+  ],
+  "dash.reseller-hosting": [
+   "plans.reseller",
+   "product.reseller-hosting-directadmin"
+  ],
+  "dash.shared-hosting": [
+   "product.cpanel",
+   "product.directadmin",
+   "product.laravel",
+   "product.nodejs",
+   "product.php",
+   "product.python",
+   "product.wordpress"
+  ],
+  "demo.open": [
+   "home",
+   "pricing"
+  ],
+  "demo.toggle": [
+   "home",
+   "pricing"
+  ],
+  "details.toggle": [
+   "site"
+  ],
+  "domain.bulk": [
+   "plans.domains",
+   "product.domain-registration"
+  ],
+  "domain.register": [
+   "component"
+  ],
+  "domain.search": [
+   "home",
+   "plans.domains",
+   "product.domain-registration"
+  ],
+  "language.choose": [
+   "component"
+  ],
+  "language.dismiss": [
+   "component"
+  ],
+  "language.open": [
+   "site"
+  ],
+  "link.about": [
+   "site"
+  ],
+  "link.abuse": [
+   "site"
+  ],
+  "link.account-deletion": [
+   "legal.privacy",
+   "sitemap"
+  ],
+  "link.affiliates": [
+   "site"
+  ],
+  "link.affiliates.apply": [
+   "affiliates",
+   "sitemap"
+  ],
+  "link.api": [
+   "integrations",
+   "plans.domains",
+   "product.domain-registration"
+  ],
+  "link.benchmarks": [
+   "site"
+  ],
+  "link.blog": [
+   "site"
+  ],
+  "link.careers": [
+   "site"
+  ],
+  "link.changelog": [
+   "site"
+  ],
+  "link.compare": [
+   "site"
+  ],
+  "link.docs": [
+   "site"
+  ],
+  "link.faq": [
+   "site"
+  ],
+  "link.forum": [
+   "site"
+  ],
+  "link.help": [
+   "site"
+  ],
+  "link.home": [
+   "site"
+  ],
+  "link.infrastructure": [
+   "site"
+  ],
+  "link.integrations": [
+   "site"
+  ],
+  "link.legal": [
+   "site"
+  ],
+  "link.legal.ai-usage": [
+   "site"
+  ],
+  "link.legal.cookies": [
+   "site"
+  ],
+  "link.legal.privacy": [
+   "site"
+  ],
+  "link.legal.refund": [
+   "site"
+  ],
+  "link.legal.terms": [
+   "site"
+  ],
+  "link.legal.third-party-notices": [
+   "site"
+  ],
+  "link.legal.trademarks": [
+   "site"
+  ],
+  "link.mcp": [
+   "integrations"
+  ],
+  "link.migrate": [
+   "site"
+  ],
+  "link.partners": [
+   "site"
+  ],
+  "link.partners.apply": [
+   "partners",
+   "sitemap"
+  ],
+  "link.plans.domains": [
+   "site"
+  ],
+  "link.plans.email": [
+   "site"
+  ],
+  "link.plans.reseller": [
+   "site"
+  ],
+  "link.plans.shared": [
+   "site"
+  ],
+  "link.plans.vps": [
+   "site"
+  ],
+  "link.pricing": [
+   "site"
+  ],
+  "link.product.bare-metal-server": [
+   "site"
+  ],
+  "link.product.cpanel": [
+   "site"
+  ],
+  "link.product.database": [
+   "site"
+  ],
+  "link.product.directadmin": [
+   "site"
+  ],
+  "link.product.domain-registration": [
+   "about",
+   "home",
+   "plans.domains",
+   "pricing",
+   "product.domain-registration",
+   "services",
+   "sitemap"
+  ],
+  "link.product.email": [
+   "site"
+  ],
+  "link.product.free": [
+   "site"
+  ],
+  "link.product.free-vps": [
+   "site"
+  ],
+  "link.product.kvm": [
+   "site"
+  ],
+  "link.product.laravel": [
+   "site"
+  ],
+  "link.product.nodejs": [
+   "site"
+  ],
+  "link.product.php": [
+   "site"
+  ],
+  "link.product.python": [
+   "site"
+  ],
+  "link.product.reseller-hosting-directadmin": [
+   "about",
+   "home",
+   "pricing",
+   "services",
+   "sitemap"
+  ],
+  "link.product.ssl-certificates": [
+   "site"
+  ],
+  "link.product.vps": [
+   "site"
+  ],
+  "link.product.wordpress": [
+   "site"
+  ],
+  "link.reference": [
+   "site"
+  ],
+  "link.referral": [
+   "site"
+  ],
+  "link.security": [
+   "site"
+  ],
+  "link.services": [
+   "site"
+  ],
+  "link.sitemap": [
+   "site"
+  ],
+  "link.sla": [
+   "site"
+  ],
+  "link.status": [
+   "site"
+  ],
+  "link.support": [
+   "site"
+  ],
+  "manual.close": [
+   "component"
+  ],
+  "manual.open": [
+   "help",
+   "partners",
+   "pricing"
+  ],
+  "menu.toggle": [
+   "site"
+  ],
+  "migrate.check": [
+   "migrate"
+  ],
+  "migrate.copy_link": [
+   "component"
+  ],
+  "migrate.faq_1": [
+   "migrate"
+  ],
+  "migrate.faq_2": [
+   "migrate"
+  ],
+  "migrate.faq_3": [
+   "migrate"
+  ],
+  "migrate.refresh": [
+   "component"
+  ],
+  "migrate.submit": [
+   "migrate"
+  ],
+  "newsletter.submit": [
+   "site"
+  ],
+  "page.section": [
+   "site"
+  ],
+  "partners.submit": [
+   "partners.apply"
+  ],
+  "plan.order": [
+   "site"
+  ],
+  "plan.period": [
+   "plans.email",
+   "plans.reseller",
+   "product.email",
+   "product.reseller-hosting-directadmin"
+  ],
+  "portal.open": [
+   "product.database",
+   "product.free-vps",
+   "product.vps"
+  ],
+  "pricing.filter": [
+   "home",
+   "pricing"
+  ],
+  "promo.close": [
+   "component"
+  ],
+  "promo.copy": [
+   "component"
+  ],
+  "promo.open": [
+   "component"
+  ],
+  "promo.top-up": [
+   "component"
+  ],
+  "search.clear": [
+   "faq",
+   "home",
+   "plans.domains",
+   "product.domain-registration"
+  ],
+  "social.github": [
+   "site"
+  ],
+  "social.linkedin": [
+   "site"
+  ],
+  "social.slack": [
+   "site"
+  ],
+  "social.x": [
+   "site"
+  ],
+  "social.youtube": [
+   "site"
+  ],
+  "support.close": [
+   "component"
+  ],
+  "support.open": [
+   "component"
+  ],
+  "theme.toggle": [
+   "site"
+  ],
+  "waitlist.submit": [
+   "product.bare-metal-server",
+   "product.kvm"
+  ]
+ }
+}

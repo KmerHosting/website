@@ -14,7 +14,7 @@ export default function CareersPage() {
   const copy = careersCopy(locale)
   return (
     <main id="main-content" class="page-main">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="careers-title">
+      <section data-kh-zone="careers.hero" class="page-hero catalog-detail__hero" aria-labelledby="careers-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="careers-title" class="catalog-detail__title">{copy.title}</h1>

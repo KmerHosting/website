@@ -1,0 +1,183 @@
+{
+  "description": "What our websites keep in your browser, why, for how long, and how to change your mind.",
+  "sections": [
+    {
+      "id": "arrive",
+      "title": "1. When you arrive",
+      "paragraphs": [
+        "Our servers receive your request and your IP address in order to answer you. We also use what is needed to sign you in, protect your account, remember your settings and do what you ask for. You can use the website and your account without accepting any optional use."
+      ]
+    },
+    {
+      "id": "decide",
+      "title": "2. What you decide",
+      "paragraphs": [
+        "Under “Manage cookies”, at the bottom of our pages, you accept or refuse each optional use separately: cookies, browser storage, scripts and embedded modules. Without your permission, we do not measure your visit for statistics and we do not study how you use our pages.",
+        "Closing the card accepts nothing. Your choice is valid for 180 days in this browser. If your browser sends a Global Privacy Control signal, affiliation stays off."
+      ]
+    },
+    {
+      "id": "measure",
+      "title": "3. Visits and interactions",
+      "paragraphs": [
+        "If you accept audience measurement, we count the pages viewed, the buttons used and the steps of a visit, with the name of the website you came from, the language, the type of device and a random key of the tab. Your IP address and your account are not recorded with them.",
+        "The analysis of interactions is a separate choice. Your device adds up which areas of public pages are hovered over or reached by scrolling, then sends the totals. We never record your session, your keystrokes or what you type in forms."
+      ]
+    },
+    {
+      "id": "table",
+      "title": "4. What is used, and for how long",
+      "table": {
+        "head": [
+          "Name",
+          "Provider",
+          "Purpose and data",
+          "Category",
+          "Starts",
+          "In your browser",
+          "On our servers"
+        ],
+        "rows": [
+          [
+            "kh_consent",
+            "KmerHosting",
+            "Your privacy choices: the uses accepted and the date. No identifier.",
+            "Strictly necessary",
+            "When you use it",
+            "180 days",
+            "Nothing"
+          ],
+          [
+            "kh_locale",
+            "KmerHosting",
+            "The language you chose.",
+            "Strictly necessary",
+            "When you use it",
+            "1 year",
+            "Nothing"
+          ],
+          [
+            "kh_lang_hint",
+            "KmerHosting",
+            "That you closed a suggestion, an announcement or the privacy card.",
+            "Strictly necessary",
+            "When you use it",
+            "180 days",
+            "Nothing"
+          ],
+          [
+            "kh-campaign-hidden:*",
+            "KmerHosting",
+            "That you closed a suggestion, an announcement or the privacy card.",
+            "Strictly necessary",
+            "When you use it",
+            "Until you clear it",
+            "Nothing"
+          ],
+          [
+            "kh_consent_closed",
+            "KmerHosting",
+            "That you closed a suggestion, an announcement or the privacy card.",
+            "Strictly necessary",
+            "When you use it",
+            "Until the tab is closed",
+            "Nothing"
+          ],
+          [
+            "kmerhosting-website-theme",
+            "KmerHosting",
+            "The light or dark theme.",
+            "Strictly necessary",
+            "When you use it",
+            "Until you clear it",
+            "Nothing"
+          ],
+          [
+            "sb-*, kmerhosting_dash_*",
+            "KmerHosting",
+            "Keeps you signed in to the dashboard, the portal or the forum.",
+            "Strictly necessary",
+            "When you use it",
+            "Until you sign out or the session expires",
+            "With your account"
+          ],
+          [
+            "Turnstile",
+            "Cloudflare",
+            "Checks that a person sends the form, with your IP address and browser details.",
+            "Strictly necessary",
+            "When you use it",
+            "Set by the provider",
+            "Nothing"
+          ],
+          [
+            "kh_session_*, kh_origin",
+            "KmerHosting",
+            "Pages viewed, buttons used, steps of a visit, website you came from, language, type of device, random key.",
+            "Audience measurement",
+            "After you accept",
+            "30 minutes without activity",
+            "Events: 24 hours at most. Hourly totals: 72 hours. Daily totals: 13 months."
+          ],
+          [
+            "interaction_summary",
+            "KmerHosting",
+            "Areas of public pages hovered over or reached by scrolling, as totals.",
+            "Interactions",
+            "After you accept",
+            "Nothing",
+            "Events: 24 hours at most. Hourly totals: 72 hours. Daily totals: 13 months."
+          ],
+          [
+            "BrevoConversations.*, SibConversations.*",
+            "Brevo",
+            "Your IP address, browser details, the page you are on and your messages.",
+            "Live chat",
+            "After you accept",
+            "Until you clear it",
+            "Set by the provider"
+          ],
+          [
+            "kh_ref, kh_ref_sub",
+            "KmerHosting",
+            "The code of the partner who sent you.",
+            "Affiliation",
+            "After you accept",
+            "60 days",
+            "With your account"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "services",
+      "title": "5. Live chat and other companies",
+      "paragraphs": [
+        "If you accept the live chat, Brevo receives your IP address, details of your browser, the page you are on and your messages, and handles them under its own privacy policy. You can open a ticket without the chat.",
+        "Cloudflare delivers our pages and protects some forms against robots. If you pay or sign in through another company, its own policy applies."
+      ]
+    },
+    {
+      "id": "logs",
+      "title": "6. Server logs",
+      "paragraphs": [
+        "Some technical logs contain your IP address, the time and the address requested, for security and troubleshooting. We do not use them to follow the visits of people who refuse audience measurement.",
+        "Before this version, we recorded page views and link clicks with the IP address. This has stopped, and the remaining records are deleted 90 days after they were made."
+      ]
+    },
+    {
+      "id": "change",
+      "title": "7. Changing your mind",
+      "paragraphs": [
+        "Open “Manage cookies” at any time to see or withdraw your permissions. Withdrawing stops the use and deletes what it stored in this browser. Daily totals already counted do not contain the random key, so one visit cannot be taken out of them. You can also clear your browser data: we will then ask you again."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "8. Changes and contact",
+      "paragraphs": [
+        "We may update this Cookie Policy when the website, the services or the providers change. The effective date identifies the current version. Questions about cookies or browser storage can be sent to hello@kmerhosting.com."
+      ]
+    }
+  ]
+}

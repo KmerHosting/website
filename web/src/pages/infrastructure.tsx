@@ -97,7 +97,7 @@ const fr: InfrastructureCopy = {
 
 function InfoSection(props: { id: string; title: string; intro?: string; rows: Array<[string, string]>; alt?: boolean }) {
   return (
-    <section class={props.alt ? 'section products-section' : 'section'} aria-labelledby={props.id}>
+    <section data-kh-zone={props.id.replace(/-title$/, '')} class={props.alt ? 'section products-section' : 'section'} aria-labelledby={props.id}>
       <Grid>
         <Column sm={4} md={4} lg={5}>
           <h2 id={props.id} class="section__title">{props.title}</h2>
@@ -130,7 +130,7 @@ export default function InfrastructurePage() {
   const prefix = locale === 'en' ? '' : `/${locale}`
   return (
     <main id="main-content" class="page-main">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="infrastructure-title">
+      <section data-kh-zone="infrastructure.hero" class="page-hero catalog-detail__hero" aria-labelledby="infrastructure-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="infrastructure-title" class="catalog-detail__title">{copy.title}</h1>

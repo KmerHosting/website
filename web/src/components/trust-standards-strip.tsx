@@ -64,7 +64,7 @@ export function TrustStandardsStrip(props: { copy?: HomeCopy; locale?: KmerLocal
   ]
 
   return (
-    <section class="trust-standards" aria-labelledby="trust-standards-title">
+    <section data-kh-zone="trust-standards" class="trust-standards" aria-labelledby="trust-standards-title">
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <h2 id="trust-standards-title" class="trust-standards__title">{copy.providerTitle}</h2>
