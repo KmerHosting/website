@@ -8,7 +8,7 @@ const root = join(import.meta.dir, '../dist/_pages')
 const nonLatin = new Set(['zh-Hans', 'zh-Hant', 'ar', 'hi', 'bn', 'ja', 'ru', 'ko', 'ur', 'fa', 'pa', 'gu', 'mr', 'te', 'ta'])
 // Lowercase words a text may keep in a language with another script.
 const keywords = new Set(['snapshot', 'snapshots', 'inode', 'inodes', 'and', 'events', 'sysbench', 'npm', 'pip', 'cron', 'job'])
-const kept = [/^HPE and AMD EPYC$/, /P\.O\. Box/, /^(Internal Server Error|Not Found|Service Unavailable)/, /^X \(Twitter\)$/]
+const kept = [/^HPE and AMD EPYC$/, /P\.O\. Box/, /^(Internal Server Error|Not Found|Service Unavailable)/, /^X \(Twitter\)$/, /^(kh-campaign-hidden:\*|kmerhosting-website-theme)$/]
 
 function texts(file: string) {
   const html = readFileSync(file, 'utf8')

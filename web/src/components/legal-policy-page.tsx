@@ -6,6 +6,11 @@ import {
   Column,
   Grid,
   Link,
+  StructuredListBody,
+  StructuredListCell,
+  StructuredListHead,
+  StructuredListRow,
+  StructuredListWrapper,
 } from '@/carbon'
 import { fixedLabels } from '@/lib/fixed-labels'
 import { COMMON_MESSAGES } from '@/lib/locales'
@@ -108,10 +113,10 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
                   {section.bullets ? <ul><For each={section.bullets}>{(bullet) => <li>{bullet}</li>}</For></ul> : null}
                   {section.table ? (
                     <div class="legal-policy-page__table" role="region" aria-labelledby={`${section.id}-title`} tabIndex={0}>
-                      <table>
-                        <thead><tr><For each={section.table.head}>{(cell) => <th scope="col">{cell}</th>}</For></tr></thead>
-                        <tbody><For each={section.table.rows}>{(row) => <tr><For each={row}>{(cell, index) => (index() === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>)}</For></tr>}</For></tbody>
-                      </table>
+                      <StructuredListWrapper aria-label={section.title}>
+                        <StructuredListHead><StructuredListRow head><For each={section.table.head}>{(cell) => <StructuredListCell head>{cell}</StructuredListCell>}</For></StructuredListRow></StructuredListHead>
+                        <StructuredListBody><For each={section.table.rows}>{(row) => <StructuredListRow><For each={row}>{(cell) => <StructuredListCell>{cell}</StructuredListCell>}</For></StructuredListRow>}</For></StructuredListBody>
+                      </StructuredListWrapper>
                     </div>
                   ) : null}
                   {section.link && href(section.id) ? <p><Link href={href(section.id)}>{section.link}</Link></p> : null}

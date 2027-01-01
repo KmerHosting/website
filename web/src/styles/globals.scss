@@ -678,19 +678,9 @@ body {
 
   &:focus-visible { outline: 2px solid var(--cds-focus); }
 
-  table { min-inline-size: 60rem; border-collapse: collapse; }
+  .cds--structured-list { min-inline-size: 60rem; margin: 0; }
 
-  :is(th, td) {
-    padding: spacing.$spacing-03 spacing.$spacing-05 spacing.$spacing-03 0;
-    border-block-end: 1px solid var(--cds-border-subtle-01);
-    color: var(--cds-text-secondary);
-    text-align: start;
-    vertical-align: top;
-    overflow-wrap: anywhere;
-    @include type.type-style('body-compact-01');
-  }
-
-  th { color: var(--cds-text-primary); font-weight: 600; }
+  :is(.cds--structured-list-th, .cds--structured-list-td) { overflow-wrap: anywhere; }
 }
 
 .migrate-note { color: var(--cds-text-secondary); @include type.type-style('body-01'); }
