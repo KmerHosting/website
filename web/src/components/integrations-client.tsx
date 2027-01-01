@@ -73,7 +73,7 @@ export function IntegrationsClient(props: { copy: IntegrationsCopy; locale: Kmer
 
   return (
     <main id="main-content" class="page-main">
-      <section class="page-hero catalog-detail__hero integrations-hero" aria-labelledby="integrations-title">
+      <section data-kh-zone="integrations.hero" class="page-hero catalog-detail__hero integrations-hero" aria-labelledby="integrations-title">
         <Grid>
           <Column sm={4} md={7} lg={11}>
             <h1 id="integrations-title" class="catalog-detail__title">{copy.title}</h1>
@@ -90,7 +90,7 @@ export function IntegrationsClient(props: { copy: IntegrationsCopy; locale: Kmer
         </Grid>
       </section>
 
-      <section class="section integrations-section" aria-labelledby="integration-options-title">
+      <section data-kh-zone="integration-options" class="section integrations-section" aria-labelledby="integration-options-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="integrations-section__intro">
@@ -162,7 +162,7 @@ export function IntegrationsClient(props: { copy: IntegrationsCopy; locale: Kmer
         </Grid>
       </section>
 
-      <section class="section products-section integrations-security" aria-labelledby="integrations-security-title">
+      <section data-kh-zone="integrations-security" class="section products-section integrations-security" aria-labelledby="integrations-security-title">
         <Grid>
           <Column sm={4} md={5} lg={7}>
             <h2 id="integrations-security-title" class="section__title">{copy.securityTitle}</h2>

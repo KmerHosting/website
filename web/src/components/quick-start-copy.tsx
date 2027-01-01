@@ -17,7 +17,7 @@ export function QuickStartCopy(props: { value: string; label: string; copiedLabe
   }
 
   return (
-    <Button kind="ghost" size="sm" renderIcon={copied() ? Checkmark : Copy} onClick={() => void copy()}>
+    <Button kind="ghost" size="sm" data-kh-track="copy.quick-start" renderIcon={copied() ? Checkmark : Copy} onClick={() => void copy()}>
       {copied() ? props.copiedLabel : props.label}
     </Button>
   )

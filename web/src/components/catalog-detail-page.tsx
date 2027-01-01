@@ -53,7 +53,7 @@ function ReasonMark(props: { mark: DetailReason['mark'] }) {
 function Disclosure(props: { id?: string; title: string; children: JSX.Element }) {
   return (
     <details class="detail-more" id={props.id}>
-      <summary><h3>{props.title}</h3><ChevronDown size={20} aria-hidden="true" /></summary>
+      <summary data-kh-track="details.toggle"><h3>{props.title}</h3><ChevronDown size={20} aria-hidden="true" /></summary>
       <div class="detail-more__body">{props.children}</div>
     </details>
   )
@@ -137,7 +137,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
       <script type="application/ld+json" innerHTML={JSON.stringify(structuredData)} />
       <script type="application/ld+json" innerHTML={JSON.stringify(breadcrumbData)} />
 
-      <section class="page-hero catalog-detail__hero" aria-labelledby="catalog-title">
+      <section data-kh-zone="catalog.hero" class="page-hero catalog-detail__hero" aria-labelledby="catalog-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="detail-hero" classList={{ 'detail-hero--plain': !content.shot }}>
@@ -181,7 +181,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="benefits-title">
+      <section data-kh-zone="benefits" class="section" aria-labelledby="benefits-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="benefits-title" class="section__title">{copy.whyChoose}</h2>
@@ -200,7 +200,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
       </section>
 
       {props.item.slug === 'lxc-vps-hosting' ? (
-        <section class="section" aria-labelledby="terminal-title">
+        <section data-kh-zone="terminal" class="section" aria-labelledby="terminal-title">
           <Grid>
             <Column sm={4} md={8} lg={16}>
               <div class="detail-split">
@@ -219,7 +219,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
 
       <PanelDemoSection item={item} locale={stripLocale} />
 
-      <section class="section" aria-labelledby="features-title">
+      <section data-kh-zone="features" class="section" aria-labelledby="features-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="detail-split">
@@ -267,7 +267,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
 
       {isDomainPage ? <DomainApiTutorial locale={stripLocale} /> : null}
 
-      <section id="get-started" class="cta-section catalog-detail__cta" aria-labelledby="get-started-title">
+      <section data-kh-zone="get-started" id="get-started" class="cta-section catalog-detail__cta" aria-labelledby="get-started-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h2 id="get-started-title">{isComingSoon ? `${item.name} ${copy.roadmapTitle}` : isOutOfStock ? `${item.name} ${copy.outOfStockTitle}` : copy.readyTitle.replace('{service}', item.name)}</h2>

@@ -47,7 +47,7 @@ export default function SupportPage() {
   ]
   return (
     <main id="main-content" class="page-main support-page">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="support-title">
+      <section data-kh-zone="support.hero" class="page-hero catalog-detail__hero" aria-labelledby="support-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h1 id="support-title" class="catalog-detail__title">{copy.supportTitle}</h1>
@@ -59,7 +59,7 @@ export default function SupportPage() {
         </Grid>
       </section>
 
-      <section class="section support-page__contact" aria-labelledby="support-channels-title">
+      <section data-kh-zone="support-channels" class="section support-page__contact" aria-labelledby="support-channels-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="support-channels-title" class="cds--visually-hidden">{copy.supportChannels}</h2>
@@ -92,7 +92,7 @@ export default function SupportPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="support-scope-title">
+      <section data-kh-zone="support-scope" class="section" aria-labelledby="support-scope-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="support-scope-title" class="section__title">{page.topicsTitle}</h2>
@@ -114,7 +114,7 @@ export default function SupportPage() {
         </Grid>
       </section>
 
-      <section class="section" id="managed-vps-support" aria-labelledby="managed-vps-support-title">
+      <section data-kh-zone="managed-vps-support" class="section" id="managed-vps-support" aria-labelledby="managed-vps-support-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="support-managed">
@@ -139,7 +139,7 @@ export default function SupportPage() {
         </Grid>
       </section>
 
-      <section class="section support-page__last" aria-labelledby="support-request-title">
+      <section data-kh-zone="support-request" class="section support-page__last" aria-labelledby="support-request-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="support-request-title" class="section__title">{page.beforeTitle}</h2>

@@ -19,7 +19,7 @@ export function StatusTools(props: { home: string; homeLabel: string; locale: st
       <Show when={away()}>
         <Button href={props.home} kind="ghost" hasIconOnly aria-label={props.homeLabel} title={props.homeLabel}><Home size={20} aria-hidden="true" /></Button>
       </Show>
-      <IconButton label={isDark() ? copy.lightTheme : copy.darkTheme} align="bottom-start" kind="ghost" onClick={toggleTheme}>
+      <IconButton data-kh-track="theme.toggle" label={isDark() ? copy.lightTheme : copy.darkTheme} align="bottom-start" kind="ghost" onClick={toggleTheme}>
         <Show when={isDark()} fallback={<Asleep size={20} aria-hidden="true" />}><Light size={20} aria-hidden="true" /></Show>
       </IconButton>
     </>

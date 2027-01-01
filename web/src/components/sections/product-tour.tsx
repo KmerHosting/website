@@ -9,7 +9,7 @@ import { detailCopy, detailLabels, tour } from '@/lib/detail-content'
 export function ProductTour(props: { locale: KmerLocale }) {
   const { text } = detailCopy(props.locale)
   return (
-    <section class="section product-tour" aria-labelledby="tour-title">
+    <section data-kh-zone="tour" class="section product-tour" aria-labelledby="tour-title">
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <h2 id="tour-title" class="section__title">{text(tour.title)}</h2>

@@ -31,7 +31,7 @@ export default function LegalIndexPage() {
   const prefix = locale === 'en' ? '' : `/${locale}`
   return (
     <main id="main-content" class="page-main legal-page">
-      <section class="catalog-detail__hero" aria-labelledby="legal-title">
+      <section data-kh-zone="legal.hero" class="catalog-detail__hero" aria-labelledby="legal-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             
@@ -41,7 +41,7 @@ export default function LegalIndexPage() {
           </Column>
         </Grid>
       </section>
-      <section class="section legal-page__body" aria-labelledby="policies-title">
+      <section data-kh-zone="policies" class="section legal-page__body" aria-labelledby="policies-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <h2 id="policies-title" class="section__title">{copy.policiesNotices}</h2>

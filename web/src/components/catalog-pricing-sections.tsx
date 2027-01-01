@@ -50,7 +50,7 @@ function PricingGroupSection(props: { slug: string; group: PricingGroup; table: 
   }
 
   return (
-    <section id={props.first ? 'pricing' : undefined} class="section catalog-pricing" aria-labelledby={headingId()}>
+    <section id={props.first ? 'pricing' : undefined} data-kh-zone="plans.table" class="section catalog-pricing" aria-labelledby={headingId()}>
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <div class="plan-head">
@@ -62,6 +62,8 @@ function PricingGroupSection(props: { slug: string; group: PricingGroup; table: 
               {(terms) => (
                 <ContentSwitcher
                   class="pricing-term-switcher plan-head__terms"
+                  data-kh-track="plan.period"
+                  periodOf={(name) => terms().find((item) => item.label === name)?.months}
                   items={terms().map((item) => ({ name: item.label, text: item.discountPercent ? `${item.label} −${item.discountPercent}%` : item.label }))}
                   selectedIndex={term()}
                   onChange={(next) => {

@@ -7,7 +7,7 @@ export type InfoRow = [string, string] | [string, string, Record<string, string>
 /** A titled block of name/description rows, shared by the trust, careers and compare pages. */
 export function InfoSection(props: { id: string; title: string; intro?: string; rows: Array<InfoRow>; alt?: boolean }) {
   return (
-    <section class={props.alt ? 'section products-section' : 'section'} aria-labelledby={props.id}>
+    <section data-kh-zone={props.id.replace(/-title$/, '')} class={props.alt ? 'section products-section' : 'section'} aria-labelledby={props.id}>
       <Grid>
         <Column sm={4} md={4} lg={5}>
           <h2 id={props.id} class="section__title">{props.title}</h2>

@@ -7,8 +7,7 @@ import { installCarbonBehaviors } from '@/behaviors/carbon'
 import { installSwitcherThumbs } from '@/behaviors/switcher-thumbs'
 import { installAgentTools } from '@/behaviors/agent-tools'
 import { installRefLinks } from '@/behaviors/ref-links'
-import { installClicks } from '@/behaviors/clicks'
-import { installBrevo } from '@/behaviors/brevo'
+import { installWebsitePrivacy } from '@/behaviors/website-privacy'
 import { installConnectionStatus } from '@/behaviors/connection-status'
 import { installScrollEffects } from '@/behaviors/scroll-effects'
 import { installLanguageSuggestion } from '@/behaviors/language-suggestion'
@@ -37,8 +36,7 @@ async function hydrateIslands() {
 installCarbonBehaviors()
 installRefLinks()
 installAgentTools()
-installClicks()
-installBrevo()
+installWebsitePrivacy()
 installLanguageSuggestion()
 installStatusScreens()
 installConnectionStatus()

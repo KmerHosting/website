@@ -1,7 +1,10 @@
 import type { PolicySection } from '@/components/legal-policy-page'
+import cookies from '@/lib/i18n/legal/cookies-en.json'
 
 export const legalEffectiveDate = 'December 24, 2026'
-export const privacyEffectiveDate = 'December 29, 2026'
+/** Cookie Policy and Privacy Policy: the day the version is published. */
+export const privacyEffectiveDate = 'January 1, 2027'
+export const accountDeletionEffectiveDate = 'December 29, 2026'
 export const termsEffectiveDate = 'December 26, 2026'
 export const refundEffectiveDate = 'December 26, 2026'
 
@@ -24,17 +27,17 @@ export const privacySections: PolicySection[] = [
       'Service and configuration information, such as domains, hosting plans, server settings, technical preferences, usage limits, support diagnostics, and provisioning details.',
       'Billing and transaction information, such as invoices, payment status, currency, tax information, refunds, and payment-provider references. Payment card details should be handled by the payment provider and are not requested in support messages.',
       'Support and communications information, including messages, attachments, tickets, chat transcripts, and information you choose to provide when asking for help.',
-      'Technical and usage information, including IP address, browser, device, operating system, pages visited, referrer, timestamps, security events, and service logs.',
-      'We also record page views and link clicks on our website: the time, the page, the link, the site you came from, your IP address, country and device type. IP addresses are kept for 90 days; after that, only daily totals remain.',
-      'Cookie and browser-storage information, including language preferences and technical identifiers used by website features and analytics.',
+      'Technical information needed to answer you and protect the service, such as IP address, browser, device, operating system, time, security events and service logs.',
+      'If you allow it, usage statistics and totals of interactions, described in the Cookie Policy, without your IP address or your account.',
+      'If you ask us to move a website: your name, your email address, your message and your answers.',
     ],
   },
   {
     id: 'sources',
     title: '3. How information is collected',
     paragraphs: [
-      `We receive information directly from you when you submit a form, open a support conversation, place an order, configure a service, or contact us. We also receive information automatically from the browser and services you use, such as security logs, service telemetry, analytics events, and chat events.`,
-      `We may receive limited information from service providers that support payment processing, domain registration, hosting, email delivery, security, customer support, analytics, or identity verification. We do not ask third parties to provide information that is unnecessary for the relevant service.`,
+      'We receive information from you when you send a form, write to us, order or configure a service. Your browser and our services also send security logs and technical data and, only if you allow them, usage statistics and the live chat.',
+      `We may receive limited information from service providers that support payment processing, domain registration, hosting, email delivery, security, customer support, or identity verification. We do not ask third parties to provide information that is unnecessary for the relevant service.`,
     ],
   },
   {
@@ -47,7 +50,7 @@ export const privacySections: PolicySection[] = [
       'To secure the website and infrastructure, prevent abuse, investigate incidents, enforce service rules, and protect users and property, generally because of legitimate interests or legal obligations.',
       'To answer questions, manage support conversations, measure service quality, and communicate operational notices, generally because of the service relationship or legitimate interests.',
       'To send optional newsletters or promotional communications only where we have your permission or another applicable lawful basis. Newsletter preferences are separate from essential service, billing, security and account communications; you may unsubscribe from marketing at any time.',
-      'To understand website usage and performance through analytics, and to operate the Brevo support widget as a customer-support channel as described separately below.',
+      'To understand how our websites are used and to operate the live chat, only with your permission, which you can withdraw at any time under “Manage cookies”.',
       'To comply with law, lawful requests, dispute resolution, audits, and the establishment or defence of legal claims.',
     ],
   },
@@ -55,7 +58,7 @@ export const privacySections: PolicySection[] = [
     id: 'chat',
     title: '5. Live chat and Brevo Conversations',
     paragraphs: [
-      `KmerHosting loads Brevo Conversations automatically as a support channel. Depending on Brevo's configuration and your browser, loading the widget may allow Brevo to process visitor context such as the page currently viewed, URL, country or approximate location, device, browser, referrer, time on page, and widget activity before you open or submit a chat.`,
+      'If you accept the live chat, Brevo receives your IP address, details of your browser, the page you are on and your messages, and handles them under its own privacy policy. You can open a ticket without the chat.',
       `If you provide your name, email address, phone number, or other details in the chat contact form, those details and the conversation may be associated with a Brevo contact so that we can reply and manage the request. Do not send passwords, private keys, payment card numbers, authentication tokens, or confidential third-party information through chat.`,
       `Brevo is a separate service provider. Its processing is also governed by its own terms and privacy documentation. We use the widget to provide support; opening the widget does not by itself identify you as a KmerHosting customer. If you submit a contact form or message, the information you provide may be used to reply to you and manage the request.`,
     ],
@@ -73,7 +76,7 @@ export const privacySections: PolicySection[] = [
   {
     id: 'retention',
     title: '8. Retention',
-    paragraphs: [`We retain information only for as long as reasonably needed for the purposes described in this policy, including service delivery, security, support, accounting, legal compliance, dispute resolution, fraud prevention, and enforcement of agreements. Retention periods differ by category and service and may also be affected by applicable Cameroonian legal requirements. When information is no longer needed, we delete it, anonymize it, or securely restrict it where deletion is not immediately possible.`],
+    paragraphs: [`We retain information only for as long as reasonably needed for the purposes described in this policy, including service delivery, security, support, accounting, legal compliance, dispute resolution, fraud prevention, and enforcement of agreements. Retention periods differ by category and service and may also be affected by applicable Cameroonian legal requirements. When information is no longer needed, we delete it, anonymize it, or securely restrict it where deletion is not immediately possible.`, 'Usage statistics: events 24 hours at most, hourly totals 72 hours, daily totals 13 months. Migration requests: 12 months after their last update; the scrambled form of the IP address that limits abuse is erased within about 24 hours. Older records of page views and clicks, with an IP address: 90 days.'],
   },
   {
     id: 'security',
@@ -260,39 +263,7 @@ export const termsSections: PolicySection[] = [
   },
 ]
 
-export const cookiesSections: PolicySection[] = [
-  {
-    id: 'what',
-    title: '1. What cookies and similar technologies are',
-    paragraphs: [`Cookies are small files stored by a website in your browser. Similar technologies include local storage, scripts, SDKs, and identifiers that remember settings or measure activity. This policy explains how KmerHosting uses them on its public websites and service pages.`],
-  },
-  {
-    id: 'uses',
-    title: '2. How KmerHosting uses them',
-    paragraphs: [`KmerHosting uses cookies and similar browser technologies for website operation, language preferences, security, analytics, support features, and integrations with external services.`],
-    bullets: [
-      'Essential and preference technologies may keep the site working, remember a selected language, maintain security-related state, or support a service you explicitly request.',
-      'Google Analytics is used to understand visits, usage, performance, and service quality.',
-      'Brevo Conversations may use cookies or similar identifiers when the live-chat support widget is loaded.',
-      'External portals, payment providers, domain registries, social networks, and other linked services may use their own technologies under their own policies.',
-    ],
-  },
-  {
-    id: 'browser-controls',
-    title: '3. Browser controls',
-    paragraphs: [`You can review, delete, or block cookies and site data through your browser settings. Blocking browser storage may prevent language preferences, authentication, security controls, analytics, chat, or requested services from working as expected.`],
-  },
-  {
-    id: 'third-party',
-    title: '4. Third-party services',
-    paragraphs: [`Third-party services may set their own cookies or collect information under their own terms and privacy notices. KmerHosting does not control browser storage created directly by an external website or provider.`],
-  },
-  {
-    id: 'changes',
-    title: '5. Changes and contact',
-    paragraphs: [`We may update this Cookie Policy when the website, services, or providers change. The effective date identifies the current version. Questions about cookies or browser storage can be sent to hello@kmerhosting.com.`],
-  },
-]
+export const cookiesSections: PolicySection[] = cookies.sections
 
 export const aiUsageSections: PolicySection[] = [
   {

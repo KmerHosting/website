@@ -32,7 +32,7 @@ function CompareTable(props: { id: string; title: string; intro: string; feature
     return { ...product, available, price: available ? price : null, live: price === null ? {} : liveFrom(item, price) }
   })
   return (
-    <section class="section" aria-labelledby={props.id}>
+    <section data-kh-zone={props.id.replace(/-title$/, '')} class="section" aria-labelledby={props.id}>
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <h2 id={props.id} class="section__title">{props.title}</h2>
@@ -80,7 +80,7 @@ export default function ComparePage() {
   const site = normalizeLocale(locale) || 'en'
   return (
     <main id="main-content" class="page-main compare-page">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="compare-title">
+      <section data-kh-zone="compare.hero" class="page-hero catalog-detail__hero" aria-labelledby="compare-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <h1 id="compare-title" class="catalog-detail__title">{copy.title}</h1>
@@ -114,7 +114,7 @@ export default function ComparePage() {
           { slug: 'shared-hosting-cpanel', name: 'cPanel', logo: '/platform-logos/cpanel.svg', values: copy.panelCpanel.slice(1) },
         ]}
       />
-      <section class="section compare-note" aria-labelledby="compare-note">
+      <section data-kh-zone="compare-note" class="section compare-note" aria-labelledby="compare-note">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="compare-note__row">

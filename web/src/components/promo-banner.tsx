@@ -118,7 +118,7 @@ export function PromoBanner(props: { locale: string; surface: Surface; onTopUp?:
         const topUpHere = () => current().purpose === 'topup_bonus' && !current().actionUrl && props.onTopUp
         const link = () => defaultLink(current(), props.surface)
         return (
-          <div ref={node} class="promo-banner" role="region" aria-label={current().label}>
+          <div ref={node} data-kh-zone="site.banner" class="promo-banner" role="region" aria-label={current().label}>
             <div ref={viewport} class={scrolling() ? 'promo-banner__viewport is-scrolling' : 'promo-banner__viewport'}>
               <div class="promo-banner__track">
                 <span ref={text} class="promo-banner__text">{label()}</span>
@@ -128,20 +128,20 @@ export function PromoBanner(props: { locale: string; surface: Surface; onTopUp?:
             <CampaignCountdown campaign={current()} locale={locale()} onEnd={() => setCampaign(null)} />
             <Show when={code()}>
               {(value) => (
-                <Button size="sm" kind="ghost" class="promo-banner__action" renderIcon={copied() ? Checkmark : Copy} aria-label={`${words().copy}: ${value()}`} onClick={() => void copyCode()}>
+                <Button size="sm" kind="ghost" data-kh-track="promo.copy" class="promo-banner__action" renderIcon={copied() ? Checkmark : Copy} aria-label={`${words().copy}: ${value()}`} onClick={() => void copyCode()}>
                   {copied() ? words().copied : words().copy}
                 </Button>
               )}
             </Show>
             <Show when={topUpHere()} fallback={
               <Show when={link()}>
-                <Button size="sm" kind="ghost" class="promo-banner__action" href={link()!} renderIcon={ChevronRight}>{actionLabel()}</Button>
+                <Button size="sm" kind="ghost" data-kh-track="promo.open" class="promo-banner__action" href={link()!} renderIcon={ChevronRight}>{actionLabel()}</Button>
               </Show>
             }>
-              <Button size="sm" kind="ghost" class="promo-banner__action" renderIcon={ChevronRight} onClick={() => props.onTopUp?.()}>{actionLabel()}</Button>
+              <Button size="sm" kind="ghost" data-kh-track="promo.top-up" class="promo-banner__action" renderIcon={ChevronRight} onClick={() => props.onTopUp?.()}>{actionLabel()}</Button>
             </Show>
             <span class="promo-banner__close">
-              <IconButton size="sm" kind="ghost" label={`${words().close}: ${current().label}`} align="bottom-end" onClick={hide}>
+              <IconButton data-kh-track="promo.close" size="sm" kind="ghost" label={`${words().close}: ${current().label}`} align="bottom-end" onClick={hide}>
                 <Close size={16} />
               </IconButton>
             </span>

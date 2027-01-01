@@ -24,16 +24,16 @@
           "Dienst- en configuratiegegevens, zoals domeinnamen, hostingpakketten, serverinstellingen, technische voorkeuren, gebruikslimieten, ondersteuningsdiagnostiek en provisioninggegevens.",
           "Facturatie- en transactiegegevens, zoals facturen, betalingsstatus, valuta, belastinggegevens, terugbetalingen en referenties van betalingsproviders. Betaalkaartgegevens dienen door de betalingsprovider te worden verwerkt en worden niet gevraagd in ondersteuningsberichten.",
           "Ondersteunings- en communicatiegegevens, waaronder berichten, bijlagen, tickets, chattranscripties en gegevens die u zelf verstrekt wanneer u om hulp vraagt.",
-          "Technische en gebruiksgegevens, waaronder IP-adres, browser, apparaat, besturingssysteem, bezochte pagina's, verwijzende pagina (referrer), tijdstempels, beveiligingsgebeurtenissen en dienstlogboeken.",
-          "We registreren ook paginaweergaven en klikken op links op onze website: het tijdstip, de pagina, de link, de site waar u vandaan komt, uw IP-adres, land en apparaattype. IP-adressen worden 90 dagen bewaard; daarna blijven alleen dagtotalen over.",
-          "Cookie- en browseropslaggegevens, waaronder taalvoorkeuren en technische identificatoren die worden gebruikt door websitefuncties en analyses."
+          "Technische gegevens die nodig zijn om je te antwoorden en de dienst te beschermen, zoals IP-adres, browser, apparaat, besturingssysteem, tijdstip, beveiligingsgebeurtenissen en dienstlogboeken.",
+          "Als je het toestaat, gebruiksstatistieken en interactietotalen, beschreven in het cookiebeleid, zonder je IP-adres of je account.",
+          "Als je ons vraagt een website te verhuizen: je naam, je e-mailadres, je bericht en je antwoorden."
         ]
       },
       {
         "id": "sources",
         "title": "3. Hoe gegevens worden verzameld",
         "paragraphs": [
-          "Wij ontvangen gegevens rechtstreeks van u wanneer u een formulier indient, een ondersteuningsgesprek opent, een bestelling plaatst, een dienst configureert of contact met ons opneemt. Wij ontvangen ook automatisch gegevens van de browser en de diensten die u gebruikt, zoals beveiligingslogboeken, dienst-telemetrie, analysegebeurtenissen en chatgebeurtenissen.",
+          "We ontvangen gegevens van je wanneer je een formulier verstuurt, ons schrijft, of een dienst bestelt of instelt. Je browser en onze diensten sturen ook beveiligingslogboeken en technische gegevens en, alleen als je het toestaat, gebruiksstatistieken en de livechat.",
           "Wij kunnen beperkte gegevens ontvangen van dienstverleners die betalingsverwerking, domeinregistratie, hosting, e-mailbezorging, beveiliging, klantenondersteuning, analyse of identiteitsverificatie ondersteunen. Wij vragen derden niet om gegevens te verstrekken die niet nodig zijn voor de betreffende dienst."
         ]
       },
@@ -49,7 +49,7 @@
           "Om de website en infrastructuur te beveiligen, misbruik te voorkomen, incidenten te onderzoeken, dienstregels te handhaven en gebruikers en eigendommen te beschermen, in het algemeen op grond van gerechtvaardigde belangen of wettelijke verplichtingen.",
           "Om vragen te beantwoorden, ondersteuningsgesprekken te beheren, de kwaliteit van de dienst te meten en operationele mededelingen te doen, in het algemeen vanwege de dienstverlening of gerechtvaardigde belangen.",
           "Om optionele nieuwsbrieven of promotionele communicatie alleen te versturen wanneer wij uw toestemming of een andere toepasselijke rechtsgrond hebben. Nieuwsbriefvoorkeuren staan los van essentiële communicatie over dienst, facturatie, beveiliging en account; u kunt zich op elk moment afmelden voor marketing.",
-          "Om het websitegebruik en de prestaties via analyses te begrijpen en om de Brevo-supportwidget te beheren als klantenondersteuningskanaal, zoals hieronder afzonderlijk beschreven.",
+          "Om te begrijpen hoe onze websites worden gebruikt en de livechat te laten werken, alleen met je toestemming, die je altijd kunt intrekken onder “Cookies beheren”.",
           "Om te voldoen aan de wet, wettige verzoeken, geschillenbeslechting en audits, en om juridische vorderingen vast te stellen of te verdedigen."
         ]
       },
@@ -57,7 +57,7 @@
         "id": "chat",
         "title": "5. Livechat en Brevo Conversations",
         "paragraphs": [
-          "KmerHosting laadt Brevo Conversations automatisch als ondersteuningskanaal. Afhankelijk van de configuratie van Brevo en uw browser kan het laden van de widget Brevo in staat stellen bezoekerscontext te verwerken, zoals de momenteel bekeken pagina, URL, land of geschatte locatie, apparaat, browser, referrer, tijd op de pagina en widgetactiviteit, voordat u een chat opent of verzendt.",
+          "Als je de livechat accepteert, ontvangt Brevo je IP-adres, gegevens van je browser, de pagina waar je bent en je berichten, en verwerkt die volgens zijn eigen privacybeleid. Je kunt een ticket openen zonder de chat.",
           "Als u uw naam, e-mailadres, telefoonnummer of andere gegevens opgeeft in het chatcontactformulier, kunnen die gegevens en het gesprek worden gekoppeld aan een Brevo-contact zodat wij kunnen antwoorden en het verzoek kunnen afhandelen. Verstuur geen wachtwoorden, privésleutels, betaalkaartnummers, authenticatietokens of vertrouwelijke gegevens van derden via de chat.",
           "Brevo is een afzonderlijke dienstverlener. De verwerking door Brevo wordt eveneens beheerst door de eigen voorwaarden en privacydocumentatie van Brevo. Wij gebruiken de widget om ondersteuning te bieden; het openen van de widget identificeert u op zichzelf niet als KmerHosting-klant. Als u een contactformulier of bericht verzendt, kunnen de door u verstrekte gegevens worden gebruikt om u te antwoorden en het verzoek af te handelen."
         ]
@@ -81,7 +81,8 @@
         "id": "retention",
         "title": "8. Bewaring",
         "paragraphs": [
-          "Wij bewaren gegevens alleen zolang als redelijkerwijs nodig is voor de in dit beleid beschreven doeleinden, waaronder dienstverlening, beveiliging, ondersteuning, boekhouding, naleving van de wet, geschillenbeslechting, fraudepreventie en handhaving van overeenkomsten. Bewaartermijnen verschillen per categorie en dienst en kunnen ook worden beïnvloed door toepasselijke Kameroense wettelijke vereisten. Wanneer gegevens niet langer nodig zijn, verwijderen of anonimiseren wij ze, of beperken wij ze veilig wanneer verwijdering niet onmiddellijk mogelijk is."
+          "Wij bewaren gegevens alleen zolang als redelijkerwijs nodig is voor de in dit beleid beschreven doeleinden, waaronder dienstverlening, beveiliging, ondersteuning, boekhouding, naleving van de wet, geschillenbeslechting, fraudepreventie en handhaving van overeenkomsten. Bewaartermijnen verschillen per categorie en dienst en kunnen ook worden beïnvloed door toepasselijke Kameroense wettelijke vereisten. Wanneer gegevens niet langer nodig zijn, verwijderen of anonimiseren wij ze, of beperken wij ze veilig wanneer verwijdering niet onmiddellijk mogelijk is.",
+          "Gebruiksstatistieken: gebeurtenissen hoogstens 24 uur, uurtotalen 72 uur, dagtotalen 13 maanden. Verhuisaanvragen: 12 maanden na de laatste wijziging; de gecodeerde vorm van het IP-adres die misbruik beperkt, wordt binnen ongeveer 24 uur gewist. Oudere gegevens van paginaweergaven en klikken, met IP-adres: 90 dagen."
         ]
       },
       {
@@ -337,45 +338,182 @@
   },
   "cookies": {
     "title": "Cookiebeleid",
-    "description": "De essentiële cookies en browseropslag die worden gebruikt om KmerHosting-websites en -diensten te laten functioneren.",
+    "description": "Wat onze websites in je browser bewaren, waarom, hoe lang en hoe je van gedachten verandert.",
     "sections": [
       {
-        "id": "what",
-        "title": "1. Wat cookies en vergelijkbare technologieën zijn",
+        "id": "arrive",
+        "title": "1. Wanneer je aankomt",
         "paragraphs": [
-          "Cookies zijn kleine bestanden die een website in uw browser opslaat. Vergelijkbare technologieën zijn onder meer lokale opslag, scripts, SDK's en identificatoren die instellingen onthouden of activiteit meten. Dit beleid legt uit hoe KmerHosting ze gebruikt op zijn openbare websites en dienstpagina's."
+          "Onze servers ontvangen je verzoek en je IP-adres om je te antwoorden. We gebruiken ook wat nodig is om je aan te melden, je account te beschermen, je instellingen te onthouden en te doen wat je vraagt. Je kunt de website en je account gebruiken zonder optioneel gebruik te accepteren."
         ]
       },
       {
-        "id": "uses",
-        "title": "2. Hoe KmerHosting ze gebruikt",
+        "id": "decide",
+        "title": "2. Wat jij beslist",
         "paragraphs": [
-          "KmerHosting gebruikt cookies en vergelijkbare browsertechnologieën voor de werking van de website, taalvoorkeuren, beveiliging, analyses, ondersteuningsfuncties en integraties met externe diensten."
-        ],
-        "bullets": [
-          "Essentiële en voorkeurstechnologieën kunnen de site laten werken, een gekozen taal onthouden, beveiligingsgerelateerde status bijhouden of een dienst ondersteunen die u uitdrukkelijk aanvraagt.",
-          "Google Analytics wordt gebruikt om bezoeken, gebruik, prestaties en dienstkwaliteit te begrijpen.",
-          "Brevo Conversations kan cookies of vergelijkbare identificatoren gebruiken wanneer de livechat-supportwidget wordt geladen.",
-          "Externe portalen, betalingsproviders, domeinregistries, sociale netwerken en andere gekoppelde diensten kunnen hun eigen technologieën gebruiken onder hun eigen beleid."
+          "Onder “Cookies beheren”, onderaan onze pagina’s, accepteer of weiger je elk optioneel gebruik apart: cookies, browseropslag, scripts en ingesloten modules. Zonder je toestemming meten we je bezoek niet voor statistieken en onderzoeken we niet hoe je onze pagina’s gebruikt.",
+          "De kaart sluiten accepteert niets. Je keuze geldt 180 dagen in deze browser. Als je browser een Global Privacy Control-signaal stuurt, blijft affiliatie uit."
         ]
       },
       {
-        "id": "browser-controls",
-        "title": "3. Browserinstellingen",
+        "id": "measure",
+        "title": "3. Bezoeken en interacties",
         "paragraphs": [
-          "U kunt cookies en sitegegevens bekijken, verwijderen of blokkeren via uw browserinstellingen. Het blokkeren van browseropslag kan ertoe leiden dat taalvoorkeuren, authenticatie, beveiligingscontroles, analyses, chat of gevraagde diensten niet naar verwachting werken."
+          "Als je publieksmeting accepteert, tellen we bekeken pagina’s, gebruikte knoppen en de stappen van een bezoek, met de naam van de website waar je vandaan komt, de taal, het type apparaat en een willekeurige sleutel van het tabblad. Je IP-adres en je account worden er niet bij opgeslagen.",
+          "De analyse van interacties is een aparte keuze. Je apparaat telt op welke delen van openbare pagina’s met de muis of door scrollen worden bereikt en stuurt de totalen. We nemen nooit je sessie, je toetsaanslagen of wat je in formulieren typt op."
         ]
       },
       {
-        "id": "third-party",
-        "title": "4. Diensten van derden",
+        "id": "table",
+        "title": "4. Wat er wordt gebruikt en hoe lang",
+        "table": {
+          "head": [
+            "Naam",
+            "Aanbieder",
+            "Doel en gegevens",
+            "Categorie",
+            "Begint",
+            "In je browser",
+            "Op onze servers"
+          ],
+          "rows": [
+            [
+              "kh_consent",
+              "KmerHosting",
+              "Je privacykeuzes: het geaccepteerde gebruik en de datum. Geen identificatie.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "180 dagen",
+              "Niets"
+            ],
+            [
+              "kh_locale",
+              "KmerHosting",
+              "De taal die je koos.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "1 jaar",
+              "Niets"
+            ],
+            [
+              "kh_lang_hint",
+              "KmerHosting",
+              "Dat je een suggestie, een aankondiging of de privacykaart hebt gesloten.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "180 dagen",
+              "Niets"
+            ],
+            [
+              "kh-campaign-hidden:*",
+              "KmerHosting",
+              "Dat je een suggestie, een aankondiging of de privacykaart hebt gesloten.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "Tot je het wist",
+              "Niets"
+            ],
+            [
+              "kh_consent_closed",
+              "KmerHosting",
+              "Dat je een suggestie, een aankondiging of de privacykaart hebt gesloten.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "Tot het tabblad sluit",
+              "Niets"
+            ],
+            [
+              "kmerhosting-website-theme",
+              "KmerHosting",
+              "Het lichte of donkere thema.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "Tot je het wist",
+              "Niets"
+            ],
+            [
+              "sb-*, kmerhosting_dash_*",
+              "KmerHosting",
+              "Houdt je aangemeld bij het dashboard, het portaal of het forum.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "Tot je je afmeldt of de sessie verloopt",
+              "Bij je account"
+            ],
+            [
+              "Turnstile",
+              "Cloudflare",
+              "Controleert met je IP-adres en browsergegevens of een mens het formulier verstuurt.",
+              "Strikt noodzakelijk",
+              "Wanneer je het gebruikt",
+              "Bepaald door de aanbieder",
+              "Niets"
+            ],
+            [
+              "kh_session_*, kh_origin",
+              "KmerHosting",
+              "Bekeken pagina’s, gebruikte knoppen, stappen van een bezoek, website van herkomst, taal, type apparaat, willekeurige sleutel.",
+              "Bezoekmeting",
+              "Nadat je accepteert",
+              "30 minuten zonder activiteit",
+              "Gebeurtenissen: hoogstens 24 uur. Uurtotalen: 72 uur. Dagtotalen: 13 maanden."
+            ],
+            [
+              "interaction_summary",
+              "KmerHosting",
+              "Delen van openbare pagina’s die met de muis of door scrollen zijn bereikt, als totalen.",
+              "Interacties",
+              "Nadat je accepteert",
+              "Niets",
+              "Gebeurtenissen: hoogstens 24 uur. Uurtotalen: 72 uur. Dagtotalen: 13 maanden."
+            ],
+            [
+              "BrevoConversations.*, SibConversations.*",
+              "Brevo",
+              "Je IP-adres, browsergegevens, de pagina waar je bent en je berichten.",
+              "Livechat",
+              "Nadat je accepteert",
+              "Tot je het wist",
+              "Bepaald door de aanbieder"
+            ],
+            [
+              "kh_ref, kh_ref_sub",
+              "KmerHosting",
+              "De code van de partner die je stuurde.",
+              "Partnerprogramma",
+              "Nadat je accepteert",
+              "60 dagen",
+              "Bij je account"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "services",
+        "title": "5. Livechat en andere bedrijven",
         "paragraphs": [
-          "Diensten van derden kunnen hun eigen cookies plaatsen of informatie verzamelen onder hun eigen voorwaarden en privacyverklaringen. KmerHosting heeft geen controle over browseropslag die rechtstreeks door een externe website of provider wordt aangemaakt."
+          "Als je de livechat accepteert, ontvangt Brevo je IP-adres, gegevens van je browser, de pagina waar je bent en je berichten, en verwerkt die volgens zijn eigen privacybeleid. Je kunt een ticket openen zonder de chat.",
+          "Cloudflare levert onze pagina’s en beschermt sommige formulieren tegen robots. Betaal je of meld je je aan via een ander bedrijf, dan geldt het beleid van dat bedrijf."
+        ]
+      },
+      {
+        "id": "logs",
+        "title": "6. Serverlogboeken",
+        "paragraphs": [
+          "Sommige technische logboeken bevatten je IP-adres, het tijdstip en het opgevraagde adres, voor beveiliging en probleemoplossing. We gebruiken ze niet om bezoeken te volgen van mensen die publieksmeting weigeren.",
+          "Voor deze versie registreerden we paginaweergaven en klikken op links met het IP-adres. Dat is gestopt en de resterende gegevens worden 90 dagen na registratie verwijderd."
+        ]
+      },
+      {
+        "id": "change",
+        "title": "7. Van gedachten veranderen",
+        "paragraphs": [
+          "Open “Cookies beheren” wanneer je wilt om je toestemmingen te zien of in te trekken. Intrekken stopt het gebruik en verwijdert wat het in deze browser bewaarde. Dagtotalen die al geteld zijn, bevatten de willekeurige sleutel niet, dus een bezoek kan er niet uit worden gehaald. Je kunt ook je browsergegevens wissen: dan vragen we het opnieuw."
         ]
       },
       {
         "id": "changes",
-        "title": "5. Wijzigingen en contact",
+        "title": "8. Wijzigingen en contact",
         "paragraphs": [
           "Wij kunnen dit Cookiebeleid bijwerken wanneer de website, diensten of providers veranderen. De ingangsdatum geeft de huidige versie aan. Vragen over cookies of browseropslag kunnen worden gestuurd naar hello@kmerhosting.com."
         ]

@@ -117,7 +117,7 @@ export default function SitemapPage() {
 
   return (
     <main id="main-content" class="page-main">
-      <section class="catalog-detail__hero" aria-labelledby="site-map-title">
+      <section data-kh-zone="site-map.hero" class="catalog-detail__hero" aria-labelledby="site-map-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="site-map-title" class="catalog-detail__title">{text.title}</h1>
@@ -126,7 +126,7 @@ export default function SitemapPage() {
         </Grid>
       </section>
 
-      <section class="section site-map" aria-label={text.title}>
+      <section data-kh-zone="site-map.list" class="section site-map" aria-label={text.title}>
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <div class="site-map__grid">

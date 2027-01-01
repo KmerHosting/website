@@ -209,14 +209,14 @@ export function DomainSearch(props: DomainSearchProps) {
             spellcheck={false}
           />
         </Show>
-        <Button type="submit" size="lg" renderIcon={props.hero ? SearchIcon : undefined} disabled={state().kind === 'loading' || (bulk() && !bulkDomains().length)}>
+        <Button type="submit" size="lg" data-kh-track="domain.search" data-kh-placement="form" renderIcon={props.hero ? SearchIcon : undefined} disabled={state().kind === 'loading' || (bulk() && !bulkDomains().length)}>
           {bulk() && bulkDomains().length ? `${copy().searchButton} (${bulkDomains().length})` : copy().searchButton}
         </Button>
       </form>
 
       <Show when={!props.hero}>
         <div class="domain-search__options">
-          <Button kind="ghost" size="sm" renderIcon={bulk() ? SearchIcon : List} onClick={() => { setBulk((current) => !current); setState({ kind: 'idle' }) }}>
+          <Button kind="ghost" size="sm" data-kh-track="domain.bulk" renderIcon={bulk() ? SearchIcon : List} onClick={() => { setBulk((current) => !current); setState({ kind: 'idle' }) }}>
             {bulk() ? copy().singleSearch : copy().bulkSearch}
           </Button>
           <Show when={bulk()}><span class="domain-search__count">{copy().bulkCount(bulkDomains().length, DOMAIN_BULK_LIMIT)}</span></Show>
@@ -259,7 +259,7 @@ export function DomainSearch(props: DomainSearchProps) {
                         <Show when={registration && renewal}><small>{copy().renewal} {renewal}</small></Show>
                       </span>
                       <Show when={result.registrar.status === 'available'} fallback={<span aria-hidden="true" />}>
-                        <Button href={domainRegisterHref(result.domainName)} target="_blank" rel="noreferrer" size="md" renderIcon={props.hero ? ChevronRight : Launch}>{copy().register}</Button>
+                        <Button data-kh-track="domain.register" data-kh-placement="list" href={domainRegisterHref(result.domainName)} target="_blank" rel="noreferrer" size="md" renderIcon={props.hero ? ChevronRight : Launch}>{copy().register}</Button>
                       </Show>
                     </li>
                   )

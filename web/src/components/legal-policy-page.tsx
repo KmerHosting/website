@@ -75,7 +75,7 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
   const englishNote = locale === 'en' ? undefined : ((table?._note as string | undefined) ?? (locale === 'fr' ? (legalFrench as Record<string, unknown>)._note as string | undefined : undefined))
   return (
     <main id="main-content" class="page-main legal-policy-page">
-      <section class="catalog-detail__hero" aria-labelledby="policy-title">
+      <section data-kh-zone="policy.hero" class="catalog-detail__hero" aria-labelledby="policy-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <Breadcrumb noTrailingSlash aria-label={fixedLabels(locale).breadcrumb} class="catalog-detail__breadcrumb page-breadcrumb">
@@ -93,7 +93,7 @@ export function LegalPolicyPage(props: LegalPolicyPageProps) {
           </Column>
         </Grid>
       </section>
-      <section class="section legal-policy-page__body" aria-labelledby="policy-sections-title">
+      <section data-kh-zone="policy-sections" class="section legal-policy-page__body" aria-labelledby="policy-sections-title">
         <Grid>
           <Column sm={4} md={8} lg={9}>
             <div class="legal-policy-page__back"><Link href={`${prefix}/legal`}>{copy.allPolicies}</Link></div>

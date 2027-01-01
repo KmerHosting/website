@@ -57,7 +57,7 @@ export function StatusSupport(props: { label: string; locale: string }) {
 
   return (
     <>
-      <Button kind="tertiary" renderIcon={Headset} aria-haspopup="dialog" onClick={show}>{props.label}</Button>
+      <Button kind="tertiary" renderIcon={Headset} aria-haspopup="dialog" data-kh-track="support.open" onClick={show}>{props.label}</Button>
       <Show when={!isServer && mounted()}>
         <Portal>
           <div
@@ -71,7 +71,7 @@ export function StatusSupport(props: { label: string; locale: string }) {
                 <div class="cds--modal-header">
                   <h2 id={titleId} class="cds--modal-header__heading cds--type-beta">{props.label}</h2>
                   <div class="cds--modal-close-button">
-                    <IconButton label={copy.close} aria-label={copy.close} align="left" buttonClass="cds--modal-close" kind="ghost" onClick={close}>
+                    <IconButton data-kh-track="support.close" label={copy.close} aria-label={copy.close} align="left" buttonClass="cds--modal-close" kind="ghost" onClick={close}>
                       <Close size={20} aria-hidden="true" class="cds--modal-close__icon" />
                     </IconButton>
                   </div>

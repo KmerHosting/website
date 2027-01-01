@@ -27,7 +27,7 @@ export function PanelDemoSection(props: { item: CatalogItem; locale?: string }) 
   if (!demo) return null
 
   return (
-    <section class="section panel-try" aria-labelledby="catalog-demo-title">
+    <section data-kh-zone="catalog-demo" class="section panel-try" aria-labelledby="catalog-demo-title">
       <Grid>
         <Column sm={4} md={8} lg={16}>
           <div class="panel-try__head">

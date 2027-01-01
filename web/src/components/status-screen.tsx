@@ -34,7 +34,7 @@ type StatusScreenProps = {
 
 export function StatusScreen(props: StatusScreenProps) {
   return (
-    <section class={`kh-status${props.fullPage ? ' kh-status--page' : ''}`} aria-labelledby="kh-status-title">
+    <section data-kh-zone="kh-status" class={`kh-status${props.fullPage ? ' kh-status--page' : ''}`} aria-labelledby="kh-status-title">
       <div class="kh-status__glow" aria-hidden="true" />
       <Show when={props.code}><p class="kh-status__code" aria-hidden="true">{props.code}</p></Show>
       <Show when={props.tools}><div class="kh-status__tools">{props.tools}</div></Show>

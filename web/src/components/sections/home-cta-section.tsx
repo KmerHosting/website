@@ -14,7 +14,7 @@ function localizedHref(href: string, locale: KmerLocale) {
 // A flat rounded panel on the page, like the dashboard's panels (no dark band).
 export function HomeCtaSection(props: { copy: HomeExtraCopy; locale: KmerLocale }) {
   return (
-    <section id="get-started" class="cta-section" aria-labelledby="cta-title">
+    <section data-kh-zone="cta" id="get-started" class="cta-section" aria-labelledby="cta-title">
       <Grid>
         <Column sm={4} md={6} lg={10}>
           <h2 id="cta-title">{props.copy.readyTitle}</h2>

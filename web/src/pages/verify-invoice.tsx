@@ -25,7 +25,7 @@ export default function VerifyInvoicePage() {
 
   return (
     <main id="main-content" class="page-main verify-invoice">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="verify-invoice-title">
+      <section data-kh-zone="verify-invoice.hero" class="page-hero catalog-detail__hero" aria-labelledby="verify-invoice-title">
         <Grid>
           <Column sm={4} md={8} lg={11}>
             <p class="eyebrow">{copy.eyebrow}</p>
@@ -34,7 +34,7 @@ export default function VerifyInvoicePage() {
           </Column>
         </Grid>
       </section>
-      <section class="section verify-invoice__section">
+      <section data-kh-zone="verify-invoice.form" class="section verify-invoice__section">
         <Grid>
           <Column sm={4} md={8} lg={10}>
             <InvoiceVerificationIsland locale={locale} supportHref={`${prefix}/support`} copy={copy} />

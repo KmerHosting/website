@@ -24,12 +24,12 @@ export function LanguageSuggestionOption(props: { code: KmerLocale; href: string
 
 export function LanguageSuggestionCard(props: { locale: KmerLocale; options: { code: KmerLocale; href: string }[] }) {
   return (
-    <aside class="language-suggestion" aria-label={languageSuggestionIntro(props.locale)}>
+    <aside data-kh-zone="site.language" data-kh-placement="dialog" class="language-suggestion" aria-label={languageSuggestionIntro(props.locale)}>
       <p class="language-suggestion__intro">{languageSuggestionIntro(props.locale)}</p>
       <ul class="language-suggestion__list">
         <For each={props.options}>{(option) => <LanguageSuggestionOption code={option.code} href={option.href} />}</For>
       </ul>
-      <IconButton class="language-suggestion__close" size="sm" kind="ghost" label={COMMON_MESSAGES[props.locale].close} align="top-end">
+      <IconButton data-kh-track="language.dismiss" class="language-suggestion__close" size="sm" kind="ghost" label={COMMON_MESSAGES[props.locale].close} align="top-end">
         <Close size={16} />
       </IconButton>
     </aside>

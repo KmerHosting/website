@@ -51,7 +51,7 @@ const securePaymentIntro: Record<KmerLocale, string> = {
 export function PaymentMethodsStrip(props: { copy?: HomeCopy; locale?: KmerLocale }) {
   const copy = () => props.copy ?? homeCopy('en')
   return (
-    <section class="payment-methods" aria-labelledby="payment-methods-title">
+    <section data-kh-zone="payment-methods" class="payment-methods" aria-labelledby="payment-methods-title">
       <Grid>
         <Column sm={4} md={8} lg={4}>
           <h2 id="payment-methods-title" class="payment-methods__title">{copy().paymentOptions}</h2>

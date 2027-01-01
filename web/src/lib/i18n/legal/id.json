@@ -24,16 +24,16 @@
           "Informasi layanan dan konfigurasi, seperti domain, paket hosting, pengaturan server, preferensi teknis, batas penggunaan, diagnostik dukungan, dan detail provisioning.",
           "Informasi penagihan dan transaksi, seperti faktur, status pembayaran, mata uang, informasi pajak, pengembalian dana, dan referensi penyedia pembayaran. Detail kartu pembayaran harus ditangani oleh penyedia pembayaran dan tidak diminta dalam pesan dukungan.",
           "Informasi dukungan dan komunikasi, termasuk pesan, lampiran, tiket, transkrip obrolan, dan informasi yang Anda pilih untuk diberikan saat meminta bantuan.",
-          "Informasi teknis dan penggunaan, termasuk alamat IP, peramban, perangkat, sistem operasi, halaman yang dikunjungi, perujuk, stempel waktu, peristiwa keamanan, dan log layanan.",
-          "Kami juga mencatat tampilan halaman dan klik tautan di situs web kami: waktu, halaman, tautan, situs asal Anda, alamat IP, negara, dan jenis perangkat. Alamat IP disimpan selama 90 hari; setelah itu hanya total harian yang tersisa.",
-          "Informasi cookie dan penyimpanan peramban, termasuk preferensi bahasa dan pengenal teknis yang digunakan oleh fitur situs web dan analitik."
+          "Informasi teknis yang diperlukan untuk menjawab Anda dan melindungi layanan, seperti alamat IP, browser, perangkat, sistem operasi, waktu, peristiwa keamanan, dan log layanan.",
+          "Jika Anda mengizinkan, statistik penggunaan dan total interaksi, dijelaskan di Kebijakan Cookie, tanpa alamat IP atau akun Anda.",
+          "Jika Anda meminta kami memindahkan situs: nama, alamat email, pesan, dan jawaban Anda."
         ]
       },
       {
         "id": "sources",
         "title": "3. Bagaimana informasi dikumpulkan",
         "paragraphs": [
-          "Kami menerima informasi langsung dari Anda ketika Anda mengirimkan formulir, membuka percakapan dukungan, melakukan pemesanan, mengonfigurasi layanan, atau menghubungi kami. Kami juga menerima informasi secara otomatis dari peramban dan layanan yang Anda gunakan, seperti log keamanan, telemetri layanan, peristiwa analitik, dan peristiwa obrolan.",
+          "Kami menerima informasi dari Anda saat Anda mengirim formulir, menulis kepada kami, memesan atau mengatur layanan. Browser dan layanan kami juga mengirim log keamanan dan data teknis dan, hanya jika Anda mengizinkan, statistik penggunaan dan live chat.",
           "Kami dapat menerima informasi terbatas dari penyedia layanan yang mendukung pemrosesan pembayaran, pendaftaran domain, hosting, pengiriman email, keamanan, dukungan pelanggan, analitik, atau verifikasi identitas. Kami tidak meminta pihak ketiga memberikan informasi yang tidak diperlukan untuk layanan terkait."
         ]
       },
@@ -49,7 +49,7 @@
           "Untuk mengamankan situs web dan infrastruktur, mencegah penyalahgunaan, menyelidiki insiden, menegakkan aturan layanan, dan melindungi pengguna serta properti, umumnya karena kepentingan yang sah atau kewajiban hukum.",
           "Untuk menjawab pertanyaan, mengelola percakapan dukungan, mengukur kualitas layanan, dan menyampaikan pemberitahuan operasional, umumnya karena hubungan layanan atau kepentingan yang sah.",
           "Untuk mengirim buletin opsional atau komunikasi promosi hanya jika kami memiliki izin Anda atau dasar hukum lain yang berlaku. Preferensi buletin terpisah dari komunikasi layanan esensial, penagihan, keamanan, dan akun; Anda dapat berhenti berlangganan pemasaran kapan saja.",
-          "Untuk memahami penggunaan dan kinerja situs web melalui analitik, dan untuk mengoperasikan widget dukungan Brevo sebagai saluran dukungan pelanggan sebagaimana dijelaskan secara terpisah di bawah.",
+          "Untuk memahami cara situs kami dipakai dan menjalankan live chat, hanya dengan izin Anda, yang bisa dicabut kapan saja di “Kelola cookie”.",
           "Untuk mematuhi hukum, permintaan yang sah, penyelesaian sengketa, audit, serta penetapan atau pembelaan klaim hukum."
         ]
       },
@@ -57,7 +57,7 @@
         "id": "chat",
         "title": "5. Obrolan langsung dan Brevo Conversations",
         "paragraphs": [
-          "KmerHosting memuat Brevo Conversations secara otomatis sebagai saluran dukungan. Bergantung pada konfigurasi Brevo dan peramban Anda, pemuatan widget dapat memungkinkan Brevo memproses konteks pengunjung seperti halaman yang sedang dilihat, URL, negara atau perkiraan lokasi, perangkat, peramban, perujuk, waktu di halaman, dan aktivitas widget sebelum Anda membuka atau mengirim obrolan.",
+          "Jika Anda menerima live chat, Brevo menerima alamat IP, rincian browser, halaman yang dibuka, dan pesan Anda, lalu menanganinya sesuai kebijakan privasinya sendiri. Anda bisa membuka tiket tanpa chat.",
           "Jika Anda memberikan nama, alamat email, nomor telepon, atau detail lain pada formulir kontak obrolan, detail tersebut dan percakapan dapat dikaitkan dengan kontak Brevo agar kami dapat membalas dan mengelola permintaan. Jangan mengirim kata sandi, kunci pribadi, nomor kartu pembayaran, token autentikasi, atau informasi rahasia pihak ketiga melalui obrolan.",
           "Brevo adalah penyedia layanan terpisah. Pemrosesannya juga diatur oleh ketentuan dan dokumentasi privasinya sendiri. Kami menggunakan widget untuk memberikan dukungan; membuka widget tidak dengan sendirinya mengidentifikasi Anda sebagai pelanggan KmerHosting. Jika Anda mengirim formulir kontak atau pesan, informasi yang Anda berikan dapat digunakan untuk membalas Anda dan mengelola permintaan."
         ]
@@ -81,7 +81,8 @@
         "id": "retention",
         "title": "8. Penyimpanan",
         "paragraphs": [
-          "Kami menyimpan informasi hanya selama waktu yang cukup diperlukan untuk tujuan yang dijelaskan dalam kebijakan ini, termasuk penyediaan layanan, keamanan, dukungan, akuntansi, kepatuhan hukum, penyelesaian sengketa, pencegahan penipuan, dan penegakan perjanjian. Periode penyimpanan berbeda menurut kategori dan layanan dan juga dapat dipengaruhi oleh persyaratan hukum Kamerun yang berlaku. Ketika informasi tidak lagi diperlukan, kami menghapusnya, menganonimkannya, atau membatasinya secara aman jika penghapusan tidak dapat segera dilakukan."
+          "Kami menyimpan informasi hanya selama waktu yang cukup diperlukan untuk tujuan yang dijelaskan dalam kebijakan ini, termasuk penyediaan layanan, keamanan, dukungan, akuntansi, kepatuhan hukum, penyelesaian sengketa, pencegahan penipuan, dan penegakan perjanjian. Periode penyimpanan berbeda menurut kategori dan layanan dan juga dapat dipengaruhi oleh persyaratan hukum Kamerun yang berlaku. Ketika informasi tidak lagi diperlukan, kami menghapusnya, menganonimkannya, atau membatasinya secara aman jika penghapusan tidak dapat segera dilakukan.",
+          "Statistik penggunaan: peristiwa paling lama 24 jam, total per jam 72 jam, total harian 13 bulan. Permintaan migrasi: 12 bulan setelah pembaruan terakhir; bentuk teracak alamat IP yang membatasi penyalahgunaan dihapus dalam sekitar 24 jam. Catatan lama tampilan halaman dan klik, dengan alamat IP: 90 hari."
         ]
       },
       {
@@ -337,45 +338,182 @@
   },
   "cookies": {
     "title": "Kebijakan Cookie",
-    "description": "Cookie esensial dan penyimpanan peramban yang digunakan untuk mengoperasikan situs web dan layanan KmerHosting.",
+    "description": "Apa yang disimpan situs kami di browser Anda, alasannya, berapa lama, dan cara berubah pikiran.",
     "sections": [
       {
-        "id": "what",
-        "title": "1. Apa itu cookie dan teknologi serupa",
+        "id": "arrive",
+        "title": "1. Saat Anda datang",
         "paragraphs": [
-          "Cookie adalah berkas kecil yang disimpan oleh situs web di peramban Anda. Teknologi serupa meliputi penyimpanan lokal, skrip, SDK, dan pengenal yang mengingat pengaturan atau mengukur aktivitas. Kebijakan ini menjelaskan bagaimana KmerHosting menggunakannya pada situs web publik dan halaman layanannya."
+          "Server kami menerima permintaan dan alamat IP Anda untuk menjawab. Kami juga memakai yang diperlukan untuk memasukkan Anda, melindungi akun, mengingat pengaturan, dan melakukan yang Anda minta. Anda bisa memakai situs dan akun tanpa menerima penggunaan opsional apa pun."
         ]
       },
       {
-        "id": "uses",
-        "title": "2. Bagaimana KmerHosting menggunakannya",
+        "id": "decide",
+        "title": "2. Yang Anda putuskan",
         "paragraphs": [
-          "KmerHosting menggunakan cookie dan teknologi peramban serupa untuk pengoperasian situs web, preferensi bahasa, keamanan, analitik, fitur dukungan, dan integrasi dengan layanan eksternal."
-        ],
-        "bullets": [
-          "Teknologi esensial dan preferensi dapat menjaga situs tetap berfungsi, mengingat bahasa yang dipilih, mempertahankan status terkait keamanan, atau mendukung layanan yang Anda minta secara eksplisit.",
-          "Google Analytics digunakan untuk memahami kunjungan, penggunaan, kinerja, dan kualitas layanan.",
-          "Brevo Conversations dapat menggunakan cookie atau pengenal serupa ketika widget dukungan obrolan langsung dimuat.",
-          "Portal eksternal, penyedia pembayaran, registri domain, jaringan sosial, dan layanan tertaut lainnya dapat menggunakan teknologi mereka sendiri berdasarkan kebijakan mereka sendiri."
+          "Di “Kelola cookie”, di bagian bawah halaman kami, Anda menerima atau menolak setiap penggunaan opsional secara terpisah: cookie, penyimpanan browser, skrip, dan modul tersemat. Tanpa izin Anda, kami tidak mengukur kunjungan untuk statistik dan tidak mempelajari cara Anda memakai halaman kami.",
+          "Menutup kartu tidak menerima apa pun. Pilihan Anda berlaku 180 hari di browser ini. Jika browser mengirim sinyal Global Privacy Control, afiliasi tetap nonaktif."
         ]
       },
       {
-        "id": "browser-controls",
-        "title": "3. Kontrol peramban",
+        "id": "measure",
+        "title": "3. Kunjungan dan interaksi",
         "paragraphs": [
-          "Anda dapat meninjau, menghapus, atau memblokir cookie dan data situs melalui pengaturan peramban Anda. Memblokir penyimpanan peramban dapat menyebabkan preferensi bahasa, autentikasi, kontrol keamanan, analitik, obrolan, atau layanan yang diminta tidak berfungsi sebagaimana mestinya."
+          "Jika Anda menerima pengukuran audiens, kami menghitung halaman yang dilihat, tombol yang dipakai, dan langkah kunjungan, dengan nama situs asal, bahasa, jenis perangkat, dan kunci acak tab. Alamat IP dan akun Anda tidak dicatat bersamanya.",
+          "Analisis interaksi adalah pilihan terpisah. Perangkat Anda menjumlahkan area halaman publik yang dilewati kursor atau dicapai dengan menggulir, lalu mengirim totalnya. Kami tidak pernah merekam sesi, ketikan, atau isi formulir Anda."
         ]
       },
       {
-        "id": "third-party",
-        "title": "4. Layanan pihak ketiga",
+        "id": "table",
+        "title": "4. Apa yang dipakai dan berapa lama",
+        "table": {
+          "head": [
+            "Nama",
+            "Penyedia",
+            "Tujuan dan data",
+            "Kategori",
+            "Mulai",
+            "Di browser Anda",
+            "Di server kami"
+          ],
+          "rows": [
+            [
+              "kh_consent",
+              "KmerHosting",
+              "Pilihan privasi Anda: penggunaan yang diterima dan tanggalnya. Tanpa pengenal.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "180 hari",
+              "Tidak ada"
+            ],
+            [
+              "kh_locale",
+              "KmerHosting",
+              "Bahasa yang Anda pilih.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "1 tahun",
+              "Tidak ada"
+            ],
+            [
+              "kh_lang_hint",
+              "KmerHosting",
+              "Bahwa Anda menutup saran, pengumuman, atau kartu privasi.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "180 hari",
+              "Tidak ada"
+            ],
+            [
+              "kh-campaign-hidden:*",
+              "KmerHosting",
+              "Bahwa Anda menutup saran, pengumuman, atau kartu privasi.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "Sampai Anda menghapusnya",
+              "Tidak ada"
+            ],
+            [
+              "kh_consent_closed",
+              "KmerHosting",
+              "Bahwa Anda menutup saran, pengumuman, atau kartu privasi.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "Sampai tab ditutup",
+              "Tidak ada"
+            ],
+            [
+              "kmerhosting-website-theme",
+              "KmerHosting",
+              "Tema terang atau gelap.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "Sampai Anda menghapusnya",
+              "Tidak ada"
+            ],
+            [
+              "sb-*, kmerhosting_dash_*",
+              "KmerHosting",
+              "Menjaga Anda tetap masuk di dasbor, portal, atau forum.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "Sampai Anda keluar atau sesi berakhir",
+              "Bersama akun Anda"
+            ],
+            [
+              "Turnstile",
+              "Cloudflare",
+              "Memeriksa bahwa formulir dikirim manusia, dengan alamat IP dan rincian browser.",
+              "Sangat diperlukan",
+              "Saat Anda memakainya",
+              "Ditetapkan penyedia",
+              "Tidak ada"
+            ],
+            [
+              "kh_session_*, kh_origin",
+              "KmerHosting",
+              "Halaman yang dilihat, tombol yang dipakai, langkah kunjungan, situs asal, bahasa, jenis perangkat, kunci acak.",
+              "Pengukuran kunjungan",
+              "Setelah Anda menerima",
+              "30 menit tanpa aktivitas",
+              "Peristiwa: paling lama 24 jam. Total per jam: 72 jam. Total harian: 13 bulan."
+            ],
+            [
+              "interaction_summary",
+              "KmerHosting",
+              "Area halaman publik yang dilewati kursor atau dicapai dengan menggulir, dalam bentuk total.",
+              "Interaksi",
+              "Setelah Anda menerima",
+              "Tidak ada",
+              "Peristiwa: paling lama 24 jam. Total per jam: 72 jam. Total harian: 13 bulan."
+            ],
+            [
+              "BrevoConversations.*, SibConversations.*",
+              "Brevo",
+              "Alamat IP, rincian browser, halaman yang dibuka, dan pesan Anda.",
+              "Live chat",
+              "Setelah Anda menerima",
+              "Sampai Anda menghapusnya",
+              "Ditetapkan penyedia"
+            ],
+            [
+              "kh_ref, kh_ref_sub",
+              "KmerHosting",
+              "Kode mitra yang mengirim Anda.",
+              "Afiliasi",
+              "Setelah Anda menerima",
+              "60 hari",
+              "Bersama akun Anda"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "services",
+        "title": "5. Live chat dan perusahaan lain",
         "paragraphs": [
-          "Layanan pihak ketiga dapat menetapkan cookie mereka sendiri atau mengumpulkan informasi berdasarkan ketentuan dan pemberitahuan privasi mereka sendiri. KmerHosting tidak mengendalikan penyimpanan peramban yang dibuat langsung oleh situs web atau penyedia eksternal."
+          "Jika Anda menerima live chat, Brevo menerima alamat IP, rincian browser, halaman yang dibuka, dan pesan Anda, lalu menanganinya sesuai kebijakan privasinya sendiri. Anda bisa membuka tiket tanpa chat.",
+          "Cloudflare mengirimkan halaman kami dan melindungi beberapa formulir dari robot. Jika Anda membayar atau masuk lewat perusahaan lain, kebijakan perusahaan itu berlaku."
+        ]
+      },
+      {
+        "id": "logs",
+        "title": "6. Log server",
+        "paragraphs": [
+          "Sebagian log teknis berisi alamat IP, waktu, dan alamat yang diminta, untuk keamanan dan pemecahan masalah. Kami tidak memakainya untuk mengikuti kunjungan orang yang menolak pengukuran audiens.",
+          "Sebelum versi ini, kami mencatat tampilan halaman dan klik tautan dengan alamat IP. Ini sudah berhenti, dan catatan yang tersisa dihapus 90 hari setelah dibuat."
+        ]
+      },
+      {
+        "id": "change",
+        "title": "7. Berubah pikiran",
+        "paragraphs": [
+          "Buka “Kelola cookie” kapan saja untuk melihat atau mencabut izin. Pencabutan menghentikan penggunaan dan menghapus yang disimpannya di browser ini. Total harian yang sudah dihitung tidak berisi kunci acak, sehingga satu kunjungan tidak bisa dikeluarkan darinya. Anda juga bisa menghapus data browser: kami akan bertanya lagi."
         ]
       },
       {
         "id": "changes",
-        "title": "5. Perubahan dan kontak",
+        "title": "8. Perubahan dan kontak",
         "paragraphs": [
           "Kami dapat memperbarui Kebijakan Cookie ini ketika situs web, layanan, atau penyedia berubah. Tanggal efektif menunjukkan versi saat ini. Pertanyaan tentang cookie atau penyimpanan peramban dapat dikirim ke hello@kmerhosting.com."
         ]

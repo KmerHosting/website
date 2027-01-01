@@ -29,7 +29,7 @@ const navLinks = [
 
 function MobileMenu(props: { copy: HeaderCopy; locale: KmerLocale; onNavigate: () => void }) {
   return (
-    <li class="mobile-menu">
+    <li class="mobile-menu" data-kh-placement="menu">
       <ul class="mobile-menu__grid">
         <For each={navLinks}>
           {(link) => {
@@ -132,6 +132,7 @@ function LanguageMenu(props: { locale: KmerLocale; copy: HeaderCopy; pathname: s
         <div class="cds--tooltip-trigger__wrapper">
           <button
             ref={trigger}
+            data-kh-track="language.open"
             aria-haspopup="true"
             aria-expanded={open() ? 'true' : 'false'}
             aria-controls={open() ? menuId : undefined}
@@ -166,6 +167,8 @@ function LanguageMenu(props: { locale: KmerLocale; copy: HeaderCopy; pathname: s
                   <button
                     class={`cds--overflow-menu-options__btn ${item.code === props.locale ? 'site-header__language-option site-header__language-option--current' : 'site-header__language-option'}`}
                     role="menuitem"
+                    data-kh-track="language.choose"
+                    data-kh-placement="menu"
                     tabIndex={-1}
                     aria-current={item.code === props.locale ? 'true' : undefined}
                     onClick={() => selectLocale(item.code)}
@@ -239,9 +242,10 @@ export function SiteHeader(props: { locale: KmerLocale; copy: HeaderCopy; pathna
   })
 
   return (
-    <header aria-label="KmerHosting" class={`cds--header site-header${fold() ? ' site-header--fold' : ''}`}>
+    <header aria-label="KmerHosting" data-kh-zone="site.header" class={`cds--header site-header${fold() ? ' site-header--fold' : ''}`}>
       <a class="cds--skip-to-content" href="#main-content" tabIndex={0}>{props.copy.skip}</a>
       <button
+        data-kh-track="menu.toggle"
         aria-expanded={expanded() ? 'true' : 'false'}
         aria-label={expanded() ? props.copy.closeNavigation : props.copy.openNavigation}
         class={`cds--header__action${expanded() ? ' cds--header__action--active' : ''} cds--header__menu-trigger cds--header__menu-toggle cds--header__menu-toggle__hidden`}
@@ -290,6 +294,7 @@ export function SiteHeader(props: { locale: KmerLocale; copy: HeaderCopy; pathna
         <span class="cds--popover-container cds--popover--caret cds--popover--high-contrast cds--popover--bottom-end cds--tooltip cds--icon-tooltip">
           <div class="cds--tooltip-trigger__wrapper">
             <button
+              data-kh-track="theme.toggle"
               aria-label={isDark() ? props.copy.useLightTheme : props.copy.useDarkTheme}
               aria-labelledby={themeTooltip}
               class={`cds--header__action ${buttonClass({ kind: 'ghost', size: 'lg', hasIconOnly: true })}`}

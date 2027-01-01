@@ -27,7 +27,7 @@ export default function AffiliatesPage() {
 
   return (
     <main id="main-content" class="page-main partners-page program-page">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="affiliates-title">
+      <section data-kh-zone="affiliates.hero" class="page-hero catalog-detail__hero" aria-labelledby="affiliates-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <p class="eyebrow">{copy.eyebrow}</p>
@@ -41,7 +41,7 @@ export default function AffiliatesPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-label={copy.eyebrow}>
+      <section data-kh-zone="affiliates-facts" class="section" aria-label={copy.eyebrow}>
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <ul class="program-numbers">
@@ -56,7 +56,7 @@ export default function AffiliatesPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="affiliates-steps-title">
+      <section data-kh-zone="affiliates-steps" class="section products-section" aria-labelledby="affiliates-steps-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="affiliates-steps-title" class="section__title">{copy.stepsTitle}</h2>
@@ -73,7 +73,7 @@ export default function AffiliatesPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="affiliates-rules-title">
+      <section data-kh-zone="affiliates-rules" class="section" aria-labelledby="affiliates-rules-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="affiliates-rules-title" class="section__title">{copy.rulesTitle}</h2>
@@ -86,7 +86,7 @@ export default function AffiliatesPage() {
         </Grid>
       </section>
 
-      <section class="section products-section" aria-labelledby="affiliates-compare-title">
+      <section data-kh-zone="affiliates-compare" class="section products-section" aria-labelledby="affiliates-compare-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="affiliates-compare-title" class="section__title">{copy.compareTitle}</h2>
@@ -106,7 +106,7 @@ export default function AffiliatesPage() {
         </Grid>
       </section>
 
-      <section class="section" aria-labelledby="affiliates-faq-title">
+      <section data-kh-zone="affiliates-faq" class="section" aria-labelledby="affiliates-faq-title">
         <Grid>
           <Column sm={4} md={8} lg={5}>
             <h2 id="affiliates-faq-title" class="section__title">{copy.faqTitle}</h2>
@@ -123,7 +123,7 @@ export default function AffiliatesPage() {
         </Grid>
       </section>
 
-      <section class="section partners-cta" aria-labelledby="affiliates-final-title">
+      <section data-kh-zone="affiliates-final" class="section partners-cta" aria-labelledby="affiliates-final-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h2 id="affiliates-final-title" class="section__title">{copy.finalTitle}</h2>

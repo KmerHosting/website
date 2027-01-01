@@ -74,7 +74,7 @@ export function ProductWaitlistForm(props: { product: string; locale: string; co
         <Show when={failure()}>
           <InlineNotification kind="error" lowContrast hideCloseButton title={failure()} />
         </Show>
-        <Button type="submit" renderIcon={Email} disabled={sending()}>{sending() ? props.copy.sending : props.copy.submit}</Button>
+        <Button type="submit" data-kh-track="waitlist.submit" renderIcon={Email} disabled={sending()}>{sending() ? props.copy.sending : props.copy.submit}</Button>
       </form>
     </Show>
   )

@@ -160,6 +160,7 @@ export function SiteAccountState(props: { locale: KmerLocale; dashLabel: string;
           </Button>
           <div class="site-header__profile-menu">
             <Button
+              data-kh-track="account.open"
               aria-expanded={profileOpen()}
               aria-haspopup="dialog"
               aria-label={state().fullName ? `${props.accountLabel}: ${state().fullName}` : props.accountLabel}

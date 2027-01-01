@@ -94,7 +94,7 @@ export default function ChangelogPage() {
 
   return (
     <main id="main-content" class="page-main">
-      <section class="catalog-detail__hero" aria-labelledby="changelog-title">
+      <section data-kh-zone="changelog.hero" class="catalog-detail__hero" aria-labelledby="changelog-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="changelog-title" class="catalog-detail__title">{copy.changelogTitle}</h1>
@@ -112,7 +112,7 @@ export default function ChangelogPage() {
         })}
       />
 
-      <section class="section products-section" aria-labelledby="changelog-releases-title">
+      <section data-kh-zone="changelog-releases" class="section products-section" aria-labelledby="changelog-releases-title">
         <Grid>
           <Column sm={4} md={4} lg={5}>
             <h2 id="changelog-releases-title" class="section__title">{copy.latestUpdates}</h2>

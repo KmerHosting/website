@@ -106,7 +106,7 @@ export function ServiceLandingPage(props: { path: string }) {
     <main id="main-content" class="page-main service-landing detail-page">
       <script type="application/ld+json" innerHTML={JSON.stringify(breadcrumbData)} />
       <script type="application/ld+json" innerHTML={JSON.stringify(listData)} />
-      <section class="page-hero catalog-detail__hero" aria-labelledby="service-landing-title">
+      <section data-kh-zone="service-landing.hero" class="page-hero catalog-detail__hero" aria-labelledby="service-landing-title">
         <Grid>
           <Column sm={4} md={8} lg={12}>
             <Breadcrumb noTrailingSlash aria-label={fixedLabels(locale).breadcrumb} class="catalog-detail__breadcrumb page-breadcrumb">
@@ -119,7 +119,7 @@ export function ServiceLandingPage(props: { path: string }) {
           </Column>
         </Grid>
       </section>
-      <section class="section service-cards" aria-label={name}>
+      <section data-kh-zone="service-landing.cards" class="section service-cards" aria-label={name}>
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <ul class="service-cards__list" role="list">

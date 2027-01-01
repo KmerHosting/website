@@ -32,7 +32,7 @@ export default function ServicesPage() {
 
   return (
     <main id="main-content" class="page-main">
-      <section class="page-hero catalog-detail__hero" aria-labelledby="services-index-title">
+      <section data-kh-zone="services-index.hero" class="page-hero catalog-detail__hero" aria-labelledby="services-index-title">
         <Grid>
           <Column sm={4} md={6} lg={10}>
             <h1 id="services-index-title" class="catalog-detail__title">{copy.services}</h1>
@@ -41,7 +41,7 @@ export default function ServicesPage() {
         </Grid>
       </section>
 
-      <section class="section services-index" aria-labelledby="services-index-list-title">
+      <section data-kh-zone="services-index-list" class="section services-index" aria-labelledby="services-index-list-title">
         <Grid>
           <Column sm={4} md={8} lg={16}>
             <h2 id="services-index-list-title" class="section__title">{copy.servicesTitle}</h2>

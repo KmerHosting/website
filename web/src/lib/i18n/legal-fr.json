@@ -23,16 +23,16 @@
           "Informations de service et de configuration, comme les domaines, les offres d’hébergement, les réglages des serveurs, les préférences techniques, les limites d’utilisation, les diagnostics de support et les détails de mise en service.",
           "Informations de facturation et de transaction, comme les factures, l’état des paiements, la devise, les informations fiscales, les remboursements et les références des prestataires de paiement. Les données de carte bancaire sont traitées par le prestataire de paiement et ne sont jamais demandées dans les messages au support.",
           "Informations de support et de communication, y compris les messages, pièces jointes, tickets, transcriptions de chat et informations que vous choisissez de fournir en demandant de l’aide.",
-          "Informations techniques et d’utilisation, y compris l’adresse IP, le navigateur, l’appareil, le système d’exploitation, les pages consultées, le référent, les horodatages, les événements de sécurité et les journaux des services.",
-          "Nous enregistrons aussi les pages vues et les clics sur les liens de notre site : l’heure, la page, le lien, le site d’où vous venez, votre adresse IP, votre pays et le type d’appareil. Les adresses IP sont conservées 90 jours ; ensuite, seuls des totaux quotidiens subsistent.",
-          "Informations liées aux cookies et au stockage du navigateur, y compris les préférences de langue et les identifiants techniques utilisés par les fonctions du site et les outils de mesure d’audience."
+          "Les informations techniques nécessaires pour vous répondre et protéger le service, comme l’adresse IP, le navigateur, l’appareil, le système d’exploitation, l’heure, les événements de sécurité et les journaux du service.",
+          "Si vous l’autorisez, des statistiques d’utilisation et des totaux d’interactions, décrits dans la politique relative aux cookies, sans votre adresse IP ni votre compte.",
+          "Si vous nous demandez de déplacer un site : votre nom, votre adresse e-mail, votre message et vos réponses."
         ]
       },
       {
         "id": "sources",
         "title": "3. Comment les informations sont collectées",
         "paragraphs": [
-          "Nous recevons des informations directement de votre part lorsque vous envoyez un formulaire, ouvrez une conversation avec le support, passez une commande, configurez un service ou nous contactez. Nous recevons aussi automatiquement des informations du navigateur et des services que vous utilisez, comme les journaux de sécurité, la télémétrie des services, les événements de mesure d’audience et les événements de chat.",
+          "Nous recevons des informations de votre part lorsque vous envoyez un formulaire, nous écrivez, commandez ou configurez un service. Votre navigateur et nos services envoient aussi des journaux de sécurité et des données techniques et, seulement si vous les autorisez, les statistiques d’utilisation et le chat en direct.",
           "Nous pouvons recevoir des informations limitées de prestataires qui nous aident pour le traitement des paiements, l’enregistrement des domaines, l’hébergement, l’envoi d’e-mails, la sécurité, le support client, la mesure d’audience ou la vérification d’identité. Nous ne demandons pas à des tiers de fournir des informations inutiles au service concerné."
         ]
       },
@@ -48,7 +48,7 @@
           "Sécuriser le site et l’infrastructure, prévenir les abus, enquêter sur les incidents, faire respecter les règles des services et protéger les utilisateurs et les biens, en général sur la base d’intérêts légitimes ou d’obligations légales.",
           "Répondre aux questions, gérer les conversations de support, mesurer la qualité du service et communiquer des informations opérationnelles, en général en raison de la relation de service ou d’intérêts légitimes.",
           "Envoyer des newsletters ou communications promotionnelles facultatives uniquement lorsque nous avons votre autorisation ou une autre base légale applicable. Les préférences de newsletter sont distinctes des communications essentielles liées au service, à la facturation, à la sécurité et au compte ; vous pouvez vous désabonner du marketing à tout moment.",
-          "Comprendre l’utilisation et les performances du site grâce à la mesure d’audience, et faire fonctionner le widget de support Brevo comme canal d’assistance, comme décrit séparément ci-dessous.",
+          "Pour comprendre comment nos sites sont utilisés et faire fonctionner le chat en direct, uniquement avec votre accord, que vous pouvez retirer à tout moment dans « Gérer mes cookies ».",
           "Respecter la loi, les demandes légitimes des autorités, la résolution des litiges, les audits, ainsi que la constatation ou la défense de droits en justice."
         ]
       },
@@ -56,7 +56,7 @@
         "id": "chat",
         "title": "5. Chat en direct et Brevo Conversations",
         "paragraphs": [
-          "KmerHosting charge automatiquement Brevo Conversations comme canal de support. Selon la configuration de Brevo et votre navigateur, le chargement du widget peut permettre à Brevo de traiter des éléments de contexte du visiteur, comme la page consultée, l’URL, le pays ou la localisation approximative, l’appareil, le navigateur, le référent, le temps passé sur la page et l’activité du widget, avant même que vous ouvriez ou envoyiez un chat.",
+          "Si vous acceptez le chat en direct, Brevo reçoit votre adresse IP, des détails de votre navigateur, la page où vous êtes et vos messages, et les traite selon sa propre politique de confidentialité. Vous pouvez ouvrir un ticket sans le chat.",
           "Si vous indiquez votre nom, votre adresse e-mail, votre numéro de téléphone ou d’autres informations dans le formulaire de contact du chat, ces informations et la conversation peuvent être associées à un contact Brevo afin que nous puissions vous répondre et gérer la demande. N’envoyez jamais de mots de passe, clés privées, numéros de carte bancaire, jetons d’authentification ou informations confidentielles de tiers par chat.",
           "Brevo est un prestataire distinct. Ses traitements sont aussi régis par ses propres conditions et sa documentation sur la confidentialité. Nous utilisons le widget pour assurer le support ; ouvrir le widget ne vous identifie pas à lui seul comme client KmerHosting. Si vous envoyez un formulaire de contact ou un message, les informations fournies peuvent servir à vous répondre et à gérer la demande."
         ]
@@ -80,7 +80,8 @@
         "id": "retention",
         "title": "8. Durée de conservation",
         "paragraphs": [
-          "Nous conservons les informations uniquement le temps raisonnablement nécessaire aux finalités décrites dans cette politique, notamment la fourniture du service, la sécurité, le support, la comptabilité, le respect de la loi, la résolution des litiges, la prévention de la fraude et l’application des contrats. Les durées de conservation varient selon la catégorie et le service et peuvent aussi dépendre des exigences légales camerounaises applicables. Lorsque les informations ne sont plus nécessaires, nous les supprimons, les anonymisons ou en restreignons l’accès de manière sécurisée si la suppression n’est pas immédiatement possible."
+          "Nous conservons les informations uniquement le temps raisonnablement nécessaire aux finalités décrites dans cette politique, notamment la fourniture du service, la sécurité, le support, la comptabilité, le respect de la loi, la résolution des litiges, la prévention de la fraude et l’application des contrats. Les durées de conservation varient selon la catégorie et le service et peuvent aussi dépendre des exigences légales camerounaises applicables. Lorsque les informations ne sont plus nécessaires, nous les supprimons, les anonymisons ou en restreignons l’accès de manière sécurisée si la suppression n’est pas immédiatement possible.",
+          "Statistiques d’utilisation : événements 24 heures au maximum, totaux horaires 72 heures, totaux quotidiens 13 mois. Demandes de migration : 12 mois après leur dernière mise à jour ; la forme brouillée de l’adresse IP qui limite les abus est effacée en 24 heures environ. Anciens enregistrements de pages vues et de clics, avec une adresse IP : 90 jours."
         ]
       },
       {
@@ -336,45 +337,182 @@
   },
   "cookies": {
     "title": "Politique relative aux cookies",
-    "description": "Les cookies essentiels et le stockage du navigateur utilisés pour faire fonctionner les sites et services KmerHosting.",
+    "description": "Ce que nos sites conservent dans votre navigateur, pourquoi, pendant combien de temps, et comment changer d’avis.",
     "sections": [
       {
-        "id": "what",
-        "title": "1. Ce que sont les cookies et technologies similaires",
+        "id": "arrive",
+        "title": "1. À votre arrivée",
         "paragraphs": [
-          "Les cookies sont de petits fichiers qu’un site enregistre dans votre navigateur. Les technologies similaires comprennent le stockage local, les scripts, les SDK et les identifiants qui mémorisent des réglages ou mesurent l’activité. Cette politique explique comment KmerHosting les utilise sur ses sites publics et ses pages de services."
+          "Nos serveurs reçoivent votre requête et votre adresse IP pour vous répondre. Nous utilisons aussi ce qui est nécessaire pour vous connecter, protéger votre compte, retenir vos réglages et faire ce que vous demandez. Vous pouvez utiliser le site et votre compte sans accepter aucun usage facultatif."
         ]
       },
       {
-        "id": "uses",
-        "title": "2. Comment KmerHosting les utilise",
+        "id": "decide",
+        "title": "2. Ce que vous décidez",
         "paragraphs": [
-          "KmerHosting utilise des cookies et des technologies de navigateur similaires pour le fonctionnement du site, les préférences de langue, la sécurité, la mesure d’audience, les fonctions de support et les intégrations avec des services externes."
-        ],
-        "bullets": [
-          "Les technologies essentielles et de préférence peuvent assurer le fonctionnement du site, mémoriser la langue choisie, conserver un état lié à la sécurité ou faire fonctionner un service que vous demandez expressément.",
-          "Google Analytics est utilisé pour comprendre les visites, l’utilisation, les performances et la qualité du service.",
-          "Brevo Conversations peut utiliser des cookies ou des identifiants similaires lorsque le widget de chat du support est chargé.",
-          "Les portails externes, prestataires de paiement, registres de domaines, réseaux sociaux et autres services liés peuvent utiliser leurs propres technologies selon leurs propres politiques."
+          "Dans « Gérer mes cookies », en bas de nos pages, vous acceptez ou refusez chaque usage facultatif séparément : cookies, stockage du navigateur, scripts et modules intégrés. Sans votre accord, nous ne mesurons pas votre visite à des fins statistiques et nous n’étudions pas votre usage de nos pages.",
+          "Fermer la carte n’accepte rien. Votre choix vaut 180 jours dans ce navigateur. Si votre navigateur envoie un signal Global Privacy Control, l’affiliation reste désactivée."
         ]
       },
       {
-        "id": "browser-controls",
-        "title": "3. Réglages du navigateur",
+        "id": "measure",
+        "title": "3. Visites et interactions",
         "paragraphs": [
-          "Vous pouvez consulter, supprimer ou bloquer les cookies et les données de site dans les réglages de votre navigateur. Bloquer le stockage du navigateur peut empêcher les préférences de langue, l’authentification, les contrôles de sécurité, la mesure d’audience, le chat ou les services demandés de fonctionner normalement."
+          "Si vous acceptez la mesure d’audience, nous comptons les pages vues, les boutons utilisés et les étapes d’une visite, avec le nom du site d’où vous venez, la langue, le type d’appareil et une clé aléatoire de l’onglet. Ni votre adresse IP ni votre compte ne sont enregistrés avec ces données.",
+          "L’analyse des interactions est un choix séparé. Votre appareil additionne les zones des pages publiques survolées ou atteintes en défilant, puis envoie les totaux. Nous n’enregistrons jamais votre session, vos frappes ni ce que vous saisissez dans les formulaires."
         ]
       },
       {
-        "id": "third-party",
-        "title": "4. Services tiers",
+        "id": "table",
+        "title": "4. Ce qui est utilisé, et pendant combien de temps",
+        "table": {
+          "head": [
+            "Nom",
+            "Fournisseur",
+            "Finalité et données",
+            "Catégorie",
+            "Déclencheur",
+            "Dans votre navigateur",
+            "Sur nos serveurs"
+          ],
+          "rows": [
+            [
+              "kh_consent",
+              "KmerHosting",
+              "Vos choix de confidentialité : les usages acceptés et la date. Aucun identifiant.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "180 jours",
+              "Rien"
+            ],
+            [
+              "kh_locale",
+              "KmerHosting",
+              "La langue que vous avez choisie.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "1 an",
+              "Rien"
+            ],
+            [
+              "kh_lang_hint",
+              "KmerHosting",
+              "Que vous avez fermé une suggestion, une annonce ou la carte de confidentialité.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "180 jours",
+              "Rien"
+            ],
+            [
+              "kh-campaign-hidden:*",
+              "KmerHosting",
+              "Que vous avez fermé une suggestion, une annonce ou la carte de confidentialité.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "Jusqu’à ce que vous l’effaciez",
+              "Rien"
+            ],
+            [
+              "kh_consent_closed",
+              "KmerHosting",
+              "Que vous avez fermé une suggestion, une annonce ou la carte de confidentialité.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "Jusqu’à la fermeture de l’onglet",
+              "Rien"
+            ],
+            [
+              "kmerhosting-website-theme",
+              "KmerHosting",
+              "Le thème clair ou sombre.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "Jusqu’à ce que vous l’effaciez",
+              "Rien"
+            ],
+            [
+              "sb-*, kmerhosting_dash_*",
+              "KmerHosting",
+              "Vous garde connecté au tableau de bord, au portail ou au forum.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "Jusqu’à la déconnexion ou l’expiration de la session",
+              "Avec votre compte"
+            ],
+            [
+              "Turnstile",
+              "Cloudflare",
+              "Vérifie qu’une personne envoie le formulaire, avec votre adresse IP et des détails du navigateur.",
+              "Strictement nécessaires",
+              "Quand vous l’utilisez",
+              "Fixé par le fournisseur",
+              "Rien"
+            ],
+            [
+              "kh_session_*, kh_origin",
+              "KmerHosting",
+              "Pages vues, boutons utilisés, étapes d’une visite, site d’où vous venez, langue, type d’appareil, clé aléatoire.",
+              "Mesure d’audience",
+              "Après votre accord",
+              "30 minutes sans activité",
+              "Événements : 24 heures au maximum. Totaux horaires : 72 heures. Totaux quotidiens : 13 mois."
+            ],
+            [
+              "interaction_summary",
+              "KmerHosting",
+              "Zones des pages publiques survolées ou atteintes en défilant, sous forme de totaux.",
+              "Interactions",
+              "Après votre accord",
+              "Rien",
+              "Événements : 24 heures au maximum. Totaux horaires : 72 heures. Totaux quotidiens : 13 mois."
+            ],
+            [
+              "BrevoConversations.*, SibConversations.*",
+              "Brevo",
+              "Votre adresse IP, des détails du navigateur, la page où vous êtes et vos messages.",
+              "Chat en direct",
+              "Après votre accord",
+              "Jusqu’à ce que vous l’effaciez",
+              "Fixé par le fournisseur"
+            ],
+            [
+              "kh_ref, kh_ref_sub",
+              "KmerHosting",
+              "Le code du partenaire qui vous a envoyé.",
+              "Affiliation",
+              "Après votre accord",
+              "60 jours",
+              "Avec votre compte"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "services",
+        "title": "5. Chat en direct et autres entreprises",
         "paragraphs": [
-          "Des services tiers peuvent déposer leurs propres cookies ou collecter des informations selon leurs propres conditions et avis de confidentialité. KmerHosting ne contrôle pas le stockage de navigateur créé directement par un site ou un prestataire externe."
+          "Si vous acceptez le chat en direct, Brevo reçoit votre adresse IP, des détails de votre navigateur, la page où vous êtes et vos messages, et les traite selon sa propre politique de confidentialité. Vous pouvez ouvrir un ticket sans le chat.",
+          "Cloudflare distribue nos pages et protège certains formulaires contre les robots. Si vous payez ou vous connectez par une autre entreprise, sa propre politique s’applique."
+        ]
+      },
+      {
+        "id": "logs",
+        "title": "6. Journaux des serveurs",
+        "paragraphs": [
+          "Certains journaux techniques contiennent votre adresse IP, l’heure et l’adresse demandée, pour la sécurité et le diagnostic. Nous ne les utilisons pas pour suivre les visites des personnes qui refusent la mesure d’audience.",
+          "Avant cette version, nous enregistrions les pages vues et les clics sur les liens avec l’adresse IP. C’est terminé, et les enregistrements restants sont supprimés 90 jours après leur création."
+        ]
+      },
+      {
+        "id": "change",
+        "title": "7. Changer d’avis",
+        "paragraphs": [
+          "Ouvrez « Gérer mes cookies » à tout moment pour voir ou retirer vos autorisations. Le retrait arrête l’usage et supprime ce qu’il a stocké dans ce navigateur. Les totaux quotidiens déjà comptés ne contiennent pas la clé aléatoire : une visite ne peut donc pas en être retirée. Vous pouvez aussi effacer les données de votre navigateur : nous vous demanderons alors de choisir à nouveau."
         ]
       },
       {
         "id": "changes",
-        "title": "5. Modifications et contact",
+        "title": "8. Modifications et contact",
         "paragraphs": [
           "Nous pouvons mettre à jour cette politique lorsque le site, les services ou les prestataires évoluent. La date d’effet identifie la version en vigueur. Les questions sur les cookies ou le stockage du navigateur peuvent être envoyées à hello@kmerhosting.com."
         ]

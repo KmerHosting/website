@@ -2,6 +2,8 @@
 // accordions open through behaviors/carbon.ts and the live chat link through behaviors/brevo.ts.
 import { abuseCopy } from '@/lib/abuse-i18n'
 import { benchmarksCopy } from '@/lib/benchmarks-i18n'
+import { consentTexts } from '@/lib/consent-i18n'
+import { migrateCopy } from '@/lib/migrate-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
 import { Accordion, AccordionItem, Column, Grid, Link, Theme } from '@/carbon'
 import { LogoGithub, LogoLinkedin, LogoSlack, LogoX, LogoYoutube } from '@/carbon/icons'
@@ -21,7 +23,7 @@ import { requestLocale } from '@/request'
 
 const NewsletterIsland = island('NewsletterSignup', NewsletterSignup)
 
-type FooterLink = { label: string; href: string; statusIndicator?: boolean; liveChat?: boolean }
+type FooterLink = { label: string; href: string; statusIndicator?: boolean; liveChat?: boolean; manageCookies?: boolean }
 type FooterGroupData = { title: string; links: FooterLink[] }
 type FooterCopy = ReturnType<typeof siteShellCopy> & { services: string; support: string; contact: string }
 
@@ -63,6 +65,7 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
         { label: copy.pricing, href: localizedHref('/pricing', locale) },
         { label: locale === 'fr' ? 'Comparer les offres' : pageOverlay('footer', locale)?.compare ?? 'Compare hosting', href: localizedHref('/compare', locale) },
         { label: benchmarksCopy(locale).title, href: localizedHref('/benchmarks', locale) },
+        { label: migrateCopy(locale).title, href: localizedHref('/migrate', locale) },
         { label: copy.forum, href: 'https://forum.kmerhosting.com' },
         { label: copy.blog, href: 'https://kmerhosting.com/blog' },
       ],
@@ -113,6 +116,7 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
         { label: copy.terms, href: localizedHref('/terms', locale) },
         { label: copy.refund, href: localizedHref('/refund', locale) },
         { label: copy.cookie, href: localizedHref('/cookies', locale) },
+        { label: consentTexts(locale).manageCookies, href: localizedHref('/cookies', locale), manageCookies: true },
         { label: copy.aiUsage, href: localizedHref('/ai-usage', locale) },
         { label: copy.trademarkGuidelines, href: localizedHref('/trademark-guidelines', locale) },
         { label: copy.thirdPartyNotices, href: localizedHref('/third-party-notices', locale) },
@@ -139,6 +143,8 @@ function FooterLinks(props: { title: string; links: FooterLink[]; copy: FooterCo
             <li>
               {link.liveChat ? (
                 <a class="cds--link" href={link.href} data-kh-livechat="">{link.label}</a>
+              ) : link.manageCookies ? (
+                <a class="cds--link" href={link.href} data-kh-consent-open="" data-kh-notrack="">{link.label}</a>
               ) : (
                 <Link
                   href={link.href}
@@ -188,7 +194,7 @@ export function SiteFooter() {
 
   return (
     <Theme theme="g100">
-      <footer class="site-footer" id="contact" aria-label={copy.footer}>
+      <footer data-kh-zone="site.footer" class="site-footer" id="contact" aria-label={copy.footer}>
         <div class="site-footer__groups">
           <Grid>
             <Column sm={4} md={8} lg={4} class="site-footer__brand-column">
