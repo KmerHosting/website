@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.94.0](https://github.com/KmerHosting/website/compare/v1.93.0...v1.94.0) (2027-01-02)
+
+
+### Features
+
+* 1 GB of storage on free DirectAdmin hosting ([#213](https://github.com/KmerHosting/website/issues/213)) ([448fd54](https://github.com/KmerHosting/website/commit/448fd541cf160878e2dc505859eb7f84b2caec55))
+
 ## [1.93.0](https://github.com/KmerHosting/website/compare/v1.92.0...v1.93.0) (2027-01-02)
 
 
