@@ -166,7 +166,7 @@ export function ServiceLandingPage(props: { path: string }) {
         </Grid>
       </section>
       <GuideLinks page={`/${landing.path}`} locale={locale} />
-      {props.path === '/shared-hosting' ? <MigrateNoteSection locale={locale} /> : null}
+      {props.path === 'shared-hosting' ? <MigrateNoteSection locale={locale} /> : null}
       <HomeCtaSection copy={homeExtraCopy(locale)} locale={locale} />
     </main>
   )
