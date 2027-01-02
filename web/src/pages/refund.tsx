@@ -56,6 +56,7 @@ const refundSections: PolicySection[] = [
       'Payments and account credit linked to phishing, fraud, illegal content, or another serious violation described in section 9 of the Terms. The 30-day guarantee and the 72-hour VPS refund do not apply.',
       'Bank, currency-conversion, tax, chargeback, and third-party processing charges where the applicable provider does not return them.',
     ],
+    link: 'Read the full Acceptable Use Policy',
   },
   {
     id: 'cancellation',
@@ -103,7 +104,7 @@ export default function RefundPage() {
       title="Refund Policy"
       description="Automatic account-credit refunds, eligibility rules, and supported external refund methods."
       effectiveDate={refundEffectiveDate}
-      sections={refundSections}
+      sections={refundSections} links={{ exclusions: '/acceptable-use' }}
       contactEmail="billing@kmerhosting.com"
     />
   )

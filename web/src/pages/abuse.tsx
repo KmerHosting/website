@@ -1,9 +1,10 @@
 import { requestLocale } from '@/request'
 import type { Metadata } from '@/seo/metadata'
-import { Column, Grid } from '@/carbon'
+import { Column, Grid, Link } from '@/carbon'
 import { island } from '@/island'
 import { AbuseReportForm } from '@/components/abuse-report-form'
 import { localizedHref } from '@/components/localized-href'
+import { policySeo } from '@/components/legal-policy-page'
 import { abuseCopy, abuseEnglish } from '@/lib/abuse-i18n'
 import { localizedMetadata } from '@/lib/seo-metadata'
 import { siteShellCopy } from '@/lib/site-i18n'
@@ -41,6 +42,7 @@ export default function AbusePage() {
               <p>{copy.helpSecrets}</p>
               <p>{copy.helpChild}</p>
               <p>{copy.helpScope}</p>
+              <p><Link href={localizedHref('/acceptable-use', locale)}>{policySeo('acceptableUse')(locale)?.title ?? 'Acceptable Use Policy'}</Link></p>
             </aside>
           </Column>
         </Grid>

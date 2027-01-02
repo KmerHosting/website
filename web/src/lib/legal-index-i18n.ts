@@ -1,13 +1,14 @@
 import type { KmerLocale } from '@/lib/locales'
 
 // Titles and one-line summaries of the policies listed on /legal, in the order of the list:
-// privacy, terms, refund, SLA, cookies, AI usage, trademark guidelines, third-party notices.
+// privacy, terms, acceptable use, refund, SLA, cookies, AI usage, trademark guidelines, third-party notices.
 type Entry = readonly [title: string, description: string]
 
 const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   fr: [
     ['Confidentialité', 'Comment KmerHosting collecte, utilise, protège et conserve les informations personnelles.'],
     ['Conditions', 'Les règles qui s’appliquent lorsque vous utilisez les sites, comptes et services KmerHosting.'],
+    ['Politique d’utilisation acceptable', 'Ce qui est autorisé et ce qui ne l’est pas sur les services KmerHosting, et ce qui se passe lorsqu’une règle n’est pas respectée.'],
     ['Remboursement', 'Restitution automatique du crédit pour les paiements échoués, garantie de 30 jours sur l’hébergement mutualisé et options de remboursement externe.'],
     ['SLA et disponibilité', 'L’objectif de disponibilité mensuelle de 99,5 %, les règles de maintenance et les crédits de service.'],
     ['Cookies', 'Les cookies essentiels et le stockage du navigateur utilisés pour faire fonctionner ce site.'],
@@ -18,6 +19,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   es: [
     ['Privacidad', 'Cómo KmerHosting recopila, usa, protege y conserva la información personal.'],
     ['Términos', 'Las reglas que se aplican al usar los sitios, cuentas y servicios de KmerHosting.'],
+    ['Política de uso aceptable', 'Qué está permitido y qué no en los servicios de KmerHosting, y qué ocurre cuando se incumple una norma.'],
     ['Reembolsos', 'Devolución automática del crédito por pagos fallidos, garantía de 30 días en hosting compartido y opciones de reembolso externo.'],
     ['SLA y disponibilidad', 'El objetivo de disponibilidad mensual del 99,5 %, las reglas de mantenimiento y los créditos de servicio.'],
     ['Cookies', 'Las cookies esenciales y el almacenamiento del navegador que hacen funcionar este sitio.'],
@@ -28,6 +30,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   pt: [
     ['Privacidade', 'Como a KmerHosting recolhe, utiliza, protege e conserva informações pessoais.'],
     ['Termos', 'As regras aplicáveis quando utiliza os sites, contas e serviços da KmerHosting.'],
+    ['Política de Uso Aceitável', 'O que é permitido e o que não é nos serviços da KmerHosting, e o que acontece quando uma regra não é cumprida.'],
     ['Reembolsos', 'Restituição automática do crédito em pagamentos falhados, garantia de 30 dias no alojamento partilhado e opções de reembolso externo.'],
     ['SLA e disponibilidade', 'O objetivo de disponibilidade mensal de 99,5%, as regras de manutenção e os créditos de serviço.'],
     ['Cookies', 'Os cookies essenciais e o armazenamento do navegador usados para operar este site.'],
@@ -38,6 +41,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   de: [
     ['Datenschutz', 'Wie KmerHosting personenbezogene Daten erhebt, nutzt, schützt und aufbewahrt.'],
     ['Nutzungsbedingungen', 'Die Regeln für die Nutzung der Websites, Konten und Dienste von KmerHosting.'],
+    ['Richtlinie zur zulässigen Nutzung', 'Was bei den Diensten von KmerHosting erlaubt ist und was nicht, und was geschieht, wenn eine Regel verletzt wird.'],
     ['Erstattung', 'Automatische Gutschrift bei fehlgeschlagenen Zahlungen, 30-Tage-Garantie für Shared Hosting und externe Erstattungsoptionen.'],
     ['SLA und Verfügbarkeit', 'Das monatliche Verfügbarkeitsziel von 99,5 %, die Wartungsregeln und die Servicegutschriften.'],
     ['Cookies', 'Die notwendigen Cookies und der Browserspeicher, die für den Betrieb dieser Website genutzt werden.'],
@@ -48,6 +52,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   'zh-Hans': [
     ['隐私', 'KmerHosting 如何收集、使用、保护和保留个人信息。'],
     ['条款', '使用 KmerHosting 网站、账户和服务时适用的规则。'],
+    ['可接受使用政策', 'KmerHosting 服务允许什么、不允许什么，以及违反规则时会发生什么。'],
     ['退款', '付款失败时自动恢复账户余额、共享主机 30 天保证以及外部退款选项。'],
     ['SLA 与可用性', '99.5% 的月度可用性目标、维护规则和服务抵扣。'],
     ['Cookie', '运行本网站所需的必要 Cookie 和浏览器存储。'],
@@ -57,6 +62,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ], 'zh-Hant': [
     ['隱私', 'KmerHosting 如何收集、使用、保護和保留個人資訊。'],
     ['條款', '使用 KmerHosting 網站、帳戶和服務時適用的規則。'],
+    ['可接受使用政策', 'KmerHosting 服務允許什麼、不允許什麼，以及違反規則時會發生什麼。'],
     ['退款', '付款失敗時自動恢復帳戶餘額、共享主機 30 天保證以及外部退款選項。'],
     ['SLA 與可用性', '99.5% 的每月可用性目標、維護規則和服務抵扣。'],
     ['Cookie', '執行本網站所需的必要 Cookie 和瀏覽器儲存。'],
@@ -67,6 +73,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ar: [
     ['الخصوصية', 'كيف تجمع KmerHosting المعلومات الشخصية وتستخدمها وتحميها وتحتفظ بها.'],
     ['الشروط', 'القواعد التي تنطبق عند استخدام مواقع KmerHosting وحساباتها وخدماتها.'],
+    ['سياسة الاستخدام المقبول', 'ما هو مسموح به وما هو غير مسموح به في خدمات KmerHosting، وما الذي يحدث عند مخالفة إحدى القواعد.'],
     ['الاسترداد', 'إعادة الرصيد تلقائيًا عند فشل الدفع، وضمان 30 يومًا للاستضافة المشتركة، وخيارات الاسترداد الخارجي.'],
     ['اتفاقية مستوى الخدمة والتوافر', 'هدف التوفر الشهري 99.5% وقواعد الصيانة والأرصدة التعويضية.'],
     ['ملفات تعريف الارتباط', 'ملفات تعريف الارتباط الأساسية وتخزين المتصفح المستخدمان لتشغيل هذا الموقع.'],
@@ -77,6 +84,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   hi: [
     ['गोपनीयता', 'KmerHosting व्यक्तिगत जानकारी कैसे एकत्र, उपयोग, सुरक्षित और संग्रहीत करता है।'],
     ['शर्तें', 'KmerHosting की वेबसाइट, खाते और सेवाओं के उपयोग पर लागू नियम।'],
+    ['स्वीकार्य उपयोग नीति', 'KmerHosting सेवाओं पर क्या करने की अनुमति है और क्या नहीं, और कोई नियम टूटने पर क्या होता है।'],
     ['रिफंड', 'विफल भुगतान पर खाते का क्रेडिट अपने-आप वापस, शेयर्ड होस्टिंग पर 30 दिन की गारंटी और बाहरी रिफंड विकल्प।'],
     ['SLA और उपलब्धता', '99.5% मासिक उपलब्धता का लक्ष्य, रखरखाव के नियम और सेवा क्रेडिट।'],
     ['कुकीज़', 'इस वेबसाइट को चलाने के लिए ज़रूरी कुकीज़ और ब्राउज़र स्टोरेज।'],
@@ -86,6 +94,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ], pa: [
     ['ਗੋਪਨੀਯਤਾ', 'KmerHosting ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਕਿਵੇਂ ਇਕੱਠੀ ਕਰਦਾ, ਵਰਤਦਾ, ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਅਤੇ ਸਾਂਭਦਾ ਹੈ.'],
     ['ਸ਼ਰਤਾਂ', 'KmerHosting ਦੀ ਵੈੱਬਸਾਈਟ, ਖਾਤਿਆਂ ਅਤੇ ਸੇਵਾਵਾਂ ਦੀ ਵਰਤੋਂ ਉੱਤੇ ਲਾਗੂ ਨਿਯਮ.'],
+    ['ਸਵੀਕਾਰਯੋਗ ਵਰਤੋਂ ਨੀਤੀ', 'KmerHosting ਸੇਵਾਵਾਂ ਉੱਤੇ ਕਿਸ ਚੀਜ਼ ਦੀ ਇਜਾਜ਼ਤ ਹੈ ਅਤੇ ਕਿਸ ਦੀ ਨਹੀਂ, ਅਤੇ ਕੋਈ ਨਿਯਮ ਟੁੱਟਣ ਉੱਤੇ ਕੀ ਹੁੰਦਾ ਹੈ।'],
     ['ਰਿਫ਼ੰਡ', 'ਅਸਫਲ ਭੁਗਤਾਨ ਉੱਤੇ ਖਾਤੇ ਦਾ ਕ੍ਰੈਡਿਟ ਆਪਣੇ-ਆਪ ਵਾਪਸ, ਸ਼ੇਅਰਡ ਹੋਸਟਿੰਗ ਉੱਤੇ 30 ਦਿਨ ਦੀ ਗਾਰੰਟੀ ਅਤੇ ਬਾਹਰੀ ਰਿਫ਼ੰਡ ਵਿਕਲਪ.'],
     ['SLA ਅਤੇ ਉਪਲਬਧਤਾ', '99.5% ਮਹੀਨਾਵਾਰ ਉਪਲਬਧਤਾ ਦਾ ਟੀਚਾ, ਰੱਖ-ਰਖਾਅ ਦੇ ਨਿਯਮ ਅਤੇ ਸੇਵਾ ਕ੍ਰੈਡਿਟ.'],
     ['ਕੁਕੀਜ਼', 'ਇਸ ਵੈੱਬਸਾਈਟ ਨੂੰ ਚਲਾਉਣ ਲਈ ਜ਼ਰੂਰੀ ਕੁਕੀਜ਼ ਅਤੇ ਬ੍ਰਾਊਜ਼ਰ ਸਟੋਰੇਜ.'],
@@ -95,6 +104,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ], gu: [
     ['ગોપનીયતા', 'KmerHosting વ્યક્તિગત માહિતી કેવી રીતે એકત્ર કરે છે, ઉપયોગ કરે છે, સુરક્ષિત રાખે છે અને સંગ્રહિત કરે છે.'],
     ['શરતો', 'KmerHosting ની વેબસાઇટ, ખાતાં અને સેવાઓના ઉપયોગ પર લાગુ નિયમો.'],
+    ['સ્વીકાર્ય ઉપયોગ નીતિ', 'KmerHosting સેવાઓ પર શું કરવાની મંજૂરી છે અને શું નથી, અને કોઈ નિયમ તૂટે ત્યારે શું થાય છે.'],
     ['રિફંડ', 'નિષ્ફળ ચુકવણી પર ખાતાનું ક્રેડિટ આપોઆપ પાછું, શેર્ડ હોસ્ટિંગ પર 30 દિવસની ગેરંટી અને બાહ્ય રિફંડ વિકલ્પો.'],
     ['SLA અને ઉપલબ્ધતા', '99.5% માસિક ઉપલબ્ધતાનું લક્ષ્ય, જાળવણીના નિયમો અને સેવા ક્રેડિટ.'],
     ['કૂકીઝ', 'આ વેબસાઇટ ચલાવવા માટે જરૂરી કૂકીઝ અને બ્રાઉઝર સ્ટોરેજ.'],
@@ -104,6 +114,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ], mr: [
     ['गोपनीयता', 'KmerHosting वैयक्तिक माहिती कशी गोळा करते, वापरते, सुरक्षित ठेवते आणि साठवते.'],
     ['अटी', 'KmerHosting ची वेबसाइट, खाती आणि सेवा वापरण्यास लागू असलेले नियम.'],
+    ['स्वीकार्य वापर धोरण', 'KmerHosting च्या सेवांवर कशाला परवानगी आहे आणि कशाला नाही, आणि एखादा नियम मोडल्यास काय होते.'],
     ['रिफंड', 'अयशस्वी पेमेंटवर खाते क्रेडिट आपोआप परत, शेअर्ड होस्टिंगवर 30 दिवसांची हमी आणि बाह्य रिफंडचे पर्याय.'],
     ['SLA आणि उपलब्धता', '99.5% मासिक उपलब्धतेचे लक्ष्य, देखभालीचे नियम आणि सेवा क्रेडिट.'],
     ['कुकी', 'ही वेबसाइट चालवण्यासाठी आवश्यक कुकी आणि ब्राउझर स्टोरेज.'],
@@ -113,6 +124,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ], te: [
     ['గోప్యత', 'KmerHosting వ్యక్తిగత సమాచారాన్ని ఎలా సేకరిస్తుంది, ఉపయోగిస్తుంది, భద్రపరుస్తుంది, నిల్వ చేస్తుంది.'],
     ['నిబంధనలు', 'KmerHosting వెబ్‌సైట్, ఖాతాలు, సేవల వినియోగానికి వర్తించే నియమాలు.'],
+    ['ఆమోదయోగ్యమైన వినియోగ విధానం', 'KmerHosting సేవల్లో దేనికి అనుమతి ఉంది, దేనికి లేదు, ఏదైనా నియమాన్ని ఉల్లంఘిస్తే ఏమి జరుగుతుంది.'],
     ['రిఫండ్', 'విఫలమైన చెల్లింపుపై ఖాతా క్రెడిట్ ఆటోమేటిక్‌గా తిరిగి వస్తుంది, షేర్డ్ హోస్టింగ్‌పై 30 రోజుల హామీ, బాహ్య రిఫండ్ ఎంపికలు.'],
     ['SLA, అందుబాటు', 'నెలకు 99.5% అందుబాటు లక్ష్యం, నిర్వహణ నియమాలు, సేవా క్రెడిట్‌లు.'],
     ['కుకీలు', 'ఈ వెబ్‌సైట్‌ను నడపడానికి అవసరమైన కుకీలు, బ్రౌజర్ స్టోరేజ్.'],
@@ -122,6 +134,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ], ta: [
     ['தனியுரிமை', 'KmerHosting தனிப்பட்ட தகவலை எவ்வாறு சேகரிக்கிறது, பயன்படுத்துகிறது, பாதுகாக்கிறது மற்றும் சேமிக்கிறது.'],
     ['விதிமுறைகள்', 'KmerHosting வலைத்தளம், கணக்குகள் மற்றும் சேவைகளின் பயன்பாட்டுக்குப் பொருந்தும் விதிகள்.'],
+    ['ஏற்கத்தக்க பயன்பாட்டுக் கொள்கை', 'KmerHosting சேவைகளில் எவை அனுமதிக்கப்படுகின்றன, எவை அனுமதிக்கப்படுவதில்லை, ஒரு விதி மீறப்பட்டால் என்ன நடக்கும்.'],
     ['பணம் திரும்பப் பெறுதல்', 'தோல்வியடைந்த கட்டணத்துக்குக் கணக்கு கிரெடிட் தானாகத் திரும்புதல், பகிரப்பட்ட ஹோஸ்டிங்கில் 30 நாள் உத்தரவாதம் மற்றும் வெளிப்புறத் தொகை திரும்பப் பெறும் விருப்பங்கள்.'],
     ['SLA மற்றும் கிடைக்கும் தன்மை', '99.5% மாதாந்திரக் கிடைக்கும் தன்மை இலக்கு, பராமரிப்பு விதிகள் மற்றும் சேவை கிரெடிட்கள்.'],
     ['குக்கீகள்', 'இந்த வலைத்தளத்தை இயக்கத் தேவையான குக்கீகளும் உலாவிச் சேமிப்பகமும்.'],
@@ -132,6 +145,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   bn: [
     ['গোপনীয়তা', 'KmerHosting কীভাবে ব্যক্তিগত তথ্য সংগ্রহ, ব্যবহার, সুরক্ষা ও সংরক্ষণ করে।'],
     ['শর্তাবলি', 'KmerHosting-এর ওয়েবসাইট, অ্যাকাউন্ট ও সেবা ব্যবহারে প্রযোজ্য নিয়ম।'],
+    ['গ্রহণযোগ্য ব্যবহার নীতি', 'KmerHosting সেবায় কী অনুমোদিত ও কী নয়, এবং কোনো নিয়ম ভাঙলে কী হয়।'],
     ['রিফান্ড', 'ব্যর্থ পেমেন্টে স্বয়ংক্রিয়ভাবে ক্রেডিট ফেরত, শেয়ার্ড হোস্টিংয়ে ৩০ দিনের গ্যারান্টি এবং বাহ্যিক রিফান্ডের বিকল্প।'],
     ['SLA ও প্রাপ্যতা', 'মাসিক 99.5% প্রাপ্যতার লক্ষ্য, রক্ষণাবেক্ষণের নিয়ম ও সার্ভিস ক্রেডিট।'],
     ['কুকি', 'এই ওয়েবসাইট চালাতে ব্যবহৃত প্রয়োজনীয় কুকি ও ব্রাউজার স্টোরেজ।'],
@@ -142,6 +156,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   id: [
     ['Privasi', 'Cara KmerHosting mengumpulkan, menggunakan, melindungi, dan menyimpan informasi pribadi.'],
     ['Ketentuan', 'Aturan yang berlaku saat Anda menggunakan situs, akun, dan layanan KmerHosting.'],
+    ['Kebijakan Penggunaan yang Dapat Diterima', 'Apa yang diizinkan dan tidak diizinkan pada layanan KmerHosting, serta apa yang terjadi jika suatu aturan dilanggar.'],
     ['Pengembalian dana', 'Pengembalian kredit otomatis untuk pembayaran gagal, garansi 30 hari Shared Hosting, dan opsi pengembalian dana eksternal.'],
     ['SLA dan ketersediaan', 'Target ketersediaan bulanan 99,5%, aturan pemeliharaan, dan kredit layanan.'],
     ['Cookie', 'Cookie penting dan penyimpanan browser yang digunakan untuk menjalankan situs ini.'],
@@ -152,6 +167,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ja: [
     ['プライバシー', 'KmerHostingが個人情報を収集、利用、保護、保持する方法。'],
     ['利用規約', 'KmerHostingのサイト、アカウント、サービスの利用に適用される規則。'],
+    ['適正利用ポリシー', 'KmerHosting のサービスで許可されること、許可されないこと、および規則に違反した場合の対応について説明します。'],
     ['返金', '支払い失敗時のクレジット自動返還、共有ホスティングの30日間保証、外部返金の選択肢。'],
     ['SLAと可用性', '月間稼働率 99.5% の目標、メンテナンスのルール、サービスクレジット。'],
     ['Cookie', 'このサイトの運営に使用する必須Cookieとブラウザストレージ。'],
@@ -162,6 +178,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ru: [
     ['Конфиденциальность', 'Как KmerHosting собирает, использует, защищает и хранит персональные данные.'],
     ['Условия', 'Правила использования сайтов, аккаунтов и услуг KmerHosting.'],
+    ['Политика допустимого использования', 'Что разрешено и что запрещено в услугах KmerHosting и что происходит при нарушении правил.'],
     ['Возврат средств', 'Автоматическое восстановление кредита при неудачных платежах, 30-дневная гарантия на виртуальный хостинг и варианты внешнего возврата.'],
     ['SLA и доступность', 'Цель по доступности 99,5 % в месяц, правила обслуживания и сервисные кредиты.'],
     ['Файлы cookie', 'Необходимые файлы cookie и хранилище браузера, используемые для работы сайта.'],
@@ -172,6 +189,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   it: [
     ['Privacy', 'Come KmerHosting raccoglie, usa, protegge e conserva le informazioni personali.'],
     ['Termini', 'Le regole che si applicano quando usi i siti, gli account e i servizi KmerHosting.'],
+    ['Norme di utilizzo accettabile', 'Cosa è consentito e cosa no sui servizi KmerHosting, e cosa succede quando una regola viene violata.'],
     ['Rimborsi', 'Ripristino automatico del credito per i pagamenti non riusciti, garanzia di 30 giorni sull’hosting condiviso e opzioni di rimborso esterno.'],
     ['SLA e disponibilità', 'L’obiettivo di disponibilità mensile del 99,5%, le regole di manutenzione e i crediti di servizio.'],
     ['Cookie', 'I cookie essenziali e l’archiviazione del browser usati per far funzionare questo sito.'],
@@ -182,6 +200,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ko: [
     ['개인정보 보호', 'KmerHosting이 개인정보를 수집, 사용, 보호, 보관하는 방법.'],
     ['약관', 'KmerHosting 웹사이트, 계정 및 서비스 이용에 적용되는 규칙.'],
+    ['허용 가능한 사용 정책', 'KmerHosting 서비스에서 허용되는 것과 허용되지 않는 것, 그리고 규칙을 위반했을 때의 조치를 설명합니다.'],
     ['환불', '결제 실패 시 크레딧 자동 복원, 공유 호스팅 30일 보장 및 외부 환불 옵션.'],
     ['SLA 및 가용성', '월간 가용성 목표 99.5%, 유지보수 규칙 및 서비스 크레딧.'],
     ['쿠키', '이 웹사이트 운영에 사용되는 필수 쿠키와 브라우저 저장소.'],
@@ -192,6 +211,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   tr: [
     ['Gizlilik', 'KmerHosting kişisel bilgileri nasıl toplar, kullanır, korur ve saklar.'],
     ['Koşullar', 'KmerHosting sitelerini, hesaplarını ve hizmetlerini kullanırken geçerli kurallar.'],
+    ['Kabul Edilebilir Kullanım Politikası', 'KmerHosting hizmetlerinde nelere izin verildiği, nelere verilmediği ve bir kural ihlal edildiğinde ne olduğu.'],
     ['İade', 'Başarısız ödemelerde otomatik kredi iadesi, paylaşımlı hostingde 30 günlük garanti ve harici iade seçenekleri.'],
     ['SLA ve erişilebilirlik', 'Aylık %99,5 erişilebilirlik hedefi, bakım kuralları ve hizmet kredileri.'],
     ['Çerezler', 'Bu sitenin çalışması için kullanılan zorunlu çerezler ve tarayıcı depolaması.'],
@@ -202,6 +222,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   vi: [
     ['Quyền riêng tư', 'Cách KmerHosting thu thập, sử dụng, bảo vệ và lưu giữ thông tin cá nhân.'],
     ['Điều khoản', 'Các quy tắc áp dụng khi bạn dùng trang web, tài khoản và dịch vụ của KmerHosting.'],
+    ['Chính sách sử dụng được chấp nhận', 'Những gì được phép và không được phép trên các dịch vụ của KmerHosting, và điều gì xảy ra khi một quy tắc bị vi phạm.'],
     ['Hoàn tiền', 'Tự động hoàn tín dụng cho thanh toán thất bại, bảo đảm 30 ngày cho Shared Hosting và các lựa chọn hoàn tiền bên ngoài.'],
     ['SLA và tính khả dụng', 'Mục tiêu sẵn sàng 99,5% mỗi tháng, quy định bảo trì và tín dụng dịch vụ.'],
     ['Cookie', 'Cookie thiết yếu và bộ nhớ trình duyệt dùng để vận hành trang web này.'],
@@ -212,6 +233,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   ur: [
     ['رازداری', 'KmerHosting ذاتی معلومات کیسے جمع، استعمال، محفوظ اور برقرار رکھتا ہے۔'],
     ['شرائط', 'KmerHosting کی ویب سائٹس، اکاؤنٹس اور سروسز کے استعمال پر لاگو قواعد۔'],
+    ['قابل قبول استعمال کی پالیسی', 'KmerHosting کی سروسز پر کس چیز کی اجازت ہے اور کس کی نہیں، اور کسی قاعدے کی خلاف ورزی پر کیا ہوتا ہے۔'],
     ['رقم کی واپسی', 'ناکام ادائیگی پر کریڈٹ کی خودکار بحالی، شیئرڈ ہوسٹنگ پر 30 دن کی ضمانت اور بیرونی واپسی کے اختیارات۔'],
     ['SLA اور دستیابی', 'ماہانہ 99.5% دستیابی کا ہدف، دیکھ بھال کے اصول اور سروس کریڈٹس۔'],
     ['کوکیز', 'اس ویب سائٹ کو چلانے کے لیے ضروری کوکیز اور براؤزر اسٹوریج۔'],
@@ -222,6 +244,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   nl: [
     ['Privacy', 'Hoe KmerHosting persoonsgegevens verzamelt, gebruikt, beschermt en bewaart.'],
     ['Voorwaarden', 'De regels die gelden wanneer je de websites, accounts en diensten van KmerHosting gebruikt.'],
+    ['Beleid voor aanvaardbaar gebruik', 'Wat wel en niet is toegestaan op de diensten van KmerHosting, en wat er gebeurt wanneer een regel wordt overtreden.'],
     ['Terugbetaling', 'Automatisch herstel van tegoed bij mislukte betalingen, 30 dagen garantie op gedeelde hosting en externe terugbetalingsopties.'],
     ['SLA en beschikbaarheid', 'Het maandelijkse beschikbaarheidsdoel van 99,5%, de onderhoudsregels en de servicetegoeden.'],
     ['Cookies', 'De essentiële cookies en browseropslag waarmee deze website werkt.'],
@@ -232,6 +255,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   pl: [
     ['Prywatność', 'Jak KmerHosting zbiera, wykorzystuje, chroni i przechowuje dane osobowe.'],
     ['Regulamin', 'Zasady korzystania ze stron, kont i usług KmerHosting.'],
+    ['Zasady dopuszczalnego użytkowania', 'Co jest dozwolone, a co nie w usługach KmerHosting, oraz co się dzieje, gdy zasada zostanie naruszona.'],
     ['Zwroty', 'Automatyczne przywrócenie środków przy nieudanych płatnościach, 30-dniowa gwarancja na hosting współdzielony i zewnętrzne opcje zwrotu.'],
     ['SLA i dostępność', 'Cel miesięcznej dostępności 99,5%, zasady konserwacji i rekompensaty.'],
     ['Pliki cookie', 'Niezbędne pliki cookie i pamięć przeglądarki używane do działania tej witryny.'],
@@ -242,6 +266,7 @@ const cards: Partial<Record<KmerLocale, readonly Entry[]>> = {
   fa: [
     ['حریم خصوصی', 'نحوه جمع‌آوری، استفاده، حفاظت و نگهداری اطلاعات شخصی توسط KmerHosting.'],
     ['شرایط', 'قوانینی که هنگام استفاده از وب‌سایت‌ها، حساب‌ها و خدمات KmerHosting اعمال می‌شود.'],
+    ['سیاست استفاده مجاز', 'در خدمات KmerHosting چه چیزی مجاز است و چه چیزی مجاز نیست، و هنگام نقض یک قاعده چه اتفاقی می‌افتد.'],
     ['بازپرداخت', 'بازگشت خودکار اعتبار برای پرداخت‌های ناموفق، ضمانت ۳۰ روزه میزبانی اشتراکی و گزینه‌های بازپرداخت خارجی.'],
     ['SLA و دسترس‌پذیری', 'هدف دسترس‌پذیری ماهانه ۹۹٫۵٪، قوانین نگهداری و اعتبارهای خدمات.'],
     ['کوکی‌ها', 'کوکی‌های ضروری و حافظه مرورگر که برای کارکرد این وب‌سایت استفاده می‌شوند.'],

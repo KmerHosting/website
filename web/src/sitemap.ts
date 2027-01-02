@@ -58,6 +58,7 @@ export function sitemapEntries(): SitemapEntry[] {
     page('/privacy', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
     page('/account-deletion', 'yearly', 0.4, ['web/src/lib/legal-policies.ts']),
     page('/terms', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
+    page('/acceptable-use', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
     page('/refund', 'yearly', 0.6, ['web/src/lib/legal-policies.ts']),
     page('/cookies', 'yearly', 0.4, ['web/src/lib/legal-policies.ts']),
     page('/ai-usage', 'yearly', 0.4, ['web/src/lib/legal-policies.ts']),

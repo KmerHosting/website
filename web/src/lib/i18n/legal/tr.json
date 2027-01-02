@@ -208,7 +208,8 @@
         "title": "1. Sözleşme ve belge sırası",
         "paragraphs": [
           "Bu Hizmet Şartları, KmerHosting web sitelerine, hesaplarına, ürünlerine ve hizmetlerine erişiminizi düzenler. Bir hizmeti kullanarak, bir hesap oluşturarak veya bir siparişi kabul ederek bu Şartları kabul etmiş olursunuz. Bir hizmet siparişi, plan açıklaması, kabul edilebilir kullanım kuralı, veri işleme eki veya hizmete özgü başka bir şart, o hizmet için bu Şartların bir hükmüne ekleme yapabilir veya onun yerine geçebilir. Belgeler çeliştiğinde, o hizmet için önce hizmete özgü sözleşme veya sipariş, ardından bu Şartlar geçerlidir."
-        ]
+        ],
+        "link": "Kabul Edilebilir Kullanım Politikasının tamamını okuyun"
       },
       {
         "id": "eligibility",
@@ -247,7 +248,8 @@
           "Fikri mülkiyet, gizlilik, kişilik hakları, gizlilik yükümlülüğü veya diğer üçüncü taraf haklarını ihlal eden içerik barındırmak.",
           "Bir hizmeti, diğer müşteriler veya KmerHosting için makul olmayan kaynak tüketimi, güvenlik riski, itibar zararı veya aksama yaratacak şekilde işletmek.",
           "Bir alan adını, e-posta hizmetini, VPS'i, API'yi veya yapay zekâ özelliğini KmerHosting'i, bir devlet kurumunu, bir bankayı, bir müşteriyi veya başka bir kişiyi ya da kuruluşu yanlış temsil etmek için kullanmak."
-        ]
+        ],
+        "link": "Kabul Edilebilir Kullanım Politikasının tamamını okuyun"
       },
       {
         "id": "content",
@@ -332,6 +334,143 @@
         "title": "15. Uygulanacak hukuk ve uyuşmazlıklar",
         "paragraphs": [
           "Bu Şartlar Kamerun hukukuna tabidir. Taraflar önce bir uyuşmazlığı support@kmerhosting.com adresindeki destek aracılığıyla çözmeye çalışmalıdır. Gayriresmî bir çözüm mümkün olmazsa, hukuken hariç tutulamayacak veya sınırlanamayacak zorunlu tüketicinin korunması, gizlilik veya diğer haklar saklı kalmak üzere, Kamerun'un yetkili mahkemeleri yargı yetkisine sahip olacaktır. Hizmete özgü bir sipariş veya sözleşme, o hizmet için ek uyuşmazlık prosedürleri öngörebilir."
+        ]
+      }
+    ]
+  },
+  "acceptableUse": {
+    "title": "Kabul Edilebilir Kullanım Politikası",
+    "description": "KmerHosting hizmetlerinde nelere izin verildiği, nelere verilmediği ve bir kural ihlal edildiğinde ne olduğu.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Bu politika kimleri ve neleri kapsar",
+        "paragraphs": [
+          "Bu Kabul Edilebilir Kullanım Politikası, ücretsiz veya ücretli bir KmerHosting hizmetini kullanan herkes için geçerlidir: Shared Hosting, Reseller Hosting, VPS Hosting (LXC), Free VPS, Database Hosting, Email Hosting, alan adları, SSL sertifikaları, API ve diğer araçlarımız. Hizmet Şartlarının bir parçasıdır.",
+          "Hizmetlerinizde olup bitenlerden siz sorumlusunuz; buna kendi müşterilerinizin, ekip üyelerinizin, ziyaretçilerinizin ve kurulu yazılımların yaptıkları da dahildir. Hizmetlerimizi yeniden satıyorsanız müşterileriniz de bu politikaya uymalıdır.",
+          "Aşağıdaki listeler örnek niteliğindedir. Her durumu kapsamazlar ve aynı türden zarara yol açan diğer kullanımlara karşı da işlem yapabiliriz."
+        ]
+      },
+      {
+        "id": "illegal",
+        "title": "2. Yasa dışı ve zararlı içerik",
+        "paragraphs": [
+          "Bir hizmeti aşağıdakileri yayımlamak, saklamak, göndermek veya tanıtmak için kullanmamalısınız:"
+        ],
+        "bullets": [
+          "Bulunduğunuz yerde, hizmetin çalıştığı yerde veya hedef kitlenizin bulunduğu yerde yasa dışı olan her şey.",
+          "Her ne biçimde olursa olsun, reşit olmayanları içeren cinsel içerik. Bunu derhal kaldırır ve yetkililere bildiririz.",
+          "Görüntülenen kişinin rızası olmadan paylaşılan mahrem görüntüler.",
+          "Tehdit, taciz, insanlara karşı şiddete, teröre veya nefrete teşvik.",
+          "Uyuşturucuların, silahların, çalıntı malların, çalıntı verilerin veya sahte ürünlerin yasa dışı satışı.",
+          "Korsan yazılım, film, müzik ve lisans anahtarları dahil olmak üzere telif haklarını, markaları, gizliliği veya diğer hakları ihlal eden içerik."
+        ]
+      },
+      {
+        "id": "fraud",
+        "title": "3. Dolandırıcılık, kimlik avı ve kimliğe bürünme",
+        "paragraphs": [
+          "Şunları yapmamalısınız:"
+        ],
+        "bullets": [
+          "Kimlik, parola veya kart bilgilerini toplamak için bir banka, ödeme, oturum açma, şirket veya devlet sayfasını taklit eden bir sayfa oluşturmak, barındırmak veya gizlemek.",
+          "Dolandırıcılık, sahte mağaza, sahte yatırım, piramit sistemi veya insanları aldatmayı amaçlayan başka bir faaliyet yürütmek.",
+          "Bir alan adı veya e-posta adresi aracılığıyla yapılanlar dahil, kendinizi KmerHosting, başka bir şirket, bir kamu kurumu veya başka bir kişi olarak tanıtmak.",
+          "Çalıntı bir kartla veya başkasının ödeme yöntemiyle ödeme yapmak, sahte kimlik vermek ya da askıya alma işleminden veya bir sınırdan kaçınmak için başka bir hesap açmak."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "4. Güvenlik ve saldırılar",
+        "paragraphs": [
+          "Şunları yapmamalısınız:"
+        ],
+        "bullets": [
+          "Kötü amaçlı yazılım, fidye yazılımı, casus yazılım veya virüs bulaşmış makineleri kontrol eden sunucular barındırmak ya da yaymak.",
+          "Sahibinin izni olmadan bir sisteme, hesaba veya ağa erişmek, onu taramak, yoklamak veya test etmek.",
+          "Hizmet reddi saldırısı, parola tahmin saldırısı veya trafiğin dinlenmesini başlatmak ya da bunlara yardım etmek.",
+          "Trafiğin veya iletilerin kaynağını taklit etmek ya da platformumuzun yalıtımını ve sınırlarını aşmaya çalışmak."
+        ],
+        "after": [
+          "Test diğer müşterileri etkilemiyorsa kendi uygulamalarınızın güvenliğini kendi hizmetinizde test edebilirsiniz. Yük ve hizmet reddi testleri için önceden yazılı iznimiz gerekir."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "5. E-posta ve iletiler",
+        "paragraphs": [
+          "Ne hizmetlerimizden ne de bizde barındırılan bir siteyi tanıtmak için başka bir yerden istenmeyen toplu ileti göndermemelisiniz. Bülten veya başka toplu iletiler gönderdiğinizde:"
+        ],
+        "bullets": [
+          "Yalnızca bunları almayı kabul eden kişilere yazın ve bu onayı gösterebilecek durumda olun.",
+          "Gerçek bir gönderen adresiyle kim olduğunuzu belirtin ve çalışan bir abonelikten çıkma yolu sunun.",
+          "Abonelikten çıkan kişileri ve artık var olmayan adresleri listeden çıkarın.",
+          "Satın alınmış, kiralanmış veya toplanmış adres listeleri kullanmayın."
+        ],
+        "after": [
+          "Açık e-posta aktarım sunucularına (open relay) izin verilmez."
+        ]
+      },
+      {
+        "id": "network",
+        "title": "6. Ağ, VPN ve proxy’ler",
+        "paragraphs": [
+          "VPS’lerimiz genel IPv4 adreslerini paylaşır, bu nedenle bir müşterinin yaptıkları diğerlerini etkileyebilir."
+        ],
+        "bullets": [
+          "VPS Hosting (LXC) ve Free VPS üzerinde özel VPN’lere izin verilir.",
+          "Herkese açık Telegram proxy’lerine (MTProxy) yalnızca ücretli VPS planlarında, yasal kullanım için ve ek portlarınızdan birinde izin verilir.",
+          "Açık proxy’lere, Tor çıkış düğümlerine, açık DNS çözümleyicilerine ve tanınmayan kişilerin adreslerimiz üzerinden trafik göndermesine olanak tanıyan diğer hizmetlere izin verilmez.",
+          "Paylaşılan bir adresin engellenmesine veya bildirilmesine yol açan trafik durdurulabilir, çünkü aynı adresi başka müşteriler de kullanır."
+        ]
+      },
+      {
+        "id": "resources",
+        "title": "7. Paylaşılan kaynaklar",
+        "paragraphs": [
+          "Birden fazla müşteri aynı sunucuları paylaşır. Şunları yapmamalısınız:"
+        ],
+        "bullets": [
+          "Yazılı iznimiz olmadan kripto para madenciliği yapmak. Ücretsiz hizmetlerde madenciliğe hiçbir zaman izin verilmez.",
+          "Diğer müşterileri yavaşlatacak kadar çok işlemci, bellek, disk veya ağ kullanmak.",
+          "Shared Hosting hizmetini esas olarak barındırılan web sitesiyle ilgisi olmayan yedekleri, arşivleri veya indirme dosyalarını saklamak için kullanmak.",
+          "Örneğin birden fazla ücretsiz hesap açarak planınızın sınırlarını aşmak."
+        ],
+        "after": [
+          "Her planın, sipariş sırasında gösterilen kendi sınırları vardır."
+        ]
+      },
+      {
+        "id": "free",
+        "title": "8. Ücretsiz hizmetler",
+        "paragraphs": [
+          "Free Shared Hosting ve Free VPS, hesap başına her birinden bir adetle sınırlıdır. Free VPS yalnızca kişisel kullanım içindir. Bu politikayı ihlal eden ücretsiz hizmetler önceden bildirilmeden sonlandırılabilir."
+        ]
+      },
+      {
+        "id": "enforcement",
+        "title": "9. Bir kural ihlal edildiğinde ne yaparız",
+        "paragraphs": [
+          "Bildirimleri ve kötüye kullanım belirtilerini inceleriz. Durumun ciddiyetine göre sizden sorunu gidermenizi isteyebilir, bir özelliği sınırlayabilir, içeriği yayından kaldırabilir, hizmeti veya hesabı askıya alabilir ya da hizmeti sonlandırabiliriz. Uygulanabilir olduğunda ve yasa izin verdiğinde sizi bilgilendirir ve önce sorunu gidermeniz için size zaman tanırız.",
+          "Kimlik avı, dolandırıcılık, kötü amaçlı yazılım, kimliğe bürünme, veri hırsızlığı, çalıntı ödeme yöntemleri ve diğer yasa dışı faaliyetlerde derhal ve önceden bildirimde bulunmadan işlem yapabiliriz. Emredici hukuk aksini gerektirmedikçe ödemeler iade edilmez ve kalan hesap kredisi dondurulur. Ayrıntılar ve incelemenin nasıl talep edileceği Hizmet Şartlarının 9. bölümündedir.",
+          "Yasa dışı faaliyetleri yetkililere, kayıt kuruluşlarına, ödeme sağlayıcılarına ve ilgili kuruluşlara bildirebiliriz.",
+          "İncelememiz bir ihlal olmadığını gösterirse hizmeti yeniden açarız."
+        ],
+        "link": "Hizmet Şartlarında askıya alma ve sonlandırma"
+      },
+      {
+        "id": "report",
+        "title": "10. Kötüye kullanımı bildirme",
+        "paragraphs": [
+          "Herkes, barındırdığımız bir hizmetteki sorunu hesap açmadan bildirebilir. Tam adresi ve mümkünse bir ekran görüntüsünü veya ileti başlıklarını verin. Bildirim bir çocuğun cinsel istismarıyla ilgiliyse asla görsel göndermeyin: adres yeterlidir. Her bildirim incelenir."
+        ],
+        "link": "Kötüye kullanım bildir"
+      },
+      {
+        "id": "changes",
+        "title": "11. Değişiklikler ve sorular",
+        "paragraphs": [
+          "Hizmetlerimiz, riskler veya yasalar değiştiğinde bu politikayı güncelleyebiliriz. Sayfanın üst kısmındaki tarih son güncellemeyi gösterir. Bir kullanıma izin verilip verilmediğinden emin değilseniz başlamadan önce bize sorun: support@kmerhosting.com."
         ]
       }
     ]
@@ -726,7 +865,8 @@
           "Şartların, kabul edilebilir kullanım kurallarının ihlalinden, dolandırıcılıktan, yetkisiz kullanımdan veya gerekli bilgileri sağlamamaktan kaynaklanan talepler.",
           "Kimlik avı, dolandırıcılık, yasa dışı içerik veya Şartların 9. bölümünde açıklanan başka bir ciddi ihlalle bağlantılı ödemeler ve hesap kredisi. 30 günlük garanti ve 72 saatlik VPS iadesi geçerli değildir.",
           "Geçerli sağlayıcının iade etmediği banka, döviz dönüşümü, vergi, ters ibraz (chargeback) ve üçüncü taraf işleme ücretleri."
-        ]
+        ],
+        "link": "Kabul Edilebilir Kullanım Politikasının tamamını okuyun"
       },
       {
         "id": "cancellation",

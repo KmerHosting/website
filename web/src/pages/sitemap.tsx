@@ -101,6 +101,7 @@ export default function SitemapPage() {
     [shell.privacy, '/privacy'],
     [policySeo('accountDeletion')(locale)?.title ?? 'Account deletion', '/account-deletion'],
     [shell.terms, '/terms'],
+    [policySeo('acceptableUse')(locale)?.title ?? 'Acceptable Use Policy', '/acceptable-use'],
     [shell.refund, '/refund'],
     [shell.cookie, '/cookies'],
     [shell.aiUsage, '/ai-usage'],

@@ -89,12 +89,14 @@ const MANIFEST: &str = r##"{"name":"KmerHosting","short_name":"KmerHosting","des
 const MAINTENANCE_FALLBACK: &str = r#"<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maintenance | KmerHosting</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#fff;color:#161616;text-align:center}main{padding:2rem}h1{font-weight:400}p{color:#525252}@media(prefers-color-scheme:dark){body{background:#161616;color:#f4f4f4}p{color:#c6c6c6}}</style></head><body><main><h1>We are doing maintenance</h1><p>KmerHosting will be back shortly.</p></main></body></html>"#;
 
 /// Pages of the Next.js site that only sent the visitor on (`redirect()` in a page).
-const ALIASES: [(&str, &str); 5] = [
+const ALIASES: [(&str, &str); 7] = [
     ("/ai-usage-policy", "/ai-usage"),
     ("/privacy-policy", "/privacy"),
     ("/cookie-policy", "/cookies"),
     ("/refund-policy", "/refund"),
     ("/terms-of-service", "/terms"),
+    ("/acceptable-use-policy", "/acceptable-use"),
+    ("/aup", "/acceptable-use"),
 ];
 
 /// Everything a page needs to know about the request.

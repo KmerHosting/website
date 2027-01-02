@@ -7,7 +7,7 @@ export const LANGUAGES: readonly string[] = ['en', 'fr', 'es', 'pt', 'de', 'zh-H
 
 const PAGES: Record<string, string> = {
   '/': 'home', '/about': 'about', '/abuse': 'abuse', '/account-deletion': 'account-deletion', '/affiliates': 'affiliates',
-  '/affiliates/apply': 'affiliates.apply', '/ai-usage': 'legal.ai-usage', '/benchmarks': 'benchmarks', '/careers': 'careers',
+  '/affiliates/apply': 'affiliates.apply', '/acceptable-use': 'legal.acceptable-use', '/ai-usage': 'legal.ai-usage', '/benchmarks': 'benchmarks', '/careers': 'careers',
   '/changelog': 'changelog', '/compare': 'compare', '/cookies': 'legal.cookies', '/domain-registration': 'plans.domains',
   '/email-hosting': 'plans.email', '/faq': 'faq', '/help': 'help', '/infrastructure': 'infrastructure', '/integrations': 'integrations',
   '/legal': 'legal', '/migrate': 'migrate', '/partners': 'partners', '/partners/apply': 'partners.apply', '/pricing': 'pricing',
