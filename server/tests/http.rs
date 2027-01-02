@@ -304,6 +304,47 @@ async fn redirects() {
 }
 
 #[tokio::test]
+async fn short_addresses() {
+    let f = fixture();
+    let cases = [
+        (
+            "/free-vps?utm_source=meta&utm_campaign=free_vps&ref=demo1234",
+            "/services/free-vps?utm_source=meta&utm_campaign=free_vps&ref=demo1234",
+        ),
+        ("/free-vps/?a=1&a=2&a=1", "/services/free-vps?a=1&a=2&a=1"),
+        (
+            "/fr/free-vps/?ref=demo1234",
+            "/fr/services/free-vps?ref=demo1234",
+        ),
+        ("/zh-Hans/free-vps", "/zh-Hans/services/free-vps"),
+        ("/zh-HK/free-vps/", "/zh-Hant/services/free-vps"),
+        ("/FR/free-vps", "/fr/services/free-vps"),
+        (
+            "/free-vps?next=https://evil.example",
+            "/services/free-vps?next=https://evil.example",
+        ),
+    ];
+    for (path, location) in cases {
+        for method in [Method::GET, Method::HEAD] {
+            let request = Request::builder()
+                .method(method)
+                .uri(path)
+                .header("accept-language", "de")
+                .body(Body::empty())
+                .unwrap();
+            let (response, _) = send(&f.app, request).await;
+            assert_eq!(response.status(), StatusCode::PERMANENT_REDIRECT, "{path}");
+            assert_eq!(header(&response, "location"), location, "{path}");
+            assert!(set_cookies(&response).is_empty(), "{path}");
+        }
+    }
+    for path in ["/free-vpsx", "/fr/free-vps/extra", "/xx/free-vps"] {
+        let (response, _) = get(&f.app, path).await;
+        assert_eq!(response.status(), StatusCode::NOT_FOUND, "{path}");
+    }
+}
+
+#[tokio::test]
 async fn home_page_language_redirect() {
     let f = fixture();
     let request = |accept: Option<&str>, cookie: Option<&str>| {

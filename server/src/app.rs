@@ -123,6 +123,16 @@ async fn handle(State(state): State<Shared>, request: Request) -> Response {
     let path = request.uri().path().to_string();
     let query = request.uri().query().map(str::to_string);
 
+    // Short addresses go straight to their page in one redirect, before the trailing slash rule.
+    if (request.method() == Method::GET || request.method() == Method::HEAD)
+        && let Some(target) = short_redirect(&path)
+    {
+        return redirect(
+            StatusCode::PERMANENT_REDIRECT,
+            &with_query(&target, query.as_deref()),
+        );
+    }
+
     // Next.js removes trailing slashes before anything else.
     if path.len() > 1 && path.ends_with('/') {
         let trimmed = path.trim_end_matches('/');
@@ -870,6 +880,42 @@ async fn fill_language_suggestion(state: &AppState, visit: &Visit<'_>, html: &mu
 
 /// next.config.mjs `redirects()`. Next.js matches them without regard to case and keeps the
 /// locale as it was written.
+/// Short addresses shared outside the site and the page each one stands for.
+const SHORT_ADDRESSES: [(&str, &str); 1] = [("free-vps", "/services/free-vps")];
+
+/// `/free-vps` or `/<language>/free-vps`, with or without a trailing slash, to the same page in
+/// the same language. The target is always built from fixed values, never from the request.
+fn short_redirect(path: &str) -> Option<String> {
+    let mut segments = path.strip_prefix('/')?.trim_end_matches('/').split('/');
+    let (first, second) = (segments.next()?, segments.next());
+    if segments.next().is_some() {
+        return None;
+    }
+    let (language, name) = match second {
+        Some(name) => (Some(first), name),
+        None => (None, first),
+    };
+    let target = SHORT_ADDRESSES
+        .iter()
+        .find(|(short, _)| short.eq_ignore_ascii_case(name))?
+        .1;
+    let code = match language {
+        None => locale::DEFAULT,
+        Some(value) => match value.to_ascii_lowercase().as_str() {
+            "zh-tw" | "zh-hk" | "zh-mo" => "zh-Hant",
+            "zh" | "zh-cn" | "zh-sg" => "zh-Hans",
+            _ => locale::SUPPORTED
+                .iter()
+                .find(|code| code.eq_ignore_ascii_case(value))?,
+        },
+    };
+    Some(if code == locale::DEFAULT {
+        target.to_string()
+    } else {
+        format!("/{code}{target}")
+    })
+}
+
 fn configured_redirect(path: &str) -> Option<(StatusCode, String)> {
     let permanent = StatusCode::PERMANENT_REDIRECT;
     // Simplified Chinese lives under /zh-Hans: send the usual short codes there.
@@ -1190,6 +1236,44 @@ mod tests {
         assert_eq!(check("/productsx"), None);
         assert_eq!(check("/fr"), None);
         assert_eq!(check("/pricing"), None);
+    }
+
+    #[test]
+    fn short_addresses_in_every_language() {
+        assert_eq!(
+            short_redirect("/free-vps"),
+            Some("/services/free-vps".into())
+        );
+        assert_eq!(
+            short_redirect("/en/free-vps/"),
+            Some("/services/free-vps".into())
+        );
+        for code in locale::SUPPORTED.iter().filter(|code| **code != "en") {
+            let target = Some(format!("/{code}/services/free-vps"));
+            assert_eq!(short_redirect(&format!("/{code}/free-vps")), target);
+            assert_eq!(short_redirect(&format!("/{code}/free-vps/")), target);
+        }
+        for (alias, code) in [
+            ("zh", "zh-Hans"),
+            ("zh-CN", "zh-Hans"),
+            ("zh-TW", "zh-Hant"),
+        ] {
+            assert_eq!(
+                short_redirect(&format!("/{alias}/free-vps")),
+                Some(format!("/{code}/services/free-vps"))
+            );
+        }
+        for path in [
+            "/",
+            "/free-vpsx",
+            "/xx/free-vps",
+            "/free-vps/extra",
+            "/fr/free-vps/extra",
+            "/services/free-vps",
+            "//evil.example/free-vps",
+        ] {
+            assert_eq!(short_redirect(path), None, "{path}");
+        }
     }
 
     #[test]
