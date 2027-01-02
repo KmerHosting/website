@@ -40,9 +40,11 @@ export function websiteRoute(path: string): string | null {
   return PAGES[page] ?? null
 }
 
-/** Key of a page of the blog. */
+/** Key of a page of the blog: /blog in English, /<language>/blog in the others. */
 export function blogRoute(path: string): string | null {
-  const page = plainPath(path.replace(/^\/blog(?=\/|$)/, '') || '/')
+  const own = plainPath(path)
+  if (!/^\/blog(\/|$)/.test(own)) return null
+  const page = own.slice('/blog'.length) || '/'
   if (page === '/') return 'home'
   if (page === '/about') return 'about'
   const section = page.match(/^\/(news|guides|stories)$/)?.[1]
@@ -90,7 +92,7 @@ export function linkUse(link: PlainLink, page: { origin: string; pathname: strin
     if (link.download || /\.(pdf|png|svg|zip|txt|md|xml|json)$/.test(url.pathname)) return { khTrack: 'download.file' }
     if (url.pathname === page.pathname && url.hash) return { khTrack: 'page.section' }
     if (/^\/docs(\/|$)/.test(url.pathname)) return { khTrack: 'link.docs' }
-    if (/^\/blog(\/|$)/.test(url.pathname)) return { khTrack: 'link.blog' }
+    if (!link.hreflang && /^\/blog(\/|$)/.test(plainPath(url.pathname))) return { khTrack: 'link.blog' }
     if (link.hreflang) return { khTrack: 'language.choose' }
     if (PRIVATE.includes(plainPath(url.pathname))) return { khTrack: 'link.verify-invoice' }
     const route = websiteRoute(url.pathname)
