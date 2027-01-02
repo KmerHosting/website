@@ -25,6 +25,9 @@ pub struct Config {
     /// derived from the secret: without it no choice is saved and everything optional stays off.
     pub clicks_ingest_url: String,
     pub clicks_ingest_secret: Option<String>,
+    /// `BLOG_INDEX_URL`: the public list of the articles of the blog, whose keys are accepted in the
+    /// statistics; `off` never asks (an article without a key of its own is then `other`).
+    pub blog_index_url: Option<String>,
 }
 
 impl Config {
@@ -65,6 +68,11 @@ impl Config {
             clicks_ingest_url: value("CLICKS_INGEST_URL")
                 .unwrap_or_else(|| crate::events::DEFAULT_INGEST_URL.into()),
             clicks_ingest_secret: value("CLICKS_INGEST_SECRET"),
+            blog_index_url: match value("BLOG_INDEX_URL") {
+                Some(url) if url.eq_ignore_ascii_case("off") => None,
+                Some(url) => Some(url),
+                None => Some(crate::articles::DEFAULT_INDEX_URL.into()),
+            },
         })
     }
 }
@@ -87,18 +95,25 @@ mod tests {
             Some(crate::live::DEFAULT_LIVE_CATALOG_URL)
         );
 
+        assert_eq!(
+            config.blog_index_url.as_deref(),
+            Some(crate::articles::DEFAULT_INDEX_URL)
+        );
+
         let config = Config::from_lookup(|name| match name {
             "HOST" => Some("127.0.0.1".into()),
             "PORT" => Some("3000".into()),
             "WEB_DIST" => Some("/opt/site/web/dist".into()),
             "PLATFORM_STATUS_URL" => Some("off".into()),
             "LIVE_CATALOG_URL" => Some("OFF".into()),
+            "BLOG_INDEX_URL" => Some("off".into()),
             _ => None,
         })
         .unwrap();
         assert_eq!(config.addr.to_string(), "127.0.0.1:3000");
         assert_eq!(config.platform_status_url, None);
         assert_eq!(config.live_catalog_url, None);
+        assert_eq!(config.blog_index_url, None);
 
         assert!(Config::from_lookup(|name| (name == "PORT").then(|| "x".into())).is_err());
     }

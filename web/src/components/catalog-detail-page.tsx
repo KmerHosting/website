@@ -26,6 +26,9 @@ import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { compareCopy } from '@/lib/trust-pages-i18n'
 import { detailContent, detailCopy, detailLabels, tour, type DetailIcon, type DetailReason } from '@/lib/detail-content'
 import { orderLink } from '@/lib/order-links'
+import { HostingNotes } from '@/components/hosting-notes'
+import { GuideLinks } from '@/components/guide-links'
+import { hasPriceNote, PriceNote } from '@/components/price-note'
 import { hasPlanTable, planTables } from '@/lib/plan-table'
 import { freeDomainOffer } from '@/lib/free-domain-i18n'
 import { liveFrom, lowestPrice } from '@/lib/starting-price'
@@ -170,6 +173,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
                     {showPlans ? <Button href="#pricing" kind="tertiary">{copy.viewPricing}</Button> : null}
                   </div>
                 )}
+                {!isUnavailable && hasPriceNote(props.item.slug) ? <PriceNote item={catalogItem ? getCatalogDisplayItem(catalogItem) : item} locale={stripLocale} /> : null}
               </div>
               {content.shot ? <div class="screen-stage"><ScreenShot name={content.shot} alt={screenAlt(item.name)} first /></div> : null}
             </div>
@@ -227,6 +231,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
               <div>
                 <h2 id="features-title" class="section__title">{copy.whatIncluded}</h2>
                 <p class="section__subtitle" itemProp="description">{item.description}</p>
+                <HostingNotes slug={props.item.slug} locale={stripLocale} />
                 {props.item.slug === 'free-vps' ? <p class="legal-policy-page__date">{commitmentsCopy(stripLocale).updated}</p> : null}
               </div>
               <div>
@@ -265,6 +270,8 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
           </Column>
         </Grid>
       </section>
+
+      <GuideLinks page={props.item.slug} locale={stripLocale} />
 
       {isDomainPage ? <DomainApiTutorial locale={stripLocale} /> : null}
 

@@ -4,6 +4,7 @@ import type { Metadata } from '@/seo/metadata'
 import { Accordion, AccordionItem, Button, Column, Grid } from '@/carbon'
 import { island } from '@/island'
 import { MigrateForm } from '@/components/migrate-form'
+import { GuideLinks } from '@/components/guide-links'
 import { localizedHref } from '@/components/localized-href'
 import { abuseCopy } from '@/lib/abuse-i18n'
 import { migrateCopy } from '@/lib/migrate-i18n'
@@ -76,6 +77,7 @@ export default function MigratePage() {
           </Column>
         </Grid>
       </section>
+      <GuideLinks page="/migrate" locale={locale} />
     </main>
   )
 }

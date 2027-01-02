@@ -3,6 +3,7 @@ import { SUPPORTED_LOCALES } from '@/lib/locales'
 import type { CatalogItem, PricingPlan } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { faqGroups } from '@/lib/faq-content'
+import { startingGuides } from '@/lib/service-guides'
 import { canonicalLandingFor } from '@/lib/service-landing'
 import { startingPrice } from '@/lib/structured-data'
 
@@ -122,6 +123,13 @@ const sharedSections = `## Account, billing and renewals
 
 For current prices and availability, prefer the live service pages and [Pricing](${site}/pricing) over cached pages, screenshots, social posts or third-party listings. Account-specific information, credentials, billing actions and service changes belong only in authenticated KmerHosting interfaces, the official API or the official MCP server.
 
+## Guides, prices and migration
+
+- [Pricing](${site}/pricing): every plan with its USD price, and [Compare hosting options](${site}/compare)
+- [Move a website to KmerHosting](${site}/migrate): the form for a free assisted migration to Shared Hosting
+${startingGuides().map((guide) => `- [${guide.title}](${site}${guide.href})`).join('\n')}
+- [Blog index for LLMs](${site}/blog/llms.txt): every published article, with its translated versions
+
 ## Documentation
 
 - [Documentation](${site}/docs): guides for every service, the dashboard, billing and the developer platform.
@@ -237,7 +245,7 @@ ${[...productLines(items), ...includedLines(items)].join('\n')}
 
 - [All services](${site}/services) and [Pricing](${site}/pricing): every plan with its USD price.
 
-Shared Hosting runs on CloudLinux with LiteSpeed Enterprise and includes free SSL. Node.js, Python and Laravel plans are cPanel-only. Paid Shared Hosting plans can add extra storage (30 GB for $1.00/month, up to 300 GB). A paid Shared Hosting plan ordered for 1 year includes one free .com, .org, .pro or .net domain for the first year. A Reseller Hosting plan ordered for 1 year includes one free .com domain for the first year (.com, .net or .org on Pro and Agency); extra Reseller Hosting storage costs $0.033 per GB per month through KmerHosting Support. After the first year, the domain renews at its normal price. Customers can use a domain they already own: the dashboard shows the nameservers or A record to set and can check the DNS. Free assisted migration is available for eligible Shared Hosting accounts; ask for it at ${site}/migrate.${freeHostingOpen(items) ? ` Free Hosting is one small DirectAdmin plan per account, free indefinitely; it becomes inactive after 30 days without use ([inactivity rules](${site}/docs/services/free-hosting)).` : ''}
+Shared Hosting runs on CloudLinux with LiteSpeed Enterprise and includes free SSL. Node.js, Python and Laravel plans are cPanel-only. DirectAdmin plans also run Node.js and Python, suited to small web applications started from the control panel; a program that must run permanently (worker, queue, bot, real-time server) belongs on [VPS Hosting](${site}/vps-hosting). With DirectAdmin, the PHP version chosen in the control panel applies to the whole hosting account. The dates of the available backup copies are listed in JetBackup. Paid Shared Hosting plans can add extra storage (30 GB for $1.00/month, up to 300 GB). A paid Shared Hosting plan ordered for 1 year includes one free .com, .org, .pro or .net domain for the first year. A Reseller Hosting plan ordered for 1 year includes one free .com domain for the first year (.com, .net or .org on Pro and Agency); extra Reseller Hosting storage costs $0.033 per GB per month through KmerHosting Support. After the first year, the domain renews at its normal price. Customers can use a domain they already own: the dashboard shows the nameservers or A record to set and can check the DNS. Free assisted migration is available for eligible Shared Hosting accounts; ask for it at ${site}/migrate.${freeHostingOpen(items) ? ` Free Hosting is one small DirectAdmin plan per account, free indefinitely; it becomes inactive after 30 days without use ([inactivity rules](${site}/docs/services/free-hosting)).` : ''}
 
 ## Not orderable right now
 

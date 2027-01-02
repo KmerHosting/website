@@ -38,7 +38,7 @@ export type OrderLink = { href: string; external: boolean }
 export function orderLink(serviceSlug: string, group: PricingGroup, plan: PricingPlan, months?: number): OrderLink | null {
   if (serviceSlug === 'domain-registration') {
     // An extension card opens the search on the website with that extension chosen.
-    return { href: `/services/domain-registration?tld=${encodeURIComponent(plan.name)}`, external: false }
+    return { href: `/domain-registration?tld=${encodeURIComponent(plan.name)}`, external: false }
   }
   if (serviceSlug === 'lxc-vps-hosting') {
     const code = lxcPlanCodes[plan.name]

@@ -12,7 +12,7 @@
     "controls[1][0]": "API anahtarları ve OAuth",
     "controls[1][1]": "API anahtarları yalnızca verdiğiniz kapsamlara sahip olur ve güvenilir IP adresleriyle sınırlandırılabilir. Barındırılan MCP bağlantıları OAuth kullanır.",
     "controls[2][0]": "Barındırma koruması",
-    "controls[2][1]": "Ücretsiz SSL sertifikaları, paylaşımlı ve bayi barındırmada Imunify360 ve JetBackup yedeklemeleri (pakete göre haftalık veya günlük).",
+    "controls[2][1]": "Ücretsiz SSL sertifikaları, paylaşımlı ve bayi barındırmada Imunify360 ve JetBackup yedeklemeleri (pakete göre haftalık veya günlük). Mevcut yedek kopyaların tarihleri JetBackup’ta listelenir.",
     "controls[3][0]": "E-posta koruması",
     "controls[3][1]": "Email Hosting üzerinde DKIM imzalama, TLS şifreleme, spam ve kötü amaçlı yazılım filtreleme.",
     "controls[4][0]": "Geçici erişim bağlantıları",

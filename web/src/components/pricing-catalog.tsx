@@ -14,6 +14,7 @@ import type { PanelDemo } from '@/lib/panel-demos'
 import { PricingCard } from '@/components/pricing-card'
 import { PanelDemoButton, PanelDemoDetails } from '@/components/panel-demo-inline'
 import { fetchLivePrices, priceChanges } from '@/lib/live-prices'
+import { servicePath } from '@/lib/service-landing'
 
 const pricingViews = ['All', 'Hosting', 'Domains', 'Email', 'Other'] as const
 type PricingView = (typeof pricingViews)[number]
@@ -83,7 +84,7 @@ function PriceGroup(props: { entry: PricingEntry; compact: boolean; locale: Kmer
             <Show when={props.entry.demo}>
               {(demo) => <PanelDemoButton demo={demo()} copy={props.order} open={demoOpen()} onToggle={() => setDemoOpen((open) => !open)} />}
             </Show>
-            <Link href={pricingHref(`/services/${props.entry.serviceSlug}`, props.locale)} renderIcon={View}>{props.copy.serviceDetails}</Link>
+            <Link href={pricingHref(servicePath(props.entry.serviceSlug), props.locale)} renderIcon={View}>{props.copy.serviceDetails}</Link>
           </div>
         </Show>
       </div>

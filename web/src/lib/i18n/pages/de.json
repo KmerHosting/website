@@ -12,7 +12,7 @@
     "controls[1][0]": "API-Schlüssel und OAuth",
     "controls[1][1]": "API-Schlüssel haben nur die Berechtigungen, die Sie vergeben, und lassen sich auf vertrauenswürdige IP-Adressen beschränken. Gehostete MCP-Verbindungen nutzen OAuth.",
     "controls[2][0]": "Hosting-Schutz",
-    "controls[2][1]": "Kostenlose SSL-Zertifikate, Imunify360 bei Shared und Reseller Hosting sowie JetBackup-Backups (wöchentlich oder täglich, je nach Tarif).",
+    "controls[2][1]": "Kostenlose SSL-Zertifikate, Imunify360 bei Shared und Reseller Hosting sowie JetBackup-Backups (wöchentlich oder täglich, je nach Tarif). Die Daten der verfügbaren Sicherungskopien sind in JetBackup aufgeführt.",
     "controls[3][0]": "E-Mail-Schutz",
     "controls[3][1]": "DKIM-Signierung, TLS-Verschlüsselung sowie Spam- und Malware-Filter bei Email Hosting.",
     "controls[4][0]": "Temporäre Zugangslinks",

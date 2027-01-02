@@ -12,7 +12,7 @@
     "controls[1][0]": "Kunci API dan OAuth",
     "controls[1][1]": "Kunci API hanya memiliki cakupan yang Anda berikan dan dapat dibatasi ke alamat IP tepercaya. Koneksi MCP terhosting memakai OAuth.",
     "controls[2][0]": "Perlindungan hosting",
-    "controls[2][1]": "Sertifikat SSL gratis, Imunify360 di hosting bersama dan reseller, serta backup JetBackup (mingguan atau harian sesuai paket).",
+    "controls[2][1]": "Sertifikat SSL gratis, Imunify360 di hosting bersama dan reseller, serta backup JetBackup (mingguan atau harian sesuai paket). Tanggal salinan cadangan yang tersedia tercantum di JetBackup.",
     "controls[3][0]": "Perlindungan email",
     "controls[3][1]": "Penandatanganan DKIM, enkripsi TLS, serta penyaringan spam dan malware di Email Hosting.",
     "controls[4][0]": "Tautan akses sementara",

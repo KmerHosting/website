@@ -1,6 +1,6 @@
 // Entries of /sitemap.xml (app/sitemap.ts of the Next.js site): every page in every language,
-// with its language versions. scripts/prerender.ts dates each entry with the last commit that
-// touched its source files and writes the XML.
+// with its language versions. scripts/prerender.ts dates each entry (scripts/page-dates.ts) and
+// writes the XML. The source files date only pages that have no recorded date.
 import { SUPPORTED_LOCALES } from '@/lib/locales'
 import { services } from '@/lib/catalog'
 import { canonicalLandingFor, serviceLandings } from '@/lib/service-landing'
@@ -83,17 +83,20 @@ function xmlEscape(value: string) {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;')
 }
 
-/** The sitemap in the format Next.js wrote it, given each entry's modification date. */
-export function sitemapXml(lastModified: (entry: SitemapEntry) => Date) {
+export function sitemapPaths() {
+  return sitemapEntries().map((entry) => entry.path)
+}
+
+/** The sitemap in the format Next.js wrote it, given each entry's modification date per language. */
+export function sitemapXml(lastModified: (entry: SitemapEntry, locale: string) => Date) {
   const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
   for (const entry of sitemapEntries()) {
-    const modified = lastModified(entry).toISOString()
     const languages = languageAlternates(entry.path)
     for (const locale of SUPPORTED_LOCALES) {
       lines.push('<url>')
       lines.push(`<loc>${xmlEscape(localizedUrl(locale, entry.path))}</loc>`)
       for (const [lang, href] of Object.entries(languages)) lines.push(`<xhtml:link rel="alternate" hreflang="${lang}" href="${xmlEscape(href)}" />`)
-      lines.push(`<lastmod>${modified}</lastmod>`)
+      lines.push(`<lastmod>${lastModified(entry, locale).toISOString()}</lastmod>`)
       lines.push(`<changefreq>${entry.changeFrequency}</changefreq>`)
       lines.push(`<priority>${entry.priority}</priority>`)
       lines.push('</url>')

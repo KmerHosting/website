@@ -19,6 +19,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { SUPPORTED_LOCALES } from '../src/lib/locales'
+import { readPageDates } from './page-dates'
 
 const root = resolve(import.meta.dir, '..')
 const repo = resolve(root, '..')
@@ -57,8 +58,16 @@ function variantKey(hostingOpen: boolean, vpsOpen: boolean) {
 }
 
 const buildTime = new Date()
+const pageDates = readPageDates()
 const gitDates = new Map<string, Date>()
-function lastModified(entry: { sources: string[] }) {
+/** The recorded date of the page in this language, never the time of the build. A page that has
+ * none yet is dated by the last commit of its source files. */
+function lastModified(entry: { path: string; sources: string[] }, locale: string) {
+  const recorded = pageDates[entry.path]?.[locale]?.split(' ')[1]
+  return recorded ? new Date(recorded) : sourceDate(entry)
+}
+
+function sourceDate(entry: { sources: string[] }) {
   const key = entry.sources.join('\n')
   const known = gitDates.get(key)
   if (known) return known

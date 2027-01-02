@@ -37,3 +37,9 @@ export function findServiceLanding(path: string) {
 export function canonicalLandingFor(slug: string) {
   return serviceLandings.find((landing) => landing.slugs.length === 1 && landing.slugs[0] === slug)
 }
+
+/** The address internal links use for a catalog entry: its canonical one, without language. */
+export function servicePath(slug: string) {
+  const landing = canonicalLandingFor(slug)
+  return landing ? `/${landing.path}` : `/services/${slug}`
+}

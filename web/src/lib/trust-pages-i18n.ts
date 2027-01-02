@@ -34,7 +34,7 @@ const securityEn: SecurityCopy = {
   controls: [
     ['Sign-in protection', 'Two-factor authentication with an authenticator app (TOTP). New passwords are checked against known breaches without sending the password itself.'],
     ['API keys and OAuth', 'API keys carry only the scopes you give them and can be limited to trusted IP addresses. Hosted MCP connections use OAuth.'],
-    ['Hosting protection', 'Free SSL certificates, Imunify360 on shared and reseller hosting, and JetBackup backups (weekly or daily depending on the plan).'],
+    ['Hosting protection', 'Free SSL certificates, Imunify360 on shared and reseller hosting, and JetBackup backups (weekly or daily depending on the plan). The dates of the available backup copies are listed in JetBackup.'],
     ['Email protection', 'DKIM signing, TLS encryption, and spam and malware filtering on Email Hosting.'],
     ['Temporary access links', 'Control-panel, File Manager, webmail and terminal links are temporary. Let an exposed link expire and create a new one.'],
     ['Developer interfaces', 'Public interfaces expose only documented customer operations. They give no infrastructure credentials or administrator access.'],
@@ -67,7 +67,7 @@ const securityFr: SecurityCopy = {
   controls: [
     ['Protection de la connexion', 'Authentification à deux facteurs avec une application d’authentification (TOTP). Les nouveaux mots de passe sont comparés aux fuites connues sans envoyer le mot de passe lui-même.'],
     ['Clés API et OAuth', 'Les clés API n’ont que les droits que vous leur donnez et peuvent être limitées à des adresses IP de confiance. Les connexions MCP hébergées utilisent OAuth.'],
-    ['Protection de l’hébergement', 'Certificats SSL gratuits, Imunify360 sur l’hébergement mutualisé et revendeur, et sauvegardes JetBackup (hebdomadaires ou quotidiennes selon l’offre).'],
+    ['Protection de l’hébergement', 'Certificats SSL gratuits, Imunify360 sur l’hébergement mutualisé et revendeur, et sauvegardes JetBackup (hebdomadaires ou quotidiennes selon l’offre). Les dates des sauvegardes disponibles sont indiquées dans JetBackup.'],
     ['Protection e-mail', 'Signature DKIM, chiffrement TLS et filtrage anti-spam et antimalware sur l’hébergement e-mail.'],
     ['Liens d’accès temporaires', 'Les liens du panneau de contrôle, du gestionnaire de fichiers, du webmail et du terminal sont temporaires. Laissez un lien exposé expirer et créez-en un nouveau.'],
     ['Interfaces développeur', 'Les interfaces publiques n’exposent que des opérations client documentées. Elles ne donnent ni identifiants d’infrastructure ni accès administrateur.'],
