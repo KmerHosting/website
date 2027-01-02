@@ -26,7 +26,9 @@ export function installLivePrices() {
   void fetchLivePrices().then((prices) => {
     if (!prices) return
     for (const element of elements) {
-      const lowest = lowestLivePrice(element.dataset.khLiveFrom ?? '', prices)
+      const from = lowestLivePrice(element.dataset.khLiveFrom ?? '', prices)
+      // The price note also prints the amount of several months (data-kh-live-times).
+      const lowest = from === null ? null : from * Number(element.dataset.khLiveTimes ?? 1)
       const shown = element.dataset.khLivePrice ?? ''
       if (lowest === null || lowest.toFixed(2) === shown) continue
       const text = element.textContent ?? ''

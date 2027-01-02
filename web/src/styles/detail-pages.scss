@@ -576,10 +576,18 @@
   a { display: inline-flex; align-items: center; padding: 0.6rem 1rem; border-radius: 0.7rem; background: var(--cds-layer-01); }
 }
 
-// Guides of a service page.
+// Guides of a service page and the price text under its order buttons.
 .page-main .guide-links ul {
   padding: 0;
   list-style: none;
 
   li { padding-block: 0.4rem; }
+}
+
+.page-main .price-note {
+  max-width: 40rem;
+  margin-block-start: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--cds-text-secondary);
 }

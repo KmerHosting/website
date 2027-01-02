@@ -27,6 +27,7 @@ import { compareCopy } from '@/lib/trust-pages-i18n'
 import { detailContent, detailCopy, detailLabels, tour, type DetailIcon, type DetailReason } from '@/lib/detail-content'
 import { orderLink } from '@/lib/order-links'
 import { GuideLinks } from '@/components/guide-links'
+import { hasPriceNote, PriceNote } from '@/components/price-note'
 import { hasPlanTable, planTables } from '@/lib/plan-table'
 import { freeDomainOffer } from '@/lib/free-domain-i18n'
 import { liveFrom, lowestPrice } from '@/lib/starting-price'
@@ -171,6 +172,7 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
                     {showPlans ? <Button href="#pricing" kind="tertiary">{copy.viewPricing}</Button> : null}
                   </div>
                 )}
+                {!isUnavailable && hasPriceNote(props.item.slug) ? <PriceNote item={catalogItem ? getCatalogDisplayItem(catalogItem) : item} locale={stripLocale} /> : null}
               </div>
               {content.shot ? <div class="screen-stage"><ScreenShot name={content.shot} alt={screenAlt(item.name)} first /></div> : null}
             </div>
