@@ -11,6 +11,14 @@ import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { canonicalLandingFor } from '@/lib/service-landing'
 import { requestParams } from '@/request'
 
+/** Search titles that name what the page itself lists, where the service name alone says too little. */
+const searchTexts: Record<string, Partial<Record<string, { title: string; description: string }>>> = {
+  'php-hosting': {
+    en: { title: 'PHP Hosting with MySQL and DirectAdmin', description: 'PHP hosting with MySQL databases, phpMyAdmin and a choice of PHP version, on DirectAdmin or cPanel plans.' },
+    fr: { title: 'Hébergement PHP avec MySQL et DirectAdmin', description: 'Hébergement PHP avec bases de données MySQL, phpMyAdmin et choix de la version de PHP, sur des offres DirectAdmin ou cPanel.' },
+  },
+}
+
 export function meta(): Metadata {
   const catalogItem = findCatalogItem(requestParams().slug)
   if (!catalogItem) return {}
@@ -25,8 +33,8 @@ export function meta(): Metadata {
   // A single-entry family is canonical at its top-level landing page (for example /email-hosting).
   return localizedMetadata(
     {
-      title: name,
-      description,
+      title: searchTexts[item.slug]?.[locale]?.title ?? name,
+      description: searchTexts[item.slug]?.[locale]?.description ?? description,
       keywords: [item.name, `${item.name} pricing`, 'KmerHosting'],
       robots: { index: true, follow: true },
     },
