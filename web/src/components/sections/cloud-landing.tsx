@@ -1,4 +1,5 @@
 // Home page body above the payment and trust strips (components/sections/cloud-landing*.tsx).
+import { servicePath } from '@/lib/service-landing'
 import { For, Show } from 'solid-js'
 import type { KmerLocale } from '@/lib/locales'
 import { Button, Column, Grid, Link, Tag, Tile } from '@/carbon'
@@ -115,7 +116,7 @@ export function CloudLanding(props: { locale: KmerLocale; copy: HomeCopy; extraC
                   const logo = serviceLogos[service.slug]
                   return (
                     <li class="service-grid__item">
-                      <Link href={localizedHref(`/services/${service.slug}`, locale)} class="service-card-link">
+                      <Link href={localizedHref(servicePath(service.slug), locale)} class="service-card-link">
                         <Tile class="service-tile">
                           <div class="service-tile__visual">
                             {logo ? <img class="service-tile__logo" src={logo.src} alt={logo.alt} loading="lazy" decoding="async" /> : <Icon size={24} aria-hidden="true" />}

@@ -1,4 +1,5 @@
 // Compare page: two products side by side per question, as tables.
+import { servicePath } from '@/lib/service-landing'
 import { For, Show } from 'solid-js'
 import type { Metadata } from '@/seo/metadata'
 import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
@@ -52,7 +53,7 @@ function CompareTable(props: { id: string; title: string; intro: string; feature
                       <span class="compare-table__price">{copy.from} <strong {...product.live}>{`$${product.price!.toFixed(2)}`}</strong>{copy.perMonth}</span>
                     </Show>
                     <Tag class="kh-dot" type={product.available ? 'green' : 'red'}>{product.available ? copy.statusAvailable : copy.statusOutOfStock}</Tag>
-                    <Link href={localizedHref(`/services/${product.slug}`, site)} renderIcon={Launch} aria-label={`${copy.see}: ${product.name}`}>{copy.see}</Link>
+                    <Link href={localizedHref(servicePath(product.slug), site)} renderIcon={Launch} aria-label={`${copy.see}: ${product.name}`}>{copy.see}</Link>
                   </StructuredListCell>
                 )}</For>
               </StructuredListRow>

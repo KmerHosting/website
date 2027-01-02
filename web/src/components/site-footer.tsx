@@ -1,5 +1,6 @@
 // Site footer, as components/site-footer.tsx of the Next.js site. Static HTML: the mobile
 // accordions open through behaviors/carbon.ts and the live chat link through behaviors/brevo.ts.
+import { servicePath } from '@/lib/service-landing'
 import { abuseCopy } from '@/lib/abuse-i18n'
 import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { consentTexts } from '@/lib/consent-i18n'
@@ -47,7 +48,7 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
   const activeServiceLinks = serviceCatalog
     .filter((item) => getCatalogStatus(item) !== 'coming-soon')
     .filter((item) => !['domain-registration', 'reseller-hosting-directadmin'].includes(item.slug))
-    .map((item) => ({ label: catalogLinkLabel(item, locale), href: localizedHref(`/services/${item.slug}`, locale) }))
+    .map((item) => ({ label: catalogLinkLabel(item, locale), href: localizedHref(servicePath(item.slug), locale) }))
 
   return [
     {

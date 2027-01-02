@@ -105,7 +105,7 @@ export function DomainSearch(props: DomainSearchProps) {
 
   onCleanup(() => controller?.abort())
 
-  // A link such as /services/domain-registration?tld=.com&q=mybrand arrives with the extension
+  // A link such as /domain-registration?tld=.com&q=mybrand arrives with the extension
   // chosen, the name filled in and the field ready to type in.
   onMount(() => {
     if (props.hero) return

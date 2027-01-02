@@ -1,4 +1,5 @@
 import { For } from 'solid-js'
+import { servicePath } from '@/lib/service-landing'
 import { requestLocale } from '@/request'
 import { benchmarksCopy } from '@/lib/benchmarks-i18n'
 import { pageOverlay } from '@/lib/page-overlay'
@@ -141,7 +142,7 @@ export default function SitemapPage() {
                 <ul class="site-map__columns">
                   <For each={services}>{(item) => (
                     <li>
-                      <Link href={localizedHref(`/services/${item.slug}`, locale)}>
+                      <Link href={localizedHref(servicePath(item.slug), locale)}>
                         {homeCatalogName(locale, item.slug, item.name)}
                       </Link>
                     </li>

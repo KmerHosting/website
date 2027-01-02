@@ -1,4 +1,5 @@
 import type { Metadata } from '@/seo/metadata'
+import { servicePath } from '@/lib/service-landing'
 import { localizedMetadata, requestLocale } from '@/lib/seo-metadata'
 import type { KmerLocale } from '@/lib/locales'
 import { Column, Grid, Link, Tag, Tile } from '@/carbon'
@@ -52,7 +53,7 @@ export default function ServicesPage() {
                 const statusText = status === 'coming-soon' ? copy.comingSoon : status === 'out-of-stock' ? copy.outOfStock : null
 
                 return (
-                  <Link href={localizedHref(`/services/${item.slug}`, locale)} class="services-index__link">
+                  <Link href={localizedHref(servicePath(item.slug), locale)} class="services-index__link">
                     <Tile class="services-index__tile">
                       <div>
                         <h3>{homeCatalogName(locale, item.slug, item.name)}</h3>
