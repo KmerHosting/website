@@ -39,4 +39,4 @@ export function renderPage(options: RenderOptions): { html: string; found: boole
   return { html, found: resolved.found }
 }
 export { catalogOffersJson, llmsTxt, llmsFullTxt, languageSuggestionData } from '@/data'
-export { sitemapXml } from '@/sitemap'
+export { sitemapPaths, sitemapXml } from '@/sitemap'

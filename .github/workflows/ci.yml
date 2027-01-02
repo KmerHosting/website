@@ -122,6 +122,12 @@ jobs:
       - name: No English left in the translated pages
         run: bun run test:translations
 
+      - name: Guides of the service pages
+        run: bun run test:guides
+
+      - name: Sitemap dates are up to date
+        run: bun run sitemap:dates --check
+
   e2e:
     name: End to end (server + build)
     runs-on: ubuntu-24.04
