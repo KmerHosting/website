@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.93.0](https://github.com/KmerHosting/website/compare/v1.92.0...v1.93.0) (2027-01-02)
+
+
+### Features
+
+* clearer service pages, short Free VPS addresses and accurate page dates ([#207](https://github.com/KmerHosting/website/issues/207)) ([58b041d](https://github.com/KmerHosting/website/commit/58b041d42aa4b0d9288d82ec5a001e185d6f41df))
+
 ## [1.92.0](https://github.com/KmerHosting/website/compare/v1.91.2...v1.92.0) (2027-01-01)
 
 
