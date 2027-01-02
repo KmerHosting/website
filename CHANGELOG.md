@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.97.0](https://github.com/KmerHosting/website/compare/v1.96.0...v1.97.0) (2027-01-02)
+
+
+### Features
+
+* describe VPS backups, rescue mode and extra storage ([#221](https://github.com/KmerHosting/website/issues/221)) ([6dea49c](https://github.com/KmerHosting/website/commit/6dea49c3462f1a18a436ab490660b96d633a867e))
+
 ## [1.96.0](https://github.com/KmerHosting/website/compare/v1.95.0...v1.96.0) (2027-01-02)
 
 
