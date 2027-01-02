@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.96.0](https://github.com/KmerHosting/website/compare/v1.95.0...v1.96.0) (2027-01-02)
+
+
+### Features
+
+* explain the cost of a VPS plan upgrade in the FAQ ([#218](https://github.com/KmerHosting/website/issues/218)) ([78b26fe](https://github.com/KmerHosting/website/commit/78b26fe37841245c1210f87dd6c531d45e15e97f))
+
 ## [1.95.0](https://github.com/KmerHosting/website/compare/v1.94.0...v1.95.0) (2027-01-02)
 
 
