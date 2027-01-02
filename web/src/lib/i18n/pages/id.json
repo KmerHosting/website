@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "Isolasi",
     "vpsFeatures[3]": "Penyimpanan",
     "vpsLxc[0]": "Pengembang yang butuh kontrol lebih dari hosting bersama",
-    "vpsLxc[1]": "Akses root dan SSH penuh, snapshot, instal ulang",
+    "vpsLxc[1]": "Akses root dan SSH penuh, snapshot, instal ulang, mode penyelamatan, backup berbayar",
     "vpsLxc[2]": "Kontainer Linux ringan (LXC)",
     "vpsLxc[3]": "SSD berbasis NVMe",
     "vpsKvm[0]": "Beban kerja yang butuh isolasi mesin virtual penuh",

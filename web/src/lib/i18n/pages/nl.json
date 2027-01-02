@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "Isolatie",
     "vpsFeatures[3]": "Opslag",
     "vpsLxc[0]": "Ontwikkelaars die meer controle willen dan shared hosting biedt",
-    "vpsLxc[1]": "Volledige root- en SSH-toegang, snapshots, herinstallatie",
+    "vpsLxc[1]": "Volledige root- en SSH-toegang, snapshots, herinstallatie, herstelmodus, betaalde back-ups",
     "vpsLxc[2]": "Lichte Linux-container (LXC)",
     "vpsLxc[3]": "SSD op NVMe-basis",
     "vpsKvm[0]": "Workloads die volledige isolatie als virtuele machine nodig hebben",

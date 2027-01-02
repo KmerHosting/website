@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "Isolamento",
     "vpsFeatures[3]": "Archiviazione",
     "vpsLxc[0]": "Sviluppatori che vogliono più controllo dell'hosting condiviso",
-    "vpsLxc[1]": "Accesso completo root e SSH, snapshot, reinstallazione",
+    "vpsLxc[1]": "Accesso completo root e SSH, snapshot, reinstallazione, modalità di ripristino, backup a pagamento",
     "vpsLxc[2]": "Container Linux leggero (LXC)",
     "vpsLxc[3]": "SSD basato su NVMe",
     "vpsKvm[0]": "Carichi di lavoro che richiedono l'isolamento completo di una macchina virtuale",

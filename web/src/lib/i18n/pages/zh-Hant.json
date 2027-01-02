@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "隔離方式",
     "vpsFeatures[3]": "儲存",
     "vpsLxc[0]": "希望獲得比共享主機更多控制的開發者",
-    "vpsLxc[1]": "完整的 root 和 SSH 存取、snapshots、重灌系統",
+    "vpsLxc[1]": "完整的 root 和 SSH 存取、snapshots、重灌系統、救援模式、付費備份",
     "vpsLxc[2]": "輕量級 Linux 容器（LXC）",
     "vpsLxc[3]": "NVMe SSD",
     "vpsKvm[0]": "需要完整虛擬機器隔離的工作負載",
