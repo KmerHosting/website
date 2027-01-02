@@ -128,6 +128,10 @@ jobs:
       - name: Sitemap dates are up to date
         run: bun run sitemap:dates --check
 
+      - name: IndexNow sender
+        working-directory: .
+        run: python3 -B -m unittest discover -s deploy
+
   e2e:
     name: End to end (server + build)
     runs-on: ubuntu-24.04
