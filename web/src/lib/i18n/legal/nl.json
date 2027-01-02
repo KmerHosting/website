@@ -208,7 +208,8 @@
         "title": "1. Overeenkomst en rangorde van documenten",
         "paragraphs": [
           "Deze Servicevoorwaarden regelen uw toegang tot KmerHosting-websites, -accounts, -producten en -diensten. Door een dienst te gebruiken, een account aan te maken of een bestelling te aanvaarden, gaat u akkoord met deze Voorwaarden. Een dienstbestelling, pakketomschrijving, regel voor aanvaardbaar gebruik, verwerkersovereenkomst of andere dienstspecifieke voorwaarde kan een bepaling van deze Voorwaarden voor die dienst aanvullen of vervangen. Bij strijdigheid tussen documenten prevaleert voor die dienst de dienstspecifieke overeenkomst of bestelling, gevolgd door deze Voorwaarden."
-        ]
+        ],
+        "link": "Lees het volledige Beleid voor aanvaardbaar gebruik"
       },
       {
         "id": "eligibility",
@@ -247,7 +248,8 @@
           "Inhoud hosten die inbreuk maakt op intellectuele eigendomsrechten, privacy-, publiciteits- of vertrouwelijkheidsrechten of andere rechten van derden.",
           "Een dienst gebruiken op een manier die onredelijk grote hoeveelheden middelen verbruikt of beveiligingsrisico's, reputatieschade of verstoring veroorzaakt voor andere klanten of KmerHosting.",
           "Een domein, e-maildienst, VPS, API of AI-functie gebruiken om KmerHosting, een overheidsinstantie, een bank, een klant of een andere persoon of organisatie verkeerd voor te stellen."
-        ]
+        ],
+        "link": "Lees het volledige Beleid voor aanvaardbaar gebruik"
       },
       {
         "id": "content",
@@ -332,6 +334,143 @@
         "title": "15. Toepasselijk recht en geschillen",
         "paragraphs": [
           "Op deze Voorwaarden is het recht van Kameroen van toepassing. De partijen dienen eerst te proberen een geschil op te lossen via de ondersteuning op support@kmerhosting.com. Als een informele oplossing niet mogelijk is, zijn de bevoegde rechtbanken van Kameroen bevoegd, onder voorbehoud van dwingende consumentenbescherming, privacyrechten of andere rechten die wettelijk niet kunnen worden uitgesloten of beperkt. Een dienstspecifieke bestelling of overeenkomst kan aanvullende geschilprocedures voor die dienst bevatten."
+        ]
+      }
+    ]
+  },
+  "acceptableUse": {
+    "title": "Beleid voor aanvaardbaar gebruik",
+    "description": "Wat wel en niet is toegestaan op de diensten van KmerHosting, en wat er gebeurt wanneer een regel wordt overtreden.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Voor wie en wat dit beleid geldt",
+        "paragraphs": [
+          "Dit Beleid voor aanvaardbaar gebruik geldt voor iedereen die een gratis of betaalde dienst van KmerHosting gebruikt: Shared Hosting, Reseller Hosting, VPS Hosting (LXC), Free VPS, Database Hosting, Email Hosting, domeinen, SSL-certificaten, de API en onze andere hulpmiddelen. Het maakt deel uit van de Servicevoorwaarden.",
+          "U bent verantwoordelijk voor wat er op uw diensten gebeurt, ook voor wat uw eigen klanten, teamleden, bezoekers en de geïnstalleerde software doen. Als u onze diensten doorverkoopt, moeten uw klanten zich ook aan dit beleid houden.",
+          "De onderstaande lijsten geven voorbeelden. Ze dekken niet elk geval, en we kunnen optreden tegen ander gebruik dat hetzelfde soort schade veroorzaakt."
+        ]
+      },
+      {
+        "id": "illegal",
+        "title": "2. Illegale en schadelijke inhoud",
+        "paragraphs": [
+          "U mag een dienst niet gebruiken om het volgende te publiceren, op te slaan, te verzenden of te promoten:"
+        ],
+        "bullets": [
+          "Alles wat illegaal is op de plaats waar u bent, waar de dienst draait of waar uw publiek zich bevindt.",
+          "Seksuele inhoud waarbij minderjarigen betrokken zijn, in welke vorm dan ook. We verwijderen deze onmiddellijk en melden deze bij de autoriteiten.",
+          "Intieme beelden die zonder toestemming van de afgebeelde persoon worden gedeeld.",
+          "Bedreigingen, intimidatie, aanzetten tot geweld, terrorisme of haat tegen mensen.",
+          "De illegale verkoop van drugs, wapens, gestolen goederen, gestolen gegevens of namaakproducten.",
+          "Inhoud die inbreuk maakt op auteursrechten, merken, privacy of andere rechten, waaronder illegale kopieën van software, films, muziek en licentiesleutels."
+        ]
+      },
+      {
+        "id": "fraud",
+        "title": "3. Fraude, phishing en imitatie",
+        "paragraphs": [
+          "U mag niet:"
+        ],
+        "bullets": [
+          "Een pagina maken, hosten of verbergen die een bank-, betaal-, inlog-, bedrijfs- of overheidspagina nabootst om identiteitsgegevens, wachtwoorden of kaartgegevens te verzamelen.",
+          "Oplichting, nepwinkels, nepbeleggingen, piramidespelen of andere activiteiten uitvoeren die bedoeld zijn om mensen te misleiden.",
+          "U voordoen als KmerHosting, een ander bedrijf, een overheidsinstantie of een andere persoon, ook niet via een domeinnaam of een e-mailadres.",
+          "Betalen met een gestolen kaart of de betaalmethode van iemand anders, een valse identiteit opgeven of een ander account openen om een opschorting of een limiet te omzeilen."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "4. Beveiliging en aanvallen",
+        "paragraphs": [
+          "U mag niet:"
+        ],
+        "bullets": [
+          "Malware, ransomware, spyware of servers die geïnfecteerde machines aansturen, hosten of verspreiden.",
+          "Een systeem, account of netwerk binnengaan, scannen, aftasten of testen zonder toestemming van de eigenaar.",
+          "Een denial-of-service-aanval, een aanval waarbij wachtwoorden worden geraden of het onderscheppen van verkeer uitvoeren of ondersteunen.",
+          "De herkomst van verkeer of berichten vervalsen, of proberen de isolatie en limieten van ons platform te omzeilen."
+        ],
+        "after": [
+          "U mag de beveiliging van uw eigen toepassingen op uw eigen dienst testen als de test geen gevolgen heeft voor andere klanten. Voor belastings- en denial-of-service-tests is vooraf onze schriftelijke toestemming nodig."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "5. E-mail en berichten",
+        "paragraphs": [
+          "U mag geen ongevraagde massaberichten verzenden, niet vanaf onze diensten en ook niet van elders om een bij ons gehoste site te promoten. Wanneer u nieuwsbrieven of andere massaberichten verzendt:"
+        ],
+        "bullets": [
+          "Schrijf alleen aan mensen die ermee hebben ingestemd deze te ontvangen, en zorg dat u die instemming kunt aantonen.",
+          "Vermeld wie u bent, met een echt afzenderadres, en bied een werkende manier om uit te schrijven.",
+          "Verwijder mensen die zich uitschrijven en adressen die niet meer bestaan.",
+          "Gebruik geen gekochte, gehuurde of verzamelde adressenlijsten."
+        ],
+        "after": [
+          "Open mailrelays zijn niet toegestaan."
+        ]
+      },
+      {
+        "id": "network",
+        "title": "6. Netwerk, VPN en proxy’s",
+        "paragraphs": [
+          "Onze VPS delen openbare IPv4-adressen, dus wat de ene klant doet, kan gevolgen hebben voor de anderen."
+        ],
+        "bullets": [
+          "Privé-VPN’s zijn toegestaan op VPS Hosting (LXC) en op de Free VPS.",
+          "Openbare Telegram-proxy’s (MTProxy) zijn alleen toegestaan op betaalde VPS-pakketten, voor legaal gebruik, op een van uw extra poorten.",
+          "Open proxy’s, Tor-exitnodes, open DNS-resolvers en andere diensten waarmee onbekenden verkeer via onze adressen kunnen sturen, zijn niet toegestaan.",
+          "Verkeer waardoor een gedeeld adres wordt geblokkeerd of gemeld, kan worden gestopt, omdat andere klanten hetzelfde adres gebruiken."
+        ]
+      },
+      {
+        "id": "resources",
+        "title": "7. Gedeelde middelen",
+        "paragraphs": [
+          "Meerdere klanten delen dezelfde servers. U mag niet:"
+        ],
+        "bullets": [
+          "Zonder onze schriftelijke toestemming cryptovaluta minen. Minen is nooit toegestaan op gratis diensten.",
+          "Zoveel processor, geheugen, schijf of netwerk gebruiken dat andere klanten worden vertraagd.",
+          "Shared Hosting hoofdzakelijk gebruiken om back-ups, archieven of downloads op te slaan die niets met de gehoste website te maken hebben.",
+          "De limieten van uw pakket omzeilen, bijvoorbeeld door meerdere gratis accounts te openen."
+        ],
+        "after": [
+          "Elk pakket heeft zijn eigen limieten, die bij de bestelling worden getoond."
+        ]
+      },
+      {
+        "id": "free",
+        "title": "8. Gratis diensten",
+        "paragraphs": [
+          "Free Shared Hosting en de Free VPS zijn beperkt tot één van elk per account. De Free VPS is alleen voor persoonlijk gebruik. Gratis diensten die dit beleid overtreden, kunnen zonder kennisgeving worden beëindigd."
+        ]
+      },
+      {
+        "id": "enforcement",
+        "title": "9. Wat we doen wanneer een regel wordt overtreden",
+        "paragraphs": [
+          "We beoordelen meldingen en tekenen van misbruik. Afhankelijk van de ernst van het geval kunnen we u vragen het probleem op te lossen, een functie beperken, inhoud offline halen, de dienst of het account opschorten, of de dienst beëindigen. Wanneer dit praktisch haalbaar is en de wet het toestaat, laten we het u weten en geven we u eerst de tijd om het probleem op te lossen.",
+          "Bij phishing, fraude, malware, imitatie van anderen, diefstal van gegevens, gestolen betaalmethoden en andere illegale activiteiten kunnen we onmiddellijk en zonder voorafgaande kennisgeving optreden. Betalingen worden niet terugbetaald en het resterende accounttegoed wordt bevroren, tenzij dwingend recht anders vereist. De details, en hoe u een beoordeling kunt aanvragen, staan in artikel 9 van de Servicevoorwaarden.",
+          "We kunnen illegale activiteiten melden bij de autoriteiten, registrars, betalingsproviders en de betrokken organisaties.",
+          "Als uit onze beoordeling blijkt dat er geen overtreding was, herstellen we de dienst."
+        ],
+        "link": "Opschorting en beëindiging in de Servicevoorwaarden"
+      },
+      {
+        "id": "report",
+        "title": "10. Misbruik melden",
+        "paragraphs": [
+          "Iedereen kan een probleem melden met een dienst die wij hosten, ook zonder account. Geef het exacte adres en, als dat kan, een schermafbeelding of de berichtkoppen. Stuur nooit afbeeldingen wanneer de melding gaat over seksueel misbruik van een minderjarige: het adres is voldoende. Elke melding wordt beoordeeld."
+        ],
+        "link": "Misbruik melden"
+      },
+      {
+        "id": "changes",
+        "title": "11. Wijzigingen en vragen",
+        "paragraphs": [
+          "We kunnen dit beleid bijwerken wanneer onze diensten, de risico’s of de wet veranderen. De datum bovenaan de pagina toont de laatste update. Als u niet zeker weet of een bepaald gebruik is toegestaan, vraag het ons dan voordat u begint: support@kmerhosting.com."
         ]
       }
     ]
@@ -726,7 +865,8 @@
           "Verzoeken die voortvloeien uit een schending van de Voorwaarden, regels voor aanvaardbaar gebruik, fraude, ongeautoriseerd gebruik of het niet verstrekken van vereiste informatie.",
           "Betalingen en accounttegoed die verband houden met phishing, fraude, illegale inhoud of een andere ernstige overtreding zoals beschreven in sectie 9 van de Voorwaarden. De garantie van 30 dagen en de VPS-terugbetaling binnen 72 uur gelden niet.",
           "Bank-, valutaomrekenings-, belasting-, chargeback- en verwerkingskosten van derden wanneer de toepasselijke provider ze niet terugbetaalt."
-        ]
+        ],
+        "link": "Lees het volledige Beleid voor aanvaardbaar gebruik"
       },
       {
         "id": "cancellation",

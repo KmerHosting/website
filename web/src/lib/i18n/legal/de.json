@@ -208,7 +208,8 @@
         "title": "1. Vereinbarung und Rangfolge der Dokumente",
         "paragraphs": [
           "Diese Nutzungsbedingungen regeln Ihren Zugang zu den Websites, Konten, Produkten und Diensten von KmerHosting. Mit der Nutzung eines Dienstes, der Erstellung eines Kontos oder der Annahme einer Bestellung erklären Sie sich mit diesen Bedingungen einverstanden. Eine Dienstbestellung, eine Tarifbeschreibung, eine Regel zur zulässigen Nutzung, ein Auftragsverarbeitungszusatz oder eine andere dienstspezifische Bedingung kann eine Bestimmung dieser Bedingungen für den betreffenden Dienst ergänzen oder ersetzen. Bei Widersprüchen zwischen Dokumenten hat für den betreffenden Dienst die dienstspezifische Vereinbarung oder Bestellung Vorrang, gefolgt von diesen Bedingungen."
-        ]
+        ],
+        "link": "Die vollständige Richtlinie zur zulässigen Nutzung lesen"
       },
       {
         "id": "eligibility",
@@ -247,7 +248,8 @@
           "Inhalte hosten, die Rechte des geistigen Eigentums, Datenschutz-, Persönlichkeits-, Vertraulichkeitsrechte oder andere Rechte Dritter verletzen.",
           "Einen Dienst so betreiben, dass ein unangemessener Ressourcenverbrauch, ein Sicherheitsrisiko, ein Reputationsschaden oder eine Störung für andere Kunden oder für KmerHosting entsteht.",
           "Eine Domain, einen E-Mail-Dienst, einen VPS, eine API oder eine KI-Funktion nutzen, um KmerHosting, eine Behörde, eine Bank, einen Kunden oder eine andere Person oder Organisation falsch darzustellen."
-        ]
+        ],
+        "link": "Die vollständige Richtlinie zur zulässigen Nutzung lesen"
       },
       {
         "id": "content",
@@ -332,6 +334,143 @@
         "title": "15. Anwendbares Recht und Streitigkeiten",
         "paragraphs": [
           "Diese Bedingungen unterliegen dem Recht Kameruns. Die Parteien sollten zunächst versuchen, eine Streitigkeit über den Support unter support@kmerhosting.com beizulegen. Ist eine informelle Lösung nicht möglich, sind die zuständigen Gerichte Kameruns zuständig, vorbehaltlich zwingender Verbraucherschutz-, Datenschutz- oder sonstiger Rechte, die rechtlich nicht ausgeschlossen oder beschränkt werden können. Eine dienstspezifische Bestellung oder Vereinbarung kann zusätzliche Streitbeilegungsverfahren für diesen Dienst vorsehen."
+        ]
+      }
+    ]
+  },
+  "acceptableUse": {
+    "title": "Richtlinie zur zulässigen Nutzung",
+    "description": "Was bei den Diensten von KmerHosting erlaubt ist und was nicht, und was geschieht, wenn eine Regel verletzt wird.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Für wen und wofür diese Richtlinie gilt",
+        "paragraphs": [
+          "Diese Richtlinie zur zulässigen Nutzung gilt für alle, die einen kostenlosen oder kostenpflichtigen Dienst von KmerHosting nutzen: Shared Hosting, Reseller Hosting, VPS Hosting (LXC), Free VPS, Database Hosting, Email Hosting, Domains, SSL-Zertifikate, die API und unsere übrigen Werkzeuge. Sie ist Teil der Nutzungsbedingungen.",
+          "Sie sind dafür verantwortlich, was auf Ihren Diensten geschieht. Das schließt ein, was Ihre eigenen Kunden, Teammitglieder, Besucher und die installierte Software tun. Wenn Sie unsere Dienste weiterverkaufen, müssen auch Ihre Kunden diese Richtlinie einhalten.",
+          "Die folgenden Listen nennen Beispiele. Sie decken nicht jeden Fall ab, und wir können auch gegen andere Nutzungen vorgehen, die Schäden derselben Art verursachen."
+        ]
+      },
+      {
+        "id": "illegal",
+        "title": "2. Illegale und schädliche Inhalte",
+        "paragraphs": [
+          "Sie dürfen einen Dienst nicht nutzen, um Folgendes zu veröffentlichen, zu speichern, zu versenden oder zu bewerben:"
+        ],
+        "bullets": [
+          "Alles, was dort illegal ist, wo Sie sich befinden, wo der Dienst betrieben wird oder wo sich Ihr Publikum befindet.",
+          "Sexuelle Inhalte mit Minderjährigen, in jeder Form. Wir entfernen sie sofort und melden sie den Behörden.",
+          "Intime Bilder, die ohne die Einwilligung der gezeigten Person weitergegeben werden.",
+          "Drohungen, Belästigung, Aufstachelung zu Gewalt, Terrorismus oder Hass gegen Menschen.",
+          "Den illegalen Verkauf von Drogen, Waffen, gestohlenen Waren, gestohlenen Daten oder gefälschten Produkten.",
+          "Inhalte, die Urheberrechte, Marken, die Privatsphäre oder andere Rechte verletzen, einschließlich raubkopierter Software, Filme, Musik und Lizenzschlüssel."
+        ]
+      },
+      {
+        "id": "fraud",
+        "title": "3. Betrug, Phishing und Identitätsvortäuschung",
+        "paragraphs": [
+          "Sie dürfen nicht:"
+        ],
+        "bullets": [
+          "Eine Seite erstellen, hosten oder verstecken, die eine Bank-, Zahlungs-, Anmelde-, Unternehmens- oder Behördenseite nachahmt, um Identitätsdaten, Passwörter oder Kartendaten zu sammeln.",
+          "Betrugsmaschen, gefälschte Shops, vorgetäuschte Geldanlagen, Schneeballsysteme oder andere Aktivitäten betreiben, die Menschen täuschen sollen.",
+          "Sich als KmerHosting, ein anderes Unternehmen, eine öffentliche Stelle oder eine andere Person ausgeben, auch nicht durch einen Domainnamen oder eine E-Mail-Adresse.",
+          "Mit einer gestohlenen Karte oder dem Zahlungsmittel einer anderen Person bezahlen, eine falsche Identität angeben oder ein weiteres Konto eröffnen, um eine Sperrung oder ein Limit zu umgehen."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "4. Sicherheit und Angriffe",
+        "paragraphs": [
+          "Sie dürfen nicht:"
+        ],
+        "bullets": [
+          "Malware, Ransomware, Spyware oder Server, die infizierte Rechner steuern, hosten oder verbreiten.",
+          "Auf ein System, ein Konto oder ein Netzwerk ohne Erlaubnis des Eigentümers zugreifen oder es scannen, ausforschen oder testen.",
+          "Einen Denial-of-Service-Angriff, einen Angriff durch Erraten von Passwörtern oder das Abfangen von Datenverkehr starten oder unterstützen.",
+          "Die Herkunft von Datenverkehr oder Nachrichten fälschen oder versuchen, die Isolierung und die Limits unserer Plattform zu umgehen."
+        ],
+        "after": [
+          "Sie dürfen die Sicherheit Ihrer eigenen Anwendungen auf Ihrem eigenen Dienst testen, wenn der Test andere Kunden nicht beeinträchtigt. Last- und Denial-of-Service-Tests erfordern vorab unsere schriftliche Genehmigung."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "5. E-Mails und Nachrichten",
+        "paragraphs": [
+          "Sie dürfen keine unerwünschten Massennachrichten versenden, weder über unsere Dienste noch von anderer Stelle aus, um eine bei uns gehostete Website zu bewerben. Wenn Sie Newsletter oder andere Massennachrichten versenden:"
+        ],
+        "bullets": [
+          "Schreiben Sie nur an Personen, die dem Empfang zugestimmt haben, und seien Sie in der Lage, diese Zustimmung nachzuweisen.",
+          "Geben Sie an, wer Sie sind, mit einer echten Absenderadresse, und bieten Sie eine funktionierende Abmeldemöglichkeit an.",
+          "Entfernen Sie Personen, die sich abmelden, und Adressen, die nicht mehr existieren.",
+          "Verwenden Sie keine gekauften, gemieteten oder gesammelten Adresslisten."
+        ],
+        "after": [
+          "Offene Mail-Relays sind nicht erlaubt."
+        ]
+      },
+      {
+        "id": "network",
+        "title": "6. Netzwerk, VPN und Proxys",
+        "paragraphs": [
+          "Unsere VPS teilen sich öffentliche IPv4-Adressen. Was ein Kunde tut, kann sich daher auf die anderen auswirken."
+        ],
+        "bullets": [
+          "Private VPNs sind bei VPS Hosting (LXC) und beim Free VPS erlaubt.",
+          "Öffentliche Telegram-Proxys (MTProxy) sind nur bei kostenpflichtigen VPS-Tarifen erlaubt, für legale Zwecke und auf einem Ihrer zusätzlichen Ports.",
+          "Offene Proxys, Tor-Exit-Nodes, offene DNS-Resolver und andere Dienste, über die Unbekannte Datenverkehr durch unsere Adressen leiten können, sind nicht erlaubt.",
+          "Datenverkehr, der dazu führt, dass eine gemeinsam genutzte Adresse gesperrt oder gemeldet wird, kann gestoppt werden, weil andere Kunden dieselbe Adresse nutzen."
+        ]
+      },
+      {
+        "id": "resources",
+        "title": "7. Gemeinsam genutzte Ressourcen",
+        "paragraphs": [
+          "Mehrere Kunden teilen sich dieselben Server. Sie dürfen nicht:"
+        ],
+        "bullets": [
+          "Ohne unsere schriftliche Genehmigung Kryptowährungen minen. Bei kostenlosen Diensten ist Mining nie erlaubt.",
+          "Prozessor, Arbeitsspeicher, Festplatte oder Netzwerk so stark nutzen, dass andere Kunden ausgebremst werden.",
+          "Shared Hosting hauptsächlich dazu nutzen, Backups, Archive oder Downloads zu speichern, die nichts mit der gehosteten Website zu tun haben.",
+          "Die Limits Ihres Tarifs umgehen, zum Beispiel durch das Eröffnen mehrerer kostenloser Konten."
+        ],
+        "after": [
+          "Jeder Tarif hat eigene Limits, die bei der Bestellung angezeigt werden."
+        ]
+      },
+      {
+        "id": "free",
+        "title": "8. Kostenlose Dienste",
+        "paragraphs": [
+          "Free Shared Hosting und der Free VPS sind auf jeweils einen pro Konto begrenzt. Der Free VPS ist nur für die private Nutzung bestimmt. Kostenlose Dienste, die gegen diese Richtlinie verstoßen, können ohne Vorankündigung beendet werden."
+        ]
+      },
+      {
+        "id": "enforcement",
+        "title": "9. Was wir tun, wenn eine Regel verletzt wird",
+        "paragraphs": [
+          "Wir prüfen Meldungen und Anzeichen von Missbrauch. Je nach Schwere des Falls können wir Sie auffordern, das Problem zu beheben, eine Funktion einschränken, Inhalte offline nehmen, den Dienst oder das Konto sperren oder den Dienst beenden. Wenn es praktikabel und gesetzlich zulässig ist, informieren wir Sie und geben Ihnen zuerst Zeit, das Problem zu beheben.",
+          "Bei Phishing, Betrug, Malware, Identitätsvortäuschung, Datendiebstahl, gestohlenen Zahlungsmitteln und anderen illegalen Aktivitäten können wir sofort und ohne Vorankündigung handeln. Zahlungen werden nicht erstattet, und das verbleibende Kontoguthaben wird eingefroren, sofern zwingendes Recht nichts anderes verlangt. Die Einzelheiten und wie Sie eine Überprüfung beantragen, stehen in Abschnitt 9 der Nutzungsbedingungen.",
+          "Wir können illegale Aktivitäten den Behörden, Registraren, Zahlungsanbietern und den betroffenen Organisationen melden.",
+          "Wenn unsere Prüfung ergibt, dass kein Verstoß vorlag, stellen wir den Dienst wieder her."
+        ],
+        "link": "Sperrung und Beendigung in den Nutzungsbedingungen"
+      },
+      {
+        "id": "report",
+        "title": "10. Missbrauch melden",
+        "paragraphs": [
+          "Jeder kann ein Problem bei einem von uns gehosteten Dienst melden, auch ohne Konto. Geben Sie die genaue Adresse an und, wenn möglich, einen Screenshot oder die Kopfzeilen der Nachricht. Senden Sie niemals Bilder, wenn die Meldung den sexuellen Missbrauch eines Minderjährigen betrifft: Die Adresse genügt. Jede Meldung wird geprüft."
+        ],
+        "link": "Missbrauch melden"
+      },
+      {
+        "id": "changes",
+        "title": "11. Änderungen und Fragen",
+        "paragraphs": [
+          "Wir können diese Richtlinie aktualisieren, wenn sich unsere Dienste, die Risiken oder das Recht ändern. Das Datum oben auf der Seite zeigt die letzte Aktualisierung. Wenn Sie nicht sicher sind, ob eine Nutzung erlaubt ist, fragen Sie uns, bevor Sie beginnen: support@kmerhosting.com."
         ]
       }
     ]
@@ -726,7 +865,8 @@
           "Anfragen, die aus einem Verstoß gegen die Bedingungen oder die Regeln zur zulässigen Nutzung, aus Betrug, unbefugter Nutzung oder dem Versäumnis, erforderliche Angaben zu machen, resultieren.",
           "Zahlungen und Kontoguthaben im Zusammenhang mit Phishing, Betrug, illegalen Inhalten oder einem anderen schweren Verstoß nach Abschnitt 9 der Nutzungsbedingungen. Die 30-Tage-Garantie und die 72-Stunden-Erstattung für VPS gelten nicht.",
           "Bank-, Währungsumrechnungs-, Steuer-, Rückbuchungs- und Verarbeitungsgebühren Dritter, wenn der jeweilige Anbieter sie nicht erstattet."
-        ]
+        ],
+        "link": "Die vollständige Richtlinie zur zulässigen Nutzung lesen"
       },
       {
         "id": "cancellation",

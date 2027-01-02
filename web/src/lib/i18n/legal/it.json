@@ -208,7 +208,8 @@
         "title": "1. Accordo e ordine dei documenti",
         "paragraphs": [
           "I presenti Termini di servizio disciplinano il tuo accesso ai siti web, agli account, ai prodotti e ai servizi di KmerHosting. Utilizzando un servizio, creando un account o accettando un ordine, accetti i presenti Termini. Un ordine di servizio, una descrizione del piano, una regola di uso accettabile, un addendum sul trattamento dei dati o un altro termine specifico del servizio può integrare o sostituire una disposizione dei presenti Termini per tale servizio. In caso di conflitto tra i documenti, prevale per quel servizio il contratto o l'ordine specifico del servizio, seguito dai presenti Termini."
-        ]
+        ],
+        "link": "Leggi le Norme di utilizzo accettabile complete"
       },
       {
         "id": "eligibility",
@@ -247,7 +248,8 @@
           "Ospitare contenuti che violano diritti di proprietà intellettuale, riservatezza, immagine, confidenzialità o altri diritti di terzi.",
           "Gestire un servizio in modo da creare un consumo irragionevole di risorse, rischi per la sicurezza, danni reputazionali o interruzioni per altri clienti o per KmerHosting.",
           "Utilizzare un dominio, un servizio email, un VPS, un'API o una funzione di intelligenza artificiale per rappresentare in modo falso KmerHosting, un ente governativo, una banca, un cliente o un'altra persona o organizzazione."
-        ]
+        ],
+        "link": "Leggi le Norme di utilizzo accettabile complete"
       },
       {
         "id": "content",
@@ -332,6 +334,143 @@
         "title": "15. Legge applicabile e controversie",
         "paragraphs": [
           "I presenti Termini sono disciplinati dalle leggi del Camerun. Le parti devono prima tentare di risolvere una controversia tramite l'assistenza all'indirizzo support@kmerhosting.com. Se non è possibile una risoluzione informale, i tribunali competenti del Camerun avranno giurisdizione, fatti salvi eventuali diritti inderogabili in materia di tutela dei consumatori, privacy o altri diritti che non possono essere legalmente esclusi o limitati. Un ordine o un contratto specifico del servizio può prevedere procedure aggiuntive per le controversie relative a tale servizio."
+        ]
+      }
+    ]
+  },
+  "acceptableUse": {
+    "title": "Norme di utilizzo accettabile",
+    "description": "Cosa è consentito e cosa no sui servizi KmerHosting, e cosa succede quando una regola viene violata.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. A chi e a che cosa si applicano queste norme",
+        "paragraphs": [
+          "Le presenti Norme di utilizzo accettabile si applicano a chiunque utilizzi un servizio KmerHosting, gratuito o a pagamento: Shared Hosting, Reseller Hosting, VPS Hosting (LXC), Free VPS, Database Hosting, Email Hosting, domini, certificati SSL, l’API e gli altri nostri strumenti. Fanno parte dei Termini di servizio.",
+          "Sei responsabile di ciò che accade sui tuoi servizi, compreso ciò che fanno i tuoi clienti, i membri del tuo team, i visitatori e il software installato. Se rivendi i nostri servizi, anche i tuoi clienti devono rispettare queste norme.",
+          "Gli elenchi seguenti forniscono degli esempi. Non coprono tutti i casi e possiamo intervenire su altri usi che causano lo stesso tipo di danno."
+        ]
+      },
+      {
+        "id": "illegal",
+        "title": "2. Contenuti illegali e dannosi",
+        "paragraphs": [
+          "Non devi utilizzare un servizio per pubblicare, conservare, inviare o promuovere:"
+        ],
+        "bullets": [
+          "Tutto ciò che è illegale nel luogo in cui ti trovi, in cui opera il servizio o in cui si trova il tuo pubblico.",
+          "Contenuti sessuali che coinvolgono minori, in qualsiasi forma. Li rimuoviamo immediatamente e li segnaliamo alle autorità.",
+          "Immagini intime condivise senza il consenso della persona ritratta.",
+          "Minacce, molestie, istigazione alla violenza, al terrorismo o all’odio contro le persone.",
+          "La vendita illegale di droghe, armi, beni rubati, dati rubati o prodotti contraffatti.",
+          "Contenuti che violano diritti d’autore, marchi, riservatezza o altri diritti, compresi software, film, musica e chiavi di licenza pirata."
+        ]
+      },
+      {
+        "id": "fraud",
+        "title": "3. Frode, phishing e furto d’identità",
+        "paragraphs": [
+          "Non devi:"
+        ],
+        "bullets": [
+          "Creare, ospitare o nascondere una pagina che imita una pagina di una banca, di pagamento, di accesso, di un’azienda o di un ente pubblico per raccogliere dati di identità, password o dati di carte.",
+          "Gestire truffe, negozi falsi, investimenti falsi, schemi piramidali o qualsiasi altra attività volta a ingannare le persone.",
+          "Fingerti KmerHosting, un’altra azienda, un ente pubblico o un’altra persona, anche tramite un nome di dominio o un indirizzo email.",
+          "Pagare con una carta rubata o con il metodo di pagamento di un’altra persona, fornire una falsa identità o aprire un altro account per aggirare una sospensione o un limite."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "4. Sicurezza e attacchi",
+        "paragraphs": [
+          "Non devi:"
+        ],
+        "bullets": [
+          "Ospitare o diffondere malware, ransomware, spyware o server che controllano macchine infette.",
+          "Accedere a un sistema, un account o una rete, scansionarli, sondarli o testarli senza il permesso del proprietario.",
+          "Lanciare o agevolare un attacco denial-of-service, un attacco per indovinare le password o l’intercettazione del traffico.",
+          "Falsificare l’origine del traffico o dei messaggi, o tentare di aggirare l’isolamento e i limiti della nostra piattaforma."
+        ],
+        "after": [
+          "Puoi testare la sicurezza delle tue applicazioni sul tuo servizio se il test non ha effetti sugli altri clienti. I test di carico e di denial-of-service richiedono prima il nostro permesso scritto."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "5. Email e messaggi",
+        "paragraphs": [
+          "Non devi inviare messaggi di massa non richiesti, né dai nostri servizi né da altrove per promuovere un sito ospitato da noi. Quando invii newsletter o altri messaggi di massa:"
+        ],
+        "bullets": [
+          "Scrivi solo a persone che hanno accettato di riceverli e assicurati di poter dimostrare tale consenso.",
+          "Indica chi sei, con un vero indirizzo del mittente, e offri un modo funzionante per annullare l’iscrizione.",
+          "Rimuovi le persone che annullano l’iscrizione e gli indirizzi che non esistono più.",
+          "Non usare elenchi di indirizzi acquistati, noleggiati o raccolti."
+        ],
+        "after": [
+          "I relay di posta aperti non sono consentiti."
+        ]
+      },
+      {
+        "id": "network",
+        "title": "6. Rete, VPN e proxy",
+        "paragraphs": [
+          "I nostri VPS condividono indirizzi IPv4 pubblici, quindi ciò che fa un cliente può avere effetti sugli altri."
+        ],
+        "bullets": [
+          "Le VPN private sono consentite su VPS Hosting (LXC) e sul Free VPS.",
+          "I proxy pubblici di Telegram (MTProxy) sono consentiti solo sui piani VPS a pagamento, per un uso legale, su una delle tue porte aggiuntive.",
+          "I proxy aperti, i nodi di uscita Tor, i resolver DNS aperti e altri servizi che permettono a sconosciuti di inviare traffico attraverso i nostri indirizzi non sono consentiti.",
+          "Il traffico che provoca il blocco o la segnalazione di un indirizzo condiviso può essere interrotto, perché altri clienti usano lo stesso indirizzo."
+        ]
+      },
+      {
+        "id": "resources",
+        "title": "7. Risorse condivise",
+        "paragraphs": [
+          "Più clienti condividono gli stessi server. Non devi:"
+        ],
+        "bullets": [
+          "Minare criptovalute senza il nostro permesso scritto. Il mining non è mai consentito sui servizi gratuiti.",
+          "Usare processore, memoria, disco o rete al punto da rallentare gli altri clienti.",
+          "Usare Shared Hosting principalmente per conservare backup, archivi o download che non hanno nulla a che fare con il sito ospitato.",
+          "Aggirare i limiti del tuo piano, ad esempio aprendo più account gratuiti."
+        ],
+        "after": [
+          "Ogni piano ha i propri limiti, indicati al momento dell’ordine."
+        ]
+      },
+      {
+        "id": "free",
+        "title": "8. Servizi gratuiti",
+        "paragraphs": [
+          "Free Shared Hosting e il Free VPS sono limitati a uno per tipo per ogni account. Il Free VPS è riservato all’uso personale. I servizi gratuiti che violano queste norme possono essere terminati senza preavviso."
+        ]
+      },
+      {
+        "id": "enforcement",
+        "title": "9. Cosa facciamo quando una regola viene violata",
+        "paragraphs": [
+          "Esaminiamo le segnalazioni e i segni di abuso. A seconda della gravità del caso, possiamo chiederti di risolvere il problema, limitare una funzione, mettere offline dei contenuti, sospendere il servizio o l’account, oppure terminare il servizio. Quando è praticabile e la legge lo consente, ti avvisiamo e ti diamo prima il tempo di risolvere il problema.",
+          "Per phishing, frode, malware, furto d’identità, furto di dati, metodi di pagamento rubati e altre attività illegali, possiamo agire immediatamente e senza preavviso. I pagamenti non vengono rimborsati e il credito residuo dell’account viene congelato, salvo quando la legge inderogabile richiede diversamente. I dettagli, e come chiedere una revisione, si trovano nella sezione 9 dei Termini di servizio.",
+          "Possiamo segnalare le attività illegali alle autorità, ai registrar, ai fornitori di servizi di pagamento e alle organizzazioni interessate.",
+          "Se il nostro esame dimostra che non c’è stata alcuna violazione, ripristiniamo il servizio."
+        ],
+        "link": "Sospensione e cessazione nei Termini di servizio"
+      },
+      {
+        "id": "report",
+        "title": "10. Segnalare un abuso",
+        "paragraphs": [
+          "Chiunque può segnalare un problema su un servizio che ospitiamo, anche senza un account. Fornisci l’indirizzo esatto e, se puoi, uno screenshot o le intestazioni del messaggio. Non inviare mai immagini quando la segnalazione riguarda l’abuso sessuale di un minore: basta l’indirizzo. Ogni segnalazione viene esaminata."
+        ],
+        "link": "Segnala un abuso"
+      },
+      {
+        "id": "changes",
+        "title": "11. Modifiche e domande",
+        "paragraphs": [
+          "Possiamo aggiornare queste norme quando cambiano i nostri servizi, i rischi o la legge. La data in cima alla pagina indica l’ultimo aggiornamento. Se non sei sicuro che un uso sia consentito, chiedicelo prima di iniziare: support@kmerhosting.com."
         ]
       }
     ]
@@ -726,7 +865,8 @@
           "Richieste derivanti da una violazione dei Termini, delle regole di uso accettabile, da frode, uso non autorizzato o mancata fornitura delle informazioni richieste.",
           "Pagamenti e credito dell’account legati a phishing, frode, contenuti illegali o a un’altra violazione grave descritta nella sezione 9 dei Termini. La garanzia di 30 giorni e il rimborso VPS di 72 ore non si applicano.",
           "Commissioni bancarie, di conversione valutaria, imposte, storni (chargeback) e commissioni di elaborazione di terzi quando il fornitore applicabile non le restituisce."
-        ]
+        ],
+        "link": "Leggi le Norme di utilizzo accettabile complete"
       },
       {
         "id": "cancellation",

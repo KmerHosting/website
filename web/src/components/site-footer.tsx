@@ -19,6 +19,7 @@ import { siteShellCopy } from '@/lib/site-i18n'
 import { NewsletterSignup, newsletterCopy } from '@/components/newsletter-signup'
 import { publicPagesCopy } from '@/lib/public-pages-i18n'
 import { docsHref } from '@/components/localized-href'
+import { policySeo } from '@/components/legal-policy-page'
 import { island } from '@/island'
 import { requestLocale } from '@/request'
 
@@ -115,6 +116,7 @@ function footerGroups(copy: FooterCopy, locale: KmerLocale): FooterGroupData[] {
       links: [
         { label: copy.privacy, href: localizedHref('/privacy', locale) },
         { label: copy.terms, href: localizedHref('/terms', locale) },
+        { label: policySeo('acceptableUse')(locale)?.title ?? 'Acceptable Use Policy', href: localizedHref('/acceptable-use', locale) },
         { label: copy.refund, href: localizedHref('/refund', locale) },
         { label: copy.cookie, href: localizedHref('/cookies', locale) },
         { label: consentTexts(locale).manageCookies, href: localizedHref('/cookies', locale), manageCookies: true },

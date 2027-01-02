@@ -6,6 +6,7 @@ export const legalEffectiveDate = 'December 24, 2026'
 export const privacyEffectiveDate = 'January 1, 2027'
 export const accountDeletionEffectiveDate = 'December 29, 2026'
 export const termsEffectiveDate = 'December 26, 2026'
+export const acceptableUseEffectiveDate = 'January 2, 2027'
 export const refundEffectiveDate = 'December 26, 2026'
 
 export const privacySections: PolicySection[] = [
@@ -172,6 +173,7 @@ export const termsSections: PolicySection[] = [
     id: 'agreement',
     title: '1. Agreement and document order',
     paragraphs: [`These Terms of Service govern your access to KmerHosting websites, accounts, products, and services. By using a service, creating an account, or accepting an order, you agree to these Terms. A service order, plan description, acceptable-use rule, data-processing addendum, or other service-specific term may add to or replace a provision of these Terms for that service. If documents conflict, the service-specific agreement or order controls for that service, followed by these Terms.`],
+    link: 'Read the full Acceptable Use Policy',
   },
   {
     id: 'eligibility',
@@ -203,6 +205,7 @@ export const termsSections: PolicySection[] = [
       'Operate a service in a way that creates unreasonable resource consumption, security risk, reputational harm, or disruption for other customers or KmerHosting.',
       'Use a domain, email service, VPS, API, or AI feature to misrepresent KmerHosting, a government body, a bank, a customer, or another person or organization.',
     ],
+    link: 'Read the full Acceptable Use Policy',
   },
   {
     id: 'content',
@@ -260,6 +263,140 @@ export const termsSections: PolicySection[] = [
     id: 'law',
     title: '15. Governing law and disputes',
     paragraphs: [`These Terms are governed by the laws of Cameroon. The parties should first try to resolve a dispute through support at support@kmerhosting.com. If an informal resolution is not possible, the competent courts of Cameroon will have jurisdiction, subject to any mandatory consumer-protection, privacy, or other rights that cannot lawfully be excluded or limited. A service-specific order or agreement may provide additional dispute procedures for that service.`],
+  },
+]
+
+export const acceptableUseSections: PolicySection[] = [
+  {
+    id: 'scope',
+    title: '1. Who and what this policy covers',
+    paragraphs: [
+      'This Acceptable Use Policy applies to everyone who uses a KmerHosting service, free or paid: Shared Hosting, Reseller Hosting, VPS Hosting (LXC), Free VPS, Database Hosting, Email Hosting, domains, SSL certificates, the API and our other tools. It is part of the Terms of Service.',
+      'You are responsible for what happens on your services, including what your own customers, team members, visitors and installed software do. If you resell our services, your customers must follow this policy too.',
+      'The lists below give examples. They do not cover every case, and we may act on other uses that cause the same kind of harm.',
+    ],
+  },
+  {
+    id: 'illegal',
+    title: '2. Illegal and harmful content',
+    paragraphs: [
+      'You must not use a service to publish, store, send or promote:',
+    ],
+    bullets: [
+      'Anything that is illegal where you are, where the service runs or where your audience is.',
+      'Sexual content involving minors, in any form. We remove it at once and report it to the authorities.',
+      'Intimate images shared without the consent of the person shown.',
+      'Threats, harassment, incitement to violence, terrorism or hatred against people.',
+      'The illegal sale of drugs, weapons, stolen goods, stolen data or counterfeit products.',
+      'Content that infringes copyright, trademarks, privacy or other rights, including pirated software, films, music and license keys.',
+    ],
+  },
+  {
+    id: 'fraud',
+    title: '3. Fraud, phishing and impersonation',
+    paragraphs: [
+      'You must not:',
+    ],
+    bullets: [
+      'Create, host or hide a page that imitates a bank, payment, sign-in, company or government page to collect identity, password or card details.',
+      'Run scams, fake shops, fake investments, pyramid schemes or any other activity meant to deceive people.',
+      'Pretend to be KmerHosting, another company, a public body or another person, including through a domain name or an email address.',
+      'Pay with a stolen card or someone else’s payment method, give a false identity, or open another account to avoid a suspension or a limit.',
+    ],
+  },
+  {
+    id: 'security',
+    title: '4. Security and attacks',
+    paragraphs: [
+      'You must not:',
+    ],
+    bullets: [
+      'Host or spread malware, ransomware, spyware, or servers that control infected machines.',
+      'Access, scan, probe or test a system, account or network without the permission of its owner.',
+      'Launch or help a denial-of-service attack, a password-guessing attack or the interception of traffic.',
+      'Falsify the origin of traffic or messages, or try to get around the isolation and limits of our platform.',
+    ],
+    after: [
+      'You may test the security of your own applications on your own service if the test does not affect other customers. Load and denial-of-service tests need our written permission first.',
+    ],
+  },
+  {
+    id: 'email',
+    title: '5. Email and messages',
+    paragraphs: [
+      'You must not send unsolicited bulk messages, from our services or from elsewhere to promote a site hosted with us. When you send newsletters or other bulk messages:',
+    ],
+    bullets: [
+      'Write only to people who agreed to receive them, and be able to show that agreement.',
+      'Say who you are, with a real sender address, and give a working way to unsubscribe.',
+      'Remove people who unsubscribe and addresses that no longer exist.',
+      'Do not use bought, rented or collected address lists.',
+    ],
+    after: [
+      'Open mail relays are not allowed.',
+    ],
+  },
+  {
+    id: 'network',
+    title: '6. Network, VPN and proxies',
+    paragraphs: [
+      'Our VPS share public IPv4 addresses, so what one customer does can affect the others.',
+    ],
+    bullets: [
+      'Private VPNs are allowed on VPS Hosting (LXC) and on the Free VPS.',
+      'Public Telegram proxies (MTProxy) are allowed on paid VPS plans only, for legal use, on one of your extra ports.',
+      'Open proxies, Tor exit nodes, open DNS resolvers and other services that let unknown people send traffic through our addresses are not allowed.',
+      'Traffic that gets a shared address blocked or reported may be stopped, because other customers use the same address.',
+    ],
+  },
+  {
+    id: 'resources',
+    title: '7. Shared resources',
+    paragraphs: [
+      'Several customers share the same servers. You must not:',
+    ],
+    bullets: [
+      'Mine cryptocurrency without our written permission. Mining is never allowed on free services.',
+      'Use so much processor, memory, disk or network that other customers are slowed down.',
+      'Use Shared Hosting mainly to store backups, archives or downloads that have nothing to do with the hosted website.',
+      'Get around the limits of your plan, for example by opening several free accounts.',
+    ],
+    after: [
+      'Each plan has its own limits, shown when you order.',
+    ],
+  },
+  {
+    id: 'free',
+    title: '8. Free services',
+    paragraphs: [
+      'Free Shared Hosting and the Free VPS are limited to one of each per account. The Free VPS is for personal use only. Free services that break this policy may be ended without notice.',
+    ],
+  },
+  {
+    id: 'enforcement',
+    title: '9. What we do when a rule is broken',
+    paragraphs: [
+      'We review reports and signs of abuse. Depending on how serious the case is, we may ask you to fix the problem, limit a feature, take content offline, suspend the service or the account, or end the service. When it is practical and the law allows it, we tell you and give you time to fix the problem first.',
+      'For phishing, fraud, malware, impersonation, theft of data, stolen payment methods and other illegal activity, we may act immediately and without prior notice. Payments are not refunded and the remaining account credit is frozen, except where mandatory law requires otherwise. The details, and how to ask for a review, are in section 9 of the Terms of Service.',
+      'We may report illegal activity to the authorities, registrars, payment providers and the organizations concerned.',
+      'If our review shows that there was no violation, we restore the service.',
+    ],
+    link: 'Suspension and termination in the Terms of Service',
+  },
+  {
+    id: 'report',
+    title: '10. Report abuse',
+    paragraphs: [
+      'Anyone can report a problem on a service that we host, without an account. Give the exact address and, if you can, a screenshot or the message headers. Never send images when the report concerns the sexual abuse of a minor: the address is enough. Every report is reviewed.',
+    ],
+    link: 'Report abuse',
+  },
+  {
+    id: 'changes',
+    title: '11. Changes and questions',
+    paragraphs: [
+      'We may update this policy when our services, the risks or the law change. The date at the top of the page shows the last update. If you are not sure that a use is allowed, ask us before you start: support@kmerhosting.com.',
+    ],
   },
 ]
 

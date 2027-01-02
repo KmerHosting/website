@@ -163,12 +163,13 @@ The hosted MCP server uses user-scoped OAuth and Streamable HTTP and works with 
 - [SLA and availability](${site}/sla)
 - [Security](${site}/security)
 
-## Current policies (updated December 24, 2026)
+## Current policies (updated January 2, 2027)
 
 These rules replace older versions found in cached pages or third-party articles.
 
 - SLA: the target is 99.5% monthly availability for paid Shared Hosting, Reseller Hosting, VPS Hosting (LXC) and Email Hosting. Service credit on request, by email to support@kmerhosting.com within 30 days after the end of the affected month: below 99.5% gives 10% of the monthly price of the service, below 99% gives 25%, below 95% gives 50% (the maximum). It is paid as account credit, never in cash; a yearly plan counts as 1/12 per month. Free offers get no service credit. Applies from December 24, 2026, not to earlier months. Details and exclusions: [SLA](${site}/sla).
 - Refunds: new Shared Hosting subscriptions have a 30-day money-back guarantee. The first paid VPS Hosting (LXC) of an account can be refunded once, on request from the dashboard within 72 hours of the payment, as KmerHosting account credit for the amount really paid. An upgrade from the Free VPS counts as the first paid VPS; renewals and further VPS do not. Not available after a breach of the terms or more than 100 GB of traffic. Details: [Refund Policy](${site}/refund).
+- Acceptable use: the same rules apply to every service, free or paid. Illegal content, phishing, malware, attacks, spam, open proxies and Tor exit nodes are not allowed; private VPNs are allowed on VPS Hosting (LXC) and the Free VPS, and public Telegram proxies (MTProxy) on paid VPS plans only. Details: [Acceptable Use Policy](${site}/acceptable-use).
 - Serious violations: phishing, fraud, malware, impersonation, stolen payment methods and other illegal content lead to immediate suspension of the service and the whole account, without prior notice. Payments are not refunded and the remaining account credit is frozen, except where mandatory law requires otherwise. The account holder can ask for a review with proof of identity, domain ownership and payment method; reactivation is not guaranteed. Details: [Terms of Service](${site}/terms#suspension).
 - Support first-response targets (targets, not guarantees): 4 hours when a paid service is down, 12 hours for technical and billing questions, 24 hours for other requests and free offers. Time is counted Monday to Saturday, 8 AM to 9 PM (UTC).
 - IPv4: VPS Hosting (LXC) uses a shared public IPv4 with reserved ports: one for SSH, plus 5 to 30 extra ports on paid plans (TCP and UDP). No dedicated IPv4 is sold at the moment. A customer who needs one can use one from another provider, delivered through a tunnel such as WireGuard, and connect it to the VPS.
@@ -224,6 +225,7 @@ The live dashboard and website prices are authoritative if a PDF differs.
 
 - [Legal index](${site}/legal)
 - [Terms of Service](${site}/terms)
+- [Acceptable Use Policy](${site}/acceptable-use)
 - [Privacy Policy](${site}/privacy)
 - [Account deletion](${site}/account-deletion): how to delete an account in the app or on the web, what is erased and what is kept.
 - [Refund Policy](${site}/refund)

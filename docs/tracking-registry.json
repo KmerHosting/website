@@ -4,6 +4,7 @@
   "/": "home",
   "/about": "about",
   "/abuse": "abuse",
+  "/acceptable-use": "legal.acceptable-use",
   "/account-deletion": "account-deletion",
   "/affiliates": "affiliates",
   "/affiliates/apply": "affiliates.apply",
@@ -229,6 +230,9 @@
    "site"
   ],
   "link.legal": [
+   "site"
+  ],
+  "link.legal.acceptable-use": [
    "site"
   ],
   "link.legal.ai-usage": [

@@ -208,7 +208,8 @@
         "title": "1. Thỏa thuận và thứ tự ưu tiên của tài liệu",
         "paragraphs": [
           "Các Điều khoản dịch vụ này điều chỉnh việc bạn truy cập các trang web, tài khoản, sản phẩm và dịch vụ của KmerHosting. Bằng việc sử dụng một dịch vụ, tạo tài khoản hoặc chấp nhận một đơn hàng, bạn đồng ý với các Điều khoản này. Đơn đặt dịch vụ, mô tả gói, quy tắc sử dụng chấp nhận được, phụ lục xử lý dữ liệu hoặc điều khoản riêng khác của dịch vụ có thể bổ sung hoặc thay thế một quy định của các Điều khoản này đối với dịch vụ đó. Nếu các tài liệu mâu thuẫn, thỏa thuận hoặc đơn hàng riêng của dịch vụ sẽ được ưu tiên áp dụng đối với dịch vụ đó, sau đó đến các Điều khoản này."
-        ]
+        ],
+        "link": "Đọc toàn bộ Chính sách sử dụng được chấp nhận"
       },
       {
         "id": "eligibility",
@@ -247,7 +248,8 @@
           "Lưu trữ nội dung xâm phạm quyền sở hữu trí tuệ, quyền riêng tư, quyền công khai, quyền bảo mật hoặc các quyền khác của bên thứ ba.",
           "Vận hành dịch vụ theo cách gây tiêu thụ tài nguyên không hợp lý, rủi ro bảo mật, tổn hại danh tiếng hoặc gián đoạn cho các khách hàng khác hoặc KmerHosting.",
           "Sử dụng tên miền, dịch vụ email, VPS, API hoặc tính năng AI để trình bày sai về KmerHosting, một cơ quan chính phủ, một ngân hàng, một khách hàng hoặc một cá nhân hay tổ chức khác."
-        ]
+        ],
+        "link": "Đọc toàn bộ Chính sách sử dụng được chấp nhận"
       },
       {
         "id": "content",
@@ -332,6 +334,143 @@
         "title": "15. Luật điều chỉnh và tranh chấp",
         "paragraphs": [
           "Các Điều khoản này được điều chỉnh bởi pháp luật của Cameroon. Trước hết, các bên nên cố gắng giải quyết tranh chấp thông qua bộ phận hỗ trợ tại support@kmerhosting.com. Nếu không thể giải quyết không chính thức, các tòa án có thẩm quyền của Cameroon sẽ có thẩm quyền xét xử, tùy thuộc vào các quyền bắt buộc về bảo vệ người tiêu dùng, quyền riêng tư hoặc các quyền khác mà pháp luật không cho phép loại trừ hoặc hạn chế. Đơn hàng hoặc thỏa thuận riêng của dịch vụ có thể quy định thêm các thủ tục giải quyết tranh chấp cho dịch vụ đó."
+        ]
+      }
+    ]
+  },
+  "acceptableUse": {
+    "title": "Chính sách sử dụng được chấp nhận",
+    "description": "Những gì được phép và không được phép trên các dịch vụ của KmerHosting, và điều gì xảy ra khi một quy tắc bị vi phạm.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Chính sách này áp dụng cho ai và cho những gì",
+        "paragraphs": [
+          "Chính sách sử dụng được chấp nhận này áp dụng cho tất cả những ai sử dụng một dịch vụ của KmerHosting, miễn phí hoặc trả phí: Shared Hosting, Reseller Hosting, VPS Hosting (LXC), Free VPS, Database Hosting, Email Hosting, tên miền, chứng chỉ SSL, API và các công cụ khác của chúng tôi. Chính sách này là một phần của Điều khoản dịch vụ.",
+          "Bạn chịu trách nhiệm về những gì diễn ra trên các dịch vụ của mình, bao gồm cả những gì khách hàng của bạn, thành viên nhóm, khách truy cập và phần mềm đã cài đặt thực hiện. Nếu bạn bán lại dịch vụ của chúng tôi, khách hàng của bạn cũng phải tuân thủ chính sách này.",
+          "Các danh sách dưới đây đưa ra ví dụ. Chúng không bao quát mọi trường hợp, và chúng tôi có thể xử lý các cách sử dụng khác gây ra cùng loại tổn hại."
+        ]
+      },
+      {
+        "id": "illegal",
+        "title": "2. Nội dung bất hợp pháp và gây hại",
+        "paragraphs": [
+          "Bạn không được sử dụng dịch vụ để đăng tải, lưu trữ, gửi hoặc quảng bá:"
+        ],
+        "bullets": [
+          "Bất cứ điều gì bất hợp pháp tại nơi bạn ở, nơi dịch vụ hoạt động hoặc nơi có đối tượng người xem của bạn.",
+          "Nội dung tình dục liên quan đến trẻ vị thành niên, dưới bất kỳ hình thức nào. Chúng tôi gỡ bỏ ngay lập tức và báo cáo cho cơ quan chức năng.",
+          "Hình ảnh riêng tư nhạy cảm được chia sẻ mà không có sự đồng ý của người trong ảnh.",
+          "Đe dọa, quấy rối, kích động bạo lực, khủng bố hoặc thù hận đối với con người.",
+          "Việc bán bất hợp pháp ma túy, vũ khí, hàng hóa bị đánh cắp, dữ liệu bị đánh cắp hoặc hàng giả.",
+          "Nội dung xâm phạm bản quyền, nhãn hiệu, quyền riêng tư hoặc các quyền khác, bao gồm phần mềm, phim, nhạc và khóa bản quyền lậu."
+        ]
+      },
+      {
+        "id": "fraud",
+        "title": "3. Gian lận, phishing và mạo danh",
+        "paragraphs": [
+          "Bạn không được:"
+        ],
+        "bullets": [
+          "Tạo, lưu trữ hoặc che giấu một trang giả mạo trang ngân hàng, thanh toán, đăng nhập, công ty hoặc cơ quan nhà nước để thu thập thông tin danh tính, mật khẩu hoặc thông tin thẻ.",
+          "Thực hiện các trò lừa đảo, cửa hàng giả, đầu tư giả, mô hình kim tự tháp hoặc bất kỳ hoạt động nào khác nhằm lừa dối người khác.",
+          "Giả danh KmerHosting, một công ty khác, một cơ quan nhà nước hoặc một người khác, kể cả thông qua tên miền hoặc địa chỉ email.",
+          "Thanh toán bằng thẻ bị đánh cắp hoặc phương thức thanh toán của người khác, cung cấp danh tính giả, hoặc mở tài khoản khác để né tránh việc bị tạm ngưng hoặc một giới hạn."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "4. Bảo mật và tấn công",
+        "paragraphs": [
+          "Bạn không được:"
+        ],
+        "bullets": [
+          "Lưu trữ hoặc phát tán phần mềm độc hại, mã độc tống tiền, phần mềm gián điệp hoặc các máy chủ điều khiển máy bị nhiễm.",
+          "Truy cập, quét, thăm dò hoặc kiểm thử một hệ thống, tài khoản hoặc mạng mà không có sự cho phép của chủ sở hữu.",
+          "Thực hiện hoặc hỗ trợ tấn công từ chối dịch vụ, tấn công dò mật khẩu hoặc chặn bắt lưu lượng.",
+          "Làm giả nguồn gốc của lưu lượng hoặc tin nhắn, hoặc cố gắng vượt qua cơ chế cách ly và các giới hạn của nền tảng chúng tôi."
+        ],
+        "after": [
+          "Bạn có thể kiểm thử bảo mật các ứng dụng của chính mình trên dịch vụ của chính mình nếu việc kiểm thử không ảnh hưởng đến khách hàng khác. Kiểm thử tải và kiểm thử từ chối dịch vụ cần có sự cho phép trước bằng văn bản của chúng tôi."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "5. Email và tin nhắn",
+        "paragraphs": [
+          "Bạn không được gửi tin nhắn hàng loạt không mong muốn, dù từ dịch vụ của chúng tôi hay từ nơi khác để quảng bá một trang web được lưu trữ tại chúng tôi. Khi bạn gửi bản tin hoặc các tin nhắn hàng loạt khác:"
+        ],
+        "bullets": [
+          "Chỉ viết cho những người đã đồng ý nhận, và có khả năng chứng minh sự đồng ý đó.",
+          "Nêu rõ bạn là ai, với địa chỉ người gửi có thật, và cung cấp cách hủy đăng ký hoạt động được.",
+          "Xóa những người đã hủy đăng ký và các địa chỉ không còn tồn tại.",
+          "Không sử dụng danh sách địa chỉ mua, thuê hoặc thu thập."
+        ],
+        "after": [
+          "Không cho phép máy chủ chuyển tiếp email mở (open relay)."
+        ]
+      },
+      {
+        "id": "network",
+        "title": "6. Mạng, VPN và proxy",
+        "paragraphs": [
+          "Các VPS của chúng tôi dùng chung địa chỉ IPv4 công cộng, vì vậy việc một khách hàng làm có thể ảnh hưởng đến những khách hàng khác."
+        ],
+        "bullets": [
+          "VPN riêng được phép trên VPS Hosting (LXC) và trên Free VPS.",
+          "Proxy Telegram công khai (MTProxy) chỉ được phép trên các gói VPS trả phí, cho mục đích hợp pháp, trên một trong các cổng bổ sung của bạn.",
+          "Không cho phép proxy mở, nút thoát Tor, trình phân giải DNS mở và các dịch vụ khác cho phép người lạ gửi lưu lượng qua địa chỉ của chúng tôi.",
+          "Lưu lượng khiến một địa chỉ dùng chung bị chặn hoặc bị báo cáo có thể bị dừng, vì các khách hàng khác cũng dùng địa chỉ đó."
+        ]
+      },
+      {
+        "id": "resources",
+        "title": "7. Tài nguyên dùng chung",
+        "paragraphs": [
+          "Nhiều khách hàng dùng chung các máy chủ. Bạn không được:"
+        ],
+        "bullets": [
+          "Đào tiền mã hóa khi không có sự cho phép bằng văn bản của chúng tôi. Việc đào không bao giờ được phép trên các dịch vụ miễn phí.",
+          "Sử dụng bộ xử lý, bộ nhớ, ổ đĩa hoặc mạng nhiều đến mức làm chậm các khách hàng khác.",
+          "Sử dụng Shared Hosting chủ yếu để lưu bản sao lưu, tệp lưu trữ hoặc tệp tải xuống không liên quan đến trang web được lưu trữ.",
+          "Lách các giới hạn của gói, ví dụ bằng cách mở nhiều tài khoản miễn phí."
+        ],
+        "after": [
+          "Mỗi gói có giới hạn riêng, được hiển thị khi bạn đặt hàng."
+        ]
+      },
+      {
+        "id": "free",
+        "title": "8. Dịch vụ miễn phí",
+        "paragraphs": [
+          "Free Shared Hosting và Free VPS được giới hạn mỗi loại một dịch vụ cho mỗi tài khoản. Free VPS chỉ dành cho mục đích cá nhân. Các dịch vụ miễn phí vi phạm chính sách này có thể bị chấm dứt mà không cần báo trước."
+        ]
+      },
+      {
+        "id": "enforcement",
+        "title": "9. Chúng tôi làm gì khi một quy tắc bị vi phạm",
+        "paragraphs": [
+          "Chúng tôi xem xét các báo cáo và dấu hiệu lạm dụng. Tùy theo mức độ nghiêm trọng, chúng tôi có thể yêu cầu bạn khắc phục vấn đề, hạn chế một tính năng, gỡ nội dung, tạm ngưng dịch vụ hoặc tài khoản, hoặc chấm dứt dịch vụ. Khi khả thi và pháp luật cho phép, chúng tôi thông báo cho bạn và cho bạn thời gian khắc phục vấn đề trước.",
+          "Đối với phishing, gian lận, phần mềm độc hại, mạo danh, đánh cắp dữ liệu, phương thức thanh toán bị đánh cắp và hoạt động bất hợp pháp khác, chúng tôi có thể hành động ngay lập tức và không cần báo trước. Các khoản thanh toán không được hoàn lại và số dư tín dụng còn lại bị đóng băng, trừ khi luật bắt buộc yêu cầu khác. Chi tiết và cách yêu cầu xem xét lại có trong mục 9 của Điều khoản dịch vụ.",
+          "Chúng tôi có thể báo cáo hoạt động bất hợp pháp cho cơ quan chức năng, nhà đăng ký tên miền, nhà cung cấp thanh toán và các tổ chức liên quan.",
+          "Nếu việc xem xét của chúng tôi cho thấy không có vi phạm, chúng tôi khôi phục dịch vụ."
+        ],
+        "link": "Đình chỉ và chấm dứt trong Điều khoản dịch vụ"
+      },
+      {
+        "id": "report",
+        "title": "10. Báo cáo lạm dụng",
+        "paragraphs": [
+          "Bất kỳ ai cũng có thể báo cáo một vấn đề trên dịch vụ mà chúng tôi lưu trữ, không cần tài khoản. Hãy cung cấp địa chỉ chính xác và, nếu có thể, ảnh chụp màn hình hoặc phần đầu (header) của tin nhắn. Không bao giờ gửi hình ảnh khi báo cáo liên quan đến việc xâm hại tình dục trẻ vị thành niên: chỉ cần địa chỉ là đủ. Mọi báo cáo đều được xem xét."
+        ],
+        "link": "Báo cáo lạm dụng"
+      },
+      {
+        "id": "changes",
+        "title": "11. Thay đổi và câu hỏi",
+        "paragraphs": [
+          "Chúng tôi có thể cập nhật chính sách này khi dịch vụ, rủi ro hoặc pháp luật thay đổi. Ngày ở đầu trang cho biết lần cập nhật gần nhất. Nếu bạn không chắc một cách sử dụng có được phép hay không, hãy hỏi chúng tôi trước khi bắt đầu: support@kmerhosting.com."
         ]
       }
     ]
@@ -726,7 +865,8 @@
           "Các yêu cầu phát sinh từ việc vi phạm Điều khoản, quy tắc sử dụng chấp nhận được, gian lận, sử dụng trái phép hoặc không cung cấp thông tin bắt buộc.",
           "Các khoản thanh toán và tín dụng tài khoản liên quan đến lừa đảo giả mạo, gian lận, nội dung bất hợp pháp hoặc vi phạm nghiêm trọng khác được mô tả trong mục 9 của Điều khoản. Bảo đảm 30 ngày và khoản hoàn tiền VPS trong 72 giờ không áp dụng.",
           "Phí ngân hàng, quy đổi tiền tệ, thuế, tranh chấp thanh toán (chargeback) và phí xử lý của bên thứ ba khi nhà cung cấp áp dụng không hoàn lại các khoản này."
-        ]
+        ],
+        "link": "Đọc toàn bộ Chính sách sử dụng được chấp nhận"
       },
       {
         "id": "cancellation",

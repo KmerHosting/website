@@ -293,6 +293,8 @@ async fn redirects() {
         ("/services/vps-hosting", 308, "/services/lxc-vps-hosting"),
         ("/privacy-policy", 307, "/privacy"),
         ("/fr/terms-of-service", 307, "/fr/terms"),
+        ("/aup", 307, "/acceptable-use"),
+        ("/fr/acceptable-use-policy", 307, "/fr/acceptable-use"),
         ("/maintenance", 307, "/"),
         ("/fr/maintenance", 307, "/fr"),
     ];

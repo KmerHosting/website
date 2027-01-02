@@ -12,13 +12,14 @@ import { localizedMetadata, pageSeo } from '@/lib/seo-metadata'
 
 const baseMetadata: Metadata = {
   title: 'Legal policies',
-  description: 'KmerHosting privacy, terms, refund, cookie, AI usage, trademark, third-party notices and service-level policies.',
+  description: 'KmerHosting privacy, terms, acceptable use, refund, cookie, AI usage, trademark, third-party notices and service-level policies.',
   alternates: { canonical: 'https://kmerhosting.com/legal' },
 }
 
 const policies = [
   { title: 'Privacy', description: 'How KmerHosting collects, uses, protects and retains personal information.', href: '/privacy' },
   { title: 'Terms', description: 'The rules that apply when you use KmerHosting websites, accounts and services.', href: '/terms' },
+  { title: 'Acceptable Use Policy', description: 'What is allowed and what is not on KmerHosting services, and what happens when a rule is broken.', href: '/acceptable-use' },
   { title: 'Refund', description: 'Automatic account-credit restoration for failed service payments, the 30-day Shared Hosting guarantee, and external refund options.', href: '/refund' },
   { title: 'SLA & Availability', description: 'The 99.5% monthly availability target, maintenance rules and service credits.', href: '/sla' },
   { title: 'Cookies', description: cookies.description, href: '/cookies' },

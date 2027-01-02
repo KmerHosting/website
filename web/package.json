@@ -17,6 +17,7 @@
     "test:live-catalog": "bun scripts/test-live-catalog.ts",
     "test:islands": "bun scripts/test-islands.ts",
     "test:abuse": "bun scripts/test-abuse.ts",
+    "test:legal": "bun scripts/test-legal.ts",
     "test:migrate": "bun scripts/test-migrate.ts",
     "test:tracking": "bun scripts/test-tracking.ts",
     "test:usage-events": "bun scripts/test-usage-events.ts && bun scripts/test-usage-blog.ts",
@@ -25,7 +26,7 @@
     "sitemap:dates": "bun scripts/page-dates.ts",
     "test:translations": "bun scripts/test-translations.ts",
     "check:live-catalog": "bun scripts/check-live-catalog.ts",
-    "check": "bun run audit:carbon && bun run audit:catalog && bun run test:i18n && bun run test:live-catalog && bun run test:islands && bun run test:abuse && bun run test:migrate && bun run test:usage-events && bun run test:detail && bun run test:guides && bun run typecheck && bun run build && bun run sitemap:dates --check && bun run test:translations && bun run test:tracking --check"
+    "check": "bun run audit:carbon && bun run audit:catalog && bun run test:i18n && bun run test:live-catalog && bun run test:islands && bun run test:abuse && bun run test:legal && bun run test:migrate && bun run test:usage-events && bun run test:detail && bun run test:guides && bun run typecheck && bun run build && bun run sitemap:dates --check && bun run test:translations && bun run test:tracking --check"
   },
   "dependencies": {
     "@carbon/styles": "1.121.0",

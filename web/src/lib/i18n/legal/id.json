@@ -208,7 +208,8 @@
         "title": "1. Perjanjian dan urutan dokumen",
         "paragraphs": [
           "Ketentuan Layanan ini mengatur akses Anda ke situs web, akun, produk, dan layanan KmerHosting. Dengan menggunakan layanan, membuat akun, atau menerima pesanan, Anda menyetujui Ketentuan ini. Pesanan layanan, deskripsi paket, aturan penggunaan yang dapat diterima, adendum pemrosesan data, atau ketentuan khusus layanan lainnya dapat menambah atau menggantikan suatu ketentuan dalam Ketentuan ini untuk layanan tersebut. Jika dokumen-dokumen bertentangan, perjanjian atau pesanan khusus layanan berlaku untuk layanan tersebut, diikuti oleh Ketentuan ini."
-        ]
+        ],
+        "link": "Baca Kebijakan Penggunaan yang Dapat Diterima selengkapnya"
       },
       {
         "id": "eligibility",
@@ -247,7 +248,8 @@
           "Menghosting konten yang melanggar hak kekayaan intelektual, privasi, publisitas, kerahasiaan, atau hak pihak ketiga lainnya.",
           "Mengoperasikan layanan dengan cara yang menimbulkan konsumsi sumber daya yang tidak wajar, risiko keamanan, kerugian reputasi, atau gangguan bagi pelanggan lain atau KmerHosting.",
           "Menggunakan domain, layanan email, VPS, API, atau fitur AI untuk menyalahgambarkan KmerHosting, badan pemerintah, bank, pelanggan, atau orang atau organisasi lain."
-        ]
+        ],
+        "link": "Baca Kebijakan Penggunaan yang Dapat Diterima selengkapnya"
       },
       {
         "id": "content",
@@ -332,6 +334,143 @@
         "title": "15. Hukum yang berlaku dan sengketa",
         "paragraphs": [
           "Ketentuan ini diatur oleh hukum Kamerun. Para pihak harus terlebih dahulu mencoba menyelesaikan sengketa melalui dukungan di support@kmerhosting.com. Jika penyelesaian secara informal tidak memungkinkan, pengadilan yang berwenang di Kamerun akan memiliki yurisdiksi, dengan tunduk pada hak perlindungan konsumen, privasi, atau hak lain yang bersifat wajib yang secara hukum tidak dapat dikecualikan atau dibatasi. Pesanan atau perjanjian khusus layanan dapat mengatur prosedur sengketa tambahan untuk layanan tersebut."
+        ]
+      }
+    ]
+  },
+  "acceptableUse": {
+    "title": "Kebijakan Penggunaan yang Dapat Diterima",
+    "description": "Apa yang diizinkan dan tidak diizinkan pada layanan KmerHosting, serta apa yang terjadi jika suatu aturan dilanggar.",
+    "sections": [
+      {
+        "id": "scope",
+        "title": "1. Siapa dan apa yang dicakup kebijakan ini",
+        "paragraphs": [
+          "Kebijakan Penggunaan yang Dapat Diterima ini berlaku bagi setiap orang yang menggunakan layanan KmerHosting, gratis maupun berbayar: Shared Hosting, Reseller Hosting, VPS Hosting (LXC), Free VPS, Database Hosting, Email Hosting, domain, sertifikat SSL, API, dan alat kami lainnya. Kebijakan ini merupakan bagian dari Ketentuan Layanan.",
+          "Anda bertanggung jawab atas apa yang terjadi pada layanan Anda, termasuk apa yang dilakukan oleh pelanggan Anda sendiri, anggota tim, pengunjung, dan perangkat lunak yang terpasang. Jika Anda menjual kembali layanan kami, pelanggan Anda juga harus mematuhi kebijakan ini.",
+          "Daftar di bawah ini memberikan contoh. Daftar tersebut tidak mencakup setiap kasus, dan kami dapat menindak penggunaan lain yang menimbulkan kerugian serupa."
+        ]
+      },
+      {
+        "id": "illegal",
+        "title": "2. Konten ilegal dan berbahaya",
+        "paragraphs": [
+          "Anda tidak boleh menggunakan layanan untuk menerbitkan, menyimpan, mengirim, atau mempromosikan:"
+        ],
+        "bullets": [
+          "Apa pun yang ilegal di tempat Anda berada, di tempat layanan berjalan, atau di tempat audiens Anda berada.",
+          "Konten seksual yang melibatkan anak di bawah umur, dalam bentuk apa pun. Kami segera menghapusnya dan melaporkannya kepada pihak berwenang.",
+          "Gambar intim yang dibagikan tanpa persetujuan orang yang ditampilkan.",
+          "Ancaman, pelecehan, hasutan untuk melakukan kekerasan, terorisme, atau kebencian terhadap orang.",
+          "Penjualan ilegal narkoba, senjata, barang curian, data curian, atau produk palsu.",
+          "Konten yang melanggar hak cipta, merek dagang, privasi, atau hak lainnya, termasuk perangkat lunak, film, musik, dan kunci lisensi bajakan."
+        ]
+      },
+      {
+        "id": "fraud",
+        "title": "3. Penipuan, phishing, dan peniruan identitas",
+        "paragraphs": [
+          "Anda tidak boleh:"
+        ],
+        "bullets": [
+          "Membuat, meng-host, atau menyembunyikan halaman yang meniru halaman bank, pembayaran, login, perusahaan, atau pemerintah untuk mengumpulkan data identitas, kata sandi, atau data kartu.",
+          "Menjalankan penipuan, toko palsu, investasi palsu, skema piramida, atau kegiatan lain yang dimaksudkan untuk menipu orang.",
+          "Berpura-pura sebagai KmerHosting, perusahaan lain, badan publik, atau orang lain, termasuk melalui nama domain atau alamat email.",
+          "Membayar dengan kartu curian atau metode pembayaran milik orang lain, memberikan identitas palsu, atau membuka akun lain untuk menghindari penangguhan atau batas."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "4. Keamanan dan serangan",
+        "paragraphs": [
+          "Anda tidak boleh:"
+        ],
+        "bullets": [
+          "Meng-host atau menyebarkan malware, ransomware, spyware, atau server yang mengendalikan mesin yang terinfeksi.",
+          "Mengakses, memindai, menyelidiki, atau menguji sistem, akun, atau jaringan tanpa izin pemiliknya.",
+          "Meluncurkan atau membantu serangan denial-of-service, serangan tebak kata sandi, atau penyadapan lalu lintas.",
+          "Memalsukan asal lalu lintas atau pesan, atau mencoba mengakali isolasi dan batas platform kami."
+        ],
+        "after": [
+          "Anda boleh menguji keamanan aplikasi Anda sendiri pada layanan Anda sendiri jika pengujian itu tidak memengaruhi pelanggan lain. Pengujian beban dan denial-of-service memerlukan izin tertulis dari kami terlebih dahulu."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "5. Email dan pesan",
+        "paragraphs": [
+          "Anda tidak boleh mengirim pesan massal yang tidak diminta, baik dari layanan kami maupun dari tempat lain untuk mempromosikan situs yang di-host oleh kami. Saat Anda mengirim buletin atau pesan massal lainnya:"
+        ],
+        "bullets": [
+          "Tulis hanya kepada orang yang setuju untuk menerimanya, dan pastikan Anda dapat menunjukkan persetujuan tersebut.",
+          "Sebutkan siapa Anda, dengan alamat pengirim yang nyata, dan sediakan cara berhenti berlangganan yang berfungsi.",
+          "Hapus orang yang berhenti berlangganan dan alamat yang sudah tidak ada.",
+          "Jangan gunakan daftar alamat yang dibeli, disewa, atau dikumpulkan."
+        ],
+        "after": [
+          "Relay email terbuka tidak diizinkan."
+        ]
+      },
+      {
+        "id": "network",
+        "title": "6. Jaringan, VPN, dan proxy",
+        "paragraphs": [
+          "VPS kami berbagi alamat IPv4 publik, sehingga apa yang dilakukan satu pelanggan dapat memengaruhi pelanggan lain."
+        ],
+        "bullets": [
+          "VPN pribadi diizinkan pada VPS Hosting (LXC) dan pada Free VPS.",
+          "Proxy Telegram publik (MTProxy) hanya diizinkan pada paket VPS berbayar, untuk penggunaan yang sah, pada salah satu port tambahan Anda.",
+          "Proxy terbuka, node keluar Tor, resolver DNS terbuka, dan layanan lain yang memungkinkan orang tak dikenal mengirim lalu lintas melalui alamat kami tidak diizinkan.",
+          "Lalu lintas yang menyebabkan alamat bersama diblokir atau dilaporkan dapat dihentikan, karena pelanggan lain menggunakan alamat yang sama."
+        ]
+      },
+      {
+        "id": "resources",
+        "title": "7. Sumber daya bersama",
+        "paragraphs": [
+          "Beberapa pelanggan berbagi server yang sama. Anda tidak boleh:"
+        ],
+        "bullets": [
+          "Menambang mata uang kripto tanpa izin tertulis dari kami. Penambangan tidak pernah diizinkan pada layanan gratis.",
+          "Menggunakan prosesor, memori, disk, atau jaringan sedemikian banyak sehingga pelanggan lain menjadi lambat.",
+          "Menggunakan Shared Hosting terutama untuk menyimpan cadangan, arsip, atau unduhan yang tidak ada hubungannya dengan situs web yang di-host.",
+          "Mengakali batas paket Anda, misalnya dengan membuka beberapa akun gratis."
+        ],
+        "after": [
+          "Setiap paket memiliki batasnya sendiri, yang ditampilkan saat Anda memesan."
+        ]
+      },
+      {
+        "id": "free",
+        "title": "8. Layanan gratis",
+        "paragraphs": [
+          "Free Shared Hosting dan Free VPS dibatasi masing-masing satu per akun. Free VPS hanya untuk penggunaan pribadi. Layanan gratis yang melanggar kebijakan ini dapat diakhiri tanpa pemberitahuan."
+        ]
+      },
+      {
+        "id": "enforcement",
+        "title": "9. Apa yang kami lakukan jika aturan dilanggar",
+        "paragraphs": [
+          "Kami meninjau laporan dan tanda-tanda penyalahgunaan. Tergantung pada tingkat keseriusan kasusnya, kami dapat meminta Anda memperbaiki masalah, membatasi fitur, menonaktifkan konten, menangguhkan layanan atau akun, atau mengakhiri layanan. Jika memungkinkan secara praktis dan diizinkan oleh hukum, kami memberi tahu Anda dan memberi Anda waktu untuk memperbaiki masalah terlebih dahulu.",
+          "Untuk phishing, penipuan, malware, peniruan identitas, pencurian data, metode pembayaran curian, dan aktivitas ilegal lainnya, kami dapat bertindak segera dan tanpa pemberitahuan sebelumnya. Pembayaran tidak dikembalikan dan sisa kredit akun dibekukan, kecuali jika hukum yang bersifat memaksa mewajibkan lain. Rinciannya, serta cara meminta peninjauan, terdapat di bagian 9 Ketentuan Layanan.",
+          "Kami dapat melaporkan aktivitas ilegal kepada pihak berwenang, registrar, penyedia pembayaran, dan organisasi yang bersangkutan.",
+          "Jika peninjauan kami menunjukkan bahwa tidak ada pelanggaran, kami memulihkan layanan."
+        ],
+        "link": "Penangguhan dan penghentian dalam Ketentuan Layanan"
+      },
+      {
+        "id": "report",
+        "title": "10. Melaporkan penyalahgunaan",
+        "paragraphs": [
+          "Siapa pun dapat melaporkan masalah pada layanan yang kami host, tanpa akun. Berikan alamat yang tepat dan, jika bisa, tangkapan layar atau header pesan. Jangan pernah mengirim gambar jika laporan menyangkut pelecehan seksual terhadap anak di bawah umur: alamatnya saja sudah cukup. Setiap laporan ditinjau."
+        ],
+        "link": "Laporkan penyalahgunaan"
+      },
+      {
+        "id": "changes",
+        "title": "11. Perubahan dan pertanyaan",
+        "paragraphs": [
+          "Kami dapat memperbarui kebijakan ini ketika layanan kami, risiko, atau hukum berubah. Tanggal di bagian atas halaman menunjukkan pembaruan terakhir. Jika Anda tidak yakin suatu penggunaan diizinkan, tanyakan kepada kami sebelum mulai: support@kmerhosting.com."
         ]
       }
     ]
@@ -726,7 +865,8 @@
           "Permintaan yang timbul dari pelanggaran Ketentuan, aturan penggunaan yang dapat diterima, penipuan, penggunaan tidak sah, atau kegagalan memberikan informasi yang diperlukan.",
           "Pembayaran dan kredit akun yang terkait dengan phishing, penipuan, konten ilegal, atau pelanggaran serius lain yang dijelaskan di bagian 9 Ketentuan. Garansi 30 hari dan pengembalian dana VPS 72 jam tidak berlaku.",
           "Biaya bank, konversi mata uang, pajak, chargeback, dan pemrosesan pihak ketiga jika penyedia yang berlaku tidak mengembalikannya."
-        ]
+        ],
+        "link": "Baca Kebijakan Penggunaan yang Dapat Diterima selengkapnya"
       },
       {
         "id": "cancellation",
