@@ -19,7 +19,7 @@
     "test:abuse": "bun scripts/test-abuse.ts",
     "test:migrate": "bun scripts/test-migrate.ts",
     "test:tracking": "bun scripts/test-tracking.ts",
-    "test:usage-events": "bun scripts/test-usage-events.ts",
+    "test:usage-events": "bun scripts/test-usage-events.ts && bun scripts/test-usage-blog.ts",
     "test:detail": "bun scripts/test-detail.ts",
     "test:translations": "bun scripts/test-translations.ts",
     "check:live-catalog": "bun scripts/check-live-catalog.ts",

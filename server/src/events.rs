@@ -15,6 +15,7 @@ use time::OffsetDateTime;
 use time::format_description::well_known::Rfc3339;
 use uuid::Uuid;
 
+use crate::articles::Articles;
 use crate::consent::Choice;
 use crate::locale;
 
@@ -54,6 +55,8 @@ const PERIODS: &[&str] = &["m1", "m3", "m6", "m12"];
 const DEPTHS: &[&str] = &["25", "50", "75", "90"];
 const SIZES: &[&str] = &["lt1", "1to5", "5to20", "gt20", "unknown"];
 const INTERACTIONS: &[&str] = &["lt1s", "1to5s", "5to15s", "gt15s", "25", "50", "75", "90"];
+/// How many results the search of the blog showed when one was chosen. The words are never sent.
+const RESULTS: &[&str] = &["1", "2to3", "4to10", "gt10"];
 const TRIGGERS: &[&str] = &["disk", "sites", "databases", "mailboxes", "app"];
 const ERRORS: &[&str] = &[
     "out_of_stock",
@@ -103,6 +106,8 @@ fn rule(event: &str) -> Option<Rule> {
         "migration_submit" => audience(&["outcome"], PANELS, SIZES),
         "upgrade_offer_seen" | "upgrade_offer_open" => audience(&["code"], TRIGGERS, &[]),
         "upgrade_result" => audience(&["code", "step", "outcome"], TRIGGERS, &[]),
+        "search_open" | "search_empty" => audience(&[], &[], &[]),
+        "search_select" => audience(&["bucket"], &[], RESULTS),
         "interaction_summary" => Some(Rule {
             category: 'i',
             required: &["zone", "bucket", "layout"],
@@ -194,6 +199,7 @@ struct Waiting {
 pub struct Events {
     target: Option<(reqwest::Client, String, String)>,
     waiting: Arc<Mutex<Waiting>>,
+    articles: Articles,
 }
 
 impl Events {
@@ -201,13 +207,20 @@ impl Events {
         Self {
             target: Some((client, url, secret)),
             waiting: Arc::default(),
+            articles: Articles::default(),
         }
+    }
+
+    /// Accepts the keys of the published articles of the blog too.
+    pub fn with_articles(self, articles: Articles) -> Self {
+        Self { articles, ..self }
     }
 
     pub fn off() -> Self {
         Self {
             target: None,
             waiting: Arc::default(),
+            articles: Articles::default(),
         }
     }
 
@@ -234,7 +247,7 @@ impl Events {
             .events
             .into_iter()
             .take(MAX_EVENTS)
-            .filter_map(|event| row(event, choice, app, &at, device))
+            .filter_map(|event| row(event, choice, app, &self.articles, &at, device))
             .collect();
         if rows.is_empty() {
             return;
@@ -313,6 +326,7 @@ impl Events {
         if self.target.is_none() {
             return;
         }
+        self.articles.spawn_refresh();
         let events = self.clone();
         tokio::spawn(async move {
             let mut ticks = tokio::time::interval(FLUSH);
@@ -329,6 +343,7 @@ fn row(
     sent: SentEvent,
     choice: &Choice,
     app: Option<&str>,
+    articles: &Articles,
     at: &str,
     device: &'static str,
 ) -> Option<Row> {
@@ -342,7 +357,8 @@ fn row(
         Some(app) => sent.surface == app && !interaction,
         None => PAGES.contains(&sent.surface.as_str()),
     };
-    if !expected {
+    let search = sent.event.starts_with("search_");
+    if !expected || (search && sent.surface != "blog") {
         return None;
     }
     let mut row = Row {
@@ -364,13 +380,20 @@ fn row(
         row.layout = layout(sent.layout);
     } else {
         row.session = session(sent.session)?;
-        row.control_key = key(sent.control_key, 80);
-        row.plan_code = key(sent.plan_code, 40);
-        row.article_key = one_of(ARTICLES, sent.article_key);
-        row.placement = one_of(PLACEMENTS, sent.placement);
-        row.step = one_of(STEPS, sent.step);
-        row.outcome = one_of(OUTCOMES, sent.outcome);
-        row.code = one_of(rule.codes, sent.code);
+        // A search says nothing else: no article, no control.
+        if !search {
+            row.control_key = key(sent.control_key, 80);
+            row.plan_code = key(sent.plan_code, 40);
+            row.article_key = if ARTICLES.contains(&sent.article_key.as_str()) {
+                sent.article_key
+            } else {
+                articles.check(sent.article_key)
+            };
+            row.placement = one_of(PLACEMENTS, sent.placement);
+            row.step = one_of(STEPS, sent.step);
+            row.outcome = one_of(OUTCOMES, sent.outcome);
+            row.code = one_of(rule.codes, sent.code);
+        }
         row.source = source(&sent.referrer, &sent.utm_source);
         row.campaign = campaign(sent.utm_campaign);
     }
@@ -568,7 +591,8 @@ pub fn source(referrer: &str, utm: &str) -> &'static str {
     }
     let host = referrer.trim().to_lowercase();
     let host = host.split(':').next().unwrap_or_default();
-    if host.is_empty() {
+    // Back from "Sign in with Google": not a visit that Google sent.
+    if host.is_empty() || host == "accounts.google.com" {
         return "Direct";
     }
     if host == "kmerhosting.com" || host.ends_with(".kmerhosting.com") {
@@ -720,10 +744,78 @@ mod tests {
             ("dash.kmerhosting.com", "", "KmerHosting"),
             ("localhost:3000", "", "other site"),
             ("private-name.example", "", "other site"),
+            ("accounts.google.com", "", "Direct"),
             ("notgoogle.com", "", "other site"),
             ("", "somebody@example.com", "other site"),
         ] {
             assert_eq!(source(referrer, utm), name, "{referrer} {utm}");
+        }
+    }
+
+    #[test]
+    fn the_search_of_the_blog_never_says_its_words() {
+        let all = choice(&["a", "i"]);
+        let one = |event: &str, surface: &str, bucket: &str| {
+            let events = on();
+            let search = json!({
+                "event": event, "surface": surface, "route_key": "home", "locale": "zh-Hans", "session": SESSION,
+                "bucket": bucket, "query": "words", "code": "words", "control_key": "words", "article_key": "da-b01",
+            });
+            events.record(sent(json!([search])), Some(&all), None, None, LAPTOP);
+            events.waiting().pop()
+        };
+        for (event, bucket, kept) in [
+            ("search_open", "1", ""),
+            ("search_empty", "", ""),
+            ("search_select", "1", "1"),
+            ("search_select", "2to3", "2to3"),
+            ("search_select", "4to10", "4to10"),
+            ("search_select", "gt10", "gt10"),
+        ] {
+            let row = one(event, "blog", bucket).unwrap();
+            assert_eq!(
+                serde_json::to_value(&row).unwrap(),
+                if kept.is_empty() {
+                    json!({"at": row.at, "event": event, "surface": "blog", "route_key": "home",
+                        "locale": "zh-Hans", "device": "desktop", "source": "Direct", "session": SESSION})
+                } else {
+                    json!({"at": row.at, "event": event, "surface": "blog", "route_key": "home", "bucket": kept,
+                        "locale": "zh-Hans", "device": "desktop", "source": "Direct", "session": SESSION})
+                }
+            );
+        }
+        for (event, surface, bucket) in [
+            ("search_select", "blog", ""),
+            ("search_select", "blog", "words"),
+            ("search_open", "website", ""),
+            ("search_open", "docs", ""),
+            ("search_typed", "blog", ""),
+        ] {
+            assert!(one(event, surface, bucket).is_none(), "{event} {surface}");
+        }
+    }
+
+    #[test]
+    fn an_article_that_is_not_known_is_other() {
+        for (key, kept) in [
+            ("da-b07", "da-b07"),
+            ("other", "other"),
+            ("a-ba7816bf", "other"),
+            ("da-b08", ""),
+            ("how-to-host", ""),
+        ] {
+            let events = on();
+            let mut page = view();
+            page["surface"] = "blog".into();
+            page["article_key"] = key.into();
+            events.record(
+                sent(json!([page])),
+                Some(&choice(&["a"])),
+                None,
+                None,
+                LAPTOP,
+            );
+            assert_eq!(events.waiting()[0].article_key, kept, "{key}");
         }
     }
 

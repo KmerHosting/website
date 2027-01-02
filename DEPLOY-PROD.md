@@ -30,6 +30,7 @@ The server reads only these variables. None is secret.
 | `RUST_LOG` | `info` | new |
 | `PLATFORM_STATUS_URL` | optional, defaults to the `dashboard-platform-status` function | new, optional |
 | `LIVE_CATALOG_URL` | optional, defaults to the `dashboard-public-catalog` function | new, optional |
+| `BLOG_INDEX_URL` | optional, defaults to the public article index of the blog on the same host; `off` never asks | new, optional |
 | `CLICKS_INGEST_SECRET` | secret of the `site-clicks-ingest` function (`SITE_CLICKS_SECRET` there). It carries the usage statistics, the abuse reports and the migration requests, and the key of the `kh_consent` cookie is derived from it: without it no privacy choice can be saved and everything optional stays off | needed in production |
 | `CLICKS_INGEST_URL` | optional, defaults to the `site-clicks-ingest` function | new, optional |
 
