@@ -128,6 +128,7 @@ For current prices and availability, prefer the live service pages and [Pricing]
 - [Pricing](${site}/pricing): every plan with its USD price, and [Compare hosting options](${site}/compare)
 - [Move a website to KmerHosting](${site}/migrate): the form for a free assisted migration to Shared Hosting
 ${startingGuides().map((guide) => `- [${guide.title}](${site}${guide.href})`).join('\n')}
+- [Blog index for LLMs](${site}/blog/llms.txt): every published article, with its translated versions
 
 ## Documentation
 
