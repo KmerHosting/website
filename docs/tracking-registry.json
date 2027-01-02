@@ -295,18 +295,6 @@
   "link.product.directadmin": [
    "site"
   ],
-  "link.product.domain-registration": [
-   "about",
-   "home",
-   "plans.domains",
-   "pricing",
-   "product.domain-registration",
-   "services",
-   "sitemap"
-  ],
-  "link.product.email": [
-   "site"
-  ],
   "link.product.free": [
    "site"
   ],
@@ -327,13 +315,6 @@
   ],
   "link.product.python": [
    "site"
-  ],
-  "link.product.reseller-hosting-directadmin": [
-   "about",
-   "home",
-   "pricing",
-   "services",
-   "sitemap"
   ],
   "link.product.ssl-certificates": [
    "site"
