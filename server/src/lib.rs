@@ -4,6 +4,7 @@
 pub mod abuse;
 pub mod agents;
 pub mod app;
+pub mod articles;
 pub mod config;
 pub mod consent;
 pub mod dates;
@@ -20,6 +21,7 @@ use std::sync::Arc;
 
 use abuse::AbuseReports;
 use app::AppState;
+use articles::Articles;
 use config::Config;
 use consent::Consents;
 use error::Error;
@@ -42,12 +44,17 @@ pub fn state(config: &Config) -> Result<Arc<AppState>, Error> {
         None => LiveCatalog::fixed(None),
     };
     // One secret for the function behind the forms and the statistics, and for the consent cookie.
+    let articles = match &config.blog_index_url {
+        Some(url) => Articles::remote(client.clone(), url.clone()),
+        None => Articles::default(),
+    };
     let (consents, events, abuse, migrations) = match &config.clicks_ingest_secret {
         Some(secret) => {
             let url = &config.clicks_ingest_url;
             (
                 Consents::new(secret),
-                Events::remote(client.clone(), url.clone(), secret.clone()),
+                Events::remote(client.clone(), url.clone(), secret.clone())
+                    .with_articles(articles.clone()),
                 AbuseReports::remote(client.clone(), url, secret.clone()),
                 MigrationRequests::remote(client, url, secret.clone()),
             )
