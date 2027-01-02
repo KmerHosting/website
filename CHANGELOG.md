@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.95.0](https://github.com/KmerHosting/website/compare/v1.94.0...v1.95.0) (2027-01-02)
+
+
+### Features
+
+* add the Acceptable Use Policy page ([#216](https://github.com/KmerHosting/website/issues/216)) ([54da504](https://github.com/KmerHosting/website/commit/54da50463a33dd7a5494dc77e02e8b3f24b45fb6)), closes [#215](https://github.com/KmerHosting/website/issues/215)
+
 ## [1.94.0](https://github.com/KmerHosting/website/compare/v1.93.0...v1.94.0) (2027-01-02)
 
 
