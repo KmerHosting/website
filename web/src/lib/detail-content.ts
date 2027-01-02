@@ -163,9 +163,9 @@ export const detailContent: Record<string, DetailContent> = {
   'free-hosting': {
     lead: 'Free hosting for one small website, on DirectAdmin. No credit card required.',
     shot: 'freesvc',
-    facts: [['1 website', '1 domain or subdomain'], ['50 MB', 'storage'], ['500 MB', 'monthly traffic'], ['2', 'email accounts']],
+    facts: [['1 website', '1 domain or subdomain'], ['1 GB', 'storage'], ['500 MB', 'monthly traffic'], ['2', 'email accounts']],
     reasons: [freeForever, { title: 'Included resources', text: 'One website, one database and two mailboxes.', mark: 'overview' }, upgrade],
-    points: [['1 website', '50 MB'], ['Free indefinitely']],
+    points: [['1 website', '1 GB'], ['Free indefinitely']],
   },
   'free-vps': {
     lead: 'A small Linux server with root access, in France. No credit card required.',
@@ -254,7 +254,7 @@ export const detailLabels = {
   terminalText: 'Open a root session from the portal, with nothing to install.', screen: '{name}, real screen with example data',
 } as const
 
-const same = new Set(['1 vCPU', '50 MB', '500 MB', '256 MB', '3 GB', '2', '$0', 'npm', 'pip', 'SSH', 'Git', 'SSH, Git', 'Composer', 'AutoSSL', 'JetBackup 5', 'LiteSpeed Enterprise', 'Let’s Encrypt', 'Laravel', 'AMD EPYC', 'vCPU'])
+const same = new Set(['1 vCPU', '1 GB', '500 MB', '256 MB', '3 GB', '2', '$0', 'npm', 'pip', 'SSH', 'Git', 'SSH, Git', 'Composer', 'AutoSSL', 'JetBackup 5', 'LiteSpeed Enterprise', 'Let’s Encrypt', 'Laravel', 'AMD EPYC', 'vCPU'])
 
 const lowerFirst = (text: string) => text.charAt(0).toLowerCase() + text.slice(1)
 const upperFirst = (text: string, locale: string) => text.charAt(0).toLocaleUpperCase(locale) + text.slice(1)

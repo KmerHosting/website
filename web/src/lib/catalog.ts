@@ -207,7 +207,7 @@ const freeHostingPricing: PricingGroup = {
   noteLink: { label: 'Learn about the inactivity rules', href: 'https://kmerhosting.com/docs/services/free-hosting#inactivity-lifecycle' },
   externalUrl: 'https://dash.kmerhosting.com/shared-hosting/',
   plans: [
-    { name: 'Free Hosting DirectAdmin', price: '$0.00', priceValue: 0, cadence: '/month', description: 'A small DirectAdmin website. No credit card or payment needed.', features: ['50 MB storage', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts', '1 website', '500 MB monthly traffic', 'One Free Hosting service per account'] },
+    { name: 'Free Hosting DirectAdmin', price: '$0.00', priceValue: 0, cadence: '/month', description: 'A small DirectAdmin website. No credit card or payment needed.', features: ['1 GB storage', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts', '1 website', '500 MB monthly traffic', 'One Free Hosting service per account'] },
   ],
 }
 
@@ -405,13 +405,13 @@ export const services: CatalogItem[] = [
   {
     slug: 'free-hosting', name: 'Free Hosting',
     pricingCategory: 'Hosting',
-    shortDescription: 'Free DirectAdmin hosting with a 50 MB starter quota.',
-    description: 'Start one small website for free with DirectAdmin, two professional email accounts, 50 MB of storage and 500 MB of monthly traffic. Free indefinitely.',
-    benefits: ['DirectAdmin control panel', '50 MB storage and 500 MB monthly traffic', 'Free indefinitely'],
+    shortDescription: 'Free DirectAdmin hosting with a 1 GB starter quota.',
+    description: 'Start one small website for free with DirectAdmin, two professional email accounts, 1 GB of storage and 500 MB of monthly traffic. Free indefinitely.',
+    benefits: ['DirectAdmin control panel', '1 GB storage and 500 MB monthly traffic', 'Free indefinitely'],
     audience: 'People launching a small personal website or learning project.',
     externalUrl: 'https://dash.kmerhosting.com/shared-hosting/',
     pricing: [freeHostingPricing],
-    featureGroups: [{ title: 'Included', items: ['50 MB storage', '500 MB monthly traffic', '1 website', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts'] }, { title: 'Good to know', items: ['One Free Hosting service per KmerHosting account', 'No payment, credit card or KmerHosting credit needed', 'Free indefinitely', 'Open the control panel from KmerHosting at least once every 30 days to keep it active', 'It becomes inactive after 30 days without use. You can reactivate it with one click', 'If it stays inactive for 30 more days, it is deleted with its data', 'Upgrade anytime to a paid plan of the same control panel, right from the dashboard, and keep your site'] }],
+    featureGroups: [{ title: 'Included', items: ['1 GB storage', '500 MB monthly traffic', '1 website', '1 domain or subdomain', '2 professional email accounts', '1 MySQL database', '2 FTP accounts'] }, { title: 'Good to know', items: ['One Free Hosting service per KmerHosting account', 'No payment, credit card or KmerHosting credit needed', 'Free indefinitely', 'Open the control panel from KmerHosting at least once every 30 days to keep it active', 'It becomes inactive after 30 days without use. You can reactivate it with one click', 'If it stays inactive for 30 more days, it is deleted with its data', 'Upgrade anytime to a paid plan of the same control panel, right from the dashboard, and keep your site'] }],
   },
   {
     slug: 'php-hosting', name: 'PHP Hosting',
