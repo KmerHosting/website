@@ -15,6 +15,7 @@ import { ScreenShot, type ScreenName } from '@/components/screen-shot'
 import { detailContent, detailCopy, detailLabels, landingLeads, type DetailValue } from '@/lib/detail-content'
 import { registrationLabel } from '@/lib/cadence'
 import { CatalogDetailPage } from '@/components/catalog-detail-page'
+import { GuideLinks } from '@/components/guide-links'
 import { findLiveCatalogItem } from '@/lib/live-catalog'
 import { getCatalogDisplayItem } from '@/lib/catalog-display'
 import { getCatalogStatus } from '@/lib/catalog-availability'
@@ -164,6 +165,7 @@ export function ServiceLandingPage(props: { path: string }) {
           </Column>
         </Grid>
       </section>
+      <GuideLinks page={`/${landing.path}`} locale={locale} />
       {props.path === '/shared-hosting' ? <MigrateNoteSection locale={locale} /> : null}
       <HomeCtaSection copy={homeExtraCopy(locale)} locale={locale} />
     </main>

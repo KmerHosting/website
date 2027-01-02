@@ -26,6 +26,7 @@ import { homeCatalogName } from '@/lib/home-catalog-names-i18n'
 import { compareCopy } from '@/lib/trust-pages-i18n'
 import { detailContent, detailCopy, detailLabels, tour, type DetailIcon, type DetailReason } from '@/lib/detail-content'
 import { orderLink } from '@/lib/order-links'
+import { GuideLinks } from '@/components/guide-links'
 import { hasPlanTable, planTables } from '@/lib/plan-table'
 import { freeDomainOffer } from '@/lib/free-domain-i18n'
 import { liveFrom, lowestPrice } from '@/lib/starting-price'
@@ -265,6 +266,8 @@ export function CatalogDetailPage(props: CatalogDetailPageProps) {
           </Column>
         </Grid>
       </section>
+
+      <GuideLinks page={props.item.slug} locale={stripLocale} />
 
       {isDomainPage ? <DomainApiTutorial locale={stripLocale} /> : null}
 
