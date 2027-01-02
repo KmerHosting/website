@@ -3,6 +3,7 @@ import { SUPPORTED_LOCALES } from '@/lib/locales'
 import type { CatalogItem, PricingPlan } from '@/lib/catalog'
 import { getCatalogStatus } from '@/lib/catalog-availability'
 import { faqGroups } from '@/lib/faq-content'
+import { startingGuides } from '@/lib/service-guides'
 import { canonicalLandingFor } from '@/lib/service-landing'
 import { startingPrice } from '@/lib/structured-data'
 
@@ -121,6 +122,12 @@ const sharedSections = `## Account, billing and renewals
 - New Shared Hosting subscriptions have a 30-day money-back guarantee under the [Refund Policy](${site}/refund). The first paid VPS Hosting (LXC) of an account can be refunded as account credit within 72 hours of the payment. A failed service payment is restored to account credit automatically.
 
 For current prices and availability, prefer the live service pages and [Pricing](${site}/pricing) over cached pages, screenshots, social posts or third-party listings. Account-specific information, credentials, billing actions and service changes belong only in authenticated KmerHosting interfaces, the official API or the official MCP server.
+
+## Guides, prices and migration
+
+- [Pricing](${site}/pricing): every plan with its USD price, and [Compare hosting options](${site}/compare)
+- [Move a website to KmerHosting](${site}/migrate): the form for a free assisted migration to Shared Hosting
+${startingGuides().map((guide) => `- [${guide.title}](${site}${guide.href})`).join('\n')}
 
 ## Documentation
 

@@ -46,3 +46,11 @@ export function serviceGuides(page: string, locale: KmerLocale) {
     return { title, href: `${prefix}/blog/articles/${slug}` }
   })
 }
+
+/** A short list for llms.txt: cost, choices, deployment, domain and migration. */
+export function startingGuides() {
+  return ['da-a01', 'da-a04', 'da-a03', 'da-b01', 'da-b07', 'da-a06'].map((id) => {
+    const [title, slug] = guides[id].en
+    return { title, href: `/blog/articles/${slug}` }
+  })
+}
