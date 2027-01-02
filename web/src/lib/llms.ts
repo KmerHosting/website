@@ -177,6 +177,7 @@ These rules replace older versions found in cached pages or third-party articles
 ## VPS Hosting (LXC)
 
 - VPS Hosting (LXC) is deployed and managed at [lxc.kmerhosting.com](https://lxc.kmerhosting.com) with the same KmerHosting account. Each server runs on Host77 or Host173 (both in France, Europe); the customer picks the host when ordering, and the order page shows which one is recommended. Servers share the public IPv4 of their host, with one TCP port for SSH, the same port number on UDP and extra ports on paid plans. Docs: [VPS Hosting (LXC)](${site}/docs/services/lxc-vps).
+- Options on paid VPS Hosting (LXC) plans, not on the Free VPS. Extra storage: 30 to 300 GB, $1.00 a month for each 30 GB, chosen in the order or added later; it cannot be removed later, and promo codes reduce the plan price only. Backups: 20% of the plan price, minimum $1.00 a month, one automatic backup a day kept for 7 days and one manual backup every 24 hours; a restore replaces the files of the server. Backups are encrypted and, for now, stored on the same host as the server, so customers should keep their own copy of important data elsewhere. Rescue mode: free; the server stops and a small temporary system opens its disk at /mnt/server in the web terminal, without network access; it ends by itself after 4 hours.
 ${holidayOffer()}- Free Shared Hosting can be upgraded in place to a paid plan of the same panel (DirectAdmin). Docs: [Free Shared Hosting](${site}/docs/services/free-hosting).
 
 ## Infrastructure and providers

@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "격리",
     "vpsFeatures[3]": "스토리지",
     "vpsLxc[0]": "공유 호스팅보다 더 많은 제어가 필요한 개발자",
-    "vpsLxc[1]": "전체 root 및 SSH 접근, snapshot, 재설치",
+    "vpsLxc[1]": "전체 root 및 SSH 접근, snapshot, 재설치, 복구 모드, 유료 백업",
     "vpsLxc[2]": "가벼운 Linux 컨테이너(LXC)",
     "vpsLxc[3]": "NVMe 기반 SSD",
     "vpsKvm[0]": "가상 머신 수준의 완전한 격리가 필요한 워크로드",

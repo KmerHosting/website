@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "Yalıtım",
     "vpsFeatures[3]": "Depolama",
     "vpsLxc[0]": "Paylaşımlı barındırmanın ötesinde kontrol isteyen geliştiriciler",
-    "vpsLxc[1]": "Tam root ve SSH erişimi, snapshot, yeniden kurulum",
+    "vpsLxc[1]": "Tam root ve SSH erişimi, snapshot, yeniden kurulum, kurtarma modu, ücretli yedekler",
     "vpsLxc[2]": "Hafif Linux konteyneri (LXC)",
     "vpsLxc[3]": "NVMe tabanlı SSD",
     "vpsKvm[0]": "Tam sanal makine yalıtımı gerektiren iş yükleri",

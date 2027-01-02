@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "分離",
     "vpsFeatures[3]": "ストレージ",
     "vpsLxc[0]": "共有ホスティング以上の制御が欲しい開発者",
-    "vpsLxc[1]": "root と SSH のフルアクセス、snapshot、再インストール",
+    "vpsLxc[1]": "root と SSH のフルアクセス、snapshot、再インストール、レスキューモード、有料バックアップ",
     "vpsLxc[2]": "軽量な Linux コンテナ（LXC）",
     "vpsLxc[3]": "NVMe ベースの SSD",
     "vpsKvm[0]": "仮想マシンとして完全に分離したいワークロード",

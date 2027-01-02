@@ -72,7 +72,7 @@
     "vpsFeatures[2]": "Cách ly",
     "vpsFeatures[3]": "Lưu trữ",
     "vpsLxc[0]": "Nhà phát triển muốn kiểm soát nhiều hơn hosting dùng chung",
-    "vpsLxc[1]": "Toàn quyền root và SSH, snapshot, cài đặt lại",
+    "vpsLxc[1]": "Toàn quyền root và SSH, snapshot, cài đặt lại, chế độ cứu hộ, sao lưu trả phí",
     "vpsLxc[2]": "Container Linux nhẹ (LXC)",
     "vpsLxc[3]": "SSD nền NVMe",
     "vpsKvm[0]": "Tác vụ cần cách ly máy ảo hoàn toàn",
