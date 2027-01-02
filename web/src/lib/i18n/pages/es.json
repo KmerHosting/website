@@ -12,7 +12,7 @@
     "controls[1][0]": "Claves API y OAuth",
     "controls[1][1]": "Las claves API solo tienen los permisos que les das y pueden limitarse a direcciones IP de confianza. Las conexiones MCP alojadas usan OAuth.",
     "controls[2][0]": "Protección del hosting",
-    "controls[2][1]": "Certificados SSL gratuitos, Imunify360 en hosting compartido y de revendedor, y copias de seguridad con JetBackup (semanales o diarias según el plan).",
+    "controls[2][1]": "Certificados SSL gratuitos, Imunify360 en hosting compartido y de revendedor, y copias de seguridad con JetBackup (semanales o diarias según el plan). Las fechas de las copias de seguridad disponibles figuran en JetBackup.",
     "controls[3][0]": "Protección del correo",
     "controls[3][1]": "Firma DKIM, cifrado TLS y filtrado de spam y malware en Email Hosting.",
     "controls[4][0]": "Enlaces de acceso temporales",

@@ -12,7 +12,7 @@
     "controls[1][0]": "API-sleutels en OAuth",
     "controls[1][1]": "API-sleutels hebben alleen de scopes die u ze geeft en kunnen worden beperkt tot vertrouwde IP-adressen. Gehoste MCP-verbindingen gebruiken OAuth.",
     "controls[2][0]": "Hostingbeveiliging",
-    "controls[2][1]": "Gratis SSL-certificaten, Imunify360 op shared en reseller hosting en JetBackup-back-ups (wekelijks of dagelijks, afhankelijk van het pakket).",
+    "controls[2][1]": "Gratis SSL-certificaten, Imunify360 op shared en reseller hosting en JetBackup-back-ups (wekelijks of dagelijks, afhankelijk van het pakket). De datums van de beschikbare back-ups staan in JetBackup.",
     "controls[3][0]": "E-mailbeveiliging",
     "controls[3][1]": "DKIM-ondertekening, TLS-versleuteling en spam- en malwarefiltering op Email Hosting.",
     "controls[4][0]": "Tijdelijke toegangslinks",

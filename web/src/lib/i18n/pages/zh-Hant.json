@@ -12,7 +12,7 @@
     "controls[1][0]": "API 金鑰和 OAuth",
     "controls[1][1]": "API 金鑰只擁有您授予的權限，並可限制為受信任的 IP 位址。託管的 MCP 連線使用 OAuth。",
     "controls[2][0]": "主機保護",
-    "controls[2][1]": "免費 SSL 憑證，共享主機和經銷主機提供 Imunify360，以及 JetBackup 備份（按方案為每週或每天）。",
+    "controls[2][1]": "免費 SSL 憑證，共享主機和經銷主機提供 Imunify360，以及 JetBackup 備份（按方案為每週或每天）。可用備份副本的日期列在 JetBackup 中。",
     "controls[3][0]": "郵件保護",
     "controls[3][1]": "Email Hosting 提供 DKIM 簽名、TLS 加密以及垃圾郵件和惡意軟體過濾。",
     "controls[4][0]": "臨時存取連結",

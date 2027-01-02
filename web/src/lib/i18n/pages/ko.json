@@ -12,7 +12,7 @@
     "controls[1][0]": "API 키와 OAuth",
     "controls[1][1]": "API 키에는 부여한 범위만 허용되며 신뢰하는 IP 주소로 제한할 수 있습니다. 호스팅된 MCP 연결은 OAuth를 사용합니다.",
     "controls[2][0]": "호스팅 보호",
-    "controls[2][1]": "무료 SSL 인증서, 공유 및 리셀러 호스팅의 Imunify360, JetBackup 백업(요금제에 따라 주간 또는 일간).",
+    "controls[2][1]": "무료 SSL 인증서, 공유 및 리셀러 호스팅의 Imunify360, JetBackup 백업(요금제에 따라 주간 또는 일간). 사용 가능한 백업 사본의 날짜는 JetBackup에 표시됩니다.",
     "controls[3][0]": "이메일 보호",
     "controls[3][1]": "Email Hosting에서 DKIM 서명, TLS 암호화, 스팸 및 악성코드 필터링을 제공합니다.",
     "controls[4][0]": "임시 접속 링크",

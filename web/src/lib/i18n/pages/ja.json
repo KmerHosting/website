@@ -12,7 +12,7 @@
     "controls[1][0]": "API キーと OAuth",
     "controls[1][1]": "API キーには付与したスコープだけが含まれ、信頼できる IP アドレスに制限できます。ホスト型 MCP 接続は OAuth を使います。",
     "controls[2][0]": "ホスティングの保護",
-    "controls[2][1]": "無料の SSL 証明書、共有およびリセラーホスティングの Imunify360、JetBackup バックアップ（プランにより週次または毎日）。",
+    "controls[2][1]": "無料の SSL 証明書、共有およびリセラーホスティングの Imunify360、JetBackup バックアップ（プランにより週次または毎日）。利用できるバックアップの日付は JetBackup に表示されます。",
     "controls[3][0]": "メールの保護",
     "controls[3][1]": "Email Hosting での DKIM 署名、TLS 暗号化、スパムとマルウェアのフィルタリング。",
     "controls[4][0]": "一時的なアクセスリンク",

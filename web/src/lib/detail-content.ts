@@ -117,7 +117,7 @@ export const detailContent: Record<string, DetailContent> = {
     shot: 'php',
     facts: [[['10', '50'], 'PHP apps'], [['15', '200 GB'], 'NVMe storage'], [['10', '150'], 'databases'], ['2 panels', 'DirectAdmin or cPanel']],
     reasons: [
-      { title: 'PHP version per site', text: 'Set independently for each site with the PHP Selector.', mark: [logo.php] },
+      { title: 'Choice of PHP version', text: 'Change it in your control panel. With DirectAdmin, the version applies to the whole hosting account.', mark: [logo.php] },
       bothPanels,
       { title: 'Database management', text: 'Every database is available in phpMyAdmin.', mark: 'data' },
     ],

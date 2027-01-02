@@ -576,6 +576,14 @@
   a { display: inline-flex; align-items: center; padding: 0.6rem 1rem; border-radius: 0.7rem; background: var(--cds-layer-01); }
 }
 
+// Facts under the description of a shared hosting page.
+.page-main .hosting-note {
+  margin-block-start: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--cds-text-secondary);
+}
+
 // Guides of a service page and the price text under its order buttons.
 .page-main .guide-links ul {
   padding: 0;

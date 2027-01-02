@@ -12,7 +12,7 @@
     "controls[1][0]": "Chiavi API e OAuth",
     "controls[1][1]": "Le chiavi API hanno solo gli ambiti che assegni loro e possono essere limitate a indirizzi IP attendibili. Le connessioni MCP ospitate usano OAuth.",
     "controls[2][0]": "Protezione dell'hosting",
-    "controls[2][1]": "Certificati SSL gratuiti, Imunify360 su hosting condiviso e reseller e backup JetBackup (settimanali o giornalieri a seconda del piano).",
+    "controls[2][1]": "Certificati SSL gratuiti, Imunify360 su hosting condiviso e reseller e backup JetBackup (settimanali o giornalieri a seconda del piano). Le date delle copie di backup disponibili sono elencate in JetBackup.",
     "controls[3][0]": "Protezione della posta",
     "controls[3][1]": "Firma DKIM, crittografia TLS e filtro antispam e antimalware su Email Hosting.",
     "controls[4][0]": "Link di accesso temporanei",

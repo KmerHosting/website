@@ -12,7 +12,7 @@
     "controls[1][0]": "Khóa API và OAuth",
     "controls[1][1]": "Khóa API chỉ có các quyền bạn cấp và có thể giới hạn cho các địa chỉ IP tin cậy. Kết nối MCP được lưu trữ dùng OAuth.",
     "controls[2][0]": "Bảo vệ hosting",
-    "controls[2][1]": "Chứng chỉ SSL miễn phí, Imunify360 trên hosting dùng chung và hosting đại lý, và bản sao lưu JetBackup (hằng tuần hoặc hằng ngày tùy gói).",
+    "controls[2][1]": "Chứng chỉ SSL miễn phí, Imunify360 trên hosting dùng chung và hosting đại lý, và bản sao lưu JetBackup (hằng tuần hoặc hằng ngày tùy gói). Ngày của các bản sao lưu hiện có được liệt kê trong JetBackup.",
     "controls[3][0]": "Bảo vệ email",
     "controls[3][1]": "Ký DKIM, mã hóa TLS, lọc thư rác và phần mềm độc hại trên Email Hosting.",
     "controls[4][0]": "Liên kết truy cập tạm thời",
